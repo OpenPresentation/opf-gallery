@@ -1,0 +1,134 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+  "id": "bullet",
+  "name": "Bullet",
+  "summary": "One thin bar per measure against its target tick, over shaded ranges: many KPIs and their targets on one slide.",
+  "mappings": {
+    "openxml": {
+      "element": "barChart",
+      "barDir": "bar",
+      "grouping": "clustered",
+      "composition": "mixed",
+      "series": [
+        {
+          "element": "barChart",
+          "barDir": "bar",
+          "grouping": "stacked"
+        },
+        {
+          "element": "barChart",
+          "barDir": "bar",
+          "grouping": "clustered"
+        },
+        {
+          "element": "scatterChart"
+        }
+      ],
+      "notes": "Bands as a stacked c:barChart (gap width 0) on the primary axes, which PowerPoint draws first; the measure as a clustered c:barChart (gap width 200) on deleted secondary axes of the same scale; the target as a c:scatterChart series without markers on the measure's axes (Y the category position), whose fixed Y error bars draw a tick at each target."
+    }
+  },
+  "group": "Bar",
+  "groupSort": 4,
+  "series": 1,
+  "complexity": "simple",
+  "x-gallery": {
+    "page": "https://opf.gallery/charts/bullet",
+    "type": "BULLET",
+    "categories": 4,
+    "seriesGroups": 1,
+    "useSecondaryCategories": false,
+    "workbookRange": "Sheet1!$A$1:$E$3",
+    "columns": [
+      "Category",
+      "Actual",
+      "Target"
+    ],
+    "dataColumns": [
+      {
+        "name": "Category",
+        "role": "categoryLabel",
+        "type": "string",
+        "position": "row0_col0"
+      },
+      {
+        "name": "Actual",
+        "role": "series",
+        "type": "number",
+        "position": "row1_col0"
+      },
+      {
+        "name": "Target",
+        "role": "series",
+        "type": "number",
+        "position": "row2_col0"
+      }
+    ],
+    "sampleData": {
+      "headers": [
+        "Category",
+        "Revenue",
+        "Profit",
+        "New customers",
+        "Satisfaction"
+      ],
+      "rows": [
+        [
+          "Actual",
+          0.88,
+          0.72,
+          0.95,
+          0.81
+        ],
+        [
+          "Target",
+          0.9,
+          0.85,
+          0.85,
+          0.9
+        ]
+      ],
+      "formats": [
+        "0%",
+        "0%"
+      ]
+    },
+    "opfChart": {
+      "mapping": {
+        "category": "Category",
+        "series": [
+          "Actual"
+        ],
+        "target": "Target"
+      },
+      "bands": [
+        {
+          "to": 0.6
+        },
+        {
+          "to": 0.85
+        },
+        {
+          "to": 1
+        }
+      ]
+    },
+    "use_case": "Show many KPIs against their targets on one slide.",
+    "data_requirements": "1 measure series and 1 target series (shares of plan), 4 categories; chart.mapping.target names the target column",
+    "recommended_color_schemes": [
+      "corporate-trust",
+      "elegant-neutral"
+    ],
+    "when_to_use": "Use when several measures each have a target and shaded ranges (poor, fair, good) tell the audience how they stand.",
+    "when_to_avoid": "Avoid when one value against its range is enough (use a gauge) or when the measures do not share a scale.",
+    "best_practices": [
+      "Give every measure the same scale or normalize them to a share of plan",
+      "Keep three or four bands",
+      "Name the bands in the title or the notes"
+    ],
+    "pagePreview": {
+      "src": "https://opf.gallery/media/chart-previews/bullet.a5b246973b70.png",
+      "vectorSrc": "https://opf.gallery/media/chart-previews/bullet.a094413631b3.svg"
+    },
+    "pageDescription": "Bullet is an OPF bar chart preset: one thin bar per measure against its target tick, over shaded ranges."
+  }
+}

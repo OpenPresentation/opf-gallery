@@ -1,0 +1,154 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/diagrams/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { CopySnippetButton } from "@/components/copy-snippet-button";
+import { DiagramPreview } from "@/components/diagram-preview";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import { getDiagramLayouts } from "@/lib/diagram-layouts";
+import { buildOgImageMetadata } from "@/lib/og";
+import { buildDiagramMarkdownSnippet, buildDiagramOpfSnippet } from "@/lib/opf-snippets";
+import { diagramSyntaxLabel, diagramSourceHint, diagramFenceHint } from "@/lib/diagram-content";
+import { SITE_URL, diagramItems, getDiagramBySlug, type DiagramItem } from "@/lib/reference-data";
+import { InfoPanel, buildDiagramJsonLd } from "@/src/page-parts/diagrams-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return diagramItems.map((diagram) => ({ slug: diagram.id }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const diagram = getDiagramBySlug(slug);
+if (!diagram) return {};
+const og = buildOgImageMetadata({ title: diagram.name, eyebrow: "Diagrams", description: diagram.description });
+return {
+    title: `${diagram.name} Diagram | OPF Diagram Reference`,
+    description: diagram.description,
+    alternates: { canonical: `/diagrams/${diagram.id}` },
+    openGraph: {
+      title: `${diagram.name} Diagram | ${site.name} Diagrams`,
+      description: diagram.description,
+      url: `${SITE_URL}/diagrams/${diagram.id}`,
+      type: "article",
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const diagram = getDiagramBySlug(slug);
+if (!diagram) return new Response(null, { status: 404 });
+const markdown = buildDiagramMarkdownSnippet(diagram);
+const others = diagramItems.filter((item) => item.id !== diagram.id);
+const diagramLayouts = getDiagramLayouts();
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pb-16 pt-8">
+        <div class="wrap">
+          <Breadcrumb parent={{ href: "/diagrams", label: "Diagrams" }} current={diagram.name} />
+
+          <article class="space-y-8">
+            <header class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_520px] lg:items-start">
+              <div class="space-y-4">
+                <p class="text-xs uppercase tracking-widest text-accent">Diagram</p>
+                <h1 class="font-serif text-4xl text-foreground md:text-5xl">{diagram.name}</h1>
+                <p class="text-lg leading-relaxed text-muted-foreground">{diagram.description}</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="max-w-full [overflow-wrap:anywhere] rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
+                    {diagram.id}
+                  </span>
+                  <span class="max-w-full [overflow-wrap:anywhere] rounded-full bg-muted px-3 py-1 font-mono text-xs text-muted-foreground">
+                    {diagramSyntaxLabel(diagram.syntax)} · {diagram.family}
+                  </span>
+                </div>
+              </div>
+
+              <figure class="space-y-2">
+                <div class="aspect-[16/9] overflow-hidden rounded-lg border border-border bg-card">
+                  <DiagramPreview diagram={diagram} />
+                </div>
+                <figcaption class="text-xs text-muted-foreground">
+                  The sample below, drawn with the gallery&apos;s default theme. Another theme, color scheme or variant
+                  redraws the same source in its fonts and colors.
+                </figcaption>
+              </figure>
+            </header>
+
+            <section class="grid gap-6 md:grid-cols-2">
+              <InfoPanel title="Source syntax" body={diagramSourceHint(diagram)} />
+              <InfoPanel title="Alt text" body={diagram.alt} />
+            </section>
+
+            <section class="border-t border-border pt-8" aria-labelledby="diagram-markdown-heading">
+              <div class="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                <h2 id="diagram-markdown-heading" class="font-serif text-2xl text-foreground">
+                  Markdown
+                </h2>
+                <span class="text-xs text-muted-foreground">{diagramFenceHint(diagram.syntax)}</span>
+              </div>
+              <div class="overflow-hidden rounded-lg border border-border bg-card">
+                <div class="flex items-center justify-between gap-3 border-b border-border px-4 py-2">
+                  <span class="text-xs uppercase tracking-widest text-muted-foreground">OPF Markdown</span>
+                  <CopySnippetButton client:load snippet={markdown} dimension="diagrams" slug={diagram.id} label="Copy OPF Markdown snippet to clipboard" />
+                </div>
+                <pre class="overflow-x-auto px-4 py-4 font-mono text-sm text-foreground" data-diagram-markdown><code>{markdown}</code></pre>
+              </div>
+            </section>
+
+            <section class="border-t border-border pt-8" aria-labelledby="diagram-layouts-heading">
+              <h2 id="diagram-layouts-heading" class="mb-4 font-serif text-2xl text-foreground">
+                Layouts That Take It
+              </h2>
+              <p class="mb-4 text-sm leading-relaxed text-muted-foreground">
+                Give the slide one of these layouts to place the diagram in a region, or none to compose it automatically.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                {diagramLayouts.map((layout) => (
+                  <a
+                    href={`/layouts/${layout.slug}`}
+                    class="inline-flex min-h-11 items-center rounded-full border border-border px-4 text-sm text-muted-foreground transition-colors hover:border-foreground hover:text-foreground"
+                  >
+                    {layout.label}
+                  </a>
+                ))}
+              </div>
+            </section>
+
+            <OpfSnippet dimension="diagrams" slug={diagram.id} snippet={buildDiagramOpfSnippet(diagram)} />
+
+            <section class="border-t border-border pt-8" aria-labelledby="diagram-others-heading">
+              <h2 id="diagram-others-heading" class="mb-4 font-serif text-2xl text-foreground">
+                Other Diagrams
+              </h2>
+              <div class="flex flex-wrap gap-2">
+                {others.map((item) => (
+                  <a
+                    href={`/diagrams/${item.id}`}
+                    class="inline-flex min-h-11 items-center rounded-full border border-border px-4 text-sm text-muted-foreground transition-colors hover:border-foreground hover:text-foreground"
+                  >
+                    {item.name}
+                  </a>
+                ))}
+              </div>
+            </section>
+          </article>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(buildDiagramJsonLd(diagram)).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

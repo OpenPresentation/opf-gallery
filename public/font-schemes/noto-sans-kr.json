@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-kr",
+  "name": "Noto Sans KR",
+  "app": "google-slides",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "ko"
+  ],
+  "major": "Noto Sans KR",
+  "minor": "Noto Sans KR",
+  "textSample": "이것은 아름답다",
+  "type": "sans-serif",
+  "description": "Noto Sans KR is a sans serif OPF font scheme for East Asian presentations, using Noto Sans KR for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-kr",
+    "heading": "Noto Sans KR",
+    "body": "Noto Sans KR",
+    "style": "Noto Sans KR",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "이것은 아름답다",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans KR\", sans-serif",
+    "bodyStack": "\"Noto Sans KR\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans KR",
+      "Noto Sans KR"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource-variable/noto-sans-kr@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Decks that need reliable Korean rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

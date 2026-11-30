@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "arabic-typesetting",
+  "name": "Arabic Typesetting",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "ar"
+  ],
+  "major": "Arabic Typesetting",
+  "minor": "Arabic Typesetting",
+  "textSample": "هذا مكتوب بخط الأنواع العربية",
+  "type": "serif",
+  "description": "Arabic Typesetting is a serif OPF font scheme for complex script presentations, using Arabic Typesetting for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/arabic-typesetting",
+    "heading": "Arabic Typesetting",
+    "body": "Arabic Typesetting",
+    "style": "Arabic Typesetting",
+    "typeLabel": "Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "هذا مكتوب بخط الأنواع العربية",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Arabic Typesetting\", serif",
+    "bodyStack": "\"Arabic Typesetting\", serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Arabic typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

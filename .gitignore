@@ -1,0 +1,54 @@
+node_modules/
+tsconfig.tsbuildinfo
+test-results/
+playwright-report/
+
+# Editor script fonts are copied from pinned npm packages at build time (scripts/prepare-editor-script-fonts.mjs); only
+# public/opf-editor/script-fonts.json (the hash manifest) is committed.
+/public/opf-editor/script-fonts/
+
+# Editor lazy fonts (Intos, the open families) are copied from the pinned @openpresentation/opf-render package at build time
+# (scripts/prepare-editor-lazy-fonts.mjs); only public/opf-editor/lazy-fonts.json (the hash manifest) is committed.
+/public/opf-editor/fonts/
+
+# The editor's HarfBuzz WASM modules (SVG subsetting and outlined-text shaping) are copied from the harfbuzzjs the pinned
+# @openpresentation/opf-render depends on (scripts/prepare-editor-wasm.mjs); only public/opf-editor/wasm.json (the hash manifest) is committed.
+/public/opf-editor/harfbuzz.wasm
+/public/opf-editor/harfbuzz-subset.wasm
+
+# Astro and Wrangler output (D-59).
+dist/
+.astro/
+
+# The gallery icon files the editor fetches from /opf-editor/opf-icons/ (OPF 0.34) are copied from the pinned
+# @openpresentation/gallery at build time (scripts/prepare-editor-icons.mjs).
+/public/opf-editor/opf-icons/
+
+.wrangler/
+.dev.vars
+r2-upload/
+
+# Reproducible local layout-example compiler/proof scratch.
+/artifacts/layout-examples/
+# Icon sets (about 2.3 MB of SVG path data) are copied from the installed @openpresentation/gallery at build time
+# (scripts/prepare-icon-sets.mjs, run by predev and prebuild) and checked against the package index's content hash.
+/public/icon-sets/
+
+# Working files of the trusted Preview and production stages (scripts/cf-native-preview.mjs)
+.cf-preview-bundle/
+.cf-preview-entry/
+.cf-preview-media-proxy.mjs
+.cf-preview-build.json
+.cf-production-build.json
+.cf-production-entry/
+.wrangler.instance.json
+
+# Local credentials, provider state and verification output
+.env
+.env.*
+!.env.example
+.dev.vars.*
+.vercel/
+.pnpm-store/
+ci-out/
+*.log

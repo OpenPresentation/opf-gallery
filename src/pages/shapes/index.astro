@@ -1,0 +1,100 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/shapes/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { Shapes } from "lucide-react";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { ShapeBrowser } from "@/components/shape-browser";
+import { SITE_URL } from "@/lib/reference-data";
+import { presetCount, shapeCategories, shapeItems, shapeLabel } from "@/lib/shapes";
+
+const metadata: PageMetadata = {
+  title: "Shapes | OPF Shape Reference",
+  description: `Browse PowerPoint's ${presetCount} preset shapes as OPF shape blocks: arrows, callouts, flowchart symbols, stars and banners, each with its default frame, adjust values and copyable OPF.`,
+  keywords: ["OPF shapes", "PowerPoint preset shapes", "DrawingML shapes", "presentation shapes", "flowchart shapes", "callout shapes"],
+  alternates: { canonical: "/shapes" },
+  openGraph: {
+    title: "Shapes | OPF Shape Reference",
+    description: "PowerPoint's preset shapes, drawn from the geometry OPF's preview and PPTX export share.",
+    url: `${SITE_URL}/shapes`,
+    type: "website",
+  },
+};
+
+const categories = shapeCategories.map((category) => ({
+    id: category.id,
+    title: category.title,
+    shapes: category.shapes.map((shape) => ({ name: shape.name, label: shapeLabel(shape.name), category: shape.category, svg: shape.svg })),
+  }));
+const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    name: `${site.name} Shapes`,
+    description: "PowerPoint's preset shapes as OPF shape blocks.",
+    url: `${SITE_URL}/shapes`,
+    hasDefinedTerm: shapeItems.map((shape) => ({
+      "@type": "DefinedTerm",
+      name: shapeLabel(shape.name),
+      termCode: shape.name,
+      url: `${SITE_URL}/shapes/${shape.name}`,
+    })),
+  };
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase tracking-widest text-accent">Shapes</p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Every PowerPoint Shape, One Definition
+              </h1>
+              <p class="text-lg leading-relaxed text-muted-foreground">
+                A block with <code class="font-mono text-base">shape</code> draws one of PowerPoint&apos;s {presetCount} preset
+                shapes, with optional text inside, a fill, a line and effects. The preview evaluates the preset&apos;s DrawingML
+                geometry and the PPTX export writes the native preset, so both draw the same shape.
+              </p>
+            </div>
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <Shapes className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">{presetCount} presets</p>
+                  <p class="text-xs text-muted-foreground">{shapeCategories.length} groups, as in Insert &gt; Shapes</p>
+                </div>
+              </div>
+              <pre class="overflow-x-auto rounded-md bg-muted/50 p-3 font-mono text-xs text-foreground">{`{ "shape": "chevron",
+  "text": "Plan" }`}</pre>
+            </aside>
+          </section>
+          <ShapeBrowser client:load categories={categories} />
+          <section class="mt-12 rounded-lg border border-border bg-card p-8" aria-labelledby="shape-more-heading">
+            <h2 id="shape-more-heading" class="mb-4 font-serif text-2xl text-foreground">
+              Beyond the Presets
+            </h2>
+            <p class="text-sm leading-relaxed text-muted-foreground">
+              A custom <code class="font-mono">path</code> (SVG path data) draws an outline of your own. A slide&apos;s{" "}
+              <code class="font-mono">shapes</code> place overlay shapes and connectors over the composed slide, and a connector
+              follows the shapes it joins. Every preset is also a picture mask: an image block&apos;s <code class="font-mono">shape</code>{" "}
+              crops the picture to it.
+            </p>
+            <p class="mt-4 text-sm text-muted-foreground">
+              Read <a href="/how-to/use-icons-and-shapes-in-opf" class="text-accent underline-offset-4 hover:underline">Use Icons and Shapes in OPF</a> for examples and portable sharing.
+            </p>
+          </section>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\u003c")}
+      />
+    
+</Base>

@@ -1,0 +1,94 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+  "id": "line-with-markers",
+  "name": "Line with Markers",
+  "mappings": {
+    "openxml": {
+      "element": "lineChart",
+      "marker": true,
+      "composition": "single"
+    }
+  },
+  "group": "Line",
+  "groupSort": 2,
+  "series": 1,
+  "complexity": "simple",
+  "x-gallery": {
+    "page": "https://opf.gallery/charts/line-with-markers",
+    "type": "LINE_WITH_MARKERS",
+    "categories": 12,
+    "seriesGroups": 1,
+    "useSecondaryCategories": false,
+    "workbookRange": "Sheet1!$A$1:$M$2",
+    "columns": [
+      "Series 1",
+      "Value"
+    ],
+    "dataColumns": [
+      {
+        "name": "Series 1",
+        "role": "categoryLabel",
+        "type": "string",
+        "position": "row0_col0"
+      },
+      {
+        "name": "Value",
+        "role": "series",
+        "type": "number",
+        "position": "row1_col0"
+      }
+    ],
+    "sampleData": {
+      "headers": [
+        "Series 1",
+        "Q1 2024",
+        "Q2 2024",
+        "Q3 2024",
+        "Q4 2024",
+        "Q1 2025",
+        "Q2 2025",
+        "Q3 2025",
+        "Q4 2025",
+        "Q1 2026",
+        "Q2 2026",
+        "Q3 2026",
+        "Q4 2026"
+      ],
+      "rows": [
+        [
+          "Value",
+          19071,
+          79822,
+          26483,
+          26828,
+          96474,
+          72296,
+          82063,
+          31643,
+          44741,
+          79163,
+          89507,
+          65461
+        ]
+      ]
+    },
+    "use_case": "Show how one or more metrics change over ordered categories or time.",
+    "data_requirements": "1 series, 12 categories, flat category/series workbook",
+    "recommended_color_schemes": [
+      "corporate-trust",
+      "innovation-purple"
+    ],
+    "when_to_use": "Use for revenue, usage, retention, benchmarks, or any metric where direction matters more than isolated values.",
+    "when_to_avoid": "Avoid with unordered categories or when exact part-to-whole composition is the main message.",
+    "best_practices": [
+      "Keep line weights consistent",
+      "Direct-label series when possible",
+      "Use markers only when individual points matter"
+    ],
+    "pagePreview": {
+      "src": "https://opf.gallery/media/chart-previews/line-with-markers.1378c5e5773a.png",
+      "vectorSrc": "https://opf.gallery/media/chart-previews/line-with-markers.0af31df692ef.svg"
+    },
+    "pageDescription": "Line with Markers is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
+  }
+}

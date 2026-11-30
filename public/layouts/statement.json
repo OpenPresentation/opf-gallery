@@ -1,0 +1,57 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "statement",
+  "name": "Statement",
+  "summary": "One message, large and alone.",
+  "tags": [
+    "Openers and closers"
+  ],
+  "design": {
+    "titleAlignment": "start",
+    "contentAlignment": "start",
+    "variant": "surface"
+  },
+  "direction": "column",
+  "anchor": "middle",
+  "regions": [
+    {
+      "name": "title",
+      "rule": true
+    },
+    {
+      "name": "body",
+      "size": "auto",
+      "accepts": [
+        "text",
+        "quote",
+        "metric"
+      ],
+      "max": 1
+    }
+  ],
+  "description": "Give one important assertion room to stand alone. Keep supporting detail on a following slide.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/statement.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/statement",
+    "label": "Statement",
+    "category": "Openers and closers",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "statement",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: text, quote, metric"
+      }
+    ],
+    "spatialCategory": "1 regions",
+    "contentTypeTags": [
+      "text",
+      "quote",
+      "metric"
+    ]
+  }
+}

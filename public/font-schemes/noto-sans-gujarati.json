@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-gujarati",
+  "name": "Noto Sans Gujarati",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "gu"
+  ],
+  "major": "Noto Sans Gujarati",
+  "minor": "Noto Sans Gujarati",
+  "textSample": "આ સારી સ્થિતિ છે",
+  "type": "sans-serif",
+  "description": "Noto Sans Gujarati is a sans serif OPF font scheme for complex script presentations, using Noto Sans Gujarati for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-gujarati",
+    "heading": "Noto Sans Gujarati",
+    "body": "Noto Sans Gujarati",
+    "style": "Noto Sans Gujarati",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "આ સારી સ્થિતિ છે",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Gujarati\", sans-serif",
+    "bodyStack": "\"Noto Sans Gujarati\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Gujarati",
+      "Noto Sans Gujarati"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-gujarati@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Gujarati typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

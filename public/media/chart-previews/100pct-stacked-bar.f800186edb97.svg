@@ -1,0 +1,47 @@
+<svg aria-label="100% Stacked Bar" aria-roledescription="slide" height="720" role="group" viewBox="33.6 86.92 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#011842" height="682.2" opacity="1" width="1212.8" x="33.6" y="86.92"/>
+<g><g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="149.729" xml:space="preserve" y="275.67">Q1 2024</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="149.729" xml:space="preserve" y="340.13">Q2 2024</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="149.729" xml:space="preserve" y="404.59">Q3 2024</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="149.729" xml:space="preserve" y="469.05">Q4 2024</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="149.729" xml:space="preserve" y="533.51">Q1 2025</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="149.729" xml:space="preserve" y="597.97">Q2 2025</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="154.729" x2="154.729" y1="235.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="154.729" xml:space="preserve" y="645.2">0%</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="362.263" x2="362.263" y1="235.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="362.263" xml:space="preserve" y="645.2">20%</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="569.797" x2="569.797" y1="235.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="569.797" xml:space="preserve" y="645.2">40%</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="777.332" x2="777.332" y1="235.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="777.332" xml:space="preserve" y="645.2">60%</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="984.866" x2="984.866" y1="235.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="984.866" xml:space="preserve" y="645.2">80%</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="1192.4" x2="1192.4" y1="235.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="1192.4" xml:space="preserve" y="645.2">100%</text></g>
+<rect fill="#3189C3" height="42.973" width="395.845" x="154.729" y="246.383"/>
+<rect fill="#3189C3" height="42.973" width="61.058" x="154.729" y="310.843"/>
+<rect fill="#3189C3" height="42.973" width="655.796" x="154.729" y="375.303"/>
+<rect fill="#3189C3" height="42.973" width="368.328" x="154.729" y="439.763"/>
+<rect fill="#3189C3" height="42.973" width="446.25" x="154.729" y="504.223"/>
+<rect fill="#3189C3" height="42.973" width="208.798" x="154.729" y="568.683"/>
+<rect fill="#91BCE6" height="42.973" width="340.347" x="550.574" y="246.383"/>
+<rect fill="#91BCE6" height="42.973" width="397.444" x="215.787" y="310.843"/>
+<rect fill="#91BCE6" height="42.973" width="160.882" x="810.525" y="375.303"/>
+<rect fill="#91BCE6" height="42.973" width="443.694" x="523.056" y="439.763"/>
+<rect fill="#91BCE6" height="42.973" width="242.858" x="600.979" y="504.223"/>
+<rect fill="#91BCE6" height="42.973" width="534.324" x="363.527" y="568.683"/>
+<rect fill="#4789B5" height="42.973" width="301.479" x="890.921" y="246.383"/>
+<rect fill="#4789B5" height="42.973" width="579.168" x="613.232" y="310.843"/>
+<rect fill="#4789B5" height="42.973" width="220.993" x="971.407" y="375.303"/>
+<rect fill="#4789B5" height="42.973" width="225.65" x="966.75" y="439.763"/>
+<rect fill="#4789B5" height="42.973" width="348.563" x="843.837" y="504.223"/>
+<rect fill="#4789B5" height="42.973" width="294.549" x="897.851" y="568.683"/>
+<line stroke="#595959" stroke-width="1.333" x1="154.729" x2="154.729" y1="235.64" y2="622.4"/>
+<line stroke="#595959" stroke-width="1.333" x1="154.729" x2="1192.4" y1="622.4" y2="622.4"/>
+<rect fill="#3189C3" height="12" width="12" x="154.729" y="212.64"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="174.729" xml:space="preserve" y="226.44">Value 1</text></g>
+<rect fill="#91BCE6" height="12" width="12" x="550.574" y="212.64"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="570.574" xml:space="preserve" y="226.44">Value 2</text></g>
+<rect fill="#4789B5" height="12" width="12" x="890.921" y="212.64"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="910.921" xml:space="preserve" y="226.44">Value 3</text></g></g>
+</svg>

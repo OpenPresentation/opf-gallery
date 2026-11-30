@@ -1,0 +1,54 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "logos",
+  "name": "Logos",
+  "summary": "Customer, partner or sponsor logos in a grid of up to 12.",
+  "tags": [
+    "Mixed"
+  ],
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "name": "body",
+      "accepts": [
+        "image",
+        "text",
+        "group"
+      ],
+      "role": "media",
+      "flow": "grid",
+      "anchor": "middle",
+      "max": 12
+    }
+  ],
+  "description": "Present organizations, partners or customers as a group. Use a consistent visual scale and add context when the relationship is not obvious.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/logos.svg"
+  },
+  "design": {
+    "imageFit": "contain"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/logos",
+    "label": "Logos",
+    "category": "Mixed",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "logos",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "media",
+        "placeholder": "body: image, text, group"
+      }
+    ],
+    "spatialCategory": "1 regions",
+    "contentTypeTags": [
+      "image",
+      "text"
+    ]
+  }
+}

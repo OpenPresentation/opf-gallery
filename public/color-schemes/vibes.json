@@ -1,0 +1,48 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-color-scheme/v1",
+  "id": "vibes",
+  "name": "Vibes",
+  "accent1": "#5230F2",
+  "accent2": "#B8E109",
+  "accent3": "#95928C",
+  "accent4": "#E48A1B",
+  "accent5": "#9E1BE4",
+  "accent6": "#1BE4A1",
+  "dark1": "#000000",
+  "dark2": "#2C2C2C",
+  "followedHyperlink": "#C30052",
+  "hyperlink": "#0078D7",
+  "light1": "#FFFFFF",
+  "light2": "#EFEFEF",
+  "summary": "Expressive purple, green, and orange accents for creative decks.",
+  "description": "A vibrant mixed-accent scheme for presentations that need personality, motion, and visual variety.",
+  "tags": [
+    "creative",
+    "playful",
+    "vibrant",
+    "expressive",
+    "distinctive"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/colors/vibes",
+    "usage": "Creative pitches, campaign concepts, product explorations, social media reports",
+    "psychology": "Contrasting bright accents create energy and variety, helping creative concepts feel less static.",
+    "moodTags": [
+      "creative",
+      "playful",
+      "vibrant",
+      "expressive",
+      "distinctive"
+    ],
+    "industryFit": [
+      "advertising",
+      "media",
+      "design agencies",
+      "entertainment",
+      "consumer brands"
+    ],
+    "wcagAaCompliant": true,
+    "contrastLevel": "AAA",
+    "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+  }
+}

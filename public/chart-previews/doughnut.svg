@@ -1,0 +1,14 @@
+<svg aria-label="Doughnut" aria-roledescription="slide" height="720" role="group" viewBox="33.6 86.92 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#011842" height="682.2" opacity="1" width="1212.8" x="33.6" y="86.92"/>
+<g><circle cx="472.805" cy="428.02" fill="#011842" r="100.971"/>
+<path d="M 472.805 226.078 A 201.942 201.942 0 0 1 581.898 597.959 L 527.351 512.99 A 100.971 100.971 0 0 0 472.805 327.049 Z" fill="#3189C3" stroke="#011842" stroke-width="1"/>
+<path d="M 581.898 597.959 A 201.942 201.942 0 1 1 472.805 226.078 L 472.805 327.049 A 100.971 100.971 0 1 0 527.351 512.99 Z" fill="#91BCE6" stroke="#011842" stroke-width="1"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="1009.137" xml:space="preserve" y="363.82">Value 1</text></g>
+<rect fill="#3189C3" height="15" width="15" x="714.747" y="399.52"/>
+<g><text fill="#FFFFFF" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="1009.137" xml:space="preserve" y="414.82">63,264</text></g>
+<g><text fill="#FFFFFF" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="739.747" xml:space="preserve" y="414.82">Q1 2024</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="714.747" x2="1009.137" y1="443.02" y2="443.02"/>
+<rect fill="#91BCE6" height="15" width="15" x="714.747" y="471.52"/>
+<g><text fill="#FFFFFF" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="1009.137" xml:space="preserve" y="486.82">91,351</text></g>
+<g><text fill="#FFFFFF" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="739.747" xml:space="preserve" y="486.82">Q2 2024</text></g></g>
+</svg>

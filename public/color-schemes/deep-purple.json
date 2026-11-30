@@ -1,0 +1,48 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-color-scheme/v1",
+  "id": "deep-purple",
+  "name": "Deep Purple",
+  "accent1": "#7F35B2",
+  "accent2": "#7B1FA2",
+  "accent3": "#8E24AA",
+  "accent4": "#9C27B0",
+  "accent5": "#AB47BC",
+  "accent6": "#4A148C",
+  "dark1": "#000000",
+  "dark2": "#2B0B3E",
+  "followedHyperlink": "#6A1B9A",
+  "hyperlink": "#4A148C",
+  "light1": "#FFFFFF",
+  "light2": "#F8F2FC",
+  "summary": "Purple-led palette for innovation and premium positioning.",
+  "description": "A focused purple palette for decks that need to feel creative, distinctive, and premium.",
+  "tags": [
+    "innovative",
+    "creative",
+    "premium",
+    "distinctive",
+    "modern"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/colors/deep-purple",
+    "usage": "Innovation showcases, AI product decks, design reviews, premium brand stories",
+    "psychology": "Purple carries creativity and differentiation while still reading as composed in business contexts.",
+    "moodTags": [
+      "innovative",
+      "creative",
+      "premium",
+      "distinctive",
+      "modern"
+    ],
+    "industryFit": [
+      "AI",
+      "SaaS",
+      "design",
+      "fintech",
+      "fashion tech"
+    ],
+    "wcagAaCompliant": true,
+    "contrastLevel": "AAA",
+    "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+  }
+}

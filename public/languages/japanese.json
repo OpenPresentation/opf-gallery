@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-language/v1",
+  "id": "japanese",
+  "name": "Japanese",
+  "code": "JPN",
+  "bcp47": "ja",
+  "ooxmlLang": "ja-JP",
+  "script": "Jpan",
+  "direction": "ltr",
+  "fontScheme": "yu-gothic",
+  "googleFontScheme": "noto-sans-jp",
+  "x-gallery": {
+    "page": "https://opf.gallery/languages/japanese"
+  }
+}

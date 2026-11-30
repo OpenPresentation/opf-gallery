@@ -1,0 +1,124 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "three-column",
+  "name": "Three columns",
+  "summary": "Three independent columns of any content.",
+  "tags": [
+    "Text"
+  ],
+  "design": {
+    "imageFit": "contain",
+    "contentBox": true
+  },
+  "direction": "column",
+  "anchor": "middle",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "direction": "row",
+      "regions": [
+        {
+          "name": "first",
+          "accepts": [
+            "text",
+            "list",
+            "quote",
+            "code",
+            "image",
+            "shape",
+            "video",
+            "chart",
+            "table",
+            "metric",
+            "timeline",
+            "group",
+            "diagram"
+          ],
+          "max": 1
+        },
+        {
+          "name": "second",
+          "accepts": [
+            "text",
+            "list",
+            "quote",
+            "code",
+            "image",
+            "shape",
+            "video",
+            "chart",
+            "table",
+            "metric",
+            "timeline",
+            "group",
+            "diagram"
+          ],
+          "max": 1
+        },
+        {
+          "name": "third",
+          "accepts": [
+            "text",
+            "list",
+            "quote",
+            "code",
+            "image",
+            "shape",
+            "video",
+            "chart",
+            "table",
+            "metric",
+            "timeline",
+            "group",
+            "diagram"
+          ],
+          "max": 1
+        }
+      ]
+    }
+  ],
+  "description": "Place three independent bodies of content beside each other. Keep equivalent comparisons parallel and use fewer columns when content needs more width. Pictures remain visible in full unless an explicit fit overrides the layout default.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/three-column.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/three-column",
+    "label": "Three columns",
+    "category": "Text",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "three-column",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "first: text, list, quote, code, image, shape, video, chart, table, metric, timeline, group, diagram"
+      },
+      {
+        "role": "primary",
+        "placeholder": "second: text, list, quote, code, image, shape, video, chart, table, metric, timeline, group, diagram"
+      },
+      {
+        "role": "primary",
+        "placeholder": "third: text, list, quote, code, image, shape, video, chart, table, metric, timeline, group, diagram"
+      }
+    ],
+    "spatialCategory": "3 regions",
+    "contentTypeTags": [
+      "text",
+      "list",
+      "quote",
+      "code",
+      "image",
+      "shape",
+      "video",
+      "chart",
+      "table",
+      "metric",
+      "timeline",
+      "diagram"
+    ]
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "category": "image-treatments",
+  "lastResearched": "2026-04-23",
+  "note": "Image Treatments describe how photography is placed, cropped, layered and captioned on a slide. Each item's OPF Config is a self-contained OPF document (it embeds a CC0 sample image) in the OPF image vocabulary: a full-slide photo is an image background (design.background with fit, focus, opacity, recolor and an overlay), and every other picture is an image block with fit (cover, contain or stretch), frame treatments (shape, adjust, stroke, aspectRatio, opacity, recolor, an overlay with an edge band) and placement, which bleeds the image to one slide edge. OPF has no blur filter and no device bezel; those two treatments use the closest expressible frame.",
+  "items": [
+    {
+      "slug": "full-bleed",
+      "name": "Full-Bleed",
+      "description": "A single image extends to every slide edge, creating an immersive visual moment.",
+      "bestFitContentType": "Title slides, section dividers, campaign stories, and emotional proof points.",
+      "photographyGuidance": "Use a high-resolution landscape image with a clean negative-space region for text. Source at least 1920 by 1080 pixels and avoid important subjects near slide edges.",
+      "preview": "full-bleed",
+      "bestPractices": [
+        "Use fit cover so the image fills the slide without letterboxing.",
+        "Reserve a quiet region for text before choosing the crop.",
+        "Add an overlay when text appears directly on the image."
+      ],
+      "avoid": "Avoid full-bleed photos for dense analytical slides or images with important detail at every edge.",
+      "relatedArticleSlugs": [
+        "image-focused-full-bleed-layouts",
+        "images-placement-sizing-overlays",
+        "how-to-set-slide-backgrounds"
+      ]
+    },
+    {
+      "slug": "text-overlay",
+      "name": "Text Overlay",
+      "description": "Text sits over photography with a controlled overlay layer for readability.",
+      "bestFitContentType": "Hero statements, quotes, impact statistics, and chapter openers.",
+      "photographyGuidance": "Choose imagery with low-detail space behind the headline. Add an overlay strong enough to pass contrast checks without hiding the image's subject.",
+      "preview": "text-overlay",
+      "bestPractices": [
+        "Keep overlay opacity consistent across a deck.",
+        "Place text away from faces, product details, and busy textures.",
+        "Use short lines and high-contrast type."
+      ],
+      "avoid": "Avoid placing paragraph-length text over busy photography.",
+      "relatedArticleSlugs": [
+        "image-focused-full-bleed-layouts",
+        "images-placement-sizing-overlays",
+        "use-color-to-guide-attention"
+      ]
+    },
+    {
+      "slug": "side-by-side",
+      "name": "Side-by-Side",
+      "description": "An image and content panel share the slide, giving visual context without sacrificing explanation.",
+      "bestFitContentType": "Case studies, product explanations, before-and-after comparisons, and profile slides.",
+      "photographyGuidance": "Use a photo whose subject reads well in a vertical crop. Keep the image subject oriented toward the text side when possible.",
+      "preview": "side-by-side",
+      "bestPractices": [
+        "Use a clear 50/50 or 40/60 split and align content to the same grid.",
+        "Keep the crop simple enough to scan at thumbnail size.",
+        "Match image directionality to the reading flow."
+      ],
+      "avoid": "Avoid side-by-side treatments when the image needs panoramic scale.",
+      "relatedArticleSlugs": [
+        "images-placement-sizing-overlays",
+        "two-column-comparison-layouts",
+        "how-to-add-images-to-powerpoint-slides"
+      ]
+    },
+    {
+      "slug": "caption-overlay",
+      "name": "Caption Overlay",
+      "description": "A compact caption bar attaches attribution, source, or interpretation directly to an image.",
+      "bestFitContentType": "Research images, press photos, product screenshots, and data-story evidence slides.",
+      "photographyGuidance": "Keep the caption outside the subject's focal area. Use captions to clarify provenance or meaning, not to repeat the slide title.",
+      "preview": "caption-overlay",
+      "bestPractices": [
+        "Treat captions as metadata, not primary copy.",
+        "Use a solid or translucent caption surface with adequate contrast.",
+        "Keep captions short enough to read in one glance."
+      ],
+      "avoid": "Avoid captions that cover faces, product UI, or the main evidence in the image.",
+      "relatedArticleSlugs": [
+        "images-placement-sizing-overlays",
+        "how-to-add-images-to-powerpoint-slides",
+        "image-focused-full-bleed-layouts"
+      ]
+    },
+    {
+      "slug": "masked-shape",
+      "name": "Masked Shape",
+      "description": "Photography is clipped into a simple geometric shape to create emphasis while preserving white space.",
+      "bestFitContentType": "Profile slides, feature callouts, editorial sections, and brand moments.",
+      "photographyGuidance": "Use images with a clear central subject. Avoid complicated group shots or photos that require edge-to-edge context.",
+      "preview": "masked-shape",
+      "bestPractices": [
+        "Use one mask shape per slide to avoid visual clutter.",
+        "Keep the mask large enough that the subject remains recognizable.",
+        "Pair with generous whitespace and restrained text."
+      ],
+      "avoid": "Avoid decorative masks that crop away the subject or make the image hard to identify.",
+      "relatedArticleSlugs": [
+        "images-placement-sizing-overlays",
+        "how-to-use-placeholders-in-powerpoint-slides"
+      ]
+    },
+    {
+      "slug": "circular-crop",
+      "name": "Circular Crop",
+      "description": "A round crop isolates a person, logo, or object for a compact identity-focused image.",
+      "bestFitContentType": "Speaker bios, team grids, testimonials, customer quotes, and people-centered case studies.",
+      "photographyGuidance": "Use square source images with the subject centered. Leave enough headroom so the circular crop does not cut into the subject.",
+      "preview": "circular-crop",
+      "bestPractices": [
+        "Use consistent crop size across repeated people or customer cards.",
+        "Center faces and keep backgrounds simple.",
+        "Pair circles with concise labels, not long paragraphs."
+      ],
+      "avoid": "Avoid circular crops for landscape scenes, screenshots, or charts.",
+      "relatedArticleSlugs": [
+        "images-placement-sizing-overlays",
+        "how-to-add-images-to-powerpoint-slides",
+        "quote-and-highlight-slides"
+      ]
+    },
+    {
+      "slug": "rounded-card",
+      "name": "Rounded Card",
+      "description": "An image sits inside a rounded rectangular frame with optional shadow, giving screenshots and photos a contained surface.",
+      "bestFitContentType": "Product screenshots, app previews, feature slides, and structured comparison pages.",
+      "photographyGuidance": "Use screenshots or photos with clear internal margins. Avoid adding a heavy frame around already cluttered UI.",
+      "preview": "rounded-card",
+      "bestPractices": [
+        "Use a subtle border radius and shadow rather than a heavy decorative frame.",
+        "Keep the card aligned to the same grid as surrounding content.",
+        "Use contain for screenshots when no content can be cropped."
+      ],
+      "avoid": "Avoid stacking multiple framed images unless the layout is explicitly a comparison or gallery.",
+      "relatedArticleSlugs": [
+        "how-to-add-images-to-powerpoint-slides",
+        "images-placement-sizing-overlays",
+        "how-to-use-placeholders-in-powerpoint-slides"
+      ]
+    },
+    {
+      "slug": "duotone",
+      "name": "Duotone",
+      "description": "An image is reduced to two brand-aligned tones so it behaves like part of the design system.",
+      "bestFitContentType": "Brand decks, section dividers, campaign stories, and consistent photo-heavy decks.",
+      "photographyGuidance": "Choose images with strong light-dark separation. Duotone works best on simple subjects and fails on detail-heavy screenshots.",
+      "preview": "duotone",
+      "bestPractices": [
+        "Use one duotone recipe across a deck.",
+        "Preserve enough tonal contrast for the subject to remain legible.",
+        "Pair duotone imagery with neutral text surfaces."
+      ],
+      "avoid": "Avoid duotone for product UI screenshots, compliance evidence, or images where color accuracy matters.",
+      "relatedArticleSlugs": [
+        "use-color-to-guide-attention",
+        "building-a-color-scheme",
+        "images-placement-sizing-overlays"
+      ]
+    },
+    {
+      "slug": "background-blur",
+      "name": "Soft Backdrop",
+      "description": "A light overlay softens the image behind a sharp content panel.",
+      "bestFitContentType": "Title slides, product context, event recaps, and image-backed quote slides.",
+      "photographyGuidance": "Use a recognizable but non-essential image. The light overlay supports mood while the content panel carries the message.",
+      "preview": "background-blur",
+      "bestPractices": [
+        "Use the light overlay on background imagery, not the core evidence image.",
+        "Keep a solid text panel so the words remain clear over the image.",
+        "Keep the focal image available elsewhere if precision matters."
+      ],
+      "avoid": "Avoid softened backgrounds for data evidence, legal screenshots, or details users need to inspect.",
+      "relatedArticleSlugs": [
+        "image-focused-full-bleed-layouts",
+        "images-placement-sizing-overlays",
+        "how-to-set-slide-backgrounds"
+      ]
+    },
+    {
+      "slug": "image-strip",
+      "name": "Image Strip",
+      "description": "A row or column of cropped images creates a fast visual survey without becoming a collage.",
+      "bestFitContentType": "Event recaps, customer proof, portfolio snapshots, and process overviews.",
+      "photographyGuidance": "Use images with similar exposure and color temperature. Crop consistently so the strip feels intentional.",
+      "preview": "image-strip",
+      "bestPractices": [
+        "Keep gutters consistent and narrow.",
+        "Limit the strip to three to five images.",
+        "Use one text anchor outside the strip to explain why the images matter."
+      ],
+      "avoid": "Avoid image strips when each image requires individual explanation.",
+      "relatedArticleSlugs": [
+        "how-to-add-images-to-powerpoint-slides",
+        "images-placement-sizing-overlays",
+        "image-focused-full-bleed-layouts"
+      ]
+    },
+    {
+      "slug": "collage-grid",
+      "name": "Collage Grid",
+      "description": "Multiple images are arranged in a disciplined grid to show breadth, variety, or momentum.",
+      "bestFitContentType": "Portfolio slides, social proof, campaign mood boards, and community snapshots.",
+      "photographyGuidance": "Curate images around one visual theme. Keep crop ratios consistent and avoid mixing screenshots with photography unless that contrast is the message.",
+      "preview": "collage-grid",
+      "bestPractices": [
+        "Use a grid, not a scattered pile.",
+        "Balance bright and dark images across the composition.",
+        "Keep captions off the grid unless every image needs one."
+      ],
+      "avoid": "Avoid collage grids for executive decision slides or when one image is clearly the hero.",
+      "relatedArticleSlugs": [
+        "how-to-add-images-to-powerpoint-slides",
+        "images-placement-sizing-overlays"
+      ]
+    },
+    {
+      "slug": "device-frame",
+      "name": "Device Frame",
+      "description": "A product screenshot is presented inside a simple device-like frame to make UI context immediately recognizable.",
+      "bestFitContentType": "SaaS demos, mobile app launches, product tours, and customer workflow slides.",
+      "photographyGuidance": "Use crisp screenshots at native resolution. Hide private data and avoid scaling small text beyond readability.",
+      "preview": "device-frame",
+      "bestPractices": [
+        "Use the frame to clarify context, not as decoration.",
+        "Keep one primary screenshot per slide.",
+        "Use callouts only for the specific UI detail being discussed."
+      ],
+      "avoid": "Avoid device frames when the screenshot itself is too dense to read.",
+      "relatedArticleSlugs": [
+        "how-to-add-images-to-powerpoint-slides",
+        "images-placement-sizing-overlays",
+        "how-to-use-placeholders-in-powerpoint-slides"
+      ]
+    },
+    {
+      "slug": "cutout-subject",
+      "name": "Cutout Subject",
+      "description": "A subject is isolated from its background and placed over a clean slide surface.",
+      "bestFitContentType": "Product reveals, people-led stories, hero objects, and high-emphasis marketing slides.",
+      "photographyGuidance": "Start with a transparent PNG or cleanly removed background. Add a subtle grounding shadow so the subject does not float awkwardly.",
+      "preview": "cutout-subject",
+      "bestPractices": [
+        "Use cutouts for one dominant subject, not many small objects.",
+        "Preserve realistic scale and leave room for copy.",
+        "Use transparent image assets with clean edges."
+      ],
+      "avoid": "Avoid rough cutouts, low-resolution edges, or subjects with complex hair and transparent detail unless the source asset is high quality.",
+      "relatedArticleSlugs": [
+        "images-placement-sizing-overlays",
+        "how-to-add-images-to-powerpoint-slides",
+        "use-color-to-guide-attention"
+      ]
+    },
+    {
+      "slug": "watermark",
+      "name": "Watermark",
+      "description": "A low-opacity image reinforces brand or confidentiality without becoming primary content.",
+      "bestFitContentType": "Internal decks, confidential briefings, appendix slides, and brand identity pages.",
+      "photographyGuidance": "Use simple logos or symbols, not detailed photos. Keep opacity low and position away from body copy.",
+      "preview": "watermark",
+      "bestPractices": [
+        "Use watermarks sparingly and keep them low contrast.",
+        "Avoid placing watermarks behind small text.",
+        "Prefer vector-like transparent image assets for logos."
+      ],
+      "avoid": "Avoid watermarks on already busy slides or where legal text requires full readability.",
+      "relatedArticleSlugs": [
+        "how-to-set-slide-backgrounds",
+        "headers-footers-slide-numbers"
+      ]
+    },
+    {
+      "slug": "cinematic-crop",
+      "name": "Cinematic Crop",
+      "description": "A deliberately tight crop creates drama by emphasizing scale, motion, or a single focal detail.",
+      "bestFitContentType": "Launch moments, emotional transitions, keynote openers, and story-led chapter breaks.",
+      "photographyGuidance": "Use source images with enough resolution to crop aggressively. The crop must still leave the subject readable at slide size.",
+      "preview": "cinematic-crop",
+      "bestPractices": [
+        "Crop for intent, not just to fill space.",
+        "Keep the focal point aligned to a deliberate grid position.",
+        "Avoid placing body text over the tightest detail."
+      ],
+      "avoid": "Avoid cinematic crops when the audience needs full context or when the source image is low resolution.",
+      "relatedArticleSlugs": [
+        "image-focused-full-bleed-layouts",
+        "images-placement-sizing-overlays",
+        "title-slides-and-section-dividers"
+      ]
+    }
+  ],
+  "bestPractices": [
+    {
+      "title": "Crop with intent",
+      "description": "Choose fit, position, and size based on the subject and message, not just available space."
+    },
+    {
+      "title": "Protect readability",
+      "description": "Text over images needs enough contrast, an intentional overlay, or a separate text surface."
+    },
+    {
+      "title": "Respect image truth",
+      "description": "Avoid filters or crops that distort evidence, screenshots, charts, or compliance imagery."
+    },
+    {
+      "title": "Keep a system",
+      "description": "Use a small set of image treatments consistently so photo-heavy decks still feel coherent."
+    }
+  ]
+}

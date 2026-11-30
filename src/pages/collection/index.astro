@@ -1,0 +1,38 @@
+---
+import { gzipSync } from "node:zlib";
+import { toSvg } from "@openpresentation/opf-render/svg";
+import { SITE_NAME } from "@/lib/gallery-site.mjs";
+import { collectionDecks } from "@/lib/collection";
+import { MAX_HASH_IMPORT_BYTES } from "@/lib/editor-hash-import";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import Base from "@/src/layouts/Base.astro";
+
+const decks = collectionDecks.map(({ id, document, title }) => {
+  const json = JSON.stringify(document);
+  return {
+    id, title,
+    preview: "data:image/svg+xml;base64," + Buffer.from(toSvg(document, 1)).toString("base64"),
+    editor: Buffer.byteLength(json) <= MAX_HASH_IMPORT_BYTES ? "/editor#opf=" + gzipSync(json).toString("base64url") : undefined,
+  };
+});
+---
+<Base metadata={{ title: `Collection | ${SITE_NAME}`, description: "Browse this gallery’s published OPF presentations and reusable design records.", alternates: { canonical: "/collection" } }}>
+  <Header client:load />
+  <main class="mx-auto max-w-5xl px-6 py-16">
+    <h1 class="text-4xl font-semibold">Collection</h1>
+    <p class="my-4">Explore presentations and <a class="underline" href="/collection/catalog.json">download the design records</a> used in this collection.</p>
+    {decks.length === 0 && <p class="my-6">No presentations have been published yet.</p>}
+    <div class="grid gap-8 sm:grid-cols-2">
+      {decks.map(({ id, title, preview, editor }) => <article>
+        <img class="w-full border" src={preview} alt={`First slide of ${title}`} />
+        <h2 class="mt-3 text-xl font-semibold">{title}</h2>
+        <div class="mt-2 flex gap-4">
+          {editor && <a class="underline" href={editor}>Open in editor</a>}
+          <a class="underline" href={`/collection/decks/${id}.json`} download={`${id}.opf.json`}>Download OPF</a>
+        </div>
+      </article>)}
+    </div>
+  </main>
+  <Footer />
+</Base>

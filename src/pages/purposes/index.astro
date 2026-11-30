@@ -1,0 +1,156 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/purposes/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { ArrowRight, Target } from "lucide-react";
+import { CatalogItemActions } from "@/components/catalog-item-actions";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { PurposePreview } from "@/components/purpose-preview";
+import { SlideCard } from "@/components/slide-card";
+import { purposeItems } from "@/lib/reference-data";
+import { allTags, narrativeReferenceCount } from "@/src/page-parts/purposes";
+
+const metadata: PageMetadata = {
+  title: "Purposes | OPF Purpose Reference",
+  description:
+    "Browse OPF presentation purposes such as inform, decide, persuade, and pitch, with outcomes, success criteria, recommended narratives, and tones.",
+  keywords: [
+    "OPF purposes",
+    "presentation purpose",
+    "deck goal",
+    "presentation outcome",
+    "AI presentation generation",
+  ],
+  alternates: { canonical: "/purposes" },
+  openGraph: {
+    title: "Purposes | OPF Purpose Reference",
+    description:
+      "Presentation purposes for OPF decks, with outcomes, success criteria, and narrative and tone recommendations.",
+    url: `${site.origin}/purposes`,
+    type: "website",
+  },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase text-accent">
+                Purposes
+              </p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Decide What the Deck Is For
+              </h1>
+              <p class="text-pretty text-lg leading-relaxed text-muted-foreground">
+                Purpose is an OPF catalog choice for the root <code class="text-sm">purpose</code> field.
+                Use these records to state the outcome a deck must reach, how to tell it
+                worked, and which narratives and tones usually get it there.
+              </p>
+            </div>
+
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex size-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <Target className="size-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">
+                    {purposeItems.length} OPF purpose records
+                  </p>
+                  <p class="text-xs text-muted-foreground">
+                    Outcomes and success criteria for generated decks
+                  </p>
+                </div>
+              </div>
+              <dl class="grid grid-cols-2 gap-3 text-center text-xs">
+                <div class="rounded-md bg-background/60 px-2 py-3">
+                  <dt class="text-foreground">Tags</dt>
+                  <dd class="mt-1 font-mono tabular-nums text-sm text-foreground">
+                    {allTags.size}
+                  </dd>
+                </div>
+                <div class="rounded-md bg-background/60 px-2 py-3">
+                  <dt class="text-foreground">Narratives</dt>
+                  <dd class="mt-1 font-mono tabular-nums text-sm text-foreground">
+                    {narrativeReferenceCount}
+                  </dd>
+                </div>
+              </dl>
+            </aside>
+          </section>
+
+          <section aria-labelledby="purposes-catalog-heading">
+            <h2 id="purposes-catalog-heading" class="sr-only">
+              Purpose Records
+            </h2>
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              {purposeItems.map((purpose) => (
+                <div >
+                <a
+                  href={`/purposes/${purpose.id}`}
+                  class="group block"
+                >
+                  <SlideCard
+                    adaptive
+                    title={purpose.name}
+                    description={purpose.summary}
+                    tags={[
+                      purpose.id,
+                      `${purpose.successCriteria.length} success criteria`,
+                    ]}
+                  >
+                    <PurposePreview purpose={purpose} />
+                  </SlideCard>
+                </a>
+                <CatalogItemActions dimension="purposes" slug={purpose.id} />
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section class="mt-16 rounded-lg border border-border bg-card p-8">
+            <div class="mb-6 flex items-center justify-between gap-4">
+              <h2 class="font-serif text-2xl text-foreground">
+                Purpose Records Carry the Goal of the Deck
+              </h2>
+              <ArrowRight className="size-4 text-accent" aria-hidden="true" />
+            </div>
+            <div class="grid gap-6 md:grid-cols-3">
+              <article>
+                <h3 class="mb-2 text-sm font-medium text-foreground">
+                  Outcome
+                </h3>
+                <p class="text-pretty text-sm leading-relaxed text-muted-foreground">
+                  One sentence that says what the audience should know, decide, or do afterward.
+                </p>
+              </article>
+              <article>
+                <h3 class="mb-2 text-sm font-medium text-foreground">
+                  Success criteria
+                </h3>
+                <p class="text-pretty text-sm leading-relaxed text-muted-foreground">
+                  Observable signs that the deck did its job, usable as a review checklist.
+                </p>
+              </article>
+              <article>
+                <h3 class="mb-2 text-sm font-medium text-foreground">
+                  Narratives and tones
+                </h3>
+                <p class="text-pretty text-sm leading-relaxed text-muted-foreground">
+                  Story structures and voices that usually fit the purpose, linked to their catalog pages.
+                </p>
+              </article>
+            </div>
+          </section>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

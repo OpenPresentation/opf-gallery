@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "meiryo",
+  "name": "Meiryo",
+  "app": "powerpoint",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "ja"
+  ],
+  "major": "Meiryo",
+  "minor": "Meiryo",
+  "textSample": "これはメイリオフォントで書かれています",
+  "type": "sans-serif",
+  "description": "Meiryo is a sans serif OPF font scheme for East Asian presentations, using Meiryo for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/meiryo",
+    "heading": "Meiryo",
+    "body": "Meiryo",
+    "style": "Meiryo",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "これはメイリオフォントで書かれています",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Meiryo\", sans-serif",
+    "bodyStack": "\"Meiryo\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Decks that need reliable Japanese rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "mangal",
+  "name": "Mangal",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "hi",
+    "mr",
+    "ne"
+  ],
+  "major": "Mangal",
+  "minor": "Mangal",
+  "textSample": "यह मंगल फ़ॉन्ट में लिखा गया है",
+  "type": "sans-serif",
+  "description": "Mangal is a sans serif OPF font scheme for complex script presentations, using Mangal for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/mangal",
+    "heading": "Mangal",
+    "body": "Mangal",
+    "style": "Mangal",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "यह मंगल फ़ॉन्ट में लिखा गया है",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Mangal\", sans-serif",
+    "bodyStack": "\"Mangal\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Hindi, Sanskrit, Marathi, Nepali typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

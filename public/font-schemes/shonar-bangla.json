@@ -1,0 +1,38 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "shonar-bangla",
+  "name": "Shonar Bangla",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "bn",
+    "ctg"
+  ],
+  "major": "Shonar Bangla",
+  "minor": "Shonar Bangla",
+  "textSample": "এটা খুব সুন্দর",
+  "type": "sans-serif",
+  "description": "Shonar Bangla is a sans serif OPF font scheme for complex script presentations, using Shonar Bangla for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/shonar-bangla",
+    "heading": "Shonar Bangla",
+    "body": "Shonar Bangla",
+    "style": "Shonar Bangla",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "এটা খুব সুন্দর",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Shonar Bangla\", sans-serif",
+    "bodyStack": "\"Shonar Bangla\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Bengali, Chittagonian typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

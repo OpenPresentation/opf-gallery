@@ -1,0 +1,48 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-color-scheme/v1",
+  "id": "corporate-blue",
+  "name": "Corporate Blue",
+  "accent1": "#015DFE",
+  "accent2": "#0100A6",
+  "accent3": "#02ACFF",
+  "accent4": "#94A1B2",
+  "accent5": "#C0D0DD",
+  "accent6": "#5A82FC",
+  "dark1": "#000000",
+  "dark2": "#011842",
+  "followedHyperlink": "#954F72",
+  "hyperlink": "#0563C1",
+  "light1": "#FFFFFF",
+  "light2": "#F3F7FF",
+  "summary": "Legacy corporate blue palette for conservative business contexts.",
+  "description": "A classic corporate blue scheme with strong contrast and familiar PowerPoint-era business cues.",
+  "tags": [
+    "corporate",
+    "stable",
+    "trustworthy",
+    "conservative",
+    "professional"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/colors/corporate-blue",
+    "usage": "Corporate communications, board updates, policy presentations, business reporting",
+    "psychology": "Blue is the safest trust signal in professional rooms, especially when the deck needs to feel established.",
+    "moodTags": [
+      "corporate",
+      "stable",
+      "trustworthy",
+      "conservative",
+      "professional"
+    ],
+    "industryFit": [
+      "banking",
+      "insurance",
+      "government",
+      "enterprise",
+      "consulting"
+    ],
+    "wcagAaCompliant": true,
+    "contrastLevel": "AAA",
+    "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "nyala",
+  "name": "Nyala",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "am"
+  ],
+  "major": "Nyala",
+  "minor": "Nyala",
+  "textSample": "አማርኛ ቋንቋ እጅግ ጥሩ ነው።",
+  "type": "sans-serif",
+  "description": "Nyala is a sans serif OPF font scheme for complex script presentations, using Nyala for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/nyala",
+    "heading": "Nyala",
+    "body": "Nyala",
+    "style": "Nyala",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "አማርኛ ቋንቋ እጅግ ጥሩ ነው።",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Nyala\", sans-serif",
+    "bodyStack": "\"Nyala\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Amharic typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

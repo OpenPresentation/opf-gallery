@@ -1,0 +1,136 @@
+{
+  "contract": "opf-gallery-diagram-previews/v1",
+  "renderer": {
+    "name": "@openpresentation/opf-render",
+    "version": "0.37.1"
+  },
+  "padding": 32,
+  "diagrams": {
+    "flowchart": {
+      "opf": "bd50c5835d99ad2d498c4718b2d7f79f6cacd2738a2c5a0856665cc04895da48",
+      "svg": "c4fb92e1d5e1df6f2fe3355d0c29625749a16c008687fcc18d07829f4691686c",
+      "syntax": "mermaid",
+      "type": "flowchart",
+      "diagnostics": {}
+    },
+    "sequence": {
+      "opf": "cadc074660b0a610933b854e34eecd1ec74cb84d74f6a9e52a346c4c2b4b23bb",
+      "svg": "d56bb8d755b3c42b8ba3268e5f868ac1c6bf20ec48196744ad16406ff14f4acc",
+      "syntax": "mermaid",
+      "type": "sequence",
+      "diagnostics": {}
+    },
+    "state": {
+      "opf": "e2cf945eb2e14b26fb4c5c6c672abd287602d6ffbb73ab8810ce356181dd53fb",
+      "svg": "fa5681da3ef70875859f169c82409add54992e98262f79ae79faaa3e357874ff",
+      "syntax": "mermaid",
+      "type": "state",
+      "diagnostics": {}
+    },
+    "entity-relationship": {
+      "opf": "8612f300afcb7c3bd89e65ef06d300c5e213160c95fa9c248e1b54cd29c5675a",
+      "svg": "14aa1fda6b1b082f00db9470943ef79c1b6d92df9c5b52e31fc2d82bf702ffd0",
+      "syntax": "mermaid",
+      "type": "er",
+      "diagnostics": {}
+    },
+    "mindmap": {
+      "opf": "79b152083b8b2100e980887da2b20ef5b4b2d7a363df4dbe85601648013b1e32",
+      "svg": "7b9ab2ccb7119d016ce20c58317290f5e3f446c30419be70e0ba5ba3cf1e8c82",
+      "syntax": "mermaid",
+      "type": "mindmap",
+      "diagnostics": {}
+    },
+    "timeline": {
+      "opf": "849e3c5ac32f5059b45139175a04c3d76fb48817c5bf39e0eca0233d4a2081df",
+      "svg": "77a079a2ebe38bcd66f8a195e072a4f54d476549d11e4ff0f4c0eba3b8556ce7",
+      "syntax": "mermaid",
+      "type": "timeline",
+      "diagnostics": {}
+    },
+    "user-journey": {
+      "opf": "3ba43656779454fb32251dfdb93baaf20d0cbb6aeec16a33643a58f4a41366a2",
+      "svg": "0e3a4fe278460ac4f9314d67c1c7a2cc5d232ceb826a66b5f68c61f2b370325e",
+      "syntax": "mermaid",
+      "type": "journey",
+      "diagnostics": {}
+    },
+    "gantt": {
+      "opf": "8cb07e9f4ce8adb09284281ac4b82ea93eb270f0d7ddbea051c787b96fd191ba",
+      "svg": "0b6dd1ed0837f37272076b949d0fc8bb8bf1c42dcd558832b2b9e337a2c9ee16",
+      "syntax": "mermaid",
+      "type": "gantt",
+      "diagnostics": {}
+    },
+    "pie": {
+      "opf": "a0502d9abe277572283dd9d385510f79bed92ad1c4a8278a3411c0ed6b67ac92",
+      "svg": "4bc616faaf4807373f53501325d275362cea51e1f77c341d4c63566a809ec06e",
+      "syntax": "mermaid",
+      "type": "pie",
+      "diagnostics": {}
+    },
+    "quadrant": {
+      "opf": "f4c4e7778ba9d254ad5d67515f2a4f023a2d09b60031649d8cf3bc3b66ad8637",
+      "svg": "9c9db3a7f8a5bcfad2f918cf76921edeec362ad2729e2a39f1e825761e584bd8",
+      "syntax": "mermaid",
+      "type": "quadrantChart",
+      "diagnostics": {}
+    },
+    "sankey": {
+      "opf": "b2dc07ccb378d2630f2522534ed7e368e4c552036c492cc3f706e61c0ae1eed2",
+      "svg": "3e6dbc7940249ec755ce1b1f3bda52cd6212dd65793b0d4001360426dd04e5bb",
+      "syntax": "mermaid",
+      "type": "sankey",
+      "diagnostics": {}
+    },
+    "kanban": {
+      "opf": "848cb329d057cdaaa765051fcd1df3cd8e9f53c4a0f4162f21922a47df5ff911",
+      "svg": "40b3079480455b829b16e5631bd88b3bdf298be45387caf0e11606394b34aac1",
+      "syntax": "mermaid",
+      "type": "kanban",
+      "diagnostics": {}
+    },
+    "ishikawa": {
+      "opf": "15eba133599f540867f68e8d8c1f55e760be78932293963bb3b556ac4f32a689",
+      "svg": "0446a21aa13fe82b52f0db13e36ed63ebe6467bcfa6c3b40f10c1f29fd3180b7",
+      "syntax": "mermaid",
+      "type": "ishikawa",
+      "diagnostics": {}
+    },
+    "architecture": {
+      "opf": "da4381fe472468dfbed57fe1d134199077259782c0b02176d84a1142981cf65c",
+      "svg": "0f22f5e743a61c3e1665faa1d8a3b5e36dc2cdd99da0ba55941efdbd2f5c1028",
+      "syntax": "mermaid",
+      "type": "architecture",
+      "diagnostics": {}
+    },
+    "dot-pipeline": {
+      "opf": "d05cb7d820102283a48aa8e181f981a2f0c313312568f28d90882fccf1a68efe",
+      "svg": "6fd297eea9217234d0c0217239c429462d3310483e4acf2c7995506c5d8ecd1e",
+      "syntax": "dot",
+      "type": "flowchart",
+      "diagnostics": {}
+    },
+    "dot-states": {
+      "opf": "112e66d56dd9e0e90c58d3e180414a4207f1161e261e6a219ceab278f7fa30ef",
+      "svg": "b7c6563e6d4cb7b4de80217ad0e87fb261e8639ed5bb1dfa489fc0fc80fac56c",
+      "syntax": "dot",
+      "type": "flowchart",
+      "diagnostics": {}
+    },
+    "plantuml-sequence": {
+      "opf": "76a7779ed140522d7a694babc37fd4a7df8c2b880e4ddf340aef9a56687e2540",
+      "svg": "e0349795607022d5337cfb9aae348c5d8b4a6d8c8139fef6a5c7e7cd0d5850c1",
+      "syntax": "plantuml",
+      "type": "sequence",
+      "diagnostics": {}
+    },
+    "plantuml-activity": {
+      "opf": "6c52e6a3940347fd13bf57174a0c277a6a4b2aaca0e9e7d129ff832970daf48a",
+      "svg": "1941444ca66649a27215d76026077e48b2dcd73a6f990885f84805357e6b714d",
+      "syntax": "plantuml",
+      "type": "flowchart",
+      "diagnostics": {}
+    }
+  }
+}

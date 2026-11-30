@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "gautami",
+  "name": "Gautami",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "te"
+  ],
+  "major": "Gautami",
+  "minor": "Gautami",
+  "textSample": "ఇది గౌతమి ఫాంట్‌లో వ్రాయబడింది",
+  "type": "sans-serif",
+  "description": "Gautami is a sans serif OPF font scheme for complex script presentations, using Gautami for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/gautami",
+    "heading": "Gautami",
+    "body": "Gautami",
+    "style": "Gautami",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ఇది గౌతమి ఫాంట్‌లో వ్రాయబడింది",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Gautami\", sans-serif",
+    "bodyStack": "\"Gautami\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Telugu typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

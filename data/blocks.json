@@ -1,0 +1,1944 @@
+{
+  "category": "content-blocks",
+  "lastResearched": "2026-04-23",
+  "inventoryNote": "32 pre-composed OPF content blocks seeded from DAT-2213 research. Each block composes existing layout, color scheme, font scheme, background, and narrative references into a copyable OPF section.",
+  "categories": [
+    {
+      "slug": "openings",
+      "name": "Openings",
+      "description": "First-slide and early-section patterns that establish context, stakes, and flow."
+    },
+    {
+      "slug": "strategy",
+      "name": "Strategy",
+      "description": "Decision, positioning, market, and business model blocks for executive and pitch decks."
+    },
+    {
+      "slug": "metrics",
+      "name": "Metrics",
+      "description": "KPI, financial, traction, and analytical blocks for quantitative presentations."
+    },
+    {
+      "slug": "comparisons",
+      "name": "Comparisons",
+      "description": "Side-by-side, before-after, SWOT, pricing, and alternatives patterns."
+    },
+    {
+      "slug": "timelines",
+      "name": "Timelines",
+      "description": "Roadmap, milestone, process, journey, and action-plan sections."
+    },
+    {
+      "slug": "people-proof",
+      "name": "People & Proof",
+      "description": "Team, quote, testimonial, customer logo, and case-study proof blocks."
+    },
+    {
+      "slug": "closings",
+      "name": "Closings",
+      "description": "Wrap-up, CTA, recap, and discussion blocks that close the loop."
+    }
+  ],
+  "bestPractices": [
+    {
+      "title": "Compose, do not decorate",
+      "description": "A block should bundle structure, references, and example content. Avoid adding decorative elements that do not help an agent understand the intended slide pattern."
+    },
+    {
+      "title": "Keep references stable",
+      "description": "Use existing OPF slugs for layouts, color schemes, font schemes, backgrounds, and narratives. Do not rename constituent slugs inside a block."
+    },
+    {
+      "title": "Copy the whole section",
+      "description": "Blocks are larger than single layout choices. The OPF snippet should be usable as a starting section, not just a config toggle."
+    }
+  ],
+  "items": [
+    {
+      "slug": "pitch-deck-intro",
+      "name": "Pitch Deck Intro",
+      "category": "openings",
+      "description": "A concise opening section for venture, product, or strategic pitch decks.",
+      "useCase": "Use when the first slide needs to establish the company, category, and promise in one confident move.",
+      "whenToUse": "At the start of investor, sales, or product launch decks where the audience needs the wedge quickly.",
+      "whenToAvoid": "Avoid for internal readouts where the audience already knows the context and needs the answer first.",
+      "slideCount": 1,
+      "density": "minimal",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "cover",
+        "colorSchemeSlug": "corporate-trust",
+        "fontSchemeSlug": "aptos",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "problem-solution"
+      },
+      "preview": {
+        "kind": "hero",
+        "eyebrow": "Pitch Intro",
+        "headline": "New category, clear wedge",
+        "body": "Open with the market shift, product promise, and why now.",
+        "chips": [
+          "Problem",
+          "Solution",
+          "Why now"
+        ]
+      },
+      "opf": {
+        "purpose": "Introduce a pitch deck with a clear category wedge.",
+        "keyMessages": [
+          "The market has shifted.",
+          "The product answers a specific urgent need.",
+          "The timing is credible."
+        ],
+        "slides": [
+          {
+            "id": "pitch-deck-intro",
+            "layoutSlug": "cover",
+            "kind": "hero",
+            "eyebrow": "Pitch Intro",
+            "title": "New category, clear wedge",
+            "subtitle": "A concise opening for the problem, promise, and why now.",
+            "bullets": [
+              "Problem worth solving",
+              "Specific product promise",
+              "Credible timing signal"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Name the category before naming the product.",
+        "Use one strong headline rather than a subtitle stack.",
+        "Keep the visual system restrained so the thesis carries the slide."
+      ]
+    },
+    {
+      "slug": "agenda-overview",
+      "name": "Agenda Overview",
+      "category": "openings",
+      "description": "A structured agenda slide for meetings, workshops, and briefings.",
+      "useCase": "Use when the audience needs to understand the session path before the content begins.",
+      "whenToUse": "For workshops, board updates, all-hands, or multi-section readouts.",
+      "whenToAvoid": "Avoid in short narrative pitches where an agenda would slow momentum.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "agenda",
+        "colorSchemeSlug": "elegant-neutral",
+        "fontSchemeSlug": "segoe-ui",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "what-so-what-now-what"
+      },
+      "preview": {
+        "kind": "agenda",
+        "eyebrow": "Agenda",
+        "headline": "Four decisions, one path",
+        "body": "Orient the room around the sequence of topics and outcomes.",
+        "chips": [
+          "Context",
+          "Evidence",
+          "Decision",
+          "Next steps"
+        ]
+      },
+      "opf": {
+        "purpose": "Set expectations for a structured meeting or presentation.",
+        "keyMessages": [
+          "The discussion has a clear sequence.",
+          "Each section maps to a decision or outcome."
+        ],
+        "slides": [
+          {
+            "id": "agenda-overview",
+            "layoutSlug": "agenda",
+            "kind": "agenda",
+            "title": "Four decisions, one path",
+            "subtitle": "A focused agenda for the session.",
+            "bullets": [
+              "Context",
+              "Evidence",
+              "Decision",
+              "Next steps"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Keep agenda items parallel in structure.",
+        "Tie each item to an outcome.",
+        "Use no more than six sections."
+      ]
+    },
+    {
+      "slug": "section-break",
+      "name": "Section Break",
+      "category": "openings",
+      "description": "A chapter divider that resets attention between major parts of a deck.",
+      "useCase": "Use when a long deck needs clear wayfinding between narrative chapters.",
+      "whenToUse": "Between strategy, evidence, plan, appendix, or workshop sections.",
+      "whenToAvoid": "Avoid in very short decks where dividers add unnecessary friction.",
+      "slideCount": 1,
+      "density": "minimal",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "section",
+        "colorSchemeSlug": "warm-welcome",
+        "fontSchemeSlug": "georgia",
+        "backgroundSlug": "subtle-gradient",
+        "narrativeSlug": "pyramid-principle"
+      },
+      "preview": {
+        "kind": "hero",
+        "eyebrow": "Chapter 02",
+        "headline": "Evidence",
+        "body": "A quiet divider that signals a shift in the argument.",
+        "chips": [
+          "Context reset",
+          "Wayfinding"
+        ]
+      },
+      "opf": {
+        "purpose": "Separate major presentation chapters with a clear label.",
+        "keyMessages": [
+          "The deck is moving to a new chapter.",
+          "The audience should reset attention."
+        ],
+        "slides": [
+          {
+            "id": "section-break",
+            "layoutSlug": "section",
+            "kind": "hero",
+            "eyebrow": "Chapter 02",
+            "title": "Evidence",
+            "subtitle": "What changed, why it matters, and what we learned."
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use section numbers only if the deck is long enough to need them.",
+        "Keep body copy short.",
+        "Use the same divider pattern throughout a deck."
+      ]
+    },
+    {
+      "slug": "executive-summary",
+      "name": "Executive Summary",
+      "category": "strategy",
+      "description": "A one-slide answer-first summary for leaders who need the conclusion up front.",
+      "useCase": "Use when a deck must lead with the recommendation, evidence, and requested decision.",
+      "whenToUse": "For board, executive, strategy, and consulting presentations.",
+      "whenToAvoid": "Avoid when the goal is discovery or workshop facilitation rather than decision-making.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "list",
+        "colorSchemeSlug": "corporate-trust",
+        "fontSchemeSlug": "aptos",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "pyramid-principle"
+      },
+      "preview": {
+        "kind": "bullets",
+        "eyebrow": "Executive Summary",
+        "headline": "Recommendation first",
+        "body": "Lead with the decision, then support it with three short proof points.",
+        "chips": [
+          "Decision",
+          "Evidence",
+          "Ask"
+        ]
+      },
+      "opf": {
+        "purpose": "Summarize an executive recommendation before the supporting analysis.",
+        "keyMessages": [
+          "The recommendation is explicit.",
+          "The evidence is compressed.",
+          "The ask is clear."
+        ],
+        "slides": [
+          {
+            "id": "executive-summary",
+            "layoutSlug": "list",
+            "kind": "bullets",
+            "title": "Recommendation first",
+            "subtitle": "A concise answer for time-constrained reviewers.",
+            "bullets": [
+              "Approve the proposed direction",
+              "Evidence supports the tradeoff",
+              "Decision needed this week"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use the headline as the answer, not the topic.",
+        "Limit proof points to three.",
+        "Make the requested decision visible."
+      ]
+    },
+    {
+      "slug": "problem-statement",
+      "name": "Problem Statement",
+      "category": "strategy",
+      "description": "A focused problem slide that names the pain, affected audience, and cost of inaction.",
+      "useCase": "Use when a deck needs to create urgency before proposing a solution.",
+      "whenToUse": "Early in sales, product, transformation, and investor narratives.",
+      "whenToAvoid": "Avoid if the audience already accepts the problem and needs solution detail.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "two-column",
+        "colorSchemeSlug": "creative-energy",
+        "fontSchemeSlug": "montserrat",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "problem-solution"
+      },
+      "preview": {
+        "kind": "comparison",
+        "eyebrow": "Problem",
+        "headline": "The current path is too slow",
+        "body": "Frame the pain in plain language and show what it costs.",
+        "chips": [
+          "Pain",
+          "Audience",
+          "Cost"
+        ]
+      },
+      "opf": {
+        "purpose": "Establish urgency around a problem before presenting a solution.",
+        "keyMessages": [
+          "The current state is painful.",
+          "The affected audience is specific.",
+          "Inaction has a cost."
+        ],
+        "slides": [
+          {
+            "id": "problem-statement",
+            "layoutSlug": "two-column",
+            "kind": "comparison",
+            "title": "The current path is too slow",
+            "subtitle": "A focused statement of pain, audience, and cost.",
+            "bullets": [
+              "Who feels the pain",
+              "What breaks today",
+              "What delay costs"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Write the problem in the audience's words.",
+        "Quantify the consequence where possible.",
+        "Do not introduce the solution too early."
+      ]
+    },
+    {
+      "slug": "solution-overview",
+      "name": "Solution Overview",
+      "category": "strategy",
+      "description": "A high-level solution slide that connects capability, outcome, and differentiator.",
+      "useCase": "Use immediately after the problem slide to show how the answer works.",
+      "whenToUse": "In sales, product, fundraising, and transformation decks.",
+      "whenToAvoid": "Avoid when the audience needs detailed architecture instead of positioning.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "image-beside",
+        "colorSchemeSlug": "innovation-purple",
+        "fontSchemeSlug": "poppins",
+        "backgroundSlug": "abstract-shapes",
+        "narrativeSlug": "problem-solution"
+      },
+      "preview": {
+        "kind": "feature",
+        "eyebrow": "Solution",
+        "headline": "One system, three outcomes",
+        "body": "Present the solution as a simple set of capabilities tied to value.",
+        "chips": [
+          "Capability",
+          "Outcome",
+          "Moat"
+        ]
+      },
+      "opf": {
+        "purpose": "Show the proposed solution at a level executives can understand.",
+        "keyMessages": [
+          "The solution addresses the named problem.",
+          "Capabilities connect to outcomes.",
+          "The differentiator is clear."
+        ],
+        "slides": [
+          {
+            "id": "solution-overview",
+            "layoutSlug": "image-beside",
+            "kind": "feature",
+            "title": "One system, three outcomes",
+            "subtitle": "Capability, workflow, and measurable business value.",
+            "bullets": [
+              "Automate the bottleneck",
+              "Improve handoff quality",
+              "Measure the result"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Keep feature language tied to outcomes.",
+        "Do not list every capability.",
+        "Make the differentiator visible in the headline or first supporting point."
+      ]
+    },
+    {
+      "slug": "market-opportunity",
+      "name": "Market Opportunity",
+      "category": "strategy",
+      "description": "A market-sizing block that frames audience, category, and expansion path.",
+      "useCase": "Use when a pitch or strategy deck needs to establish opportunity scale.",
+      "whenToUse": "For investor decks, market entries, new product categories, and annual planning.",
+      "whenToAvoid": "Avoid when market size is not material to the decision being requested.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "list",
+        "colorSchemeSlug": "midnight-luxury",
+        "fontSchemeSlug": "grandview",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "situation-complication-resolution"
+      },
+      "preview": {
+        "kind": "metrics",
+        "eyebrow": "Market",
+        "headline": "A focused wedge into a large market",
+        "body": "Show the beachhead and expansion path without overclaiming.",
+        "chips": [
+          "TAM",
+          "SAM",
+          "Beachhead"
+        ]
+      },
+      "opf": {
+        "purpose": "Frame the size and logic of a market opportunity.",
+        "keyMessages": [
+          "The total category is large.",
+          "The initial wedge is focused.",
+          "Expansion paths are credible."
+        ],
+        "slides": [
+          {
+            "id": "market-opportunity",
+            "layoutSlug": "list",
+            "kind": "metrics",
+            "title": "A focused wedge into a large market",
+            "subtitle": "TAM, SAM, and beachhead logic in one view.",
+            "metrics": [
+              "$48B TAM",
+              "$6B SAM",
+              "$420M beachhead"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Separate addressable market from total market.",
+        "Show the entry wedge.",
+        "Use conservative labels if assumptions are early."
+      ]
+    },
+    {
+      "slug": "value-proposition",
+      "name": "Value Proposition",
+      "category": "strategy",
+      "description": "A value statement block that aligns audience need, promise, proof, and differentiation.",
+      "useCase": "Use when a deck must translate product features into customer value.",
+      "whenToUse": "For sales decks, launch narratives, website-to-deck translation, and partner pitches.",
+      "whenToAvoid": "Avoid if you need a feature matrix or technical spec instead.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "pillars",
+        "colorSchemeSlug": "ocean-depth",
+        "fontSchemeSlug": "open-sans",
+        "backgroundSlug": "geometric-pattern",
+        "narrativeSlug": "sparkline"
+      },
+      "preview": {
+        "kind": "grid",
+        "eyebrow": "Value",
+        "headline": "Promise, proof, payoff",
+        "body": "Organize value around the customer job rather than internal feature names.",
+        "chips": [
+          "Need",
+          "Promise",
+          "Proof",
+          "Payoff"
+        ]
+      },
+      "opf": {
+        "purpose": "Translate a solution into a compact customer value proposition.",
+        "keyMessages": [
+          "The customer need is explicit.",
+          "The promise is simple.",
+          "Proof supports the claim."
+        ],
+        "slides": [
+          {
+            "id": "value-proposition",
+            "layoutSlug": "pillars",
+            "kind": "grid",
+            "title": "Promise, proof, payoff",
+            "subtitle": "A value proposition organized around the customer job.",
+            "bullets": [
+              "Need",
+              "Promise",
+              "Proof",
+              "Payoff"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use customer language.",
+        "Keep each value point short.",
+        "Avoid internal product taxonomy."
+      ]
+    },
+    {
+      "slug": "business-model",
+      "name": "Business Model",
+      "category": "strategy",
+      "description": "A structured business model block for revenue logic, customers, channels, and operating model.",
+      "useCase": "Use when a deck needs to explain how the work or company creates and captures value.",
+      "whenToUse": "For investor, strategy, partner, and new venture decks.",
+      "whenToAvoid": "Avoid for tactical status updates that only need current performance.",
+      "slideCount": 1,
+      "density": "dense",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "pillars",
+        "colorSchemeSlug": "corporate-trust",
+        "fontSchemeSlug": "aptos",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "pyramid-principle"
+      },
+      "preview": {
+        "kind": "grid",
+        "eyebrow": "Model",
+        "headline": "How value compounds",
+        "body": "Summarize customer, revenue, channel, and cost logic in four cells.",
+        "chips": [
+          "Customer",
+          "Revenue",
+          "Channel",
+          "Cost"
+        ]
+      },
+      "opf": {
+        "purpose": "Explain the operating logic behind value creation and capture.",
+        "keyMessages": [
+          "The customer is clear.",
+          "Revenue mechanics are explicit.",
+          "The operating model is credible."
+        ],
+        "slides": [
+          {
+            "id": "business-model",
+            "layoutSlug": "pillars",
+            "kind": "grid",
+            "title": "How value compounds",
+            "subtitle": "Customer, revenue, channel, and cost model in one view.",
+            "bullets": [
+              "Customer",
+              "Revenue",
+              "Channel",
+              "Cost"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use the same level of abstraction in each cell.",
+        "Tie the model to the strategy.",
+        "Avoid financial precision that the model cannot support yet."
+      ]
+    },
+    {
+      "slug": "decision-brief",
+      "name": "Decision Brief",
+      "category": "strategy",
+      "description": "A recommendation block that states the decision, options considered, and next move.",
+      "useCase": "Use when a presentation exists to secure approval or direction.",
+      "whenToUse": "For leadership meetings, board updates, steering committees, and prioritization reviews.",
+      "whenToAvoid": "Avoid when the presentation is informational and does not require a decision.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "comparison",
+        "colorSchemeSlug": "elegant-neutral",
+        "fontSchemeSlug": "segoe-ui",
+        "backgroundSlug": "minimal-texture",
+        "narrativeSlug": "pyramid-principle"
+      },
+      "preview": {
+        "kind": "comparison",
+        "eyebrow": "Decision",
+        "headline": "Approve Option B",
+        "body": "Show the recommended path beside the rejected alternatives.",
+        "chips": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ]
+      },
+      "opf": {
+        "purpose": "Secure a clear decision with options and recommendation visible.",
+        "keyMessages": [
+          "There are explicit choices.",
+          "The recommendation is stated.",
+          "Next action is defined."
+        ],
+        "slides": [
+          {
+            "id": "decision-brief",
+            "layoutSlug": "comparison",
+            "kind": "comparison",
+            "title": "Approve Option B",
+            "subtitle": "Recommendation, tradeoffs, and next action.",
+            "bullets": [
+              "Option A: lower risk",
+              "Option B: best value",
+              "Option C: delayed impact"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Put the recommendation in the headline.",
+        "State what happens after approval.",
+        "Use tradeoffs, not vague pros and cons."
+      ]
+    },
+    {
+      "slug": "kpi-dashboard",
+      "name": "KPI Dashboard",
+      "category": "metrics",
+      "description": "A compact dashboard slide for key performance indicators and status signals.",
+      "useCase": "Use when a recurring update needs current metric health in one scannable view.",
+      "whenToUse": "For monthly business reviews, operating reviews, board updates, and team dashboards.",
+      "whenToAvoid": "Avoid if the story depends on one metric that deserves its own slide.",
+      "slideCount": 1,
+      "density": "dense",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "metrics",
+        "colorSchemeSlug": "corporate-trust",
+        "fontSchemeSlug": "roboto",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "data-story"
+      },
+      "preview": {
+        "kind": "metrics",
+        "eyebrow": "KPI Dashboard",
+        "headline": "Performance at a glance",
+        "body": "Group the metrics that define current operating health.",
+        "chips": [
+          "ARR",
+          "NRR",
+          "CAC",
+          "Gross margin"
+        ]
+      },
+      "opf": {
+        "purpose": "Summarize current operating health across core KPIs.",
+        "keyMessages": [
+          "The current state is scannable.",
+          "Status is tied to metric groups.",
+          "Outliers are easy to spot."
+        ],
+        "slides": [
+          {
+            "id": "kpi-dashboard",
+            "layoutSlug": "metrics",
+            "kind": "metrics",
+            "title": "Performance at a glance",
+            "subtitle": "Current health across the operating model.",
+            "metrics": [
+              "ARR +18%",
+              "NRR 121%",
+              "CAC -9%",
+              "GM 74%"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use consistent time windows.",
+        "Separate status from commentary.",
+        "Keep metric labels stable across reporting periods."
+      ]
+    },
+    {
+      "slug": "financial-snapshot",
+      "name": "Financial Snapshot",
+      "category": "metrics",
+      "description": "A finance summary block for revenue, margin, burn, and runway.",
+      "useCase": "Use when executives or investors need a fast read on financial position.",
+      "whenToUse": "For board, investor, finance, and operating review decks.",
+      "whenToAvoid": "Avoid when detailed variance analysis is required.",
+      "slideCount": 1,
+      "density": "dense",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "chart-beside",
+        "colorSchemeSlug": "midnight-luxury",
+        "fontSchemeSlug": "aptos",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "data-story"
+      },
+      "preview": {
+        "kind": "chart",
+        "eyebrow": "Finance",
+        "headline": "Revenue up, burn controlled",
+        "body": "Pair a trend chart with the financial metrics that matter.",
+        "chips": [
+          "Revenue",
+          "Margin",
+          "Burn",
+          "Runway"
+        ]
+      },
+      "opf": {
+        "purpose": "Summarize financial position and trend in a single slide.",
+        "keyMessages": [
+          "Revenue trend is visible.",
+          "Margin and burn are summarized.",
+          "Runway context is explicit."
+        ],
+        "slides": [
+          {
+            "id": "financial-snapshot",
+            "layoutSlug": "chart-beside",
+            "kind": "chart",
+            "chartType": "line",
+            "title": "Revenue up, burn controlled",
+            "subtitle": "Financial snapshot across revenue, margin, burn, and runway.",
+            "metrics": [
+              "Revenue +22%",
+              "Gross margin 68%",
+              "Burn $410K",
+              "Runway 19 mo"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Define the period in the subtitle or chart axis.",
+        "Avoid mixing cash and accrual metrics without labels.",
+        "Make runway assumptions explicit."
+      ]
+    },
+    {
+      "slug": "traction-metrics",
+      "name": "Traction Metrics",
+      "category": "metrics",
+      "description": "A growth proof block for adoption, retention, usage, and revenue signals.",
+      "useCase": "Use when a pitch or strategy deck needs to prove momentum.",
+      "whenToUse": "For investor updates, growth reviews, product launches, and sales narratives.",
+      "whenToAvoid": "Avoid if traction is not yet meaningful and qualitative proof is stronger.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "metrics",
+        "colorSchemeSlug": "growth-and-nature",
+        "fontSchemeSlug": "montserrat",
+        "backgroundSlug": "subtle-gradient",
+        "narrativeSlug": "sparkline"
+      },
+      "preview": {
+        "kind": "metrics",
+        "eyebrow": "Traction",
+        "headline": "Momentum is compounding",
+        "body": "Show the few signals that make growth believable.",
+        "chips": [
+          "Users",
+          "Retention",
+          "Revenue",
+          "Usage"
+        ]
+      },
+      "opf": {
+        "purpose": "Prove momentum with the strongest available traction signals.",
+        "keyMessages": [
+          "Usage is growing.",
+          "Retention supports quality.",
+          "Revenue signal is credible."
+        ],
+        "slides": [
+          {
+            "id": "traction-metrics",
+            "layoutSlug": "metrics",
+            "kind": "metrics",
+            "title": "Momentum is compounding",
+            "subtitle": "Adoption, retention, and revenue signals.",
+            "metrics": [
+              "42K active users",
+              "88% retention",
+              "$1.2M ARR",
+              "3.4x usage"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use real metric labels rather than vanity labels.",
+        "Show growth rate only when the base is credible.",
+        "Pair adoption with retention."
+      ]
+    },
+    {
+      "slug": "data-story-insight",
+      "name": "Data Story Insight",
+      "category": "metrics",
+      "description": "A single-insight analytical slide that connects evidence to implication.",
+      "useCase": "Use when one data finding deserves its own narrative beat.",
+      "whenToUse": "For research readouts, analysis decks, business reviews, and experiment reviews.",
+      "whenToAvoid": "Avoid for dashboards where many metrics need equal weight.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "technical",
+      "references": {
+        "layoutSlug": "chart-beside",
+        "colorSchemeSlug": "zen-minimal",
+        "fontSchemeSlug": "open-sans",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "data-story"
+      },
+      "preview": {
+        "kind": "chart",
+        "eyebrow": "Insight",
+        "headline": "The gap opens after onboarding",
+        "body": "Use one chart and one implication, not a dashboard.",
+        "chips": [
+          "Finding",
+          "Implication",
+          "Action"
+        ]
+      },
+      "opf": {
+        "purpose": "Turn one analytical finding into a clear narrative slide.",
+        "keyMessages": [
+          "The finding is specific.",
+          "The implication is stated.",
+          "The next action follows from evidence."
+        ],
+        "slides": [
+          {
+            "id": "data-story-insight",
+            "layoutSlug": "chart-beside",
+            "kind": "chart",
+            "chartType": "bar",
+            "title": "The gap opens after onboarding",
+            "subtitle": "One finding, one implication, one action.",
+            "bullets": [
+              "Finding: activation splits by segment",
+              "Implication: onboarding needs branching",
+              "Action: test segment-specific paths"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Make the chart title a finding.",
+        "Use annotations only for the key comparison.",
+        "Do not bury the implication in speaker notes."
+      ]
+    },
+    {
+      "slug": "comparison-table",
+      "name": "Comparison Table",
+      "category": "comparisons",
+      "description": "A side-by-side comparison block for alternatives, vendors, products, or options.",
+      "useCase": "Use when a decision depends on structured comparison across consistent criteria.",
+      "whenToUse": "For vendor selection, feature comparison, option analysis, and competitive positioning.",
+      "whenToAvoid": "Avoid when the criteria are not comparable across options.",
+      "slideCount": 1,
+      "density": "dense",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "table",
+        "colorSchemeSlug": "elegant-neutral",
+        "fontSchemeSlug": "segoe-ui",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "pyramid-principle"
+      },
+      "preview": {
+        "kind": "table",
+        "eyebrow": "Comparison",
+        "headline": "Three options, four criteria",
+        "body": "Keep criteria parallel so the conclusion is defensible.",
+        "chips": [
+          "Fit",
+          "Cost",
+          "Risk",
+          "Speed"
+        ]
+      },
+      "opf": {
+        "purpose": "Compare options across shared decision criteria.",
+        "keyMessages": [
+          "Options are comparable.",
+          "Criteria are explicit.",
+          "The preferred option is visible."
+        ],
+        "slides": [
+          {
+            "id": "comparison-table",
+            "layoutSlug": "table",
+            "kind": "table",
+            "title": "Three options, four criteria",
+            "subtitle": "Structured comparison for decision-making.",
+            "table": {
+              "headers": [
+                "Criteria",
+                "Option A",
+                "Option B",
+                "Option C"
+              ],
+              "rows": [
+                [
+                  "Fit",
+                  "Medium",
+                  "High",
+                  "Low"
+                ],
+                [
+                  "Cost",
+                  "$$",
+                  "$$$",
+                  "$"
+                ],
+                [
+                  "Risk",
+                  "Low",
+                  "Medium",
+                  "High"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "bestPractices": [
+        "Keep criteria mutually exclusive.",
+        "Use consistent rating language.",
+        "Make the recommendation explicit outside the table."
+      ]
+    },
+    {
+      "slug": "before-after-story",
+      "name": "Before After Story",
+      "category": "comparisons",
+      "description": "A transformation block that contrasts current state with improved future state.",
+      "useCase": "Use when the deck needs to make change tangible.",
+      "whenToUse": "For transformation, product, process, and case-study narratives.",
+      "whenToAvoid": "Avoid when the change is incremental and a timeline would be clearer.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "comparison",
+        "colorSchemeSlug": "sunset-glow",
+        "fontSchemeSlug": "poppins",
+        "backgroundSlug": "subtle-gradient",
+        "narrativeSlug": "change-story"
+      },
+      "preview": {
+        "kind": "comparison",
+        "eyebrow": "Before / After",
+        "headline": "From manual handoffs to guided flow",
+        "body": "Show contrast around a single axis of improvement.",
+        "chips": [
+          "Before",
+          "After"
+        ]
+      },
+      "opf": {
+        "purpose": "Make a transformation visible through current and future states.",
+        "keyMessages": [
+          "The current state is costly.",
+          "The future state is simpler.",
+          "The delta is meaningful."
+        ],
+        "slides": [
+          {
+            "id": "before-after-story",
+            "layoutSlug": "comparison",
+            "kind": "comparison",
+            "title": "From manual handoffs to guided flow",
+            "subtitle": "A clear contrast between current and future state.",
+            "bullets": [
+              "Before: fragmented, slow, hard to measure",
+              "After: guided, faster, measurable"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use the same criteria on both sides.",
+        "Avoid turning each side into a dense list.",
+        "Make the improvement measurable where possible."
+      ]
+    },
+    {
+      "slug": "swot-snapshot",
+      "name": "SWOT Snapshot",
+      "category": "comparisons",
+      "description": "A compact SWOT block for strategic context and planning discussions.",
+      "useCase": "Use when the audience needs a balanced view of internal and external factors.",
+      "whenToUse": "For planning sessions, market reviews, and strategic assessments.",
+      "whenToAvoid": "Avoid when the recommendation is already known and SWOT would be filler.",
+      "slideCount": 1,
+      "density": "dense",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "pillars",
+        "colorSchemeSlug": "corporate-trust",
+        "fontSchemeSlug": "aptos",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "situation-complication-resolution"
+      },
+      "preview": {
+        "kind": "grid",
+        "eyebrow": "SWOT",
+        "headline": "Position, pressure, possibility",
+        "body": "Separate strengths, weaknesses, opportunities, and threats.",
+        "chips": [
+          "Strengths",
+          "Weaknesses",
+          "Opportunities",
+          "Threats"
+        ]
+      },
+      "opf": {
+        "purpose": "Summarize strategic context across internal and external factors.",
+        "keyMessages": [
+          "Strengths and weaknesses are internal.",
+          "Opportunities and threats are external.",
+          "The pattern informs action."
+        ],
+        "slides": [
+          {
+            "id": "swot-snapshot",
+            "layoutSlug": "pillars",
+            "kind": "grid",
+            "title": "Position, pressure, possibility",
+            "subtitle": "A focused SWOT view for planning.",
+            "bullets": [
+              "Strengths",
+              "Weaknesses",
+              "Opportunities",
+              "Threats"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Keep each quadrant short.",
+        "Do not mix internal and external factors.",
+        "Use SWOT to support a next move, not as an endpoint."
+      ]
+    },
+    {
+      "slug": "pricing-options",
+      "name": "Pricing Options",
+      "category": "comparisons",
+      "description": "A pricing table block for package, tier, or scenario comparison.",
+      "useCase": "Use when buyers or leaders need to compare offer tiers.",
+      "whenToUse": "For sales decks, packaging reviews, and monetization strategy presentations.",
+      "whenToAvoid": "Avoid if pricing is still exploratory and the slide would imply false precision.",
+      "slideCount": 1,
+      "density": "dense",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "table",
+        "colorSchemeSlug": "warm-welcome",
+        "fontSchemeSlug": "open-sans",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "problem-solution"
+      },
+      "preview": {
+        "kind": "table",
+        "eyebrow": "Pricing",
+        "headline": "Package by buyer maturity",
+        "body": "Compare packages with a clear recommended tier.",
+        "chips": [
+          "Starter",
+          "Growth",
+          "Enterprise"
+        ]
+      },
+      "opf": {
+        "purpose": "Compare package tiers or pricing scenarios clearly.",
+        "keyMessages": [
+          "Packages map to buyer maturity.",
+          "The recommended tier is visible.",
+          "Value and price are connected."
+        ],
+        "slides": [
+          {
+            "id": "pricing-options",
+            "layoutSlug": "table",
+            "kind": "table",
+            "title": "Package by buyer maturity",
+            "subtitle": "Starter, growth, and enterprise paths.",
+            "table": {
+              "headers": [
+                "Tier",
+                "Best for",
+                "Includes"
+              ],
+              "rows": [
+                [
+                  "Starter",
+                  "Small teams",
+                  "Core workflow"
+                ],
+                [
+                  "Growth",
+                  "Scaling teams",
+                  "Automation"
+                ],
+                [
+                  "Enterprise",
+                  "Complex orgs",
+                  "Controls"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "bestPractices": [
+        "Make one tier visibly recommended if that is the intended path.",
+        "Compare value before listing features.",
+        "Keep pricing assumptions current."
+      ]
+    },
+    {
+      "slug": "roadmap-timeline",
+      "name": "Roadmap Timeline",
+      "category": "timelines",
+      "description": "A phased roadmap block for product, strategy, or transformation plans.",
+      "useCase": "Use when a plan needs to show sequence, timing, and maturity over phases.",
+      "whenToUse": "For product roadmaps, transformation plans, launch paths, and strategy execution.",
+      "whenToAvoid": "Avoid for detailed project management where a Gantt-style plan is required.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "timeline",
+        "colorSchemeSlug": "digital-native",
+        "fontSchemeSlug": "grandview",
+        "backgroundSlug": "geometric-pattern",
+        "narrativeSlug": "vision-roadmap"
+      },
+      "preview": {
+        "kind": "timeline",
+        "eyebrow": "Roadmap",
+        "headline": "Three phases to scale",
+        "body": "Connect the vision to sequenced execution.",
+        "chips": [
+          "Now",
+          "Next",
+          "Later"
+        ]
+      },
+      "opf": {
+        "purpose": "Show phased execution from current work to future scale.",
+        "keyMessages": [
+          "The sequence is clear.",
+          "Each phase has a purpose.",
+          "Timing supports the strategy."
+        ],
+        "slides": [
+          {
+            "id": "roadmap-timeline",
+            "layoutSlug": "timeline",
+            "kind": "timeline",
+            "title": "Three phases to scale",
+            "subtitle": "Now, next, and later execution path.",
+            "bullets": [
+              "Now: prove the workflow",
+              "Next: scale the surface",
+              "Later: expand the ecosystem"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use phases rather than overloaded dates when timing is fluid.",
+        "Make dependencies visible.",
+        "Tie each phase to a measurable outcome."
+      ]
+    },
+    {
+      "slug": "milestone-timeline",
+      "name": "Milestone Timeline",
+      "category": "timelines",
+      "description": "A milestone block for showing progress across important dates or releases.",
+      "useCase": "Use when stakeholders need to see what has happened and what comes next.",
+      "whenToUse": "For project updates, launches, investor updates, and program reviews.",
+      "whenToAvoid": "Avoid when the story is about workstreams rather than dates.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "timeline",
+        "colorSchemeSlug": "ocean-depth",
+        "fontSchemeSlug": "segoe-ui",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "what-so-what-now-what"
+      },
+      "preview": {
+        "kind": "timeline",
+        "eyebrow": "Milestones",
+        "headline": "Progress with visible handoffs",
+        "body": "Show completed, active, and upcoming milestones.",
+        "chips": [
+          "Shipped",
+          "Active",
+          "Next"
+        ]
+      },
+      "opf": {
+        "purpose": "Show progress across important project or launch milestones.",
+        "keyMessages": [
+          "Completed work is visible.",
+          "Current work is clear.",
+          "Next milestone is named."
+        ],
+        "slides": [
+          {
+            "id": "milestone-timeline",
+            "layoutSlug": "timeline",
+            "kind": "timeline",
+            "title": "Progress with visible handoffs",
+            "subtitle": "Completed, active, and upcoming milestones.",
+            "bullets": [
+              "Shipped: beta cohort",
+              "Active: integration build",
+              "Next: public launch"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use status labels consistently.",
+        "Do not crowd more than six milestones.",
+        "Name the owner or handoff if accountability matters."
+      ]
+    },
+    {
+      "slug": "process-overview",
+      "name": "Process Overview",
+      "category": "timelines",
+      "description": "A process-flow block for explaining stages, handoffs, or operating rhythm.",
+      "useCase": "Use when a workflow needs to be understood end to end.",
+      "whenToUse": "For operations, onboarding, service delivery, and implementation decks.",
+      "whenToAvoid": "Avoid when the process is non-linear and needs a journey map instead.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "technical",
+      "references": {
+        "layoutSlug": "process",
+        "colorSchemeSlug": "fresh-mint",
+        "fontSchemeSlug": "open-sans",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "what-so-what-now-what"
+      },
+      "preview": {
+        "kind": "timeline",
+        "eyebrow": "Process",
+        "headline": "From intake to decision",
+        "body": "Map the handoffs that turn inputs into outcomes.",
+        "chips": [
+          "Intake",
+          "Review",
+          "Decision",
+          "Close"
+        ]
+      },
+      "opf": {
+        "purpose": "Explain a workflow from first input to final outcome.",
+        "keyMessages": [
+          "The process stages are ordered.",
+          "Handoffs are visible.",
+          "The outcome is clear."
+        ],
+        "slides": [
+          {
+            "id": "process-overview",
+            "layoutSlug": "process",
+            "kind": "timeline",
+            "title": "From intake to decision",
+            "subtitle": "A simple operating flow with visible handoffs.",
+            "bullets": [
+              "Intake",
+              "Review",
+              "Decision",
+              "Close"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use verbs for stages.",
+        "Keep exceptions out of the main flow.",
+        "Show ownership only when it changes the decision."
+      ]
+    },
+    {
+      "slug": "customer-journey",
+      "name": "Customer Journey",
+      "category": "timelines",
+      "description": "A journey block that tracks customer stages, needs, and moments of friction.",
+      "useCase": "Use when experience design or go-to-market work depends on customer progression.",
+      "whenToUse": "For customer experience, marketing, sales, and product strategy decks.",
+      "whenToAvoid": "Avoid for internal processes where customer emotion is not relevant.",
+      "slideCount": 1,
+      "density": "dense",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "process",
+        "colorSchemeSlug": "warm-welcome",
+        "fontSchemeSlug": "georgia",
+        "backgroundSlug": "minimal-texture",
+        "narrativeSlug": "heros-journey"
+      },
+      "preview": {
+        "kind": "timeline",
+        "eyebrow": "Journey",
+        "headline": "Where trust is won or lost",
+        "body": "Follow the customer's path across moments of need.",
+        "chips": [
+          "Discover",
+          "Evaluate",
+          "Adopt",
+          "Expand"
+        ]
+      },
+      "opf": {
+        "purpose": "Map customer progression across needs, friction, and decisions.",
+        "keyMessages": [
+          "Customer stages are named.",
+          "Friction points are explicit.",
+          "Opportunities are visible."
+        ],
+        "slides": [
+          {
+            "id": "customer-journey",
+            "layoutSlug": "process",
+            "kind": "timeline",
+            "title": "Where trust is won or lost",
+            "subtitle": "Customer stages, friction points, and opportunities.",
+            "bullets": [
+              "Discover",
+              "Evaluate",
+              "Adopt",
+              "Expand"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use the customer's language for each stage.",
+        "Separate actions from feelings.",
+        "Highlight the moments that change behavior."
+      ]
+    },
+    {
+      "slug": "implementation-plan",
+      "name": "Implementation Plan",
+      "category": "timelines",
+      "description": "A practical action-plan block for owners, steps, and immediate next moves.",
+      "useCase": "Use when a decision needs to convert into accountable execution.",
+      "whenToUse": "For steering committees, project kickoffs, operating reviews, and planning decks.",
+      "whenToAvoid": "Avoid if dates and dependencies require a detailed project plan.",
+      "slideCount": 1,
+      "density": "dense",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "list",
+        "colorSchemeSlug": "elegant-neutral",
+        "fontSchemeSlug": "aptos",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "what-so-what-now-what"
+      },
+      "preview": {
+        "kind": "bullets",
+        "eyebrow": "Plan",
+        "headline": "Next actions by owner",
+        "body": "Translate the recommendation into the first execution steps.",
+        "chips": [
+          "Owner",
+          "Step",
+          "Date"
+        ]
+      },
+      "opf": {
+        "purpose": "Convert a decision or recommendation into accountable next actions.",
+        "keyMessages": [
+          "Owners are named.",
+          "Actions are immediate.",
+          "Timing is visible."
+        ],
+        "slides": [
+          {
+            "id": "implementation-plan",
+            "layoutSlug": "list",
+            "kind": "bullets",
+            "title": "Next actions by owner",
+            "subtitle": "Immediate steps for the first execution cycle.",
+            "bullets": [
+              "Owner A: finalize scope",
+              "Owner B: confirm resourcing",
+              "Owner C: launch pilot"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use verbs at the start of each action.",
+        "Include only actions the team can start now.",
+        "Do not hide owners in speaker notes."
+      ]
+    },
+    {
+      "slug": "team-grid",
+      "name": "Team Grid",
+      "category": "people-proof",
+      "description": "A team slide block for roles, credibility, and coverage across the work.",
+      "useCase": "Use when the audience needs confidence in who will execute.",
+      "whenToUse": "For investor, sales, agency, transformation, and project kickoff decks.",
+      "whenToAvoid": "Avoid when team identity is not material to the decision.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "team",
+        "colorSchemeSlug": "corporate-trust",
+        "fontSchemeSlug": "segoe-ui",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "star-method"
+      },
+      "preview": {
+        "kind": "grid",
+        "eyebrow": "Team",
+        "headline": "The team built for this moment",
+        "body": "Show relevant roles and proof, not full resumes.",
+        "chips": [
+          "Lead",
+          "Product",
+          "Data",
+          "GTM"
+        ]
+      },
+      "opf": {
+        "purpose": "Build confidence in the team responsible for the work.",
+        "keyMessages": [
+          "Roles cover the critical work.",
+          "Credibility is relevant.",
+          "The team can execute."
+        ],
+        "slides": [
+          {
+            "id": "team-grid",
+            "layoutSlug": "team",
+            "kind": "grid",
+            "title": "The team built for this moment",
+            "subtitle": "Relevant roles, credibility, and coverage.",
+            "bullets": [
+              "Lead",
+              "Product",
+              "Data",
+              "GTM"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Lead with role relevance, not biography.",
+        "Keep each bio to one credibility line.",
+        "Use consistent photo treatment if photos are included."
+      ]
+    },
+    {
+      "slug": "quote-slide",
+      "name": "Quote Slide",
+      "category": "people-proof",
+      "description": "A focused quote block for customer voice, expert perspective, or internal testimony.",
+      "useCase": "Use when one sentence of human evidence can make the story more credible.",
+      "whenToUse": "For case studies, sales decks, change stories, and customer research readouts.",
+      "whenToAvoid": "Avoid if the quote is generic or does not support the argument.",
+      "slideCount": 1,
+      "density": "minimal",
+      "tone": "inspirational",
+      "references": {
+        "layoutSlug": "quote",
+        "colorSchemeSlug": "earth-tone",
+        "fontSchemeSlug": "georgia",
+        "backgroundSlug": "minimal-texture",
+        "narrativeSlug": "heros-journey"
+      },
+      "preview": {
+        "kind": "quote",
+        "eyebrow": "Customer Voice",
+        "headline": "This changed how our team makes decisions.",
+        "body": "Anchor the quote with a source and one context line.",
+        "chips": [
+          "Quote",
+          "Source"
+        ]
+      },
+      "opf": {
+        "purpose": "Use a credible human voice to support the narrative.",
+        "keyMessages": [
+          "The quote is specific.",
+          "The source is credible.",
+          "The quote supports the argument."
+        ],
+        "slides": [
+          {
+            "id": "quote-slide",
+            "layoutSlug": "quote",
+            "kind": "quote",
+            "title": "This changed how our team makes decisions.",
+            "subtitle": "Customer voice with attribution and context.",
+            "bullets": [
+              "Customer operations lead",
+              "Enterprise beta cohort"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use quotes that contain a concrete change.",
+        "Always include attribution or role.",
+        "Do not place a weak quote on a dramatic layout."
+      ]
+    },
+    {
+      "slug": "testimonial-wall",
+      "name": "Testimonial Wall",
+      "category": "people-proof",
+      "description": "A multi-quote proof block for showing breadth of positive customer or stakeholder feedback.",
+      "useCase": "Use when proof comes from repeated signals rather than one flagship quote.",
+      "whenToUse": "For customer proof, community launches, stakeholder research, and adoption updates.",
+      "whenToAvoid": "Avoid when quotes repeat the same point or lack attribution.",
+      "slideCount": 1,
+      "density": "dense",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "quote",
+        "colorSchemeSlug": "warm-welcome",
+        "fontSchemeSlug": "open-sans",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "star-method"
+      },
+      "preview": {
+        "kind": "grid",
+        "eyebrow": "Proof",
+        "headline": "Repeated signals from the field",
+        "body": "Show short quotes that each support a different part of the claim.",
+        "chips": [
+          "Speed",
+          "Clarity",
+          "Adoption"
+        ]
+      },
+      "opf": {
+        "purpose": "Show breadth of customer or stakeholder proof.",
+        "keyMessages": [
+          "Feedback is repeated.",
+          "Each quote supports a distinct claim.",
+          "The pattern is credible."
+        ],
+        "slides": [
+          {
+            "id": "testimonial-wall",
+            "layoutSlug": "quote",
+            "kind": "grid",
+            "title": "Repeated signals from the field",
+            "subtitle": "Short proof points across customers or stakeholders.",
+            "bullets": [
+              "Faster decisions",
+              "Clearer handoffs",
+              "Higher adoption"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Keep quotes short enough to scan.",
+        "Use one claim per quote.",
+        "Avoid anonymous praise if credibility matters."
+      ]
+    },
+    {
+      "slug": "customer-logo-proof",
+      "name": "Customer Logo Proof",
+      "category": "people-proof",
+      "description": "A logo-grid proof block for social validation and market credibility.",
+      "useCase": "Use when customer names or partner logos materially increase trust.",
+      "whenToUse": "For sales, investor, partner, and launch decks with permissioned logos.",
+      "whenToAvoid": "Avoid when logo usage rights are unclear or the logos are not relevant to the audience.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "logos",
+        "colorSchemeSlug": "zen-minimal",
+        "fontSchemeSlug": "aptos",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "sparkline"
+      },
+      "preview": {
+        "kind": "logos",
+        "eyebrow": "Trusted by",
+        "headline": "Credibility through relevant logos",
+        "body": "Use logos as proof only when they are permissioned and audience-relevant.",
+        "chips": [
+          "Logo 1",
+          "Logo 2",
+          "Logo 3",
+          "Logo 4"
+        ]
+      },
+      "opf": {
+        "purpose": "Show social proof through permissioned customer or partner logos.",
+        "keyMessages": [
+          "The customer set is relevant.",
+          "Logo usage is permissioned.",
+          "Proof supports the audience's trust question."
+        ],
+        "slides": [
+          {
+            "id": "customer-logo-proof",
+            "layoutSlug": "logos",
+            "kind": "logos",
+            "title": "Credibility through relevant logos",
+            "subtitle": "Permissioned customer or partner proof.",
+            "bullets": [
+              "Logo 1",
+              "Logo 2",
+              "Logo 3",
+              "Logo 4"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Confirm logo usage rights.",
+        "Use logos relevant to the audience segment.",
+        "Avoid mixing customer and partner logos without labels."
+      ]
+    },
+    {
+      "slug": "case-study-snapshot",
+      "name": "Case Study Snapshot",
+      "category": "people-proof",
+      "description": "A compact case-study block that links situation, action, result, and proof.",
+      "useCase": "Use when a deck needs one concrete example of impact.",
+      "whenToUse": "For sales, customer success, transformation, and portfolio decks.",
+      "whenToAvoid": "Avoid if the example is not close enough to the audience's context.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "two-column",
+        "colorSchemeSlug": "ocean-depth",
+        "fontSchemeSlug": "georgia",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "star-method"
+      },
+      "preview": {
+        "kind": "feature",
+        "eyebrow": "Case Study",
+        "headline": "One customer, measurable lift",
+        "body": "Tell the situation, action, result, and proof in a compact structure.",
+        "chips": [
+          "Situation",
+          "Action",
+          "Result",
+          "Proof"
+        ]
+      },
+      "opf": {
+        "purpose": "Show one concrete example of impact using a compact case-study arc.",
+        "keyMessages": [
+          "The example matches the audience context.",
+          "Action and result are linked.",
+          "The proof is measurable."
+        ],
+        "slides": [
+          {
+            "id": "case-study-snapshot",
+            "layoutSlug": "two-column",
+            "kind": "feature",
+            "title": "One customer, measurable lift",
+            "subtitle": "Situation, action, result, and proof.",
+            "bullets": [
+              "Situation: slow cycle time",
+              "Action: guided workflow",
+              "Result: 31% faster decisions",
+              "Proof: cohort analysis"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Pick an example close to the audience.",
+        "Use one measurable result.",
+        "Do not overgeneralize from the case."
+      ]
+    },
+    {
+      "slug": "closing-cta",
+      "name": "Closing CTA",
+      "category": "closings",
+      "description": "A closing slide block that makes the desired next action clear.",
+      "useCase": "Use when the deck needs to end with a concrete ask or call to action.",
+      "whenToUse": "For sales, fundraising, partner, and internal approval decks.",
+      "whenToAvoid": "Avoid for readouts where the close should be discussion or questions.",
+      "slideCount": 1,
+      "density": "minimal",
+      "tone": "persuasive",
+      "references": {
+        "layoutSlug": "closing",
+        "colorSchemeSlug": "creative-energy",
+        "fontSchemeSlug": "montserrat",
+        "backgroundSlug": "subtle-gradient",
+        "narrativeSlug": "problem-solution"
+      },
+      "preview": {
+        "kind": "hero",
+        "eyebrow": "Next Step",
+        "headline": "Approve the pilot",
+        "body": "Close with one action, one owner, and one deadline.",
+        "chips": [
+          "Ask",
+          "Owner",
+          "Date"
+        ]
+      },
+      "opf": {
+        "purpose": "Close a deck with a clear call to action.",
+        "keyMessages": [
+          "The ask is specific.",
+          "Ownership is clear.",
+          "Timing is defined."
+        ],
+        "slides": [
+          {
+            "id": "closing-cta",
+            "layoutSlug": "closing",
+            "kind": "hero",
+            "eyebrow": "Next Step",
+            "title": "Approve the pilot",
+            "subtitle": "One action, one owner, one deadline.",
+            "bullets": [
+              "Ask: approve pilot",
+              "Owner: steering group",
+              "Date: Friday"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use a verb in the CTA.",
+        "Include the next decision date.",
+        "Do not add secondary asks unless they are truly optional."
+      ]
+    },
+    {
+      "slug": "qa-discussion",
+      "name": "Q&A Discussion",
+      "category": "closings",
+      "description": "A discussion slide block that invites questions while preserving the core takeaway.",
+      "useCase": "Use when the deck transitions from presentation to live discussion.",
+      "whenToUse": "For meetings, workshops, briefings, and reviews with active audience participation.",
+      "whenToAvoid": "Avoid when the close requires a specific decision instead of open discussion.",
+      "slideCount": 1,
+      "density": "minimal",
+      "tone": "casual",
+      "references": {
+        "layoutSlug": "faq",
+        "colorSchemeSlug": "elegant-neutral",
+        "fontSchemeSlug": "segoe-ui",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "what-so-what-now-what"
+      },
+      "preview": {
+        "kind": "bullets",
+        "eyebrow": "Discussion",
+        "headline": "Questions to pressure-test",
+        "body": "Guide the conversation with prompts rather than a blank Q&A slide.",
+        "chips": [
+          "Clarify",
+          "Challenge",
+          "Decide"
+        ]
+      },
+      "opf": {
+        "purpose": "Transition from presentation to guided discussion.",
+        "keyMessages": [
+          "The core takeaway remains visible.",
+          "Discussion prompts are useful.",
+          "The conversation has a direction."
+        ],
+        "slides": [
+          {
+            "id": "qa-discussion",
+            "layoutSlug": "faq",
+            "kind": "bullets",
+            "title": "Questions to pressure-test",
+            "subtitle": "Clarify, challenge, and decide.",
+            "bullets": [
+              "What should we clarify?",
+              "What assumption should we challenge?",
+              "What decision can we make today?"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use prompts that support the meeting goal.",
+        "Keep the takeaway visible.",
+        "Do not use Q&A as a weak ending for a decision deck."
+      ]
+    },
+    {
+      "slug": "recap-takeaways",
+      "name": "Recap Takeaways",
+      "category": "closings",
+      "description": "A takeaway block that summarizes what matters before the audience leaves.",
+      "useCase": "Use when the final slide should reinforce memory and alignment.",
+      "whenToUse": "For training, workshops, strategy sessions, and educational decks.",
+      "whenToAvoid": "Avoid if the deck should close on an explicit CTA or decision.",
+      "slideCount": 1,
+      "density": "balanced",
+      "tone": "inspirational",
+      "references": {
+        "layoutSlug": "list",
+        "colorSchemeSlug": "growth-and-nature",
+        "fontSchemeSlug": "georgia",
+        "backgroundSlug": "minimal-texture",
+        "narrativeSlug": "what-so-what-now-what"
+      },
+      "preview": {
+        "kind": "bullets",
+        "eyebrow": "Takeaways",
+        "headline": "What to remember",
+        "body": "Close with the few points the audience should carry forward.",
+        "chips": [
+          "Point 1",
+          "Point 2",
+          "Point 3"
+        ]
+      },
+      "opf": {
+        "purpose": "Reinforce the key takeaways before the deck ends.",
+        "keyMessages": [
+          "The audience knows what to remember.",
+          "Takeaways are few and clear.",
+          "The close reinforces alignment."
+        ],
+        "slides": [
+          {
+            "id": "recap-takeaways",
+            "layoutSlug": "list",
+            "kind": "bullets",
+            "title": "What to remember",
+            "subtitle": "Three takeaways to carry into the next step.",
+            "bullets": [
+              "The problem is specific",
+              "The solution is actionable",
+              "The next step is clear"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Use takeaways that restate the argument, not the agenda.",
+        "Keep the list short.",
+        "Tie the recap to the next action if one exists."
+      ]
+    },
+    {
+      "slug": "appendix-index",
+      "name": "Appendix Index",
+      "category": "closings",
+      "description": "An appendix index block that makes supporting material navigable.",
+      "useCase": "Use when a deck has backup material that should be easy to find without interrupting the main story.",
+      "whenToUse": "For board, investor, research, and technical decks with supporting evidence.",
+      "whenToAvoid": "Avoid if the deck has no meaningful appendix or backup material.",
+      "slideCount": 1,
+      "density": "dense",
+      "tone": "formal",
+      "references": {
+        "layoutSlug": "agenda",
+        "colorSchemeSlug": "zen-minimal",
+        "fontSchemeSlug": "aptos",
+        "backgroundSlug": "solid-color",
+        "narrativeSlug": "pyramid-principle"
+      },
+      "preview": {
+        "kind": "agenda",
+        "eyebrow": "Appendix",
+        "headline": "Backup material by question",
+        "body": "Index supporting evidence around the questions it answers.",
+        "chips": [
+          "Model",
+          "Sources",
+          "Method",
+          "Detail"
+        ]
+      },
+      "opf": {
+        "purpose": "Make appendix material navigable by question or evidence type.",
+        "keyMessages": [
+          "Backup content is organized.",
+          "Readers can find evidence quickly.",
+          "The main narrative stays focused."
+        ],
+        "slides": [
+          {
+            "id": "appendix-index",
+            "layoutSlug": "agenda",
+            "kind": "agenda",
+            "title": "Backup material by question",
+            "subtitle": "A navigable appendix index.",
+            "bullets": [
+              "Financial model",
+              "Source ledger",
+              "Method notes",
+              "Detailed tables"
+            ]
+          }
+        ]
+      },
+      "bestPractices": [
+        "Organize around audience questions.",
+        "Do not repeat the main table of contents.",
+        "Keep appendix labels stable across revisions."
+      ]
+    }
+  ]
+}

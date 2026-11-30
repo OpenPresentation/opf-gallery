@@ -1,0 +1,51 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-audience/v1",
+  "id": "candidates",
+  "name": "Candidates",
+  "summary": "Potential hires evaluating company, role, and people.",
+  "description": "Candidates are weighing a major life decision and have many alternatives. Lead with mission and why-now, show the team they'll work with, and be honest about the stage. Avoid generic recruiting copy — specifics build trust faster than polish.",
+  "seniority": "mixed",
+  "technicalFluency": "mixed",
+  "decisionPower": "decision-maker",
+  "attentionBudgetMinutes": 45,
+  "recommendedNarratives": [
+    "company-intro",
+    "golden-circle",
+    "rags-to-riches",
+    "venture-pitch"
+  ],
+  "recommendedTones": [
+    "inspirational",
+    "casual",
+    "authoritative"
+  ],
+  "tags": [
+    "external",
+    "hiring",
+    "recruiting"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/audiences/candidates",
+    "recommendedChartDensity": "low",
+    "recommendedColorSchemeSlugs": [
+      "burnt-orange",
+      "vibes"
+    ],
+    "recommendedLayoutSlugs": [
+      "statement",
+      "team",
+      "image",
+      "timeline"
+    ],
+    "slideCountGuidance": "10-15 slides",
+    "keyDesignPrinciples": [
+      "Lead with mission and why-now",
+      "Show the team they will work with",
+      "Be honest about the stage",
+      "Specifics over recruiting polish"
+    ],
+    "industries": [
+      "all"
+    ]
+  }
+}

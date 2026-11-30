@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-language/v1",
+  "id": "tajik",
+  "name": "Tajik",
+  "code": "TGK",
+  "bcp47": "tg",
+  "ooxmlLang": "tg-Cyrl-TJ",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "fontScheme": "aptos",
+  "googleFontScheme": "noto-sans",
+  "x-gallery": {
+    "page": "https://opf.gallery/languages/tajik"
+  }
+}

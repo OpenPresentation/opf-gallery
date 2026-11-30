@@ -1,0 +1,40 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "open-sans",
+  "name": "Open Sans",
+  "app": "google-slides",
+  "scriptGroup": "latin",
+  "languages": [],
+  "major": "Open Sans",
+  "minor": "Open Sans",
+  "textSample": "Modern and sleek",
+  "type": "sans-serif",
+  "description": "Open Sans is a sans serif OPF font scheme for Latin presentations, using Open Sans for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/open-sans",
+    "heading": "Open Sans",
+    "body": "Open Sans",
+    "style": "Open Sans",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Latin",
+    "sampleText": "Modern and sleek",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Open Sans\", sans-serif",
+    "bodyStack": "\"Open Sans\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Open Sans",
+      "Open Sans"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/open-sans@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Business presentations, product decks, sales narratives, internal strategy, and general-purpose slides.",
+    "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-language/v1",
+  "id": "amharic",
+  "name": "Amharic",
+  "code": "AMH",
+  "bcp47": "am",
+  "ooxmlLang": "am-ET",
+  "script": "Ethi",
+  "direction": "ltr",
+  "fontScheme": "ebrima",
+  "googleFontScheme": "noto-sans-ethiopic",
+  "x-gallery": {
+    "page": "https://opf.gallery/languages/amharic"
+  }
+}

@@ -1,0 +1,122 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/how-to/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { getAllArticleSlugs, getArticle } from "@/lib/articles";
+import { buildOgImageMetadata } from "@/lib/og";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+
+export function getStaticPaths() {
+  const params = (() => {
+return getAllArticleSlugs().map((slug) => ({ slug }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const article = await getArticle(slug);
+if (!article) return {};
+const og = buildOgImageMetadata({
+    title: article.title,
+    eyebrow: "How-to",
+    description: article.description,
+  });
+return {
+    title: `${article.title} | Slide Reference`,
+    description: article.description,
+    alternates: { canonical: `/how-to/${slug}` },
+    openGraph: {
+      title: article.title,
+      description: article.description,
+      url: `${site.origin}/how-to/${slug}`,
+      type: "article",
+      publishedTime: article.publishedAt,
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const article = await getArticle(slug);
+if (!article) return new Response(null, { status: 404 });
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pt-8 pb-16">
+        <div class="wrap">
+          {/* Breadcrumb */}
+          <Breadcrumb
+            parent={{ href: "/how-to", label: "How-To Guides" }}
+            current={article.title}
+            separator="›"
+          />
+
+          {/* Meta */}
+          <div class="mb-10">
+            {article.tags.length > 0 && (
+              <div class="mb-4 flex flex-wrap gap-x-4 gap-y-1">
+                {article.tags.map((tag) => (
+                  <span
+                    
+                    class="text-xs font-medium text-accent uppercase tracking-widest"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            )}
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted-foreground">
+              {article.publishedAt && (
+                <time datetime={article.publishedAt}>
+                  {new Date(article.publishedAt).toLocaleDateString("en-US", {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                  })}
+                </time>
+              )}
+              {article.readingTime && <span>{article.readingTime}</span>}
+            </div>
+          </div>
+
+          {/* Article body */}
+          <article
+            class="prose prose-stone max-w-none
+              prose-headings:font-serif
+              prose-h1:text-4xl prose-h1:mb-6
+              prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4
+              prose-h3:text-xl prose-h3:mt-8 prose-h3:mb-3
+              prose-p:text-muted-foreground prose-p:leading-relaxed
+              prose-a:text-accent prose-a:no-underline hover:prose-a:underline
+              prose-strong:text-foreground
+              prose-code:text-foreground prose-code:bg-muted prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:text-sm
+              prose-pre:bg-muted prose-pre:border prose-pre:border-border
+              prose-blockquote:border-l-accent prose-blockquote:text-muted-foreground
+              prose-table:text-sm
+              prose-th:text-foreground
+              prose-td:text-muted-foreground
+              prose-hr:border-border"
+            set:html={article.contentHtml}
+          />
+
+          {/* Back link */}
+          <div class="mt-16 pt-8 border-t border-border">
+            <a
+              href="/how-to"
+              class="tap inline-flex text-sm text-muted-foreground hover:text-foreground transition-colors"
+            >
+              ← Back to How-To Guides
+            </a>
+          </div>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

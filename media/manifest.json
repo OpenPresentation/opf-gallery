@@ -1,0 +1,450 @@
+[
+  {
+    "key": "chart-previews/100pct-stacked-area.68bd6f8a935d.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 7480,
+    "sha256": "68bd6f8a935debd533728553b19c4cb10a7a5d6f4c19675d61bab7a4a8bd2b37",
+    "chartId": "100pct-stacked-area",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/100pct-stacked-area.ed2a228e3a94.png",
+    "contentType": "image/png",
+    "bytes": 16708,
+    "sha256": "ed2a228e3a94abf7cbddecc8b199a02992e4cc91642f08d3a95eb3be83b25391",
+    "chartId": "100pct-stacked-area",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/100pct-stacked-bar.f800186edb97.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 6114,
+    "sha256": "f800186edb97874e6e2769587dc9cc4336c507852ddb84842b953ea573027888",
+    "chartId": "100pct-stacked-bar",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/100pct-stacked-bar.ed4e3cf802d8.png",
+    "contentType": "image/png",
+    "bytes": 12290,
+    "sha256": "ed4e3cf802d8b26dc27c17c0c6bc332bc1ce5661d2335f9a60ac30c431783f22",
+    "chartId": "100pct-stacked-bar",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/100pct-stacked-column.a944e9dea023.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 7078,
+    "sha256": "a944e9dea0239a871d83c25cd84f0c162f2eeae08d44b8f7137d82880e2ed048",
+    "chartId": "100pct-stacked-column",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/100pct-stacked-column.94ccae2faa76.png",
+    "contentType": "image/png",
+    "bytes": 15667,
+    "sha256": "94ccae2faa764b89112bf4036eb81658a8cf46c903bc50663d7323505dc2ab65",
+    "chartId": "100pct-stacked-column",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/area.9765856ff959.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 5877,
+    "sha256": "9765856ff959fd54fb49d8473c6cd50cd91a49969658d51a5f044868a287a63c",
+    "chartId": "area",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/area.24a42597b3b6.png",
+    "contentType": "image/png",
+    "bytes": 15568,
+    "sha256": "24a42597b3b635f8621adfbc85576737a54858fbeb0b56f5702b4372e45a74ac",
+    "chartId": "area",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/bar.09f58d6c28d8.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 3864,
+    "sha256": "09f58d6c28d8978cbd6ac59ae1c4163e42a8f95f8649f0b5063974f9fa7045b5",
+    "chartId": "bar",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/bar.ba27b8decb0a.png",
+    "contentType": "image/png",
+    "bytes": 11015,
+    "sha256": "ba27b8decb0af70fbe25bf4502822fffc6e2a686f884e4eca4118acfcdea4fce",
+    "chartId": "bar",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/box-and-whisker.2a2942ed262d.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 6308,
+    "sha256": "2a2942ed262d3847f94185e07a54a85f26114d993296988a8fa2d128cfdcde72",
+    "chartId": "box-and-whisker",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/box-and-whisker.0536141f0a43.png",
+    "contentType": "image/png",
+    "bytes": 8134,
+    "sha256": "0536141f0a438d162bd9f505c209228fc41f57aacfaec39332f6bb380aacb238",
+    "chartId": "box-and-whisker",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/bullet.a094413631b3.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 4261,
+    "sha256": "a094413631b38cfdab6aa5dc850e6e888a45261fd7a4c67ae584797b3664c173",
+    "chartId": "bullet",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/bullet.a5b246973b70.png",
+    "contentType": "image/png",
+    "bytes": 8569,
+    "sha256": "a5b246973b705bf76afa915cf78fd12dd9c6b68132b5df084b950570b49f64fc",
+    "chartId": "bullet",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/column.2528196bc8f1.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 4910,
+    "sha256": "2528196bc8f1f6a14fca15ddb36b4c8f0cf7902d0bed8f457dfb48f6e89a0dbf",
+    "chartId": "column",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/column.5f7055274e6a.png",
+    "contentType": "image/png",
+    "bytes": 13129,
+    "sha256": "5f7055274e6ae2a426e74f9b5cb0b9662e807760534adee6ac92acc86bb7cb77",
+    "chartId": "column",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/combo.7209c2d2cc65.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 6520,
+    "sha256": "7209c2d2cc65fbe4533bc35d65fbf81c36cfe6653868461af06bb42f08ecc69c",
+    "chartId": "combo",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/combo.56a987c5ac26.png",
+    "contentType": "image/png",
+    "bytes": 13897,
+    "sha256": "56a987c5ac262f10a6453f1652439b948505199e56b85794d84eedd25b0f40bd",
+    "chartId": "combo",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/doughnut.06caf73e8690.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2090,
+    "sha256": "06caf73e869074508751b078707df8b11f285269a9737216cc4f29414c6b9fb7",
+    "chartId": "doughnut",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/doughnut.df7d8fd0e22c.png",
+    "contentType": "image/png",
+    "bytes": 15028,
+    "sha256": "df7d8fd0e22c0bc97a95d697da9517b144b05196bc68db50b45ab193c84c779e",
+    "chartId": "doughnut",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/filled-radar.7e41093b6c5b.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 5764,
+    "sha256": "7e41093b6c5bffdc7f08f60af0c3693c9c4acb0f38769092faf72714b8c743f1",
+    "chartId": "filled-radar",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/filled-radar.1a936ee92dc0.png",
+    "contentType": "image/png",
+    "bytes": 22492,
+    "sha256": "1a936ee92dc035d2dc86ea51cf19dd7652cbcdff42213630bbfec7e10f54bfa9",
+    "chartId": "filled-radar",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/funnel.2b2ecd3146c3.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2992,
+    "sha256": "2b2ecd3146c37ff2dd9d80b683aed549d9c140425042562105eb8c4ad7cc06a8",
+    "chartId": "funnel",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/funnel.d6c4b167e56e.png",
+    "contentType": "image/png",
+    "bytes": 8758,
+    "sha256": "d6c4b167e56e96b1faf4345c04bc2bc28e7b0b8d21491dd31f9606e56222be3c",
+    "chartId": "funnel",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/histogram.923fffae72c8.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 3930,
+    "sha256": "923fffae72c8abfdde1d45e091e8c05a9119e97efa37a2c796417c4f49f9fdc3",
+    "chartId": "histogram",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/histogram.0361df2f179e.png",
+    "contentType": "image/png",
+    "bytes": 9119,
+    "sha256": "0361df2f179e57daba0e871cb234345cad0f510350e477c8d07b420cdecf9d2a",
+    "chartId": "histogram",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/line.da9d77f576c7.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 6479,
+    "sha256": "da9d77f576c74d0bfdcd5ba0e9054fcdfe9c1906e17c12d661b8099cadaf82ca",
+    "chartId": "line",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/line.acb319dded3b.png",
+    "contentType": "image/png",
+    "bytes": 19328,
+    "sha256": "acb319dded3bae5aece2888a79c71933abb094b3f576bf5bd8b4f9c36bb832ce",
+    "chartId": "line",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/line-with-markers.0af31df692ef.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 7578,
+    "sha256": "0af31df692efbe6b2f10318d5d93f0e13443af3609287e995072590d1f155ae5",
+    "chartId": "line-with-markers",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/line-with-markers.1378c5e5773a.png",
+    "contentType": "image/png",
+    "bytes": 20156,
+    "sha256": "1378c5e5773a2992d1c5acca9e39fd909bcef4e336abfe01f7241ecdb277ca16",
+    "chartId": "line-with-markers",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/pareto.e1f1d18320a3.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 6610,
+    "sha256": "e1f1d18320a31af585716837ce1fa416e256576aab875f20730df2b35021dd41",
+    "chartId": "pareto",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/pareto.50743aec9444.png",
+    "contentType": "image/png",
+    "bytes": 14612,
+    "sha256": "50743aec9444b3c8cc11689cdee28681eab8af7c298f1cd60c0ffa249c6ac519",
+    "chartId": "pareto",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/pie.ae4b2a5c5fe9.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 1943,
+    "sha256": "ae4b2a5c5fe9384025316a8c8f3c3e72f72d4969317fe758c339f1fbdaef28de",
+    "chartId": "pie",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/pie.98e0c4ff0d81.png",
+    "contentType": "image/png",
+    "bytes": 12799,
+    "sha256": "98e0c4ff0d81287324f1d6bd66c32210132e26bfc6d858a2ab016d4752f932c2",
+    "chartId": "pie",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/radar.9a8845f0aca6.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 5427,
+    "sha256": "9a8845f0aca6c34f969d8d272b79f7c9f45e58813b19daa1fd8c00a13076b872",
+    "chartId": "radar",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/radar.a59d3a83c757.png",
+    "contentType": "image/png",
+    "bytes": 24960,
+    "sha256": "a59d3a83c7572544ceb10aab47ca337f92b30284e78e98377e72124824d47504",
+    "chartId": "radar",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/radar-with-markers.05812eac3fc9.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 5730,
+    "sha256": "05812eac3fc955b3593aa31106c035bc55c8ef269fbe6400d87ba09af99ef7a7",
+    "chartId": "radar-with-markers",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/radar-with-markers.c208c4ea55f6.png",
+    "contentType": "image/png",
+    "bytes": 24085,
+    "sha256": "c208c4ea55f6a55c52dec2da3e29a33fec75dd9916389b5c71c8dc66c7201d89",
+    "chartId": "radar-with-markers",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/scatter.fd801238a3ac.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 4851,
+    "sha256": "fd801238a3ac1461293b9805aac5914cc723993cce266f5b7f20fc69ba9d75bb",
+    "chartId": "scatter",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/scatter.63c47d7a3069.png",
+    "contentType": "image/png",
+    "bytes": 9154,
+    "sha256": "63c47d7a3069416d88a00013ba6f6dcaed3b847b2be5601879fdd9785f3886f7",
+    "chartId": "scatter",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/stacked-area.61d3f350e2a2.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 13872,
+    "sha256": "61d3f350e2a2aef78193f874f1247b5da0e20936d0cdfcbbc45bb79e508a0b6b",
+    "chartId": "stacked-area",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/stacked-area.41e716585b64.png",
+    "contentType": "image/png",
+    "bytes": 32236,
+    "sha256": "41e716585b64668c3e25cb61c8e641d243d5627fe60ec2ae8084e2b851dd9295",
+    "chartId": "stacked-area",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/stacked-bar.2faf0c254313.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 9835,
+    "sha256": "2faf0c254313278ed448e7ea82d7068e4a4fac4ff84271a4c8c970e78c73f62f",
+    "chartId": "stacked-bar",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/stacked-bar.f4800f8715c2.png",
+    "contentType": "image/png",
+    "bytes": 21309,
+    "sha256": "f4800f8715c2b0fb747a9540a212958839315494530da43624b87e183fce6824",
+    "chartId": "stacked-bar",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/stacked-column.0746cbdfda47.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 12666,
+    "sha256": "0746cbdfda4796f9cd3ba5643ba6e0ec9d0b57b5b5b88c7e4645729265643532",
+    "chartId": "stacked-column",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/stacked-column.c93d423179ce.png",
+    "contentType": "image/png",
+    "bytes": 26791,
+    "sha256": "c93d423179ce6125bb4a51160bc2da247bacf41ad2104aa90d43fb215086a40e",
+    "chartId": "stacked-column",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/stacked-line.d134b8f93089.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 6854,
+    "sha256": "d134b8f930890a40edc7e604c5e579f26834e684dd786d2168d615830de64209",
+    "chartId": "stacked-line",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/stacked-line.7c9f5d29f94a.png",
+    "contentType": "image/png",
+    "bytes": 25945,
+    "sha256": "7c9f5d29f94a97329de312e43156835a0fb5073d5dc1ad2851c6073b41ea4da6",
+    "chartId": "stacked-line",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/stacked-line-with-markers.6c0290b9a5ee.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 10443,
+    "sha256": "6c0290b9a5ee288cb6fc44dccbcbf91eb76b3f8c6528f864b38486634adcddb7",
+    "chartId": "stacked-line-with-markers",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/stacked-line-with-markers.aed895d3113c.png",
+    "contentType": "image/png",
+    "bytes": 27921,
+    "sha256": "aed895d3113cfd49d707a21d8dd1024de25800efa302e63d3b75b91017907d1f",
+    "chartId": "stacked-line-with-markers",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/treemap.7dbf638d976c.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2358,
+    "sha256": "7dbf638d976cdd404dd568b616fbef54e3d529399ee159f23a9cf5a7f7ed280d",
+    "chartId": "treemap",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/treemap.2e08908bc9d1.png",
+    "contentType": "image/png",
+    "bytes": 8457,
+    "sha256": "2e08908bc9d1133c31e31af2e1939c85ba383d1b9a602091561ce0dada345764",
+    "chartId": "treemap",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/waterfall.ddffea3c8b50.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 5796,
+    "sha256": "ddffea3c8b5025db314f10754bbcea56c3b1a0a1ccd16a8d670114a2e25b321b",
+    "chartId": "waterfall",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/waterfall.75ac7a87cc24.png",
+    "contentType": "image/png",
+    "bytes": 12850,
+    "sha256": "75ac7a87cc24fb8013d585dd600515bfb28f5935263cdc32431b60be2ca9ae29",
+    "chartId": "waterfall",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/world.137b61fa46dd.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 8187,
+    "sha256": "137b61fa46dd1bdb0be656979bcf2596258493d9bb31d1cdd12f2add049ff92d",
+    "chartId": "world",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/world.24172ab9cc1b.png",
+    "contentType": "image/png",
+    "bytes": 17819,
+    "sha256": "24172ab9cc1b3ae956698ff5b1d1d71fd1f70629f2212edc2c1f26b7f350bd13",
+    "chartId": "world",
+    "field": "src"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-thai",
+  "name": "Noto Sans Thai",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "th"
+  ],
+  "major": "Noto Sans Thai",
+  "minor": "Noto Sans Thai",
+  "textSample": "นี่คือสวยงาม",
+  "type": "sans-serif",
+  "description": "Noto Sans Thai is a sans serif OPF font scheme for complex script presentations, using Noto Sans Thai for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-thai",
+    "heading": "Noto Sans Thai",
+    "body": "Noto Sans Thai",
+    "style": "Noto Sans Thai",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "นี่คือสวยงาม",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Thai\", sans-serif",
+    "bodyStack": "\"Noto Sans Thai\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Thai",
+      "Noto Sans Thai"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-thai@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Thai typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

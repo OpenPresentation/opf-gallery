@@ -1,0 +1,165 @@
+{
+  "account": "0123456789abcdef0123456789abcdef",
+  "resourceGETs": 4,
+  "projection": "Synthetic provider response fields for offline qualification tests.",
+  "results": [
+    {
+      "site": "gallery",
+      "paths": [
+        "/accounts/0123456789abcdef0123456789abcdef/workers/workers/0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b/previews/0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+        "/accounts/0123456789abcdef0123456789abcdef/workers/workers/0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b/previews/0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c/deployments/0000000d-0000-4000-8000-00000000000d"
+      ],
+      "preview": {
+        "keys": [
+          "id",
+          "slug",
+          "name",
+          "tags",
+          "observability",
+          "logpush",
+          "tail_consumers",
+          "urls",
+          "created_on",
+          "updated_on",
+          "deployed_on"
+        ],
+        "id": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+        "name": "pr-7",
+        "slug": "pr-7",
+        "urls": [
+          "https://pr-7-example-gallery.example-team.workers.dev"
+        ]
+      },
+      "deployment": {
+        "keys": [
+          "id",
+          "number",
+          "startup_time_ms",
+          "compatibility_date",
+          "compatibility_flags",
+          "main_module",
+          "annotations",
+          "usage_model",
+          "urls",
+          "source",
+          "created_on",
+          "env",
+          "assets",
+          "author_id",
+          "author_email"
+        ],
+        "id": "0000000d-0000-4000-8000-00000000000d",
+        "urls": [
+          "https://0000000d-example-gallery.example-team.workers.dev"
+        ],
+        "annotations": {
+          "workers/tag": "0101010101010101010101010101010101010101",
+          "workers/message": "Reviewed ExampleOrg/example-gallery#7 0101010101010101010101010101010101010101",
+          "workers/commit_sha": "0505050505050505050505050505050505050505",
+          "workers/triggered_by": "create_preview_deployment_api"
+        },
+        "compatibility_date": "2026-10-03",
+        "compatibility_flags": [
+          "nodejs_compat",
+          "global_fetch_strictly_public"
+        ],
+        "main_module": "worker.js",
+        "envTypes": {
+          "ASSETS": {
+            "type": "assets",
+            "keys": [
+              "type"
+            ]
+          }
+        },
+        "bindingTypes": null,
+        "assetsKeys": [
+          "config"
+        ]
+      }
+    },
+    {
+      "site": "org",
+      "paths": [
+        "/accounts/0123456789abcdef0123456789abcdef/workers/workers/02020202020202020202020202020202/previews/0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a",
+        "/accounts/0123456789abcdef0123456789abcdef/workers/workers/02020202020202020202020202020202/previews/0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a/deployments/00000012-0000-4000-8000-000000000012"
+      ],
+      "preview": {
+        "keys": [
+          "id",
+          "slug",
+          "name",
+          "tags",
+          "observability",
+          "logpush",
+          "tail_consumers",
+          "urls",
+          "created_on",
+          "updated_on",
+          "deployed_on"
+        ],
+        "id": "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a",
+        "name": "pr-8",
+        "slug": "pr-8",
+        "urls": [
+          "https://pr-8-example-reference.example-team.workers.dev"
+        ]
+      },
+      "deployment": {
+        "keys": [
+          "id",
+          "number",
+          "startup_time_ms",
+          "compatibility_date",
+          "compatibility_flags",
+          "main_module",
+          "annotations",
+          "usage_model",
+          "urls",
+          "source",
+          "created_on",
+          "env",
+          "assets",
+          "author_id",
+          "author_email"
+        ],
+        "id": "00000012-0000-4000-8000-000000000012",
+        "urls": [
+          "https://00000012-example-reference.example-team.workers.dev"
+        ],
+        "annotations": {
+          "workers/tag": "0808080808080808080808080808080808080808",
+          "workers/message": "Reviewed ExampleOrg/example-reference#8 0808080808080808080808080808080808080808",
+          "workers/commit_sha": "0404040404040404040404040404040404040404",
+          "workers/triggered_by": "create_preview_deployment_api"
+        },
+        "compatibility_date": "2026-10-03",
+        "compatibility_flags": [
+          "nodejs_compat",
+          "global_fetch_strictly_public"
+        ],
+        "main_module": "worker.js",
+        "envTypes": {
+          "ASSETS": {
+            "type": "assets",
+            "keys": [
+              "type"
+            ]
+          },
+          "MCP_RATE_LIMITER": {
+            "type": "ratelimit",
+            "keys": [
+              "namespace_id",
+              "simple",
+              "type"
+            ]
+          }
+        },
+        "bindingTypes": null,
+        "assetsKeys": [
+          "config"
+        ]
+      }
+    }
+  ]
+}

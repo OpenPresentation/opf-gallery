@@ -1,0 +1,50 @@
+{
+	"defaultBranch": "main",
+	"minify": false,
+	"assets": {
+		"html_handling": "none"
+	},
+	"repository": "OpenPresentation/opf-gallery",
+	"worker": "opf-gallery",
+	"entry": "cloudflare/worker.mjs",
+	"previews": {},
+	"wranglerVersion": "4.157.0",
+	"production": {
+		"services": [
+			{
+				"binding": "WORKER_SELF_REFERENCE",
+				"service": "opf-gallery"
+			}
+		],
+		"analytics_engine_datasets": [
+			{
+				"binding": "REGISTRY_HITS",
+				"dataset": "opf_gallery_registry_hits"
+			}
+		]
+	},
+	"productionCI": [
+		"validate-gallery-registry.yml"
+	],
+	"productionUrl": "https://opf.gallery",
+	"previewCI": [
+		"validate-gallery-registry.yml"
+	],
+	"previewChecks": [
+		"verify"
+	],
+	"layouts": {
+		"astro": {
+			"entry": "dist/server/entry.mjs",
+			"assetsDirectory": "dist/client",
+			"assets": {
+				"html_handling": "none",
+				"run_worker_first": [
+					"/*",
+					"!/_astro/*",
+					"!/opf-editor/*.*"
+				]
+			}
+		}
+	}
+}

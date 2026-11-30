@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-mongolian",
+  "name": "Noto Sans Mongolian",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "mn"
+  ],
+  "major": "Noto Sans Mongolian",
+  "minor": "Noto Sans Mongolian",
+  "textSample": "Энэ маш сайхан",
+  "type": "sans-serif",
+  "description": "Noto Sans Mongolian is a sans serif OPF font scheme for complex script presentations, using Noto Sans Mongolian for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-mongolian",
+    "heading": "Noto Sans Mongolian",
+    "body": "Noto Sans Mongolian",
+    "style": "Noto Sans Mongolian",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "Энэ маш сайхан",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Mongolian\", sans-serif",
+    "bodyStack": "\"Noto Sans Mongolian\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Mongolian",
+      "Noto Sans Mongolian"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-mongolian@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Mongolian typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

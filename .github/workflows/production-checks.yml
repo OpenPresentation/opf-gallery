@@ -1,0 +1,138 @@
+name: Production checks
+
+# CF-04: production is the Cloudflare Worker. cloudflare-deploy.yml calls this workflow (workflow_call) after each successful
+# deploy, so the checks test opf.gallery right after the new version went live. A manual run keeps working.
+#
+# RR-49 (descoped by the owner, 2026-10-06): the Vercel deployment_status trigger and the Vercel protection-bypass handling are
+# gone. Vercel still builds as a warm rollback, but its deployments are not checked.
+on:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-checks-${{ github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  checks:
+    # RR-40: a fixed image; ubuntu-latest moves to Ubuntu 26 from 2026-10-19. Move to the next LTS in its own PR.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      PRODUCTION_URL: https://opf.gallery
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # workflow_call retains the deploy run's SHA; compare production with that exact checkout, not a moving main.
+          ref: ${{ github.sha }}
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: 10.33.2
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "24"
+          cache: "pnpm"
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Verify the deployed editor matches this build
+        env:
+          GALLERY_BASE: https://opf.gallery
+        run: |
+          pnpm prepare:script-fonts
+          pnpm prepare:lazy-fonts
+          pnpm prepare:editor-wasm
+          pnpm verify:deployed-editor
+
+      - name: Production gallery smoke (registry dimensions + aliases)
+        env:
+          GALLERY_BASE: https://opf.gallery
+        run: |
+          node scripts/verify-registry-web-smoke.mjs
+          {
+            echo "## Production checks"
+            echo "Commit \`${GITHUB_SHA::8}\`, event \`${GITHUB_EVENT_NAME}\`."
+            echo ""
+            echo "**Production gallery smoke:** GET 9 sample detail URLs (see \`scripts/verify-registry-web-smoke.mjs\`) at ${GALLERY_BASE}, HTTP 200 + OPF shell markers in HTML."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Install Chromium for Lighthouse
+        run: npx playwright@1.49.1 install --with-deps chromium
+
+      - name: Lighthouse prod sample (score floors)
+        env:
+          LIGHTHOUSE_SUMMARY_OUT: ci-out/lighthouse-summary.json
+          LIGHTHOUSE_MIN_ACCESSIBILITY: "85"
+          LIGHTHOUSE_MIN_SEO: "85"
+          LIGHTHOUSE_MIN_BEST_PRACTICES: "78"
+        run: |
+          mkdir -p ci-out
+          echo "{}" > ci-out/lighthouse-summary.json
+          touch ci-out/lighthouse-prod-sample.log
+          set -o pipefail
+          pnpm lighthouse:prod-sample 2>&1 | tee -a ci-out/lighthouse-prod-sample.log
+          {
+            echo ""
+            echo "**Lighthouse (prod sample):** ran \`pnpm lighthouse:prod-sample\` against **https://opf.gallery/colors/corporate-trust** with score floors (see artifact \`lighthouse-prod-sample\`)."
+            if [ -s ci-out/lighthouse-summary.json ] && [ "$(cat ci-out/lighthouse-summary.json)" != "{}" ]; then
+              echo ""
+              echo "### Scores (JSON)"
+              echo '```json'
+              cat ci-out/lighthouse-summary.json
+              echo '```'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Lighthouse log
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lighthouse-prod-sample
+          path: |
+            ci-out/lighthouse-prod-sample.log
+            ci-out/lighthouse-summary.json
+
+      - name: Remote validate (pptx.dev /api/v1/validate)
+        id: validate_remote
+        env:
+          PPTX_DEV_API_KEY: ${{ secrets.PPTX_DEV_API_KEY }}
+        run: |
+          if [ -z "${PPTX_DEV_API_KEY:-}" ]; then
+            echo "::notice::Skipping remote validate — PPTX_DEV_API_KEY not set (add repo secret)."
+            echo "artifact=false" >> "$GITHUB_OUTPUT"
+            {
+              echo ""
+              echo "**Registry remote validate:** skipped, \`PPTX_DEV_API_KEY\` not available. Add an Actions secret on the repo, then re-run this workflow."
+              echo ""
+              echo "Settings: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/settings/secrets/actions"
+            } >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          mkdir -p ci-out
+          set -o pipefail
+          pnpm verify:remote-registry 2>&1 | tee ci-out/registry-remote-validate.json
+          pnpm verify:remote-gallery-opf 2>&1 | tee ci-out/gallery-html-opf-remote-validate.json
+          echo "artifact=true" >> "$GITHUB_OUTPUT"
+          {
+            echo ""
+            echo "**Registry remote validate:** remote \`POST /v1/validate\` with \`{ registryUrl }\` plus raw OPF bodies from **9** prod gallery pages (see \`scripts/validate-remote-gallery-opf.mjs\`), both succeeded (see job log and JSON)."
+            echo ""
+            echo "- **This run:** ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+            echo "- **Artifact \`registry-remote-validate\`:** \`registry-remote-validate.json\` + \`gallery-html-opf-remote-validate.json\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload remote validate JSON
+        if: steps.validate_remote.outputs.artifact == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: registry-remote-validate
+          path: |
+            ci-out/registry-remote-validate.json
+            ci-out/gallery-html-opf-remote-validate.json

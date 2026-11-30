@@ -1,0 +1,98 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "comparison",
+  "name": "Comparison",
+  "summary": "Two options side by side (before and after, pros and cons, us and them), with an optional verdict.",
+  "tags": [
+    "Groups of items"
+  ],
+  "design": {
+    "contentBox": false
+  },
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "direction": "row",
+      "size": "auto",
+      "regions": [
+        {
+          "name": "first",
+          "accepts": [
+            "text",
+            "list",
+            "metric",
+            "image",
+            "chart",
+            "table",
+            "group",
+            "diagram"
+          ],
+          "max": 1
+        },
+        {
+          "name": "second",
+          "accepts": [
+            "text",
+            "list",
+            "metric",
+            "image",
+            "chart",
+            "table",
+            "group",
+            "diagram"
+          ],
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "aside",
+      "size": "auto",
+      "accepts": [
+        "text"
+      ],
+      "role": "supporting",
+      "max": 1
+    }
+  ],
+  "description": "Compare alternatives using parallel information. Keep the same criteria and level of detail for every option.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/comparison.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/comparison",
+    "label": "Comparison",
+    "category": "Groups of items",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "comparison",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "first: text, list, metric, image, chart, table, group, diagram"
+      },
+      {
+        "role": "primary",
+        "placeholder": "second: text, list, metric, image, chart, table, group, diagram"
+      },
+      {
+        "role": "supporting",
+        "placeholder": "aside: text"
+      }
+    ],
+    "spatialCategory": "3 regions",
+    "contentTypeTags": [
+      "text",
+      "list",
+      "metric",
+      "image",
+      "chart",
+      "table",
+      "diagram"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "simsun",
+  "name": "SimSun",
+  "app": "powerpoint",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "zh-Hans"
+  ],
+  "major": "SimSun",
+  "minor": "SimSun",
+  "textSample": "这是用宋体字体写的",
+  "type": "serif",
+  "description": "SimSun is a serif OPF font scheme for East Asian presentations, using SimSun for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/simsun",
+    "heading": "SimSun",
+    "body": "SimSun",
+    "style": "SimSun",
+    "typeLabel": "Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "这是用宋体字体写的",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"SimSun\", sans-serif",
+    "bodyStack": "\"SimSun\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Decks that need reliable Chinese (simplified) rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

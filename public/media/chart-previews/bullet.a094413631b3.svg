@@ -1,0 +1,32 @@
+<svg aria-label="Bullet" aria-roledescription="slide" height="720" role="group" viewBox="33.6 86.92 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#011842" height="682.2" opacity="1" width="1212.8" x="33.6" y="86.92"/>
+<g><g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="213.098" xml:space="preserve" y="276.91">Revenue</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="213.098" xml:space="preserve" y="377.85">Profit</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="213.098" xml:space="preserve" y="478.79">New customers</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="213.098" xml:space="preserve" y="579.73">Satisfaction</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="218.098" x2="218.098" y1="218.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="218.098" xml:space="preserve" y="645.2">0%</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="412.958" x2="412.958" y1="218.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="412.958" xml:space="preserve" y="645.2">20%</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="607.819" x2="607.819" y1="218.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="607.819" xml:space="preserve" y="645.2">40%</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="802.679" x2="802.679" y1="218.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="802.679" xml:space="preserve" y="645.2">60%</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="997.54" x2="997.54" y1="218.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="997.54" xml:space="preserve" y="645.2">80%</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="1192.4" x2="1192.4" y1="218.64" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="1192.4" xml:space="preserve" y="645.2">100%</text></g>
+<rect fill="#2D4468" height="403.76" width="584.581" x="218.098" y="218.64"/>
+<rect fill="#1F375C" height="403.76" width="243.575" x="802.679" y="218.64"/>
+<rect fill="#142C53" height="403.76" width="146.145" x="1046.255" y="218.64"/>
+<rect fill="#3189C3" height="33.647" width="857.386" x="218.098" y="252.287"/>
+<rect fill="#3189C3" height="33.647" width="701.497" x="218.098" y="353.227"/>
+<rect fill="#3189C3" height="33.647" width="925.587" x="218.098" y="454.167"/>
+<rect fill="#3189C3" height="33.647" width="789.185" x="218.098" y="555.107"/>
+<line stroke="#FFFFFF" stroke-width="2" x1="1094.97" x2="1094.97" y1="235.463" y2="302.757"/>
+<line stroke="#FFFFFF" stroke-width="2" x1="1046.255" x2="1046.255" y1="336.403" y2="403.697"/>
+<line stroke="#FFFFFF" stroke-width="2" x1="1046.255" x2="1046.255" y1="437.343" y2="504.637"/>
+<line stroke="#FFFFFF" stroke-width="2" x1="1094.97" x2="1094.97" y1="538.283" y2="605.577"/>
+<line stroke="#595959" stroke-width="1.333" x1="218.098" x2="218.098" y1="218.64" y2="622.4"/>
+<line stroke="#595959" stroke-width="1.333" x1="218.098" x2="1192.4" y1="622.4" y2="622.4"/></g>
+</svg>

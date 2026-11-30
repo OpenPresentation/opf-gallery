@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-language/v1",
+  "id": "hebrew",
+  "name": "Hebrew",
+  "code": "HEB",
+  "bcp47": "he",
+  "ooxmlLang": "he-IL",
+  "script": "Hebr",
+  "direction": "rtl",
+  "fontScheme": "segoe-ui-regular",
+  "googleFontScheme": "noto-sans-hebrew",
+  "x-gallery": {
+    "page": "https://opf.gallery/languages/hebrew"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "traditional-arabic",
+  "name": "Traditional Arabic",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "ar",
+    "ur",
+    "ps"
+  ],
+  "major": "Traditional Arabic",
+  "minor": "Traditional Arabic",
+  "textSample": "هذه مدرسة جميلة",
+  "type": "sans-serif",
+  "description": "Traditional Arabic is a sans serif OPF font scheme for complex script presentations, using Traditional Arabic for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/traditional-arabic",
+    "heading": "Traditional Arabic",
+    "body": "Traditional Arabic",
+    "style": "Traditional Arabic",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "هذه مدرسة جميلة",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Traditional Arabic\", sans-serif",
+    "bodyStack": "\"Traditional Arabic\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Arabic, Urdu, Pashto typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "provisionalDecisions": {
+    "status": "provisional, owner may revise",
+    "note": "excerpt",
+    "decisions": {
+      "aptos-preview": { "replacement": "Roboto", "compatibility": "visual", "note": "Aptos previews with Roboto." },
+      "cambria-tier": { "replacement": "Caladea", "compatibility": "visual", "metricModeFallback": true }
+    }
+  },
+  "description": "Excerpt of core spec/reference/font-policy.json for importer tests.",
+  "version": 1,
+  "measurement": { "tool": "fontkit", "corpus": "300 strings", "evidence": "docs/evidence/x", "definition": "mean |ratio - 1|" },
+  "families": [
+    { "family": "Arial", "licenseClass": "proprietary-standard", "license": "proprietary (Monotype, licensed to Microsoft)", "availability": ["windows"], "embeddableByOpf": false,
+      "replacement": { "family": "Arimo", "compatibility": "metric", "measured": { "replacement": "Arimo", "meanAbsWidthDelta": 0, "meanWidthDelta": 0, "maxAbsWidthDelta": 0, "styles": 4, "reference": "Arial 7.06" }, "source": "https://github.com/google/fonts/blob/main/ofl/arimo/METADATA.pb" },
+      "alternates": ["Liberation Sans"], "sources": ["https://learn.microsoft.com/x"] },
+    { "family": "Arimo", "licenseClass": "open", "license": "OFL-1.1", "availability": [], "embeddableByOpf": true, "replacement": null, "sources": ["https://github.com/google/fonts/blob/main/ofl/arimo/METADATA.pb"] },
+    { "family": "Aptos", "licenseClass": "proprietary-standard", "license": "proprietary (Microsoft)", "availability": ["office-cloud"], "embeddableByOpf": false,
+      "replacement": { "decision": "aptos-preview", "measured": { "replacement": "Carlito", "meanAbsWidthDelta": 0.071, "meanWidthDelta": -0.071, "maxAbsWidthDelta": 0.1, "styles": 4, "reference": "Aptos 2.01" } },
+      "sources": ["https://learn.microsoft.com/y"] },
+    { "family": "Roboto", "licenseClass": "open", "license": "OFL-1.1", "availability": [], "embeddableByOpf": true, "replacement": null, "sources": ["https://github.com/google/fonts/blob/main/ofl/roboto/METADATA.pb"] },
+    { "family": "Segoe UI Emoji", "licenseClass": "proprietary-standard", "license": "proprietary (Microsoft)", "availability": ["windows"], "embeddableByOpf": false, "replacement": null, "note": "Color emoji; no open replacement is shipped.", "sources": [] },
+    { "family": "Cambria Math", "licenseClass": "proprietary-standard", "license": "proprietary (Microsoft)", "availability": ["windows"], "embeddableByOpf": false, "replacement": null, "sources": [] },
+    { "family": "Source Sans Pro", "licenseClass": "open", "license": "OFL-1.1", "availability": ["office-cloud"], "embeddableByOpf": true,
+      "replacement": { "family": "Source Sans 3", "compatibility": "visual", "measured": null }, "sources": ["https://github.com/google/fonts/blob/main/ofl/sourcesans3/METADATA.pb"] },
+    { "family": "Source Sans 3", "licenseClass": "open", "license": "OFL-1.1", "availability": [], "embeddableByOpf": true, "replacement": null, "sources": ["https://github.com/google/fonts/blob/main/ofl/sourcesans3/METADATA.pb"] },
+    { "family": "Caladea", "licenseClass": "open", "license": "OFL-1.1", "availability": [], "embeddableByOpf": true, "replacement": null, "sources": ["https://github.com/huertatipografica/Caladea"] },
+    { "family": "Cambria", "licenseClass": "proprietary-standard", "license": "proprietary (Microsoft)", "availability": ["windows"], "embeddableByOpf": false,
+      "replacement": { "decision": "cambria-tier", "measured": { "replacement": "Caladea", "meanAbsWidthDelta": 0.0269, "meanWidthDelta": -0.0269, "maxAbsWidthDelta": 0.0647, "styles": 4, "reference": "Cambria 6.99" } }, "sources": [] }
+  ]
+}

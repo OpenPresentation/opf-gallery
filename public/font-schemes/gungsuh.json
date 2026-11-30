@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "gungsuh",
+  "name": "Gungsuh",
+  "app": "powerpoint",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "ko"
+  ],
+  "major": "GungsuhChe",
+  "minor": "Gungsuh",
+  "textSample": "이것은 궁서 폰트로 쓰여졌습니다",
+  "type": "serif",
+  "description": "Gungsuh is a serif OPF font scheme for East Asian presentations, using GungsuhChe for headings with Gungsuh for body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/gungsuh",
+    "heading": "GungsuhChe",
+    "body": "Gungsuh",
+    "style": "Gungsuh",
+    "typeLabel": "Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "이것은 궁서 폰트로 쓰여졌습니다",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"GungsuhChe\", serif",
+    "bodyStack": "\"Gungsuh\", serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Decks that need reliable Korean rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

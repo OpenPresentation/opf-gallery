@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-ethiopic",
+  "name": "Noto Sans Ethiopic",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "am"
+  ],
+  "major": "Noto Sans Ethiopic",
+  "minor": "Noto Sans Ethiopic",
+  "textSample": "አማርኛ ቋንቋ እጅግ ጥሩ ነው።",
+  "type": "sans-serif",
+  "description": "Noto Sans Ethiopic is a sans serif OPF font scheme for complex script presentations, using Noto Sans Ethiopic for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-ethiopic",
+    "heading": "Noto Sans Ethiopic",
+    "body": "Noto Sans Ethiopic",
+    "style": "Noto Sans Ethiopic",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "አማርኛ ቋንቋ እጅግ ጥሩ ነው።",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Ethiopic\", sans-serif",
+    "bodyStack": "\"Noto Sans Ethiopic\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Ethiopic",
+      "Noto Sans Ethiopic"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-ethiopic@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Amharic typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

@@ -1,0 +1,163 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/shapes/[shape]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { CopySnippetButton } from "@/components/copy-snippet-button";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { SITE_URL } from "@/lib/reference-data";
+import { getShape, shapeItems, shapeLabel, shapeOpfDocument } from "@/lib/shapes";
+import { ratio, value } from "@/src/page-parts/shapes-shape";
+
+export function getStaticPaths() {
+  const params = (() => {
+return shapeItems.map((shape) => ({ shape: shape.name }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const shape = getShape((Astro.params as { shape: string }).shape);
+if (!shape) return {};
+const label = shapeLabel(shape.name);
+return {
+    title: `${label} (${shape.name}) | OPF Shapes`,
+    description: `The ${shape.name} preset shape (${shape.categoryTitle}) as an OPF shape block: its default frame, adjust values and a copyable OPF deck.`,
+    alternates: { canonical: `/shapes/${shape.name}` },
+    openGraph: {
+      title: `${label} | OPF Shapes`,
+      description: `The ${shape.name} preset as an OPF shape block.`,
+      url: `${SITE_URL}/shapes/${shape.name}`,
+      type: "website",
+    },
+  };
+})();
+
+// The preview SVG is core's own thumbnail of the preset geometry (no script, no external reference).
+const shape = getShape((Astro.params as { shape: string }).shape);
+if (!shape) return new Response(null, { status: 404 });
+const label = shapeLabel(shape.name);
+const snippet = JSON.stringify(shapeOpfDocument(shape), null, 2);
+const siblings = shapeItems.filter((item) => item.category === shape.category);
+const first = shape.adjust[0];
+const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    name: label,
+    termCode: shape.name,
+    url: `${SITE_URL}/shapes/${shape.name}`,
+    inDefinedTermSet: { "@type": "DefinedTermSet", name: `${site.name} Shapes`, url: `${SITE_URL}/shapes` },
+    additionalProperty: [
+      { "@type": "PropertyValue", name: "Group", value: shape.categoryTitle },
+      { "@type": "PropertyValue", name: "Default frame", value: ratio(shape.aspect) },
+    ],
+  };
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <Breadcrumb parent={{ href: "/shapes", label: "Shapes" }} current={label} />
+          <header class="mb-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_420px] lg:items-start">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase tracking-widest text-accent">{shape.categoryTitle}</p>
+              <h1 class="mb-4 text-balance font-serif text-4xl text-foreground md:text-5xl">{label}</h1>
+              <p class="mb-4 text-lg leading-relaxed text-muted-foreground">
+                <code class="font-mono">{`"shape": "${shape.name}"`}</code> draws PowerPoint&apos;s{" "}
+                <code class="font-mono">{shape.name}</code> preset. The PPTX export writes it as a native shape with its adjust
+                values, so it stays editable in PowerPoint.
+              </p>
+              {shape.keywords.length ? <p class="text-sm text-muted-foreground">Search words: {shape.keywords.join(", ")}</p> : null}
+            </div>
+            <div
+              class="flex aspect-[16/10] items-center justify-center rounded-lg border border-border bg-card p-10 text-accent [&>svg]:max-h-full [&>svg]:max-w-full"
+              data-shape-preview={shape.name}
+              set:html={shape.svg}
+            />
+          </header>
+
+          <section class="mb-12 grid gap-8 md:grid-cols-2">
+            <div>
+              <h2 class="mb-4 font-serif text-2xl text-foreground">Frame</h2>
+              <p class="text-sm leading-relaxed text-muted-foreground">
+                A shape block takes the largest frame of {ratio(shape.aspect)} (width to height) that fits its cell, centered; set{" "}
+                <code class="font-mono">aspectRatio</code> for another. Text inside is fitted to the preset&apos;s text
+                rectangle and never set below the readability floor.
+              </p>
+            </div>
+            <div>
+              <h2 class="mb-4 font-serif text-2xl text-foreground">Adjust Values</h2>
+              {first ? (
+                <>
+                  <table class="w-full text-sm" data-shape-adjust>
+                    <thead>
+                      <tr class="border-b border-border text-left text-xs text-muted-foreground">
+                        <th class="py-2 pr-4 font-medium">Name</th>
+                        <th class="py-2 pr-4 font-medium">Default</th>
+                        <th class="py-2 pr-4 font-medium">Range</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {shape.adjust.map((adjust) => (
+                        <tr  class="border-b border-border/50">
+                          <td class="py-2 pr-4 font-mono text-foreground">{adjust.name}</td>
+                          <td class="py-2 pr-4 text-foreground">{value(adjust.default, adjust.unit)}</td>
+                          <td class="py-2 pr-4 text-muted-foreground">
+                            {value(adjust.min, adjust.unit)} to {value(adjust.max, adjust.unit)}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                  <p class="mt-3 text-xs leading-relaxed text-muted-foreground">
+                    OPF units: fractions (most often of the shorter side) and degrees, for example{" "}
+                    <code class="font-mono">{`"adjust": { "${first.name}": ${Number(first.default.toFixed(5))} }`}</code>.
+                  </p>
+                </>
+              ) : (
+                <p class="text-sm text-muted-foreground">This preset has no adjust handles.</p>
+              )}
+            </div>
+          </section>
+
+          <section class="mb-12 border-t border-border pt-8" aria-labelledby="shape-opf-heading">
+            <div class="mb-4 flex flex-wrap items-baseline justify-between gap-4">
+              <h2 id="shape-opf-heading" class="font-serif text-2xl text-foreground">
+                OPF Config
+              </h2>
+              <CopySnippetButton client:load snippet={snippet} dimension="shapes" slug={shape.name} />
+            </div>
+            <pre class="max-h-[28rem] overflow-auto rounded-lg border border-border bg-card p-4 font-mono text-xs text-foreground"><code>{snippet}</code></pre>
+          </section>
+
+          <section class="border-t border-border pt-8" aria-labelledby="shape-siblings-heading">
+            <h2 id="shape-siblings-heading" class="mb-4 font-serif text-2xl text-foreground">
+              More {shape.categoryTitle}
+            </h2>
+            <ul class="flex flex-wrap gap-2">
+              {siblings.map((item) => (
+                <li >
+                  <a
+                    href={`/shapes/${item.name}`}
+                    aria-current={item.name === shape.name ? "page" : undefined}
+                    class="tap inline-flex min-h-11 items-center rounded-md border border-border bg-card px-3 font-mono text-xs text-foreground hover:border-accent/40 aria-[current=page]:border-accent"
+                  >
+                    {item.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

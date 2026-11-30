@@ -1,0 +1,83 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+  "id": "bar",
+  "name": "Bar",
+  "mappings": {
+    "openxml": {
+      "element": "barChart",
+      "barDir": "bar",
+      "grouping": "clustered",
+      "composition": "single"
+    }
+  },
+  "group": "Bar",
+  "groupSort": 4,
+  "series": 1,
+  "complexity": "simple",
+  "x-gallery": {
+    "page": "https://opf.gallery/charts/bar",
+    "type": "CLUSTERED_BAR",
+    "categories": 6,
+    "seriesGroups": 1,
+    "useSecondaryCategories": false,
+    "workbookRange": "Sheet1!$A$1:$G$2",
+    "columns": [
+      "Series 1",
+      "Value"
+    ],
+    "dataColumns": [
+      {
+        "name": "Series 1",
+        "role": "categoryLabel",
+        "type": "string",
+        "position": "row0_col0"
+      },
+      {
+        "name": "Value",
+        "role": "series",
+        "type": "number",
+        "position": "row1_col0"
+      }
+    ],
+    "sampleData": {
+      "headers": [
+        "Series 1",
+        "Q1 2024",
+        "Q2 2024",
+        "Q3 2024",
+        "Q4 2024",
+        "Q1 2025",
+        "Q2 2025"
+      ],
+      "rows": [
+        [
+          "Value",
+          30257,
+          41029,
+          31299,
+          33206,
+          64040,
+          13248
+        ]
+      ]
+    },
+    "use_case": "Rank or compare categories when horizontal labels need room.",
+    "data_requirements": "1 series, 6 categories, flat category/series workbook",
+    "recommended_color_schemes": [
+      "corporate-trust",
+      "elegant-neutral"
+    ],
+    "when_to_use": "Use when category names are long, ranking is the main story, or progress should read left to right.",
+    "when_to_avoid": "Avoid for dense time-series narratives where a line or area chart communicates direction better.",
+    "best_practices": [
+      "Sort bars by value when ranking",
+      "Use a single accent for the key item",
+      "Keep category labels readable"
+    ],
+    "pagePreview": {
+      "src": "https://opf.gallery/media/chart-previews/bar.ba27b8decb0a.png",
+      "vectorSrc": "https://opf.gallery/media/chart-previews/bar.09f58d6c28d8.svg"
+    },
+    "pageDescription": "Bar is an OPF bar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
+  }
+}

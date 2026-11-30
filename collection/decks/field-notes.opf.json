@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Field notes",
+  "design": {
+    "colorScheme": "organization:estuary"
+  },
+  "slides": [
+    {
+      "title": "A field guide to our design system",
+      "subtitle": "An example organization collection",
+      "blocks": [
+        {
+          "text": "The Estuary color scheme lives beside this deck. Edit its first accent and rebuild to try your own brand."
+        }
+      ]
+    }
+  ]
+}

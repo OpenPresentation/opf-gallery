@@ -1,0 +1,124 @@
+{
+  "source": "npm",
+  "packages": [
+    {
+      "name": "@openpresentation/opf",
+      "version": "0.37.1",
+      "tarball": "https://registry.npmjs.org/@openpresentation/opf/-/opf-0.37.1.tgz",
+      "integrity": "sha512-YgMbcEPvBn0CWrE12HWbJzLv2K5sxRrhBBEW21UhMc1BmZOReqnnCJdAf4RUhE6H4OXT6o3CHpucWRLAMoLQMA=="
+    },
+    {
+      "name": "@openpresentation/opf-render",
+      "version": "0.37.1",
+      "tarball": "https://registry.npmjs.org/@openpresentation/opf-render/-/opf-render-0.37.1.tgz",
+      "integrity": "sha512-ueRr8oYl1ZGahQsySJJS31PoqrWjbGmBaeiqWFzbUxtj/VJCDxP46zV4WDGZN9UHdcCRuxjGAGifCIRCjR4+yw=="
+    },
+    {
+      "name": "@openpresentation/opf-editor",
+      "version": "0.37.1",
+      "tarball": "https://registry.npmjs.org/@openpresentation/opf-editor/-/opf-editor-0.37.1.tgz",
+      "integrity": "sha512-IbKaScZ80VSjNpoiHJorFhKpbehJ/t1mmU9zjzGAsAHjPsrAxaIaldKY7SXLMS2XJWTEN391irXuL/Dskc/3JQ=="
+    },
+    {
+      "name": "@openpresentation/opf-pptx",
+      "version": "0.37.1",
+      "tarball": "https://registry.npmjs.org/@openpresentation/opf-pptx/-/opf-pptx-0.37.1.tgz",
+      "integrity": "sha512-3tcUD8zWkAy9C6tZ3a8RNFQMlk28ZeVa1aYn61AbIDnSmELdhzAa12IkgZi+EnaT9EkcKOdrsa4AHqYxprKUhg=="
+    },
+    {
+      "name": "@openpresentation/cli",
+      "version": "0.37.1",
+      "tarball": "https://registry.npmjs.org/@openpresentation/cli/-/cli-0.37.1.tgz",
+      "integrity": "sha512-PgTkjlAMoRhCkGxAJQ7qYmOBxkNaCD7DpX+UKcitvZniZ/RGaGxB/U5JHjKTcv62O9wduTvArNjlt4n/5rf6nw=="
+    }
+  ],
+  "editorExamples": {
+    "commit": "9c9fadf142756092c47a2eba3bfda13dcf406419",
+    "files": {
+      "playground.js": "b2859b4799198d1f3e256c7686360ffb137aa63a4ca7486d392d08a4cd3fc05d",
+      "playground.html": "32957a4beed87ed844ec639a4d5e46650d217fa082e276bcb071e1f89ead3b02",
+      "playground.css": "cd47a9317584cd4ad4b0d7531d387035b5d5f037da2b72baba3c8cc850b8153a",
+      "galleries.json": "58f9f58c7473843b5e76459b1d83dbece829e6095e6ff364d9ecd36c96dcc743",
+      "data-controls.js": "a309f5ff811bb9cb123b0f772c05c59e70a7a0851fc9cab31d8eabbae095926b",
+      "review-controls.js": "66ab4997d219e10d6f5704a110d421167a8dc34caedc3ec28f2111e6d292774a",
+      "chart-controls.js": "012f9bcefa802a0ede708724cdf6418b30124c79feeb851acb03dc7240e465ba",
+      "numbering-controls.js": "6d8886f7170b694406ece77ca102dcc1650a13c5045dc746f131ad7c0b9ada7e",
+      "template-controls.js": "825985b151f3378751336e7ee853058421727a94fef77db6815bbb6955293dd6",
+      "find-controls.js": "b8e93715094848364675c54d3b368ff8f8db83f61f591590d7014b61bbc4468b",
+      "crop-controls.js": "63bc154df0896a593ca0083872b53246b16c539027c8e6fe175956c788945fc8",
+      "mobile-controls.js": "1c21e34266d5dfa2435ec4f882480aaaa5f7a68638a5a5d017b168eb1acaa78f",
+      "transfer-controls.js": "a6e416c02d9748b53bbd1cc282ca9fae4e342a9ad1453e4eb923d4080a506082",
+      "playground-catalogs.js": "2a9bd59b46309a7b21a0b25a00745dcc9f0bd57ce4aeebc2996c91e8d6851f88",
+      "export-controls.js": "c20febee5685026b4f39b1a3069be52aaab7d7e68fc47082ff63852de63a88c4",
+      "pptx-controls.js": "a2b2c6f51ab97913a42d05e75b784a65db0092e23415c27794cbcc88bf88cf52"
+    }
+  },
+  "galleryDocuments": 419,
+  "scriptFonts": {
+    "packages": 37,
+    "faces": 70
+  },
+  "lazyFonts": {
+    "packages": 21,
+    "faces": 94
+  },
+  "baseFonts": {
+    "startup": 1,
+    "faces": 32
+  },
+  "files": {
+    "index.html": "4e876f26a10a2dcffa8ddda18b3dd620cb047a6de347147a691a4cd4cb6cbdae",
+    "playground.js": "70424bb7c5eb10a3486bb6cc9ace348d1da346a51e3d4b21a7656af05d949aa4",
+    "playground.js.LEGAL.txt": "c9f6d6cf307706e7fbcb5aaca030b9cfb0a7e77743590694d9284c2c9a550f49",
+    "playground.css": "cd47a9317584cd4ad4b0d7531d387035b5d5f037da2b72baba3c8cc850b8153a",
+    "styles.css": "99fd8dacbf25a14f59faf3d92fb557745a5a1df3c31a8064691cacdf68d225a7",
+    "fonts.json": "e5f819eee5b7edd3b5b433375cad8862ef3acb3be02ef0614d540f6bd5881a1a",
+    "galleries.json": "5d977a89a84af1c6c193b2e70991297112a2cc9ec3afbbcec718cba45b0439b5",
+    "gallery.json": "a9af8c0d1aa5130267fcae74509ae91db6871b70d448f563ee62ddff83952e06",
+    "opf-spec.json": "dacdf0798195938dd12295dce2181085d4b65fb1fb4d66d0b1bf78eeb5db7a6f",
+    "wasm.json": "592c1876a78144ba3dde8d79f64dd9c943c94f26f1668b8d885eab3dc74a9c97",
+    "script-fonts.json": "f2f0358b3d28cfddb7dc55989751b6383264fe7440b6d80ed5a847da8ac3cd4d",
+    "lazy-fonts.json": "cc03eca0744cb25f717a214399c3a2f80ae25865cda146e4a74618105e19c015",
+    "base-fonts.json": "b281187f4fb375efe5757f1f7ffbc1b4d87a31d566241cb2e77a6c28c6d21ee7",
+    "Carlito-400-normal-f6418f708bae.ttf": "f6418f708baede9789daef5d458c0f53d2a888af9820e8062934e504fedc6595",
+    "Carlito-400-italic-0b019225e58d.ttf": "0b019225e58d702bfedcbd35c21696769f8ee115cb6343f84c2f240312450d1c",
+    "Carlito-700-normal-bb5d20f79b82.ttf": "bb5d20f79b82599ec72983597437373a80f2d2085fa91fc144fd74e876a594db",
+    "Carlito-700-italic-b32928186c11.ttf": "b32928186c119599e03ca6a1ffc680fdcb7fac95772f4b95d989cf6cd3861517",
+    "Caladea-400-normal-59faf27a90de.ttf": "59faf27a90dee5c1b7813b12b26c725ea88adc1bfe37b0ac8e0b8b32a5732c2a",
+    "Caladea-400-italic-669e65b265d4.ttf": "669e65b265d40899b59d7f3531ca136b7e0fda80a3d1b5d47bbe7825be81fbe3",
+    "Caladea-700-normal-11d1e1dc461d.ttf": "11d1e1dc461d1e491b6a396d91934c3bb09d06a77cc3d21ad0b10346c39c3ec2",
+    "Caladea-700-italic-93d7c2003fe3.ttf": "93d7c2003fe3fd8381cbd518af6cc2f4b510a37c7741c49a95893b6da8edbbc7",
+    "Arimo-400-normal-88cc899855d3.ttf": "88cc899855d30f9c779b73c3319d0e077b098f927187aafce11ca029add707a6",
+    "Arimo-400-italic-6bd2c6a6fa87.ttf": "6bd2c6a6fa87f4566cf0a92c5834884597acbd7be9719e550837865ac4167a42",
+    "Arimo-700-normal-ec96ac9fdd94.ttf": "ec96ac9fdd94766f66f6140c1375bf011577558f88d43f76b3b59307d2a6bca3",
+    "Arimo-700-italic-b42b19c10bf5.ttf": "b42b19c10bf5d526f00068303a643282c3df55a79c6fa2eea80b4a078a4a705a",
+    "Tinos-400-normal-924ef269e73d.ttf": "924ef269e73da94c1803ff68877f5d998dd16605c5ffad82ee181034f8a1fffe",
+    "Tinos-400-italic-4a52de5bcf70.ttf": "4a52de5bcf70e37bd71949f8a85302b75795a1943aedffbbee4f2db7744e1c81",
+    "Tinos-700-normal-576a19b5dc02.ttf": "576a19b5dc026cafe6ae8fde4c849588dae6475cf5d912cebdf2827388c43ad9",
+    "Tinos-700-italic-10c90ef7896d.ttf": "10c90ef7896d758923c06a1485d7824cdb457466da0bf7d42f81c5228931281b",
+    "Cousine-400-normal-ca2264d6750d.ttf": "ca2264d6750d6c47df703be4486361a37ab943d42de6ea2bf794b7c7af767799",
+    "Cousine-400-italic-f1626b7287db.ttf": "f1626b7287db36af8ba2ff88840c82f121f4cbda8971fe3f717f975e9fd782a8",
+    "Cousine-700-normal-f03c46c4bc5c.ttf": "f03c46c4bc5c0a3af4a1f4fbe5e3e16954581cced05cea20b3bffe12740d99d3",
+    "Cousine-700-italic-acb798f3629c.ttf": "acb798f3629cda0041fbd6234237cf549a1b932792f2a71b0986eb3e1382ed37",
+    "Gelasio-400-normal-44aae47442ad.ttf": "44aae47442ad39e623788930f38f1e702febcf094c284c5058bf49f7da23de9a",
+    "Gelasio-400-italic-2b24b3d41c06.ttf": "2b24b3d41c06d030a31db6610454595775e572a2992d73171cab783407d202a8",
+    "Gelasio-700-normal-fade86eca522.ttf": "fade86eca52203e2ccaf9aee494aa4b0335589879738c47e9d92a53630696d10",
+    "Gelasio-700-italic-24f1cb5cf5f7.ttf": "24f1cb5cf5f765acc5d744a54a6c5dfe34723e58842f5b1b696716497e032852",
+    "Roboto-Medium-500-normal-79343dc641a2.ttf": "79343dc641a2e8d48a703a4667b71fc8dc6565cc8ce47dfc34fc52c12aadbf38",
+    "Roboto-SemiBold-600-normal-32fe2086b0e5.ttf": "32fe2086b0e54eca85a68eb74e3d89bb16a7ffe59085d6dc7d079f5b3c26d6ab",
+    "Roboto-700-normal-4aaf8c5b661a.ttf": "4aaf8c5b661a386998c2e70cf2b87e2440f5404e0b8fd81164f0413fb3435ec6",
+    "Roboto-ExtraBold-800-normal-43d5ce98c583.ttf": "43d5ce98c58336045220fa1dac2bd22281b1aab3eca66785cb34eb3ad1dfe1a5",
+    "Roboto-400-italic-6a372c348dc2.ttf": "6a372c348dc20c246b92d60b9bda3c0a9ffedc129790ed3f31faf89daa99d793",
+    "Roboto-700-italic-c6a5e7c224d3.ttf": "c6a5e7c224d3bf6698e5d3c124f0f0220cad20d5d413920447a96f033a0292ee",
+    "Roboto-Mono-400-normal-e4bf45837847.ttf": "e4bf45837847d4abfa5a502b807a83393aa138727bdb9ea9c93fb17d53208d95",
+    "Roboto-Mono-700-normal-92649d819cc4.ttf": "92649d819cc4c20480b23a47aaa111769924eb31c66b6ecdcf6f573662558c83"
+  },
+  "galleryHost": {
+    "origin": "https://opf.gallery",
+    "upstreamFiles": {
+      "index.html": "d98dde53413492324b798ab45add90f4efe6be709c7927c96861a6cd12bf9de9",
+      "galleries.json": "58f9f58c7473843b5e76459b1d83dbece829e6095e6ff364d9ecd36c96dcc743",
+      "gallery.json": "377d6b31011d9f88eb8d1670851b8952f3e483d109c51eb8a690e8ef1a5e178f"
+    }
+  }
+}

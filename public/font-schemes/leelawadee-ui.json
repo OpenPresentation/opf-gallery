@@ -1,0 +1,38 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "leelawadee-ui",
+  "name": "Leelawadee UI",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "th",
+    "km"
+  ],
+  "major": "Leelawadee UI",
+  "minor": "Leelawadee UI",
+  "textSample": "ภาษาไทยสวยมาก",
+  "type": "sans-serif",
+  "description": "Leelawadee UI is the default OPF font scheme for Thai and Khmer presentations, using Leelawadee UI for both headings and body text. It ships with Windows and draws Thai and Khmer at about the size of the Latin text beside it.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/leelawadee-ui",
+    "heading": "Leelawadee UI",
+    "body": "Leelawadee UI",
+    "style": "Leelawadee UI",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ภาษาไทยสวยมาก",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Leelawadee UI\", sans-serif",
+    "bodyStack": "\"Leelawadee UI\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Thai, Khmer typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

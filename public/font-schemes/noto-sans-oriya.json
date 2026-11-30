@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-oriya",
+  "name": "Noto Sans Oriya",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "or"
+  ],
+  "major": "Noto Sans Oriya",
+  "minor": "Noto Sans Oriya",
+  "textSample": "ଏହା ବହୁତ ସୁନ୍ଦର",
+  "type": "sans-serif",
+  "description": "Noto Sans Oriya is a sans serif OPF font scheme for complex script presentations, using Noto Sans Oriya for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-oriya",
+    "heading": "Noto Sans Oriya",
+    "body": "Noto Sans Oriya",
+    "style": "Noto Sans Oriya",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ଏହା ବହୁତ ସୁନ୍ଦର",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Oriya\", sans-serif",
+    "bodyStack": "\"Noto Sans Oriya\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Oriya",
+      "Noto Sans Oriya"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-oriya@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Odia typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

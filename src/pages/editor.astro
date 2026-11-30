@@ -1,0 +1,40 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/editor/page.tsx (D-59). Rendered by the Worker on each request, as before: the
+// `?config=<dimension>:<slug>` (or `?dimension=&slug=`) query selects the catalog item whose OPF document the editor
+// opens, and that document is built from the catalog on the server. The editor itself is the vendored bundle under
+// /opf-editor, mounted by the EditorFrame island.
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { EditorFrame } from "@/components/editor-frame";
+import { buildCatalogItemOpfSnippet } from "@/lib/opf-item-snippets";
+import { parseEditorConfig } from "@/lib/opf-snippets";
+
+export const prerender = false;
+
+const metadata: PageMetadata = {
+  title: `Visual OPF editor | ${site.name}`,
+  description: "Edit OPF slides and all presentation properties with a live browser preview.",
+  alternates: { canonical: "/editor" },
+};
+
+const query = Astro.url.searchParams;
+const param = (name: string) => query.get(name) ?? undefined;
+const dimension = param("dimension");
+const slug = param("slug");
+const parsed =
+  parseEditorConfig(param("config")) ?? parseEditorConfig(dimension && slug ? `${dimension}:${slug}` : undefined);
+const snippet = parsed ? buildCatalogItemOpfSnippet(parsed.dimension, parsed.slug) : null;
+---
+
+<Base metadata={metadata}>
+  <main class="flex h-dvh flex-col">
+    <nav class="border-b border-border text-sm">
+      <div class="wrap flex items-center justify-between gap-4">
+        <a href="/" class="inline-flex min-h-11 items-center font-serif">{site.name}</a>
+        <a href="/spec" class="inline-flex min-h-11 items-center text-accent">OPF specification</a>
+      </div>
+    </nav>
+    <EditorFrame client:load snippet={snippet} />
+  </main>
+</Base>

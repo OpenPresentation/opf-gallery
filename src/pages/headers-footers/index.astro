@@ -1,0 +1,155 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/headers-footers/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { ArrowRight, PanelBottom } from "lucide-react";
+import { CatalogItemActions } from "@/components/catalog-item-actions";
+import { HeaderFooterPreview } from "@/components/header-footer-preview";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { FurnitureZoneGeometry } from "@/components/furniture-zone-geometry";
+import { SlideCard } from "@/components/slide-card";
+import {
+  headerFooterBestPractices,
+  headerFooterCategories,
+  headerFooterItems,
+} from "@/lib/reference-data";
+import { categoryNameFor } from "@/src/page-parts/headers-footers";
+
+const metadata: PageMetadata = {
+  title: "Headers & Footers | OPF Design Reference",
+  description:
+    "Browse OPF header and footer configuration patterns for slide numbers, dates, logos, legal lines, and classification markers.",
+  keywords: [
+    "OPF headers and footers",
+    "presentation slide numbers",
+    "PowerPoint footer patterns",
+    "confidential footer presentation",
+    "presentation metadata",
+  ],
+  alternates: { canonical: "/headers-footers" },
+  openGraph: {
+    title: `Headers & Footers | ${site.name}`,
+    description:
+      "Header and footer configurations for OPF presentations with previews and config options.",
+    url: `${site.origin}/headers-footers`,
+    type: "website",
+  },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase tracking-widest text-accent">
+                Headers &amp; Footers
+              </p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Keep Deck Metadata Useful and Quiet
+              </h1>
+              <p class="text-lg leading-relaxed text-muted-foreground">
+                Headers and footers carry navigation, date, brand, and
+                compliance context across slides. Use this OPF reference to
+                choose a repeatable pattern without letting metadata compete
+                with the presentation itself.
+              </p>
+            </div>
+
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <PanelBottom className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">
+                    {headerFooterItems.length} patterns
+                  </p>
+                  <p class="text-xs text-muted-foreground">
+                    Slide numbers, dates, logos, legal and classification lines
+                  </p>
+                </div>
+              </div>
+              <p class="text-sm leading-relaxed text-muted-foreground">
+                Each pattern lists the OPF header and footer fields it uses and
+                opens in the editor with the configuration filled in.
+              </p>
+            </aside>
+          </section>
+
+          <section class="mb-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {headerFooterCategories.map((category) => (
+              <article  class="rounded-lg border border-border bg-card p-5">
+                <p class="mb-2 text-xs uppercase tracking-widest text-accent">
+                  {category.name}
+                </p>
+                <p class="text-sm leading-relaxed text-muted-foreground">
+                  {category.description}
+                </p>
+              </article>
+            ))}
+          </section>
+
+          <section aria-labelledby="headers-footers-catalog-heading">
+            <h2 id="headers-footers-catalog-heading" class="sr-only">
+              Header and Footer Patterns
+            </h2>
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              {headerFooterItems.map((item) => (
+                <div >
+                <a
+                  href={`/headers-footers/${item.slug}`}
+                  class="group block"
+                >
+                  <SlideCard
+                    adaptive
+                    title={item.name}
+                    description={item.description}
+                    tags={[categoryNameFor(item.category)]}
+                  >
+                    <HeaderFooterPreview item={item} />
+                  </SlideCard>
+                </a>
+                <CatalogItemActions dimension="headers-footers" slug={item.slug} />
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <FurnitureZoneGeometry className="mt-16" />
+
+          <section class="mt-16 rounded-lg bg-muted/30 p-8">
+            <div class="mb-6 flex items-center justify-between gap-4">
+              <h2 class="font-serif text-2xl text-foreground">
+                Header &amp; Footer Rules
+              </h2>
+              <ArrowRight className="h-4 w-4 text-accent" aria-hidden="true" />
+            </div>
+            <div class="grid gap-6 md:grid-cols-3">
+              {headerFooterBestPractices.map((practice, index) => (
+                <article  class="flex gap-3">
+                  <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs text-accent">
+                    {index + 1}
+                  </span>
+                  <div>
+                    <h3 class="mb-1 font-medium text-foreground">
+                      {practice.title}
+                    </h3>
+                    <p class="text-sm leading-relaxed text-muted-foreground">
+                      {practice.description}
+                    </p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

@@ -1,0 +1,10 @@
+[
+  {
+    "name": "OPF.gallery · workspace examples",
+    "url": "./gallery.json"
+  },
+  {
+    "name": "OPF.gallery · live registry",
+    "url": "https://opf.gallery/registry.json"
+  }
+]

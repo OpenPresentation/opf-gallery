@@ -1,0 +1,117 @@
+{
+	"previewUploadConfig": {
+		"name": "opf-gallery",
+		"main": "<artifact>/modules/worker.js",
+		"compatibility_date": "2026-10-03",
+		"compatibility_flags": [
+			"nodejs_compat",
+			"global_fetch_strictly_public"
+		],
+		"upload_source_maps": false,
+		"minify": false,
+		"no_bundle": true,
+		"assets": {
+			"directory": "<artifact>/assets",
+			"binding": "ASSETS",
+			"html_handling": "none",
+			"run_worker_first": [
+				"/*",
+				"!/_astro/*",
+				"!/opf-editor/*.*"
+			]
+		},
+		"observability": {
+			"enabled": true
+		},
+		"previews": {},
+		"find_additional_modules": true,
+		"rules": [
+			{
+				"type": "CompiledWasm",
+				"globs": [
+					"**/*.wasm"
+				],
+				"fallthrough": true
+			},
+			{
+				"type": "Data",
+				"globs": [
+					"**/*.bin"
+				],
+				"fallthrough": true
+			},
+			{
+				"type": "Text",
+				"globs": [
+					"**/*.txt",
+					"**/*.html",
+					"**/*.json"
+				],
+				"fallthrough": true
+			}
+		]
+	},
+	"productionUploadConfig": {
+		"name": "opf-gallery",
+		"main": "<artifact>/modules/worker.js",
+		"compatibility_date": "2026-10-03",
+		"compatibility_flags": [
+			"nodejs_compat",
+			"global_fetch_strictly_public"
+		],
+		"upload_source_maps": false,
+		"minify": false,
+		"no_bundle": true,
+		"assets": {
+			"directory": "<artifact>/assets",
+			"binding": "ASSETS",
+			"html_handling": "none",
+			"run_worker_first": [
+				"/*",
+				"!/_astro/*",
+				"!/opf-editor/*.*"
+			]
+		},
+		"observability": {
+			"enabled": true
+		},
+		"find_additional_modules": true,
+		"rules": [
+			{
+				"type": "CompiledWasm",
+				"globs": [
+					"**/*.wasm"
+				],
+				"fallthrough": true
+			},
+			{
+				"type": "Data",
+				"globs": [
+					"**/*.bin"
+				],
+				"fallthrough": true
+			},
+			{
+				"type": "Text",
+				"globs": [
+					"**/*.txt",
+					"**/*.html",
+					"**/*.json"
+				],
+				"fallthrough": true
+			}
+		],
+		"services": [
+			{
+				"binding": "WORKER_SELF_REFERENCE",
+				"service": "opf-gallery"
+			}
+		],
+		"analytics_engine_datasets": [
+			{
+				"binding": "REGISTRY_HITS",
+				"dataset": "opf_gallery_registry_hits"
+			}
+		]
+	}
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-khmer",
+  "name": "Noto Sans Khmer",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "km"
+  ],
+  "major": "Noto Sans Khmer",
+  "minor": "Noto Sans Khmer",
+  "textSample": "ភាសាខ្មែរពិតជាស្រស់ស្អាត",
+  "type": "sans-serif",
+  "description": "Noto Sans Khmer is a sans serif OPF font scheme for complex script presentations, using Noto Sans Khmer for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-khmer",
+    "heading": "Noto Sans Khmer",
+    "body": "Noto Sans Khmer",
+    "style": "Noto Sans Khmer",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ភាសាខ្មែរពិតជាស្រស់ស្អាត",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Khmer\", sans-serif",
+    "bodyStack": "\"Noto Sans Khmer\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Khmer",
+      "Noto Sans Khmer"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-khmer@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Khmer typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

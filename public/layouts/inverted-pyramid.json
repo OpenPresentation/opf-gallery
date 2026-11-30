@@ -1,0 +1,46 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "inverted-pyramid",
+  "name": "Inverted pyramid",
+  "summary": "Levels that narrow to a point, with the widest first.",
+  "tags": [
+    "Groups of items"
+  ],
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "name": "body",
+      "accepts": [
+        "list"
+      ],
+      "max": 1,
+      "arrangement": "inverted-pyramid"
+    }
+  ],
+  "description": "Show 1 to 8 levels narrowing from the broad top (the many, the starting pool) to the tip below (the selected few, the result). Write one short list entry per level in top-to-bottom order. Export uses editable native shapes.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/inverted-pyramid.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/inverted-pyramid",
+    "label": "Inverted pyramid",
+    "category": "Groups of items",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "inverted-pyramid",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: list"
+      }
+    ],
+    "spatialCategory": "1 regions",
+    "contentTypeTags": [
+      "list"
+    ]
+  }
+}

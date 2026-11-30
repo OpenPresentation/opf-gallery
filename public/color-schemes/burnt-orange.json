@@ -1,0 +1,48 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-color-scheme/v1",
+  "id": "burnt-orange",
+  "name": "Burnt Orange",
+  "accent1": "#E97200",
+  "accent2": "#D62828",
+  "accent3": "#003049",
+  "accent4": "#FCBF49",
+  "accent5": "#DBCF92",
+  "accent6": "#BFBFBF",
+  "dark1": "#000000",
+  "dark2": "#341B00",
+  "followedHyperlink": "#D62828",
+  "hyperlink": "#003049",
+  "light1": "#FFFFFF",
+  "light2": "#FFF3E6",
+  "summary": "Warm orange and red accents for energetic commercial decks.",
+  "description": "A warm, high-contrast palette built around burnt orange, red, navy, and gold. It feels active without losing structure.",
+  "tags": [
+    "warm",
+    "energetic",
+    "approachable",
+    "commercial",
+    "attention-grabbing"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/colors/burnt-orange",
+    "usage": "Sales narratives, brand strategy, launches, team offsites, events",
+    "psychology": "Orange reads as optimistic and approachable, while red adds urgency and navy provides grounding.",
+    "moodTags": [
+      "warm",
+      "energetic",
+      "approachable",
+      "commercial",
+      "attention-grabbing"
+    ],
+    "industryFit": [
+      "sales",
+      "marketing",
+      "consumer brands",
+      "education",
+      "hospitality"
+    ],
+    "wcagAaCompliant": true,
+    "contrastLevel": "AAA",
+    "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+  }
+}

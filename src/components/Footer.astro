@@ -1,0 +1,83 @@
+---
+import { IS_DEFAULT_SITE, SITE_NAME } from "@/lib/gallery-site.mjs";
+import { relatedSites } from "@/lib/site-family";
+
+const browse = [
+  { name: "Collection", href: "/collection" },
+  { name: "Themes", href: "/themes" },
+  { name: "Color schemes", href: "/colors" },
+  { name: "Font schemes", href: "/font-schemes" },
+  { name: "Layouts", href: "/layouts" },
+  { name: "Narratives", href: "/narratives" },
+  { name: "Full catalog", href: "/#catalog" },
+];
+
+const build = [
+  { name: "OPF Editor", href: "/editor" },
+  { name: "OPF specification", href: "/spec" },
+  { name: "CLI & SDKs", href: "https://www.openpresentation.org/agents" },
+  { name: "API reference", href: "/docs/api" },
+  { name: "Open registry", href: "/registry.json" },
+];
+
+const learn = [
+  { name: "How-to articles", href: "/how-to" },
+  { name: "How it works", href: "/docs" },
+  { name: "Charts", href: "/charts" },
+  { name: "Diagrams", href: "/diagrams" },
+  { name: "Icons", href: "/icons" },
+  { name: "Shapes", href: "/shapes" },
+  { name: "Audiences", href: "/audiences" },
+  { name: "Tones", href: "/tones" },
+  { name: "Purposes", href: "/purposes" },
+];
+---
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="wordmark" href="/"><span class="dot" aria-hidden="true"></span><span>{IS_DEFAULT_SITE ? <>OPF<span style="color:var(--ink-400)">.</span>gallery</> : SITE_NAME}</span></a>
+        <p class="blurb" style="margin-top:14px">
+          Browse OPF design choices and open editable presentations. {IS_DEFAULT_SITE && <>Stewarded by <a
+            href="https://buildadataadvantage.com"
+            style="color:var(--ink-900);text-decoration:underline;text-underline-offset:3px">Data Advantage</a>.</>}
+        </p>
+      </div>
+      <div>
+        <h6>Browse</h6>
+        <ul>
+          {browse.map((l) => <li><a href={l.href}>{l.name}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <h6>Build</h6>
+        <ul>
+          {build.map((l) => <li><a href={l.href}>{l.name}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <h6>Learn</h6>
+        <ul>
+          {learn.map((l) => <li><a href={l.href}>{l.name}</a></li>)}
+        </ul>
+      </div>
+      <nav class="family" aria-label="Related sites">
+        <h6>Related sites</h6>
+        <ul>
+          {
+            relatedSites.map((site) => (
+              <li>
+                <a href={site.href}>{site.domain}</a><span class="family-desc">{site.description}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </div>
+    <div class="bottom">
+      <span class="credits"><span>© {new Date().getFullYear()} {IS_DEFAULT_SITE ? "Data Advantage" : SITE_NAME}</span></span>
+      <div class="right"><a href="/llms.txt">llms.txt</a><a href="/sitemap.xml">sitemap.xml</a></div>
+    </div>
+  </div>
+</footer>

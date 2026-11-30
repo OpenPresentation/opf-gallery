@@ -1,0 +1,175 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/diagrams/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { Workflow } from "lucide-react";
+import { CatalogItemActions } from "@/components/catalog-item-actions";
+import { DiagramPreview } from "@/components/diagram-preview";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { SlideCard } from "@/components/slide-card";
+import { getDiagramLayouts } from "@/lib/diagram-layouts";
+import { diagramSyntaxLabel } from "@/lib/diagram-content";
+import { SITE_URL, diagramBestPractices, diagramItems } from "@/lib/reference-data";
+import { STYLING } from "@/src/page-parts/diagrams";
+
+const metadata: PageMetadata = {
+  title: "Diagrams | OPF Diagram Reference",
+  description:
+    "Browse OPF diagrams: flowcharts, sequence diagrams, mind maps, timelines, Gantt plans, Sankey flows and more, written as Mermaid, Graphviz DOT or PlantUML source and drawn in the deck's own fonts and colors.",
+  keywords: [
+    "OPF diagrams",
+    "Mermaid presentation diagrams",
+    "flowchart slide",
+    "sequence diagram slide",
+    "mind map slide",
+    "diagram as code presentation",
+  ],
+  alternates: { canonical: "/diagrams" },
+  openGraph: {
+    title: "Diagrams | OPF Diagram Reference",
+    description: "Mermaid, Graphviz DOT and PlantUML diagrams as an OPF content kind, drawn in the deck's own fonts and colors.",
+    url: `${SITE_URL}/diagrams`,
+    type: "website",
+  },
+};
+
+const diagramLayouts = getDiagramLayouts();
+const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    name: `${site.name} Diagrams`,
+    description: "Representative Mermaid, DOT and PlantUML diagram samples for the OPF diagram content kind.",
+    url: `${SITE_URL}/diagrams`,
+    hasDefinedTerm: diagramItems.map((diagram) => ({
+      "@type": "DefinedTerm",
+      name: diagram.name,
+      termCode: diagram.id,
+      description: diagram.description,
+      url: `${SITE_URL}/diagrams/${diagram.id}`,
+    })),
+  };
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase tracking-widest text-accent">Diagrams</p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Write the Diagram, Let the Deck Style It
+              </h1>
+              <p class="text-lg leading-relaxed text-muted-foreground">
+                A diagram is an OPF content kind written as text: Mermaid, Graphviz DOT or PlantUML source in a slide&apos;s{" "}
+                <code class="font-mono text-base">diagram</code> field. The engines draw it in the deck&apos;s
+                own fonts and colors, so a flowchart or a mind map looks like the rest of the slide, not like a
+                pasted screenshot.
+              </p>
+            </div>
+
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <Workflow className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">{diagramItems.length} diagram samples</p>
+                  <p class="text-xs text-muted-foreground">Mermaid, DOT, PlantUML · OPF styling</p>
+                </div>
+              </div>
+              <p class="text-sm leading-relaxed text-muted-foreground">
+                Each page has the OPF JSON and the Markdown fence for a business sample. Read{" "}
+                <a href="/how-to/add-a-diagram-to-a-slide" class="text-accent underline-offset-4 hover:underline">
+                  Add a diagram to a slide
+                </a>{" "}
+                for JSON, YAML and Markdown.
+              </p>
+            </aside>
+          </section>
+
+          <section aria-labelledby="diagrams-catalog-heading">
+            <h2 id="diagrams-catalog-heading" class="sr-only">
+              Diagram samples
+            </h2>
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              {diagramItems.map((diagram) => (
+                <div  data-diagram-card={diagram.id}>
+                  <a href={`/diagrams/${diagram.id}`} class="block">
+                    <SlideCard title={diagram.name} description={diagram.description} tags={[diagramSyntaxLabel(diagram.syntax), diagram.family]}>
+                      <DiagramPreview diagram={diagram} />
+                    </SlideCard>
+                  </a>
+                  <CatalogItemActions dimension="diagrams" slug={diagram.id} />
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section class="mt-16 rounded-lg border border-border bg-card p-8" aria-labelledby="diagram-styling-heading">
+            <h2 id="diagram-styling-heading" class="mb-6 font-serif text-2xl text-foreground">
+              How the Deck Styles a Diagram
+            </h2>
+            <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+              {STYLING.map((item) => (
+                <article >
+                  <h3 class="mb-2 text-sm font-medium text-foreground">{item.title}</h3>
+                  <p class="text-sm leading-relaxed text-muted-foreground">{item.body}</p>
+                </article>
+              ))}
+            </div>
+            <p class="mt-6 text-sm leading-relaxed text-muted-foreground">
+              DOT and PlantUML use bounded readers and the same diagram engine; they do not run Graphviz or a PlantUML JVM. Mermaid&apos;s own theming is ignored. Authored <code class="font-mono">style</code> and{" "}
+              <code class="font-mono">classDef</code> colors are kept, but a shape with an authored color no longer
+              follows the deck: leave them out and let the color scheme decide.
+            </p>
+          </section>
+
+          <section class="mt-16" aria-labelledby="diagram-layouts-heading">
+            <h2 id="diagram-layouts-heading" class="mb-2 font-serif text-2xl text-foreground">
+              Layouts That Take a Diagram
+            </h2>
+            <p class="mb-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+              A layout region lists the content kinds it accepts. In the default catalog these regions accept{" "}
+              <code class="font-mono">diagram</code>; a slide with no layout composes a diagram automatically.
+            </p>
+            <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {diagramLayouts.map((layout) => (
+                <li >
+                  <a
+                    href={`/layouts/${layout.slug}`}
+                    class="flex min-h-11 items-center justify-between gap-4 rounded-lg border border-border bg-card px-4 py-3 text-sm transition-colors hover:border-accent/40"
+                  >
+                    <span class="text-foreground">{layout.label}</span>
+                    <span class="font-mono text-xs text-muted-foreground">{layout.regions.join(", ")}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section class="mt-16 border-t border-border pt-8" aria-labelledby="diagram-practices-heading">
+            <h2 id="diagram-practices-heading" class="mb-6 font-serif text-2xl text-foreground">
+              Best Practices
+            </h2>
+            <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+              {diagramBestPractices.map((practice) => (
+                <article >
+                  <h3 class="mb-2 text-sm font-medium text-foreground">{practice.title}</h3>
+                  <p class="text-sm leading-relaxed text-muted-foreground">{practice.description}</p>
+                </article>
+              ))}
+            </div>
+          </section>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

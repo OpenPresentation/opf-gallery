@@ -1,0 +1,62 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "chart",
+  "name": "Chart",
+  "summary": "One to six charts, with an optional note.",
+  "tags": [
+    "Visuals"
+  ],
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "name": "body",
+      "accepts": [
+        "chart",
+        "group",
+        "diagram"
+      ],
+      "flow": "grid"
+    },
+    {
+      "name": "aside",
+      "size": "auto",
+      "accepts": [
+        "text"
+      ],
+      "role": "supporting",
+      "max": 1
+    }
+  ],
+  "description": "Give a chart enough space to show its evidence. Use the title to state the conclusion and labels to explain the measures.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/chart.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/chart",
+    "label": "Chart",
+    "category": "Visuals",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "chart",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: chart, group, diagram"
+      },
+      {
+        "role": "supporting",
+        "placeholder": "aside: text"
+      }
+    ],
+    "spatialCategory": "2 regions",
+    "contentTypeTags": [
+      "chart",
+      "diagram",
+      "text"
+    ]
+  }
+}

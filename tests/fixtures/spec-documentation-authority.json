@@ -1,0 +1,101 @@
+{
+  "canonical": {
+    "repository": "OpenPresentation/opf",
+    "ref": "0a0935977150d8d466a7ba0e5017454f1027f2d9",
+    "url": "https://github.com/OpenPresentation/opf/blob/0a0935977150d8d466a7ba0e5017454f1027f2d9/spec/schemas/opf.schema.json"
+  },
+  "published": {
+    "name": "@openpresentation/opf",
+    "version": "0.20.1",
+    "tarball": "https://registry.npmjs.org/@openpresentation/opf/-/opf-0.20.1.tgz",
+    "integrity": "sha512-rQdrzEh/wYOtXnOqB0FYTNEkutnR3VCw63WZ5ONgfWBIuWDcTj63dXfR/Ng6CBlQwkdMlWLSKvHsBPaloUeUcw=="
+  },
+  "schemaDigest": "d63f3bbcc0fe0e56a8ede0454ec946a31cb74e11444b03ab217254e382644770",
+  "fieldCount": 772,
+  "fieldsSha256": "eb6624fcada325803cc8682e6f6189389ecde7e21b893f0b271b0db671473b84",
+  "pointer": "/properties/filename",
+  "description": {
+    "published": "Optional base filename for exports (without extension). The opf CLI (render, export) and the editor strip a trailing .pptx, .pdf, .png, or .svg (case-insensitive) and append the target format's extension. When omitted, they slugify name; with no usable name the CLI uses the input file name and the editor uses 'presentation'. See /docs/opf for full validation rules.",
+    "canonical": "Optional base filename for exports (without extension). The opf CLI (convert) and the editor strip a trailing .pptx, .pdf, .png, or .svg (case-insensitive) and append the target format's extension. When omitted, they slugify name; with no usable name the CLI uses the input file name and the editor uses 'presentation'. See /docs/opf for full validation rules."
+  },
+  "schemas": {
+    "presentation": {
+      "sourcePath": "spec/schemas/opf.schema.json",
+      "rawSourceSha256": "d91e5bfb530000c56c7f8cabced5ef7b3d1d82ea320eef68cad46ef842fa989e",
+      "publishedObjectSha256": "a6d77ec77379a2f67303f67a6e9f8ba750834ef758845f52714482c85c8ee520",
+      "canonicalObjectSha256": "3b016ede314c099cf9170a895f212abc05582b35343427a8460cf98236982adc"
+    },
+    "audience": {
+      "sourcePath": "spec/schemas/audience.schema.json",
+      "rawSourceSha256": "11a842909d015fb4f66161d55fb6c13fea27b6af92d8b81ce5606641a609a29a",
+      "publishedObjectSha256": "ac2f18c23f80d89e6fe13de5612ebed1d9fdfc3f707c386cca206757429d27f6",
+      "canonicalObjectSha256": "ac2f18c23f80d89e6fe13de5612ebed1d9fdfc3f707c386cca206757429d27f6"
+    },
+    "purpose": {
+      "sourcePath": "spec/schemas/purpose.schema.json",
+      "rawSourceSha256": "4a152c3bcb4ee713c81c4f0254bd311911a6c1911bf1278bcdeb0b372fe9a569",
+      "publishedObjectSha256": "b5ff63597ad6d9da64cba414f89e50d92171cfec96d588de481fd71641464632",
+      "canonicalObjectSha256": "b5ff63597ad6d9da64cba414f89e50d92171cfec96d588de481fd71641464632"
+    },
+    "tone": {
+      "sourcePath": "spec/schemas/tone.schema.json",
+      "rawSourceSha256": "0284b55a803279aa6a608f62b375aaab14f637126dabd3febfc81cad3502a4c9",
+      "publishedObjectSha256": "dc4d16b8713d85657f4d5fa51600a9940fd2218e7f72f111bf147f65c25d49f5",
+      "canonicalObjectSha256": "dc4d16b8713d85657f4d5fa51600a9940fd2218e7f72f111bf147f65c25d49f5"
+    },
+    "theme": {
+      "sourcePath": "spec/schemas/theme.schema.json",
+      "rawSourceSha256": "95613b3dc21dd481f5fa9381a55fd15e8db2730ca52d8b10662a4cb141da2587",
+      "publishedObjectSha256": "a0404afee7debb4393e23061bbf5ace67816657ba025760a0681ace5000c6001",
+      "canonicalObjectSha256": "a0404afee7debb4393e23061bbf5ace67816657ba025760a0681ace5000c6001"
+    },
+    "layout": {
+      "sourcePath": "spec/schemas/layout.schema.json",
+      "rawSourceSha256": "943ac52234f3e20b07e3a019f143e0e02a8b3f2118bc7125eb8f0feb57e8ed47",
+      "publishedObjectSha256": "7b853afaeb1d2bad139697ab6650d43510ec90bbc339c28a883fcb917f0604aa",
+      "canonicalObjectSha256": "7b853afaeb1d2bad139697ab6650d43510ec90bbc339c28a883fcb917f0604aa"
+    },
+    "chartType": {
+      "sourcePath": "spec/schemas/chart-type.schema.json",
+      "rawSourceSha256": "31115a16fdb69dc95290e73a819693bc2793a1e98323a0feecc88becb909b8e4",
+      "publishedObjectSha256": "ae555ae8afa73213326918064252cb91336746e67301991870741c2daa71f913",
+      "canonicalObjectSha256": "ae555ae8afa73213326918064252cb91336746e67301991870741c2daa71f913"
+    },
+    "narrative": {
+      "sourcePath": "spec/schemas/narrative.schema.json",
+      "rawSourceSha256": "2930de17f4b58fbe12654435f45fd67ab852dee0d77fb4773b533e49b6da4fee",
+      "publishedObjectSha256": "8302d866f76d5bc634c0d11a922abcf697b201a67545c6286a9d62314ea71f3d",
+      "canonicalObjectSha256": "8302d866f76d5bc634c0d11a922abcf697b201a67545c6286a9d62314ea71f3d"
+    },
+    "socialPlatform": {
+      "sourcePath": "spec/schemas/social-platform.schema.json",
+      "rawSourceSha256": "dd3ff564095dad2d88456b7b5997b4ece789d4404e0238c997d6f953ae64eaff",
+      "publishedObjectSha256": "e3e35d9775111c938ae9cfce832bb50b140ffb71ec4d930ae2c55a094d6fe133",
+      "canonicalObjectSha256": "e3e35d9775111c938ae9cfce832bb50b140ffb71ec4d930ae2c55a094d6fe133"
+    },
+    "language": {
+      "sourcePath": "spec/schemas/language.schema.json",
+      "rawSourceSha256": "7d77a9e74bc5b3fc969598abb7fbce78cef0422ec1001ac285a1a88270dc9d65",
+      "publishedObjectSha256": "4df29d5117ec2330ef5f57cc67dee6dabeecf8df6a4be4a43f8856dcf1365f2c",
+      "canonicalObjectSha256": "4df29d5117ec2330ef5f57cc67dee6dabeecf8df6a4be4a43f8856dcf1365f2c"
+    },
+    "colorScheme": {
+      "sourcePath": "spec/schemas/color-scheme.schema.json",
+      "rawSourceSha256": "1a73147919ccc1c1eb9918404af88ff4c7b259c1da38fc465aa9a3d6495cc0ee",
+      "publishedObjectSha256": "0383f07125c117c8c209f2524483b567f1be275681040417d7399b0593dccf19",
+      "canonicalObjectSha256": "0383f07125c117c8c209f2524483b567f1be275681040417d7399b0593dccf19"
+    },
+    "fontScheme": {
+      "sourcePath": "spec/schemas/font-scheme.schema.json",
+      "rawSourceSha256": "6286c88cdf9b727481a4c6972ad92989996cf0c8cf0e5e402f13332b18e1e462",
+      "publishedObjectSha256": "20ad42d6250b280bda9c6e0cf1b48305eb7e46be8da1f113b5b24ac17f53f9fa",
+      "canonicalObjectSha256": "20ad42d6250b280bda9c6e0cf1b48305eb7e46be8da1f113b5b24ac17f53f9fa"
+    },
+    "finding": {
+      "sourcePath": "spec/schemas/finding.schema.json",
+      "rawSourceSha256": "bcae8b87f78d7f711b596c0ae6e62fc802c35fd2e96634c6827ee969f866c2eb",
+      "publishedObjectSha256": "f04883cd8cc01bae86a597e72c606d23592fd1f97cb2df1985b653eccfd0206d",
+      "canonicalObjectSha256": "f04883cd8cc01bae86a597e72c606d23592fd1f97cb2df1985b653eccfd0206d"
+    }
+  }
+}

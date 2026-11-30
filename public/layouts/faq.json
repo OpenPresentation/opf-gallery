@@ -1,0 +1,52 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "faq",
+  "name": "FAQ",
+  "summary": "Questions with their answers.",
+  "tags": [
+    "Groups of items"
+  ],
+  "design": {
+    "contentBox": false,
+    "listBullet": "none"
+  },
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "name": "body",
+      "accepts": [
+        "list",
+        "text",
+        "group"
+      ],
+      "flow": "column"
+    }
+  ],
+  "description": "Answer the questions an audience is likely to ask. Pair each question with a direct answer and group related questions together.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/faq.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/faq",
+    "label": "FAQ",
+    "category": "Groups of items",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "faq",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: list, text, group"
+      }
+    ],
+    "spatialCategory": "1 regions",
+    "contentTypeTags": [
+      "list",
+      "text"
+    ]
+  }
+}

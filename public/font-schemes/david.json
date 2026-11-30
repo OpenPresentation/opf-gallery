@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "david",
+  "name": "David",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "he"
+  ],
+  "major": "David",
+  "minor": "David",
+  "textSample": "זה כתוב בגופן דוד",
+  "type": "serif",
+  "description": "David is a serif OPF font scheme for complex script presentations, using David for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/david",
+    "heading": "David",
+    "body": "David",
+    "style": "David",
+    "typeLabel": "Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "זה כתוב בגופן דוד",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"David\", serif",
+    "bodyStack": "\"David\", serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Hebrew typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

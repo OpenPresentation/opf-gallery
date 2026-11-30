@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "ebrima",
+  "name": "Ebrima",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "am"
+  ],
+  "major": "Ebrima",
+  "minor": "Ebrima",
+  "textSample": "አማርኛ ቋንቋ እጅግ ጥሩ ነው።",
+  "type": "sans-serif",
+  "description": "Ebrima is the default OPF font scheme for Amharic presentations, using Ebrima for both headings and body text. It ships with Windows and draws Ethiopic at about the size of the Latin text beside it.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/ebrima",
+    "heading": "Ebrima",
+    "body": "Ebrima",
+    "style": "Ebrima",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "አማርኛ ቋንቋ እጅግ ጥሩ ነው።",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Ebrima\", \"Noto Sans Ethiopic\", sans-serif",
+    "bodyStack": "\"Ebrima\", \"Noto Sans Ethiopic\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Amharic typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

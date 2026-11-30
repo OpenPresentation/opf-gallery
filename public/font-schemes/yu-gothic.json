@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "yu-gothic",
+  "name": "Yu Gothic",
+  "app": "powerpoint",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "ja"
+  ],
+  "major": "Yu Gothic",
+  "minor": "Yu Gothic",
+  "textSample": "これは游ゴシックフォントで書かれています",
+  "type": "sans-serif",
+  "description": "Yu Gothic is the default OPF font scheme for Japanese presentations, using Yu Gothic for both headings and body text. It ships with Windows.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/yu-gothic",
+    "heading": "Yu Gothic",
+    "body": "Yu Gothic",
+    "style": "Yu Gothic",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "これは游ゴシックフォントで書かれています",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Yu Gothic\", sans-serif",
+    "bodyStack": "\"Yu Gothic\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Decks that need reliable Japanese rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

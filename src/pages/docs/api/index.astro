@@ -1,0 +1,317 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/docs/api/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import { referenceDimensions } from "@/lib/reference-dimensions";
+import { SITE_URL } from "@/lib/reference-data";
+import {
+  getRegistryCategoryConfigs,
+  getRegistryIndexUrl,
+  REGISTRY_OPF_VERSION,
+  REGISTRY_SCHEMA_URL,
+} from "@/lib/registry";
+import { GALLERY_CATALOG_SOURCE } from "@/lib/gallery-catalog";
+import { OPF_CATALOG_KINDS } from "@/lib/opf-catalog.mjs";
+import { envelopeExample, registryIndexExample, descriptorFields, CodeBlock } from "@/src/page-parts/docs-api";
+
+const metadata: PageMetadata = {
+  title: `API & Registry Reference | ${site.name}`,
+  description:
+    `Machine-readable access to the ${site.name} catalog: JSON endpoints per dimension, the OPF registry format, llms.txt discovery, the search index, and the stable-slug contract.`,
+  alternates: { canonical: "/docs/api" },
+  openGraph: {
+    title: `API & Registry Reference | ${site.name}`,
+    description:
+      "JSON endpoints, the OPF registry format, llms.txt, and the stable-slug contract for AI agents and developers.",
+    url: `${SITE_URL}/docs/api`,
+    type: "article",
+  },
+};
+
+const registryCategories = getRegistryCategoryConfigs();
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-16">
+        <div class="wrap"><div class="max-w-3xl">
+          <p class="mb-4 inline-block text-xs font-medium uppercase tracking-[0.2em] text-accent">
+            Docs
+          </p>
+          <h1 class="font-serif text-4xl md:text-5xl tracking-tight text-foreground leading-tight md:leading-none">
+            API &amp; registry reference
+          </h1>
+          <p class="mt-6 text-lg text-muted-foreground leading-relaxed">
+            Read the default catalog through the dimension endpoints and registry. Organization galleries also publish their own <a class="underline" href="/collection/catalog.json">design catalog</a> and link to downloadable decks from <a class="underline" href="/collection">their collection</a>. A team can restrict access to its entire deployment.
+          </p>
+
+          <section class="mt-12">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              OPF default catalog
+            </h2>
+            <p class="text-muted-foreground leading-relaxed mb-4">
+              This site displays the default catalog published in <code class="text-xs">@openpresentation/gallery</code>.
+              Its OPF <code class="text-xs">source</code> identifier is{" "}
+              <code class="text-xs">{GALLERY_CATALOG_SOURCE}</code>. A document embeds the
+              records it uses under <code class="text-xs">catalogs.default</code>, keyed by id;
+              every OPF snippet on this site already does. Every record validates against its OPF
+              companion schema; gallery-only metadata sits in an{" "}
+              <code class="text-xs">x-gallery</code> member, which embedding drops. Use these
+              endpoints to look up ids such as <code class="text-xs">narrative</code> or{" "}
+              <code class="text-xs">design.theme</code>. Chart types, languages and social
+              platforms are engine vocabularies: their records are display metadata, and a document
+              writes the chart type, the BCP-47 language tag or the platform key directly.
+            </p>
+            <div class="rounded-lg border border-border overflow-x-auto mb-4">
+              <table class="w-full text-sm">
+                <thead class="bg-muted/30">
+                  <tr>
+                    <th class="text-left font-medium text-foreground px-4 py-3">Kind</th>
+                    <th class="text-left font-medium text-foreground px-4 py-3">Index</th>
+                    <th class="text-left font-medium text-foreground px-4 py-3">In a document</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {OPF_CATALOG_KINDS.map((entry) => (
+                    <tr  class="border-t border-border">
+                      <td class="px-4 py-3 align-top text-foreground">{entry.kind}</td>
+                      <td class="px-4 py-3 align-top">
+                        <a
+                          href={`/${entry.kind}/index.json`}
+                          class="font-mono text-xs text-muted-foreground hover:text-foreground"
+                        >
+                          /{entry.kind}/index.json
+                        </a>
+                      </td>
+                      <td class="px-4 py-3 align-top font-mono text-xs text-muted-foreground">
+                        {["chartTypes", "languages", "socialPlatforms"].includes(entry.catalogKey)
+                          ? "display metadata"
+                          : `catalogs.default.${entry.catalogKey}`}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p class="text-sm text-muted-foreground leading-relaxed">
+              <code class="text-xs">GET /&lt;kind&gt;</code> with{" "}
+              <code class="text-xs">Accept: application/json</code> returns the same index;{" "}
+              <code class="text-xs">GET /&lt;kind&gt;/&lt;id&gt;.json</code> returns one record.
+              The index carries <code class="text-xs">contentSha256</code>, the SHA-256 of the
+              canonical JSON of its records without <code class="text-xs">x-*</code> members.
+              OPF engines never fetch these URLs: a host registers the catalog, for example the
+              released catalog package in <code class="text-xs">@openpresentation/gallery</code>{" "}
+              (<code class="text-xs">catalogs: [defaultCatalog]</code>), and a saved document
+              carries every record it references.
+            </p>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              Catalog JSON endpoints
+            </h2>
+            <p class="text-muted-foreground leading-relaxed mb-6">
+              These envelopes carry the gallery&apos;s presentation data in its own shape; they
+              are not OPF records. Each live gallery dimension is exposed as a static JSON endpoint. Responses use a
+              shared catalog envelope with <code class="text-xs">version</code>,{" "}
+              <code class="text-xs">dimension</code>, and <code class="text-xs">items</code>{" "}
+              at minimum, plus dimension-specific supporting data (best practices, categories,
+              legacy aliases).
+            </p>
+            <div class="rounded-lg border border-border overflow-x-auto mb-6">
+              <table class="w-full text-sm">
+                <thead class="bg-muted/30">
+                  <tr>
+                    <th class="text-left font-medium text-foreground px-4 py-3">Dimension</th>
+                    <th class="text-left font-medium text-foreground px-4 py-3">Endpoint</th>
+                    <th class="text-right font-medium text-foreground px-4 py-3">Items</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {referenceDimensions.map((dimension) => (
+                    <tr  class="border-t border-border">
+                      <td class="px-4 py-3 align-top">
+                        <a
+                          href={dimension.pagePath}
+                          class="text-foreground hover:text-accent underline decoration-accent/30 hover:decoration-accent"
+                        >
+                          {dimension.name}
+                        </a>
+                      </td>
+                      <td class="px-4 py-3 align-top">
+                        <a
+                          href={dimension.apiPath}
+                          class="font-mono text-xs text-muted-foreground hover:text-foreground"
+                        >
+                          {dimension.apiPath}
+                        </a>
+                      </td>
+                      <td class="px-4 py-3 align-top text-right font-mono text-xs text-muted-foreground">
+                        {dimension.items.length}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <h3 class="font-medium text-foreground mb-2">Envelope shape</h3>
+            <CodeBlock code={envelopeExample} />
+            <p class="mt-4 text-sm text-muted-foreground leading-relaxed">
+              Legacy aliases redirect with HTTP 308:{" "}
+              <code class="text-xs">/api/colors.json</code> →{" "}
+              <code class="text-xs">/api/color-schemes.json</code>,{" "}
+              <code class="text-xs">/api/typography.json</code> →{" "}
+              <code class="text-xs">/api/font-schemes.json</code>, and{" "}
+              <code class="text-xs">/api/social-platforms.json</code> →{" "}
+              <code class="text-xs">/api/socials.json</code>.
+            </p>
+            <p class="mt-4 text-sm text-muted-foreground leading-relaxed">
+              Font replacement data is additive: <code class="text-xs">/api/font-replacements.json</code>{" "}
+              lists, for every family a font scheme names, its license class and its open replacement
+              (metric-compatible, look-alike only, no open replacement, or the open font itself), with
+              the OPF core commit and policy sha256 it was imported from. The same per-role data appears as{" "}
+              <code class="text-xs">fontReplacements</code> in{" "}
+              <code class="text-xs">/api/font-schemes.json</code> and as{" "}
+              <code class="text-xs">metadata.font_replacements</code> in font-scheme registry descriptors;
+              scheme records gain one field, <code class="text-xs">webFontPackages</code> (the bundled, pinned font packages behind a scheme&apos;s web font families, for example <code class="text-xs">@fontsource-variable/roboto@5.3.0</code>), and <code class="text-xs">webFontUrl</code> is now always <code class="text-xs">null</code>: the gallery no longer mirrors a font CDN stylesheet URL. OPF exports name the selected font (opf-pptx 0.10.0 and later; earlier releases wrote the substitute), so{" "}
+              <code class="text-xs">policy.pptxExport.availableFrom</code> and <code class="text-xs">caveat</code> are <code class="text-xs">null</code> and
+              a role&apos;s <code class="text-xs">powerpointExport</code> carries only the selected family.
+            </p>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">OPF registry</h2>
+            <p class="text-muted-foreground leading-relaxed mb-4">
+              The registry is the delivery contract for OPF design choices — the shadcn-style
+              mechanism that CLIs and agents read to inject OPF into a deck. The canonical index
+              lives at{" "}
+              <a
+                href={getRegistryIndexUrl()}
+                class="text-foreground underline decoration-accent/50 hover:decoration-accent"
+              >
+                /registry.json
+              </a>
+              ; each item has a descriptor at{" "}
+              <code class="text-xs">/registry/{`{category}`}/{`{slug}`}.json</code>.
+            </p>
+            <h3 class="font-medium text-foreground mb-2">Index shape</h3>
+            <CodeBlock code={registryIndexExample} />
+            <h3 class="font-medium text-foreground mt-6 mb-2">Registry categories</h3>
+            <ul class="text-muted-foreground space-y-1 list-disc pl-6 mb-6 text-sm">
+              {registryCategories.map((config) => {
+                const dimension = referenceDimensions.find((d) => d.slug === config.sourceSlug);
+                return (
+                  <li >
+                    <code class="text-xs">{config.category}</code> —{" "}
+                    <code class="text-xs">{config.type}</code>
+                    {dimension ? ` (${dimension.items.length} descriptors)` : null}
+                  </li>
+                );
+              })}
+            </ul>
+            <h3 class="font-medium text-foreground mb-2">Descriptor fields</h3>
+            <div class="rounded-lg border border-border overflow-hidden">
+              <table class="w-full text-sm">
+                <thead class="bg-muted/30">
+                  <tr>
+                    <th class="text-left font-medium text-foreground px-4 py-3">Field</th>
+                    <th class="text-left font-medium text-foreground px-4 py-3">Meaning</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {descriptorFields.map(([field, meaning]) => (
+                    <tr  class="border-t border-border">
+                      <td class="px-4 py-3 align-top font-mono text-xs text-foreground">
+                        {field}
+                      </td>
+                      <td class="px-4 py-3 align-top text-muted-foreground">{meaning}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p class="mt-4 text-sm text-muted-foreground leading-relaxed">
+              The registry format is open: third parties can publish their own{" "}
+              <code class="text-xs">registry.json</code> (e.g. a brand-team OPF registry) using
+              the same schema, and downstream tools can consume it interchangeably. Breaking
+              changes to the format require a version bump and a migration path.
+            </p>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              Discovery endpoints
+            </h2>
+            <ul class="text-muted-foreground space-y-3 list-disc pl-6">
+              <li>
+                <a href="/llms.txt" class="text-foreground underline decoration-accent/50 hover:decoration-accent">
+                  <code class="text-xs">/llms.txt</code>
+                </a>{" "}
+                — full machine-readable catalog index for LLMs and AI agents: every dimension,
+                item, JSON endpoint, and registry descriptor.
+              </li>
+              <li>
+                <a href="/sitemap.xml" class="text-foreground underline decoration-accent/50 hover:decoration-accent">
+                  <code class="text-xs">/sitemap.xml</code>
+                </a>{" "}
+                — every catalog page and how-to article.
+              </li>
+              <li>
+                <a href="/api/search-index.json" class="text-foreground underline decoration-accent/50 hover:decoration-accent">
+                  <code class="text-xs">/api/search-index.json</code>
+                </a>{" "}
+                — prebuilt search index over all gallery items, dimensions, and articles
+                (title, href, group, description, keywords). The same index powers the site&rsquo;s
+                ⌘K search.
+              </li>
+            </ul>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              The stable-slug contract
+            </h2>
+            <ul class="text-muted-foreground space-y-3 list-disc pl-6">
+              <li>
+                Use a default record ID such as <code class="text-xs">slate-gray</code> in a deck. Its record lives at <a href="/color-schemes/slate-gray.json" class="underline">/color-schemes/slate-gray.json</a>. Individual items also have page URLs and registry descriptors.
+              </li>
+              <li>
+                Detail pages follow <code class="text-xs">/{`{dimension}`}/{`{slug}`}</code>;
+                legacy routes (<code class="text-xs">/colors</code>,{" "}
+                <code class="text-xs">/typography</code>) remain for SEO continuity.
+              </li>
+              <li>
+                Responses are static and cacheable; endpoints send{" "}
+                <code class="text-xs">Cache-Control</code> headers and are safe to fetch at
+                build or generation time.
+              </li>
+              <li>The application serves catalog endpoints without an account. Self-hosted installations can apply their own access controls and rate limits.</li>
+            </ul>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">See also</h2>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a
+                href="/docs"
+                class="inline-block border border-border text-foreground px-6 py-3 rounded-lg font-semibold hover:bg-muted/30 transition-colors"
+              >
+                How {site.host} works
+              </a>
+              <a
+                href="https://www.openpresentation.org/spec/schemas/opf"
+                class="inline-block border border-border text-foreground px-6 py-3 rounded-lg font-semibold hover:bg-muted/30 transition-colors"
+              >
+                OPF JSON Schemas
+              </a>
+            </div>
+          </section>
+        </div></div>
+      </main>
+      <Footer />
+    
+</Base>

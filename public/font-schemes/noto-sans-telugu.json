@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-telugu",
+  "name": "Noto Sans Telugu",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "te"
+  ],
+  "major": "Noto Sans Telugu",
+  "minor": "Noto Sans Telugu",
+  "textSample": "ఇది చక్కనిది",
+  "type": "sans-serif",
+  "description": "Noto Sans Telugu is a sans serif OPF font scheme for complex script presentations, using Noto Sans Telugu for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-telugu",
+    "heading": "Noto Sans Telugu",
+    "body": "Noto Sans Telugu",
+    "style": "Noto Sans Telugu",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ఇది చక్కనిది",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Telugu\", sans-serif",
+    "bodyStack": "\"Noto Sans Telugu\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Telugu",
+      "Noto Sans Telugu"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-telugu@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Telugu typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

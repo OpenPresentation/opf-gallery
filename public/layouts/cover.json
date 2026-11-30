@@ -1,0 +1,55 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "cover",
+  "name": "Cover",
+  "summary": "The opening slide: title, subtitle and an optional picture.",
+  "tags": [
+    "Openers and closers"
+  ],
+  "design": {
+    "titleAlignment": "start",
+    "contentAlignment": "start"
+  },
+  "direction": "row",
+  "regions": [
+    {
+      "name": "title",
+      "anchor": "bottom",
+      "rule": true
+    },
+    {
+      "name": "media",
+      "accepts": [
+        "image",
+        "video"
+      ],
+      "role": "media",
+      "max": 1,
+      "bleed": true
+    }
+  ],
+  "description": "Open a presentation with its subject and a short introduction. Add a picture when it helps establish the context.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/cover.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/cover",
+    "label": "Cover",
+    "category": "Openers and closers",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "cover",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "media",
+        "placeholder": "media: image, video"
+      }
+    ],
+    "spatialCategory": "1 regions",
+    "contentTypeTags": [
+      "image",
+      "video"
+    ]
+  }
+}

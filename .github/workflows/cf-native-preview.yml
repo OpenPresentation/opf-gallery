@@ -1,0 +1,341 @@
+name: Native Worker preview
+
+on:
+  # Trusted default-branch workflow only; PR code is never given upload credentials.
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review, closed]
+    branches: [main]
+  workflow_run:
+    workflows: ["Validate gallery registry","Cloudflare Worker build","Build and smoke","Native Worker preview controls"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Reviewed same-repository pull request
+        required: true
+      expect_head:
+        description: Full immutable PR head; must still be green
+        required: true
+
+env:
+  OPF_GALLERY_ACCOUNT_ID: ${{ vars.OPF_GALLERY_ACCOUNT_ID }}
+  OPF_GALLERY_WORKERS_SUBDOMAIN: ${{ vars.OPF_GALLERY_WORKERS_SUBDOMAIN }}
+  OPF_GALLERY_WORKER_ID: ${{ vars.OPF_GALLERY_WORKER_ID }}
+
+permissions:
+  contents: read
+  pull-requests: read
+  checks: read
+  statuses: read
+
+concurrency:
+  group: native-worker-preview-${{ github.repository }}-${{ github.event.pull_request.number || github.event.workflow_run.pull_requests[0].number || inputs.pr || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  context:
+    if: github.repository == 'OpenPresentation/opf-gallery' && vars.OPF_GALLERY_WORKER_ID != '' && (github.event_name != 'pull_request')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+      statuses: read
+      pull-requests: read
+      checks: write
+    outputs:
+      pr: ${{ steps.context.outputs.pr }}
+      enabled: ${{ steps.context.outputs.enabled }}
+      cleanup: ${{ steps.context.outputs.cleanup }}
+      head: ${{ steps.context.outputs.head }}
+      check: ${{ steps.context.outputs.check }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - id: context
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIEW_PR: ${{ inputs.pr }}
+          PREVIEW_HEAD: ${{ inputs.expect_head }}
+        run: node scripts/cf-native-preview.mjs context
+
+  build:
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+      checks: read
+      statuses: read
+    if: needs.context.outputs.enabled == 'true'
+    needs: context
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    outputs:
+      sha: ${{ steps.plan.outputs.sha }}
+    steps:
+      - name: Trusted workflow tools
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Bind current open PR, immutable head and mandatory green CI
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIEW_PR: ${{ needs.context.outputs.pr }}
+          PREVIEW_HEAD: ${{ needs.context.outputs.head }}
+        run: node trusted/scripts/cf-native-preview.mjs plan preview-plan.json
+      - name: Read-only source checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ steps.plan.outputs.sha }}
+          path: source
+          persist-credentials: false
+      # Trusted tools read the build layout (OpenNext or Astro) from the committed tree before any source code runs.
+      - name: Detect the committed build layout
+        id: layout
+        run: node trusted/scripts/cf-native-preview.mjs layout source
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: '10.33.2'
+          run_install: false
+      # No Cloudflare token, private application key, deploy key or production environment is exposed to this job.
+      - name: Build reviewed source without deployment secrets
+        working-directory: source
+        env:
+          BUILD_LAYOUT: ${{ steps.layout.outputs.layout }}
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm cf:build
+          if [ "$BUILD_LAYOUT" = next ]; then pnpm exec opennextjs-cloudflare populateCache local; fi
+          node scripts/cf-check-limits.mjs
+      - name: Bundle once without uploading or using source build hooks
+        env:
+          PREVIEW_PR: ${{ needs.context.outputs.pr }}
+        run: |
+          node trusted/scripts/cf-native-preview.mjs build-config source source/.cf-preview-build.json
+          cd source
+          pnpm exec wrangler deploy --dry-run --config .cf-preview-build.json --outdir .cf-preview-bundle
+      - name: Seal complete regular-file module and asset inventory
+        run: node trusted/scripts/cf-native-preview.mjs seal source preview-artifact preview-plan.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: native-preview-bundle
+          path: preview-artifact/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14
+
+  upload:
+    needs: [build, context]
+    if: needs.context.outputs.enabled == 'true'
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+      checks: read
+      statuses: read
+      deployments: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment:
+      name: production
+      deployment: false
+    steps:
+      - name: Fresh trusted tools; no PR source checkout in this job
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: '10.33.2'
+          run_install: false
+      - name: Install the trusted default-branch lock without lifecycle scripts
+        working-directory: trusted
+        run: pnpm install --frozen-lockfile --ignore-scripts
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: native-preview-bundle
+          path: preview-artifact
+      - name: Revalidate the exact source head before any deployment secret is available
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIEW_PR: ${{ needs.context.outputs.pr }}
+          PREVIEW_HEAD: ${{ needs.build.outputs.sha }}
+        run: |
+          node trusted/scripts/cf-native-preview.mjs plan upload-plan.json
+          node trusted/scripts/cf-native-preview.mjs verify preview-artifact '${{ needs.build.outputs.sha }}'
+      # The existing environment credential reaches only this trusted uploader. The artifact is data, never executed here.
+      - name: Native isolated Preview upload
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.OPF_GALLERY_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+          GH_TOKEN: ${{ github.token }}
+          PREVIEW_PR: ${{ needs.context.outputs.pr }}
+          NATIVE_CHECK_ID: ${{ needs.context.outputs.check }}
+        run: node trusted/scripts/cf-native-preview.mjs upload preview-artifact preview-receipt.json trusted/node_modules/wrangler/bin/wrangler.js '${{ needs.build.outputs.sha }}'
+      - name: Preserve immutable preview URL and artifact identity
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: native-preview-receipt
+          path: |
+            preview-receipt.json
+            preview-artifact/manifest.json
+            upload-plan.json
+          if-no-files-found: error
+          retention-days: 30
+
+  qualify:
+    needs: [build, upload]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Trusted qualification tools
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          path: trusted
+          persist-credentials: false
+      - name: Exact source under qualification; no deployment credentials
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.build.outputs.sha }}
+          path: source
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: native-preview-receipt
+          path: receipt
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: '10.33.2'
+          run_install: false
+      - name: Bind exact source and immutable deployed URL
+        id: receipt
+        run: |
+          node trusted/scripts/cf-native-preview.mjs qualification-source source receipt/preview-receipt.json
+          node trusted/scripts/cf-native-preview.mjs preview-url receipt/preview-receipt.json
+      - name: Install exact source-bound public browser assertions
+        working-directory: source
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm prepare:script-fonts
+          pnpm prepare:lazy-fonts
+          pnpm prepare:editor-wasm
+          pnpm exec playwright install --with-deps chromium
+      - name: Qualify public pages, current content, editor and Worker MCP
+        working-directory: source
+        env:
+          GALLERY_BASE: ${{ steps.receipt.outputs.url }}
+          CI: 'true'
+        run: |
+          pnpm exec playwright test tests/e2e/layouts.spec.ts tests/e2e/current-presentation-contracts.spec.ts tests/e2e/editor.spec.ts tests/e2e/diagrams.spec.ts tests/e2e/chart-previews.spec.ts --output=test-results/native-public
+          pnpm verify:deployed-editor
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: native-preview-qualification
+          path: source/test-results/
+          if-no-files-found: warn
+          retention-days: 14
+
+  report:
+    needs: [upload, qualify]
+    if: always() && needs.upload.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      deployments: write
+      checks: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: native-preview-receipt
+          path: receipt
+      - name: Report actual deployed qualification on its exact PR head
+        env:
+          GH_TOKEN: ${{ github.token }}
+          QUALIFICATION_RESULT: ${{ needs.qualify.result == 'success' && 'success' || 'failure' }}
+        run: node scripts/cf-native-preview.mjs report-preview receipt/preview-receipt.json "$QUALIFICATION_RESULT"
+
+  cleanup:
+    needs: context
+    if: needs.context.outputs.cleanup == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: production
+      deployment: false
+    permissions:
+      contents: read
+      pull-requests: read
+      deployments: write
+    steps:
+      - name: Trusted closed-PR cleanup; no source checkout or build
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Delete only receipt-owned native Preview; preserve parent Worker and buckets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIEW_PR: ${{ needs.context.outputs.pr }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.OPF_GALLERY_ACCOUNT_ID }}
+        run: node scripts/cf-native-preview.mjs cleanup
+
+  failed-attempt:
+    needs: [context, build, upload]
+    if: always() && needs.context.outputs.enabled == 'true' && (needs.build.result != 'success' || needs.upload.result != 'success')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      checks: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Mark this exact source-head attempt failed without accepting a deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIEW_HEAD: ${{ needs.context.outputs.head }}
+          NATIVE_CHECK_ID: ${{ needs.context.outputs.check }}
+          PREVIEW_PR: ${{ needs.context.outputs.pr }}
+        run: node scripts/cf-native-preview.mjs fail-check "$PREVIEW_HEAD" "$NATIVE_CHECK_ID"

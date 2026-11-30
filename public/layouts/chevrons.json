@@ -1,0 +1,46 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "chevrons",
+  "name": "Chevrons",
+  "summary": "Stages in order, as a row of chevrons.",
+  "tags": [
+    "Groups of items"
+  ],
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "name": "body",
+      "accepts": [
+        "list"
+      ],
+      "max": 1,
+      "arrangement": "chevrons"
+    }
+  ],
+  "description": "Show 1 to 8 stages that follow one another, each leading into the next. Write one short list entry per stage, in order; a word or two reads best inside a chevron.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/chevrons.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/chevrons",
+    "label": "Chevrons",
+    "category": "Groups of items",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "chevrons",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: list"
+      }
+    ],
+    "spatialCategory": "1 regions",
+    "contentTypeTags": [
+      "list"
+    ]
+  }
+}

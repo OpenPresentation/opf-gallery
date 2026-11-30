@@ -1,0 +1,45 @@
+---
+// Ported from the Next.js page app/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import type { CSSProperties } from "react";
+import "@/styles/home-preview-fonts.css";
+import { getThemeBySlug, getThemePreview } from "@/lib/reference-data";
+import { Header } from "@/components/header";
+import { Hero } from "@/components/hero";
+import Footer from "@/src/components/Footer.astro";
+import { ThemesSection } from "@/components/home/themes-section";
+import { ColorSchemesSection } from "@/components/home/color-schemes-section";
+import { TypeSection } from "@/components/home/type-section";
+import { LayoutsSection } from "@/components/home/layouts-section";
+import { NarrativesSection } from "@/components/home/narratives-section";
+import { CatalogSection } from "@/components/home/catalog-section";
+import { AgentsSection } from "@/components/home/agents-section";
+
+const metadata: PageMetadata = {};
+
+const minimal = getThemePreview(getThemeBySlug("minimal")!);
+const minimalColors = {
+    "--minimal-background": minimal.background,
+    "--minimal-text": minimal.text,
+    "--minimal-accent": minimal.accent,
+    "--minimal-muted": minimal.text,
+  } as CSSProperties;
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main style={minimalColors}>
+        <Hero />
+        <ThemesSection />
+        <ColorSchemesSection />
+        <TypeSection />
+        <LayoutsSection />
+        <NarrativesSection />
+        <CatalogSection />
+        <AgentsSection />
+      </main>
+      <Footer />
+    
+</Base>

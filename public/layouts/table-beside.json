@@ -1,0 +1,71 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "table-beside",
+  "name": "Table beside",
+  "summary": "A table with commentary beside it.",
+  "tags": [
+    "Visuals"
+  ],
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "direction": "row",
+      "regions": [
+        {
+          "name": "body",
+          "size": 3,
+          "accepts": [
+            "table"
+          ],
+          "max": 1
+        },
+        {
+          "name": "aside",
+          "size": 2,
+          "accepts": [
+            "text",
+            "list",
+            "metric",
+            "quote"
+          ],
+          "role": "supporting",
+          "flow": "column"
+        }
+      ]
+    }
+  ],
+  "description": "Place a table beside its interpretation. Use the supporting text to explain the conclusion without repeating every cell.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/table-beside.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/table-beside",
+    "label": "Table beside",
+    "category": "Visuals",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "table-beside",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: table"
+      },
+      {
+        "role": "supporting",
+        "placeholder": "aside: text, list, metric, quote"
+      }
+    ],
+    "spatialCategory": "2 regions",
+    "contentTypeTags": [
+      "table",
+      "text",
+      "list",
+      "metric",
+      "quote"
+    ]
+  }
+}

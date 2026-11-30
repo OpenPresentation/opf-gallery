@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-armenian",
+  "name": "Noto Sans Armenian",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "hy"
+  ],
+  "major": "Noto Sans Armenian",
+  "minor": "Noto Sans Armenian",
+  "textSample": "Սա հիանալի է",
+  "type": "sans-serif",
+  "description": "Noto Sans Armenian is a sans serif OPF font scheme for complex script presentations, using Noto Sans Armenian for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-armenian",
+    "heading": "Noto Sans Armenian",
+    "body": "Noto Sans Armenian",
+    "style": "Noto Sans Armenian",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "Սա հիանալի է",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Armenian\", sans-serif",
+    "bodyStack": "\"Noto Sans Armenian\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Armenian",
+      "Noto Sans Armenian"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-armenian@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Armenian typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

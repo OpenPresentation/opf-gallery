@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "malgun-gothic",
+  "name": "Malgun Gothic",
+  "app": "powerpoint",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "ko"
+  ],
+  "major": "Malgun Gothic",
+  "minor": "Malgun Gothic",
+  "textSample": "이것은 맑은 고딕 폰트로 쓰여졌습니다",
+  "type": "sans-serif",
+  "description": "Malgun Gothic is a sans serif OPF font scheme for East Asian presentations, using Malgun Gothic for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/malgun-gothic",
+    "heading": "Malgun Gothic",
+    "body": "Malgun Gothic",
+    "style": "Malgun Gothic",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "이것은 맑은 고딕 폰트로 쓰여졌습니다",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Malgun Gothic\", sans-serif",
+    "bodyStack": "\"Malgun Gothic\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Decks that need reliable Korean rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

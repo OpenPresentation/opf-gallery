@@ -1,0 +1,40 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "montserrat",
+  "name": "Montserrat",
+  "app": "google-slides",
+  "scriptGroup": "latin",
+  "languages": [],
+  "major": "Montserrat",
+  "minor": "Montserrat",
+  "textSample": "This is beautiful",
+  "type": "sans-serif",
+  "description": "Montserrat is a sans serif OPF font scheme for Latin presentations, using Montserrat for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/montserrat",
+    "heading": "Montserrat",
+    "body": "Montserrat",
+    "style": "Montserrat",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Latin",
+    "sampleText": "This is beautiful",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Montserrat\", sans-serif",
+    "bodyStack": "\"Montserrat\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Montserrat",
+      "Montserrat"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource-variable/montserrat@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Business presentations, product decks, sales narratives, internal strategy, and general-purpose slides.",
+    "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
+  }
+}

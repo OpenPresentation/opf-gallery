@@ -1,0 +1,144 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/themes/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { ArrowRight } from "lucide-react";
+import { CatalogItemActions } from "@/components/catalog-item-actions";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { ThemeSlideMock } from "@/components/theme-slide-mock";
+import {
+  getThemeRouteSlug,
+  themeBestPractices,
+  themeItems,
+  type ThemeItem,
+} from "@/lib/reference-data";
+import { ThemePreview } from "@/src/page-parts/themes";
+
+const metadata: PageMetadata = {
+  title: "Themes | OPF Design Reference",
+  description:
+    "Browse OPF themes for presentations. Each theme composes a color scheme, font scheme, background, and default layout into a complete visual system.",
+  alternates: { canonical: "/themes" },
+  openGraph: {
+    title: `Themes | ${site.name}`,
+    description:
+      "Complete OPF design themes with composed color, font, background, and layout references.",
+    url: `${site.origin}/themes`,
+    type: "website",
+  },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <section>
+          <div class="wrap">
+            <div class="mb-12 max-w-3xl">
+              <p class="mb-2 text-sm uppercase tracking-widest text-accent">
+                Themes
+              </p>
+              <h1 class="mb-6 font-serif text-4xl text-foreground text-balance md:text-5xl">
+                Complete Visual Systems
+              </h1>
+              <p class="text-lg leading-relaxed text-muted-foreground">
+                Themes bundle OPF design decisions into one named reference. Each
+                theme connects a color scheme, font scheme, background, and default
+                layout so humans and AI agents can start from a coherent system.
+              </p>
+              <p class="mt-4 text-sm leading-relaxed text-muted-foreground">
+                A theme can also list <strong class="font-medium text-foreground">variants</strong>: light, dark and
+                accent-order alternatives that are maps over its one color scheme (from core 0.23.0), applied with{" "}
+                <code class="font-mono text-foreground">design.variant</code> for a deck or a single slide. A variant is
+                never a second scheme, so a dark variant needs no separate theme.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+              {themeItems.map((theme) => {
+                const routeSlug = getThemeRouteSlug(theme);
+
+                return (
+                  <div >
+                  <a
+                    href={`/themes/${routeSlug}`}
+                    class="group block rounded-lg border border-border bg-card transition-all duration-300 hover:border-accent/20 hover:shadow-lg"
+                  >
+                    <ThemePreview theme={theme} />
+                    <div class="p-5">
+                      <div class="mb-2 flex items-start justify-between gap-4">
+                        <div>
+                          <h2 class="font-medium text-foreground group-hover:text-accent transition-colors">
+                            {theme.name}
+                          </h2>
+                          <p class="mt-1 text-xs font-mono text-muted-foreground">
+                            {routeSlug}
+                          </p>
+                        </div>
+                        <ArrowRight
+                          className="mt-1 h-4 w-4 flex-shrink-0 text-muted-foreground transition-all group-hover:translate-x-1 group-hover:text-accent"
+                          aria-hidden="true"
+                        />
+                      </div>
+                      <p class="mb-4 text-sm leading-relaxed text-muted-foreground">
+                        {theme.description}
+                      </p>
+                      <div class="grid grid-cols-2 gap-2 text-xs text-muted-foreground">
+                        <span title="Color scheme">
+                          <span class="sr-only">Colors: </span>
+                          {theme.colorScheme}
+                        </span>
+                        <span title="Font scheme">
+                          <span class="sr-only">Fonts: </span>
+                          {theme.fontScheme}
+                        </span>
+                        <span title="Background">
+                          <span class="sr-only">Background: </span>
+                          {theme.background}
+                        </span>
+                        <span>{theme.dimensions}</span>
+                      </div>
+                    </div>
+                  </a>
+                  <CatalogItemActions dimension="themes" slug={routeSlug} />
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        <section class="mt-16">
+          <div class="wrap">
+            <section class="rounded-lg bg-muted/30 p-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Theme Best Practices
+              </h2>
+              <div class="grid grid-cols-1 gap-6 sm:grid-cols-3">
+                {themeBestPractices.map((practice, index) => (
+                  <div  class="flex items-start gap-3">
+                    <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs text-accent">
+                      {index + 1}
+                    </span>
+                    <div>
+                      <h3 class="mb-1 font-medium text-foreground">
+                        {practice.title}
+                      </h3>
+                      <p class="text-sm leading-relaxed text-muted-foreground">
+                        {practice.description}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    
+</Base>

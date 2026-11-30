@@ -1,0 +1,178 @@
+name: Validate gallery registry
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-gallery-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/validate-gallery-registry.yml"
+      - "data/**"
+      - "src/**"
+      - "cloudflare/**"
+      - "lib/**"
+      - "components/**"
+      - "scripts/verify-registry-gallery-parity.mjs"
+      - "scripts/import-font-replacements.mjs"
+      - "scripts/validate-remote-registry.mjs"
+      - "scripts/validate-remote-gallery-opf.mjs"
+      - "scripts/verify-registry-web-smoke.mjs"
+      - "scripts/verify-sitemap-prod-counts.mjs"
+      - "scripts/verify-index-prod-links.mjs"
+      - "scripts/lighthouse-prod-sample.mjs"
+      - "public/opf-editor/**"
+      - "tests/**"
+      - "vitest.config.ts"
+      - "pnpm-lock.yaml"
+      - "package.json"
+      - "astro.config.mjs"
+      - "scripts/verify-editor-entry.mjs"
+      - "scripts/build-opf-catalog.mjs"
+      - "scripts/check-core-catalog.mjs"
+      - "public/*/*.json"
+      - "scripts/check-font-hotlinks.mjs"
+      - "scripts/check-font-hotlinks.test.mjs"
+      - "scripts/font-hotlink-allowlist.json"
+      - "styles/**"
+      # The trusted Preview and production pipeline: a change to it is validated on main and then exercised by a
+      # production deploy of unchanged content when it merges, not later inside someone else's change.
+      - "scripts/cf-*.mjs"
+      - "scripts/cf-native-preview.json"
+      - "scripts/fixtures/cf-*"
+      - ".github/workflows/cloudflare-deploy.yml"
+      - ".github/workflows/cf-native-preview.yml"
+      - ".github/workflows/production-checks.yml"
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      force_prod_registry_parity:
+        description: "After the Cloudflare deploy — compare data/*.json to live registry.json"
+        type: choice
+        options: ["no", "yes"]
+        default: "no"
+
+jobs:
+  verify:
+    # RR-40: a fixed image; ubuntu-latest moves to Ubuntu 26 from 2026-10-19. Move to the next LTS in its own PR.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: 10.33.2
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "24"
+          cache: "pnpm"
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck
+        run: pnpm lint
+
+      - name: Font hotlink guard (FF-31)
+        run: pnpm check:font-hotlinks
+
+      - name: Media URLs (RR-20)
+        # Chart previews are served from the built assets at /media/<key>; no Xano host may remain and every key must be in media/manifest.json.
+        run: pnpm check:media-urls
+
+      - name: Deployed-asset fetch retries (the Vercel Ignored Build Step policy is gone with Vercel)
+        run: pnpm test:deployed-editor-fetch
+
+      - name: Package catalog and exact layout preview invariants (RR-84)
+        # Fails only on the gallery's own invariants. No secret: the core package is public.
+        run: pnpm check:core-catalog && pnpm verify:layout-previews && pnpm test:package-catalog
+
+      - name: Published package integrity and security audit
+        run: |
+          # The verifier checks the copied script and lazy font files, so prepare them first (same order as prebuild).
+          pnpm prepare:script-fonts
+          pnpm prepare:lazy-fonts
+          pnpm prepare:editor-wasm
+          pnpm verify:published-editor
+          pnpm audit --audit-level high
+
+      - name: Unit tests (catalog invariants, registry, snippets, sitemap, search index)
+        run: |
+          pnpm test
+          {
+            echo "## Unit tests"
+            echo "Ran \`pnpm test\` (Vitest) — local equivalents of the prod sitemap/index/registry checks plus OPF snippet and search-index invariants, caught before deploy."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Registry ↔ gallery parity
+        env:
+          FORCE_VERIFY_GALLERY_REGISTRY_REMOTE: ${{ github.event_name == 'workflow_dispatch' && inputs.force_prod_registry_parity == 'yes' && '1' || '' }}
+        run: |
+          pnpm verify:registry
+          pnpm verify:font-replacements
+          {
+            echo "## Registry ↔ gallery parity"
+            if [ "${FORCE_VERIFY_GALLERY_REGISTRY_REMOTE:-}" = "1" ]; then
+              echo "Included live **registry.json** count check (\`workflow_dispatch\` / \`force_prod_registry_parity=yes\`)."
+            elif [ "${CI:-}" = "true" ]; then
+              echo "Skipped live **registry.json** in CI (push/PR). After deploy: **Run workflow** with \`force_prod_registry_parity=yes\`."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Production build (postbuild scans output for font CDN references)
+        run: pnpm build
+
+      - name: Browser editor workflow
+        run: |
+          pnpm exec playwright install --with-deps chromium
+          pnpm test:e2e
+
+      - name: Preserve browser failure evidence
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: browser-failures
+          path: test-results/
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Built editor entry URLs and assets
+        run: |
+          pnpm exec wrangler dev --ip 127.0.0.1 --port 3135 > /tmp/gallery-editor-server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 60); do
+            if curl --fail --silent http://127.0.0.1:3135/editor > /dev/null; then break; fi
+            sleep 1
+          done
+          GALLERY_BASE=http://127.0.0.1:3135 pnpm verify:editor-entry
+
+      # RR-49: the checks of the live site (production gallery smoke, Lighthouse, remote validate) moved to the Production checks
+      # workflow, which runs when the Production deployment succeeds instead of racing it on a push. The two sitemap/index
+      # steps below stay a manual option of this workflow.
+      - name: Prod sitemap registry URL counts
+        if: github.event_name == 'workflow_dispatch' && inputs.force_prod_registry_parity == 'yes'
+        run: |
+          pnpm verify:sitemap-prod-counts
+          {
+            echo "## Prod sitemap (registry dimensions)"
+            echo "Fetched **sitemap.xml** and matched per-dimension \`<loc>\` counts to \`data/*.json\` — see \`scripts/verify-sitemap-prod-counts.mjs\`."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Prod index pages link all registry slugs
+        if: github.event_name == 'workflow_dispatch' && inputs.force_prod_registry_parity == 'yes'
+        run: |
+          pnpm verify:index-prod-links
+          {
+            echo "## Prod index pages (registry dimensions)"
+            echo "Fetched each category index HTML on **opf.gallery** and matched linked detail slugs to \`data/*.json\` — see \`scripts/verify-index-prod-links.mjs\`."
+          } >> "$GITHUB_STEP_SUMMARY"

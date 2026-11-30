@@ -1,0 +1,37 @@
+<svg aria-label="Radar with Markers" aria-roledescription="slide" height="720" role="group" viewBox="33.6 86.92 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#011842" height="682.2" opacity="1" width="1212.8" x="33.6" y="86.92"/>
+<g><path d="M 640 379.425 L 674.362 393.658 L 688.595 428.02 L 674.362 462.382 L 640 476.615 L 605.638 462.382 L 591.405 428.02 L 605.638 393.658 Z" fill="none" stroke="#434343" stroke-width="1.333"/>
+<path d="M 640 330.83 L 708.724 359.296 L 737.19 428.02 L 708.724 496.744 L 640 525.21 L 571.276 496.744 L 542.81 428.02 L 571.276 359.296 Z" fill="none" stroke="#434343" stroke-width="1.333"/>
+<path d="M 640 282.235 L 743.086 324.934 L 785.785 428.02 L 743.086 531.106 L 640 573.805 L 536.914 531.106 L 494.215 428.02 L 536.914 324.934 Z" fill="none" stroke="#434343" stroke-width="1.333"/>
+<path d="M 640 233.64 L 777.447 290.573 L 834.38 428.02 L 777.447 565.467 L 640 622.4 L 502.553 565.467 L 445.62 428.02 L 502.553 290.573 Z" fill="none" stroke="#434343" stroke-width="1.333"/>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="640" y1="428.02" y2="233.64"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="640" xml:space="preserve" y="218.44">Q1 2024</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="777.447" y1="428.02" y2="290.573"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="783.104" xml:space="preserve" y="277.716">Q2 2024</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="834.38" y1="428.02" y2="428.02"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="842.38" xml:space="preserve" y="435.82">Q3 2024</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="777.447" y1="428.02" y2="565.467"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="783.104" xml:space="preserve" y="593.924">Q4 2024</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="640" y1="428.02" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="640" xml:space="preserve" y="653.2">Q1 2025</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="502.553" y1="428.02" y2="565.467"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="496.896" xml:space="preserve" y="593.924">Q2 2025</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="445.62" y1="428.02" y2="428.02"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="437.62" xml:space="preserve" y="435.82">Q3 2025</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="502.553" y1="428.02" y2="290.573"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="496.896" xml:space="preserve" y="277.716">Q4 2025</text></g>
+<path d="M 640 387.361 L 714.036 353.984 L 816.439 428.02 L 682.872 470.892 L 640 473.126 L 532.583 535.437 L 459.095 428.02 L 606.136 394.156 Z" fill="none" stroke="#3189C3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.667"/>
+<circle cx="640" cy="387.361" fill="#3189C3" r="4" stroke="#3189C3" stroke-width="1"/>
+<circle cx="714.036" cy="353.984" fill="#3189C3" r="4" stroke="#3189C3" stroke-width="1"/>
+<circle cx="816.439" cy="428.02" fill="#3189C3" r="4" stroke="#3189C3" stroke-width="1"/>
+<circle cx="682.872" cy="470.892" fill="#3189C3" r="4" stroke="#3189C3" stroke-width="1"/>
+<circle cx="640" cy="473.126" fill="#3189C3" r="4" stroke="#3189C3" stroke-width="1"/>
+<circle cx="532.583" cy="535.437" fill="#3189C3" r="4" stroke="#3189C3" stroke-width="1"/>
+<circle cx="459.095" cy="428.02" fill="#3189C3" r="4" stroke="#3189C3" stroke-width="1"/>
+<circle cx="606.136" cy="394.156" fill="#3189C3" r="4" stroke="#3189C3" stroke-width="1"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="435.82">0</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="387.225">20000</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="338.63">40000</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="290.035">60000</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="241.44">80000</text></g></g>
+</svg>

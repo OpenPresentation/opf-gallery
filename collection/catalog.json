@@ -1,0 +1,19 @@
+{
+  "colorSchemes": {
+    "estuary": {
+      "name": "Estuary",
+      "accent1": "#0B716D",
+      "accent2": "#D78939",
+      "accent3": "#547297",
+      "accent4": "#7A5E82",
+      "accent5": "#9A604A",
+      "accent6": "#65754C",
+      "dark1": "#182D35",
+      "dark2": "#334E55",
+      "light1": "#FFFFFF",
+      "light2": "#E6F3EF",
+      "hyperlink": "#005B78",
+      "followedHyperlink": "#67497A"
+    }
+  }
+}

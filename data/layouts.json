@@ -1,0 +1,2202 @@
+{
+  "category": "layouts",
+  "source": {
+    "name": "@openpresentation/gallery",
+    "generated": true,
+    "instruction": "Edit OPF records in packages/gallery of OpenPresentation/opf; edit presentation fields in data/catalog-display.json."
+  },
+  "items": [
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Cover",
+      "summary": "The opening slide: title, subtitle and an optional picture.",
+      "tags": [
+        "Openers and closers"
+      ],
+      "design": {
+        "titleAlignment": "start",
+        "contentAlignment": "start"
+      },
+      "direction": "row",
+      "regions": [
+        {
+          "name": "title",
+          "anchor": "bottom",
+          "rule": true
+        },
+        {
+          "name": "media",
+          "accepts": [
+            "image",
+            "video"
+          ],
+          "role": "media",
+          "max": 1,
+          "bleed": true
+        }
+      ],
+      "description": "Open a presentation with its subject and a short introduction. Add a picture when it helps establish the context.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/cover.svg"
+      },
+      "id": "cover",
+      "label": "Cover",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "cover",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "media: image, video"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "video"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Section",
+      "summary": "A divider between parts: the section title and an optional subtitle.",
+      "tags": [
+        "Openers and closers"
+      ],
+      "design": {
+        "titleAlignment": "start",
+        "contentAlignment": "start",
+        "variant": "accent1"
+      },
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title",
+          "size": 1,
+          "anchor": "bottom",
+          "rule": true
+        }
+      ],
+      "description": "Introduce the next part of a presentation. Use the subtitle to connect the new section to the overall argument.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/section.svg"
+      },
+      "id": "section",
+      "label": "Section",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "section",
+      "groupDefault": true,
+      "zones": [],
+      "spatialCategory": "0 regions",
+      "contentTypeTags": []
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Agenda",
+      "summary": "What the talk covers: the parts, as one list that flows into columns when long.",
+      "tags": [
+        "Openers and closers"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list",
+            "text"
+          ],
+          "flow": "column",
+          "arrangement": "numbered",
+          "anchor": "middle"
+        }
+      ],
+      "description": "Set expectations by listing the parts of a talk. Longer agendas flow across columns while preserving their order.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/agenda.svg"
+      },
+      "id": "agenda",
+      "label": "Agenda",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "agenda",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list, text"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list",
+        "text"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Statement",
+      "summary": "One message, large and alone.",
+      "tags": [
+        "Openers and closers"
+      ],
+      "design": {
+        "titleAlignment": "start",
+        "contentAlignment": "start",
+        "variant": "surface"
+      },
+      "direction": "column",
+      "anchor": "middle",
+      "regions": [
+        {
+          "name": "title",
+          "rule": true
+        },
+        {
+          "name": "body",
+          "size": "auto",
+          "accepts": [
+            "text",
+            "quote",
+            "metric"
+          ],
+          "max": 1
+        }
+      ],
+      "description": "Give one important assertion room to stand alone. Keep supporting detail on a following slide.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/statement.svg"
+      },
+      "id": "statement",
+      "label": "Statement",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "statement",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: text, quote, metric"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "text",
+        "quote",
+        "metric"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Closing",
+      "summary": "The last slide: thanks, the call to action and contact details.",
+      "tags": [
+        "Openers and closers"
+      ],
+      "design": {
+        "titleAlignment": "start",
+        "contentAlignment": "start",
+        "imageFit": "contain",
+        "variant": "brand"
+      },
+      "direction": "column",
+      "anchor": "bottom",
+      "regions": [
+        {
+          "name": "title",
+          "rule": true
+        },
+        {
+          "name": "body",
+          "size": "auto",
+          "accepts": [
+            "text",
+            "list",
+            "image"
+          ],
+          "role": "supporting",
+          "flow": "auto"
+        }
+      ],
+      "description": "End with the action the audience should take. Include contact details or a brief thank-you when useful.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/closing.svg"
+      },
+      "id": "closing",
+      "label": "Closing",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "closing",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "supporting",
+          "placeholder": "body: text, list, image"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "text",
+        "list",
+        "image"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Text",
+      "summary": "Prose. Several blocks sit side by side when short and stack when long.",
+      "tags": [
+        "Text"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "text",
+            "list",
+            "quote",
+            "code",
+            "group"
+          ],
+          "flow": "auto"
+        }
+      ],
+      "description": "Explain one idea in continuous prose. Use paragraphs or flowing blocks for detail that needs to be read in sequence.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/text.svg"
+      },
+      "id": "text",
+      "label": "Text",
+      "category": "Text",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "text",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: text, list, quote, code, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "text",
+        "list",
+        "quote",
+        "code"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "List",
+      "summary": "Bulleted or numbered points; one long list flows into columns.",
+      "tags": [
+        "Text"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list",
+            "text",
+            "group"
+          ],
+          "flow": "auto"
+        }
+      ],
+      "description": "Present several related points in a clear sequence. Use bullets for independent points or numbered items for an ordered list.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/list.svg"
+      },
+      "id": "list",
+      "label": "List",
+      "category": "Text",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "list",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list, text, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list",
+        "text"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Quote",
+      "summary": "One or more quotations with attribution and photo.",
+      "tags": [
+        "Text"
+      ],
+      "design": {
+        "variant": "surface"
+      },
+      "direction": "column",
+      "anchor": "middle",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "size": "auto",
+          "accepts": [
+            "quote",
+            "group"
+          ],
+          "flow": "grid"
+        }
+      ],
+      "description": "Highlight a quotation and its source. Use the attribution to explain who said it and why their perspective matters.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/quote.svg"
+      },
+      "id": "quote",
+      "label": "Quote",
+      "category": "Text",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "quote",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: quote, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "quote"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Two columns",
+      "summary": "Two independent columns of any content.",
+      "tags": [
+        "Text"
+      ],
+      "design": {
+        "imageFit": "contain",
+        "contentBox": true
+      },
+      "direction": "column",
+      "anchor": "middle",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "direction": "row",
+          "regions": [
+            {
+              "name": "first",
+              "accepts": [
+                "text",
+                "list",
+                "quote",
+                "code",
+                "image",
+                "shape",
+                "video",
+                "chart",
+                "table",
+                "metric",
+                "timeline",
+                "group",
+                "diagram"
+              ],
+              "max": 1
+            },
+            {
+              "name": "second",
+              "accepts": [
+                "text",
+                "list",
+                "quote",
+                "code",
+                "image",
+                "shape",
+                "video",
+                "chart",
+                "table",
+                "metric",
+                "timeline",
+                "group",
+                "diagram"
+              ],
+              "max": 1
+            }
+          ]
+        }
+      ],
+      "description": "Place two bodies of content beside each other. Use it for paired explanations or an argument with supporting evidence. Pictures remain visible in full unless an explicit fit overrides the layout default.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/two-column.svg"
+      },
+      "id": "two-column",
+      "label": "Two columns",
+      "category": "Text",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "two-column",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "first: text, list, quote, code, image, shape, video, chart, table, metric, timeline, group, diagram"
+        },
+        {
+          "role": "primary",
+          "placeholder": "second: text, list, quote, code, image, shape, video, chart, table, metric, timeline, group, diagram"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "text",
+        "list",
+        "quote",
+        "code",
+        "image",
+        "shape",
+        "video",
+        "chart",
+        "table",
+        "metric",
+        "timeline",
+        "diagram"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Three columns",
+      "summary": "Three independent columns of any content.",
+      "tags": [
+        "Text"
+      ],
+      "design": {
+        "imageFit": "contain",
+        "contentBox": true
+      },
+      "direction": "column",
+      "anchor": "middle",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "direction": "row",
+          "regions": [
+            {
+              "name": "first",
+              "accepts": [
+                "text",
+                "list",
+                "quote",
+                "code",
+                "image",
+                "shape",
+                "video",
+                "chart",
+                "table",
+                "metric",
+                "timeline",
+                "group",
+                "diagram"
+              ],
+              "max": 1
+            },
+            {
+              "name": "second",
+              "accepts": [
+                "text",
+                "list",
+                "quote",
+                "code",
+                "image",
+                "shape",
+                "video",
+                "chart",
+                "table",
+                "metric",
+                "timeline",
+                "group",
+                "diagram"
+              ],
+              "max": 1
+            },
+            {
+              "name": "third",
+              "accepts": [
+                "text",
+                "list",
+                "quote",
+                "code",
+                "image",
+                "shape",
+                "video",
+                "chart",
+                "table",
+                "metric",
+                "timeline",
+                "group",
+                "diagram"
+              ],
+              "max": 1
+            }
+          ]
+        }
+      ],
+      "description": "Place three independent bodies of content beside each other. Keep equivalent comparisons parallel and use fewer columns when content needs more width. Pictures remain visible in full unless an explicit fit overrides the layout default.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/three-column.svg"
+      },
+      "id": "three-column",
+      "label": "Three columns",
+      "category": "Text",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "three-column",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "first: text, list, quote, code, image, shape, video, chart, table, metric, timeline, group, diagram"
+        },
+        {
+          "role": "primary",
+          "placeholder": "second: text, list, quote, code, image, shape, video, chart, table, metric, timeline, group, diagram"
+        },
+        {
+          "role": "primary",
+          "placeholder": "third: text, list, quote, code, image, shape, video, chart, table, metric, timeline, group, diagram"
+        }
+      ],
+      "spatialCategory": "3 regions",
+      "contentTypeTags": [
+        "text",
+        "list",
+        "quote",
+        "code",
+        "image",
+        "shape",
+        "video",
+        "chart",
+        "table",
+        "metric",
+        "timeline",
+        "diagram"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Pillars",
+      "summary": "Related ideas arranged in equal columns.",
+      "tags": [
+        "Groups of items"
+      ],
+      "design": {
+        "contentBox": true,
+        "listBullet": "none"
+      },
+      "direction": "column",
+      "anchor": "middle",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "text",
+            "list",
+            "metric",
+            "image",
+            "group"
+          ],
+          "flow": "grid"
+        }
+      ],
+      "description": "Show the main themes or principles behind an idea. Give each item a short heading and a comparable amount of detail.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/pillars.svg"
+      },
+      "id": "pillars",
+      "label": "Pillars",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "pillars",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: text, list, metric, image, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "text",
+        "list",
+        "metric",
+        "image"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Comparison",
+      "summary": "Two options side by side (before and after, pros and cons, us and them), with an optional verdict.",
+      "tags": [
+        "Groups of items"
+      ],
+      "design": {
+        "contentBox": false
+      },
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "direction": "row",
+          "size": "auto",
+          "regions": [
+            {
+              "name": "first",
+              "accepts": [
+                "text",
+                "list",
+                "metric",
+                "image",
+                "chart",
+                "table",
+                "group",
+                "diagram"
+              ],
+              "max": 1
+            },
+            {
+              "name": "second",
+              "accepts": [
+                "text",
+                "list",
+                "metric",
+                "image",
+                "chart",
+                "table",
+                "group",
+                "diagram"
+              ],
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "aside",
+          "size": "auto",
+          "accepts": [
+            "text"
+          ],
+          "role": "supporting",
+          "max": 1
+        }
+      ],
+      "description": "Compare alternatives using parallel information. Keep the same criteria and level of detail for every option.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/comparison.svg"
+      },
+      "id": "comparison",
+      "label": "Comparison",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "comparison",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "first: text, list, metric, image, chart, table, group, diagram"
+        },
+        {
+          "role": "primary",
+          "placeholder": "second: text, list, metric, image, chart, table, group, diagram"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "aside: text"
+        }
+      ],
+      "spatialCategory": "3 regions",
+      "contentTypeTags": [
+        "text",
+        "list",
+        "metric",
+        "image",
+        "chart",
+        "table",
+        "diagram"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Process",
+      "summary": "Steps in order, in one row.",
+      "tags": [
+        "Groups of items"
+      ],
+      "design": {
+        "contentBox": false
+      },
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "timeline",
+            "list",
+            "text",
+            "metric",
+            "group",
+            "diagram"
+          ],
+          "flow": "row",
+          "arrangement": "steps"
+        }
+      ],
+      "description": "Explain an ordered sequence of steps. Give each step a clear action and enough context to understand the transition. A list of 2 to 8 steps of one or two words each draws as boxes joined by arrows.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/process.svg"
+      },
+      "id": "process",
+      "label": "Process",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "process",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: timeline, list, text, metric, group, diagram"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "timeline",
+        "list",
+        "text",
+        "metric",
+        "diagram"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Timeline",
+      "summary": "Dated events or a roadmap along one axis, with optional notes.",
+      "tags": [
+        "Groups of items"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "lead",
+          "size": "auto",
+          "accepts": [
+            "text"
+          ],
+          "role": "supporting",
+          "max": 1
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "timeline",
+            "diagram"
+          ],
+          "flow": "column"
+        },
+        {
+          "name": "aside",
+          "size": "auto",
+          "accepts": [
+            "text",
+            "list",
+            "metric"
+          ],
+          "role": "supporting",
+          "flow": "auto"
+        }
+      ],
+      "description": "Show events or milestones in chronological order. Label each item with a date or stage and a concise description.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/timeline.svg"
+      },
+      "id": "timeline",
+      "label": "Timeline",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "timeline",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "supporting",
+          "placeholder": "lead: text"
+        },
+        {
+          "role": "primary",
+          "placeholder": "body: timeline, diagram"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "aside: text, list, metric"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "text",
+        "timeline",
+        "diagram",
+        "list",
+        "metric"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "FAQ",
+      "summary": "Questions with their answers.",
+      "tags": [
+        "Groups of items"
+      ],
+      "design": {
+        "contentBox": false,
+        "listBullet": "none"
+      },
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list",
+            "text",
+            "group"
+          ],
+          "flow": "column"
+        }
+      ],
+      "description": "Answer the questions an audience is likely to ask. Pair each question with a direct answer and group related questions together.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/faq.svg"
+      },
+      "id": "faq",
+      "label": "FAQ",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "faq",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list, text, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list",
+        "text"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Pyramid",
+      "summary": "Levels that build on each other, as a pyramid, the first at the top.",
+      "tags": [
+        "Groups of items"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list"
+          ],
+          "max": 1,
+          "arrangement": "pyramid"
+        }
+      ],
+      "description": "Show a hierarchy of 1 to 8 levels, from the narrow top (the peak, the few, the goal) to the broad base (the foundation, the many). Write one short list entry per level, the top level first.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/pyramid.svg"
+      },
+      "id": "pyramid",
+      "label": "Pyramid",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "pyramid",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Inverted pyramid",
+      "summary": "Levels that narrow to a point, with the widest first.",
+      "tags": [
+        "Groups of items"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list"
+          ],
+          "max": 1,
+          "arrangement": "inverted-pyramid"
+        }
+      ],
+      "description": "Show 1 to 8 levels narrowing from the broad top (the many, the starting pool) to the tip below (the selected few, the result). Write one short list entry per level in top-to-bottom order. Export uses editable native shapes.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/inverted-pyramid.svg"
+      },
+      "id": "inverted-pyramid",
+      "label": "Inverted pyramid",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "inverted-pyramid",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Matrix",
+      "summary": "Four parts of a whole, as the quadrants of a square beside the title.",
+      "tags": [
+        "Groups of items"
+      ],
+      "design": {
+        "titlePosition": "start"
+      },
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list"
+          ],
+          "max": 1,
+          "arrangement": "matrix"
+        }
+      ],
+      "description": "Show four parts that together make a whole, or the four cases of two choices, as a 2 x 2 matrix. Write four short list entries, in the order top left, top right, bottom left, bottom right; another count is drawn as a grid of cards.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/matrix.svg"
+      },
+      "id": "matrix",
+      "label": "Matrix",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "matrix",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Cycle",
+      "summary": "Steps that repeat, as a loop of nodes with arrows beside the title.",
+      "tags": [
+        "Groups of items"
+      ],
+      "design": {
+        "titlePosition": "start"
+      },
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list"
+          ],
+          "max": 1,
+          "arrangement": "cycle"
+        }
+      ],
+      "description": "Show 2 to 8 steps that repeat, where the last leads back to the first (a review loop, a product lifecycle, a feedback cycle). Write one short list entry per step, in order; the first is drawn at the top and the rest clockwise, with an arrow from each to the next.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/cycle.svg"
+      },
+      "id": "cycle",
+      "label": "Cycle",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "cycle",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Chevrons",
+      "summary": "Stages in order, as a row of chevrons.",
+      "tags": [
+        "Groups of items"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list"
+          ],
+          "max": 1,
+          "arrangement": "chevrons"
+        }
+      ],
+      "description": "Show 1 to 8 stages that follow one another, each leading into the next. Write one short list entry per stage, in order; a word or two reads best inside a chevron.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/chevrons.svg"
+      },
+      "id": "chevrons",
+      "label": "Chevrons",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "chevrons",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Vertical process",
+      "summary": "Steps in order, as boxes joined by arrows in a column beside the title.",
+      "tags": [
+        "Groups of items"
+      ],
+      "design": {
+        "titlePosition": "start"
+      },
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list"
+          ],
+          "max": 1,
+          "arrangement": "vertical-process"
+        }
+      ],
+      "description": "Show 1 to 8 steps that follow one another from top to bottom, each a box with an arrow to the next, beside the title. Write one short list entry per step, in order.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/vertical-process.svg"
+      },
+      "id": "vertical-process",
+      "label": "Vertical process",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "vertical-process",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Organization chart",
+      "summary": "A single-root team structure, with reporting lines and child depths.",
+      "tags": [
+        "Groups of items"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list"
+          ],
+          "max": 1,
+          "arrangement": "org-chart"
+        }
+      ],
+      "description": "Show one organization or reporting tree with 1 to 8 short entries. Use one list: the first entry is the level-zero root and each child sets its zero-based level. Keep parents before their children, without skipping a depth. Mark an assistant with \"assistant\": true among its manager's reports; separate roots need a diagram instead, and unsupported trees retain the complete list with a finding.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/org-chart.svg"
+      },
+      "id": "org-chart",
+      "label": "Organization chart",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "org-chart",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Hierarchy",
+      "summary": "A single-root hierarchy drawn as connected pairs of rounded cards.",
+      "tags": [
+        "Groups of items"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list"
+          ],
+          "max": 1,
+          "arrangement": "hierarchy"
+        }
+      ],
+      "description": "Show a classification or work breakdown with 1 to 8 short entries. Use one list: the first entry is the level-zero root and each child sets its zero-based level. Keep parents before children and do not skip a depth. Unsupported forests, jumps, descriptions or long labels retain the complete list with a finding instead of changing relationships or shrinking text.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/hierarchy.svg"
+      },
+      "id": "hierarchy",
+      "label": "Hierarchy",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "hierarchy",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Venn",
+      "summary": "One to seven overlapping sets, with one short label per set.",
+      "tags": [
+        "Groups of items"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "list"
+          ],
+          "max": 1,
+          "arrangement": "venn"
+        }
+      ],
+      "description": "Show overlap among 1 to 7 sets using one flat list of short labels. The list order identifies the sets; no overlap values are implied. One to four sets have labels inside the circles, and five to seven beside them. Long labels, nested entries or unsupported counts retain the complete list with a finding instead of shrinking the text.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/venn.svg"
+      },
+      "id": "venn",
+      "label": "Venn",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "venn",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Metrics",
+      "summary": "One to six headline numbers, with an optional note.",
+      "tags": [
+        "Numbers"
+      ],
+      "design": {
+        "contentAlignment": "center"
+      },
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "metric",
+            "group"
+          ],
+          "flow": "grid",
+          "anchor": "middle"
+        },
+        {
+          "name": "aside",
+          "size": "auto",
+          "accepts": [
+            "text",
+            "list"
+          ],
+          "role": "supporting",
+          "max": 1
+        }
+      ],
+      "description": "Highlight a small set of important numbers. Give each number a label and the context needed to interpret it.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/metrics.svg"
+      },
+      "id": "metrics",
+      "label": "Metrics",
+      "category": "Numbers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "metrics",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: metric, group"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "aside: text, list"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "metric",
+        "text",
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Scorecard",
+      "summary": "Headline measures with their targets and status.",
+      "tags": [
+        "Numbers"
+      ],
+      "design": {
+        "contentBox": true
+      },
+      "direction": "column",
+      "anchor": "middle",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "metric",
+            "text",
+            "list",
+            "group"
+          ],
+          "flow": "grid",
+          "metrics": "tile"
+        }
+      ],
+      "description": "Summarize performance across comparable measures. State the criteria consistently so the audience can assess the result.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/scorecard.svg"
+      },
+      "id": "scorecard",
+      "label": "Scorecard",
+      "category": "Numbers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "scorecard",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: metric, text, list, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "metric",
+        "text",
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Image",
+      "summary": "One picture, filling the slide or shown whole, under an optional title.",
+      "tags": [
+        "Visuals"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "media",
+          "accepts": [
+            "image",
+            "video",
+            "diagram"
+          ],
+          "role": "media",
+          "max": 1,
+          "bleed": true
+        }
+      ],
+      "description": "Let one picture carry the message. A photo close to the frame's shape fills it with a light crop (at most 7.5% off each edge); any other picture, a diagram or an SVG is shown whole at its own proportions (fit auto). Add a short title or caption to explain what the audience should notice. For a full-bleed crop of any picture, set the image block's fit to cover; to never crop, contain.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/image.svg"
+      },
+      "design": {
+        "imageFit": "auto"
+      },
+      "id": "image",
+      "label": "Image",
+      "category": "Visuals",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "image",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "media: image, video, diagram"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "video",
+        "diagram"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Image beside",
+      "summary": "A picture or video beside text.",
+      "tags": [
+        "Visuals"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "direction": "row",
+          "regions": [
+            {
+              "name": "media",
+              "accepts": [
+                "image",
+                "video",
+                "diagram"
+              ],
+              "role": "media",
+              "max": 1,
+              "anchor": "middle"
+            },
+            {
+              "name": "body",
+              "accepts": [
+                "text",
+                "list",
+                "metric",
+                "quote",
+                "group"
+              ],
+              "flow": "auto",
+              "anchor": "middle"
+            }
+          ]
+        }
+      ],
+      "description": "Explain a visual alongside its supporting text. Use the text to direct attention to the meaningful parts of the image.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/image-beside.svg"
+      },
+      "design": {
+        "imageFit": "contain"
+      },
+      "id": "image-beside",
+      "label": "Image beside",
+      "category": "Visuals",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "image-beside",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "media: image, video, diagram"
+        },
+        {
+          "role": "primary",
+          "placeholder": "body: text, list, metric, quote, group"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "image",
+        "video",
+        "diagram",
+        "text",
+        "list",
+        "metric",
+        "quote"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Gallery",
+      "summary": "One to six framed pictures: a screenshot, a diagram, a photo set.",
+      "tags": [
+        "Visuals"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "image",
+            "video",
+            "group"
+          ],
+          "role": "media",
+          "flow": "grid"
+        }
+      ],
+      "description": "Show several related visuals together. Use consistent captions and ordering to make the relationship between them clear.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/gallery.svg"
+      },
+      "id": "gallery",
+      "label": "Gallery",
+      "category": "Visuals",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "gallery",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "body: image, video, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "video"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Chart",
+      "summary": "One to six charts, with an optional note.",
+      "tags": [
+        "Visuals"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "chart",
+            "group",
+            "diagram"
+          ],
+          "flow": "grid"
+        },
+        {
+          "name": "aside",
+          "size": "auto",
+          "accepts": [
+            "text"
+          ],
+          "role": "supporting",
+          "max": 1
+        }
+      ],
+      "description": "Give a chart enough space to show its evidence. Use the title to state the conclusion and labels to explain the measures.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/chart.svg"
+      },
+      "id": "chart",
+      "label": "Chart",
+      "category": "Visuals",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "chart",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: chart, group, diagram"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "aside: text"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "chart",
+        "diagram",
+        "text"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Chart beside",
+      "summary": "A chart with the takeaway beside it.",
+      "tags": [
+        "Visuals"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "direction": "row",
+          "regions": [
+            {
+              "name": "body",
+              "size": 3,
+              "accepts": [
+                "chart",
+                "diagram"
+              ],
+              "max": 1
+            },
+            {
+              "name": "aside",
+              "size": 2,
+              "accepts": [
+                "text",
+                "list",
+                "metric",
+                "quote",
+                "chart"
+              ],
+              "role": "supporting",
+              "flow": "column",
+              "anchor": "middle"
+            }
+          ]
+        }
+      ],
+      "description": "Pair a chart with an explanation of its result. Keep the text focused on the pattern or decision supported by the data.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/chart-beside.svg"
+      },
+      "id": "chart-beside",
+      "label": "Chart beside",
+      "category": "Visuals",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "chart-beside",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: chart, diagram"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "aside: text, list, metric, quote, chart"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "chart",
+        "diagram",
+        "text",
+        "list",
+        "metric",
+        "quote"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Table",
+      "summary": "A table across the slide, with an optional note.",
+      "tags": [
+        "Visuals"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "table"
+          ],
+          "flow": "column"
+        },
+        {
+          "name": "aside",
+          "size": "auto",
+          "accepts": [
+            "text"
+          ],
+          "role": "supporting",
+          "max": 1
+        }
+      ],
+      "description": "Present structured data that benefits from precise comparison. Use clear row and column headings and concise cell content.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/table.svg"
+      },
+      "id": "table",
+      "label": "Table",
+      "category": "Visuals",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "table",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: table"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "aside: text"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "table",
+        "text"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Table beside",
+      "summary": "A table with commentary beside it.",
+      "tags": [
+        "Visuals"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "direction": "row",
+          "regions": [
+            {
+              "name": "body",
+              "size": 3,
+              "accepts": [
+                "table"
+              ],
+              "max": 1
+            },
+            {
+              "name": "aside",
+              "size": 2,
+              "accepts": [
+                "text",
+                "list",
+                "metric",
+                "quote"
+              ],
+              "role": "supporting",
+              "flow": "column"
+            }
+          ]
+        }
+      ],
+      "description": "Place a table beside its interpretation. Use the supporting text to explain the conclusion without repeating every cell.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/table-beside.svg"
+      },
+      "id": "table-beside",
+      "label": "Table beside",
+      "category": "Visuals",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "table-beside",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: table"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "aside: text, list, metric, quote"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "table",
+        "text",
+        "list",
+        "metric",
+        "quote"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Code",
+      "summary": "Source code with the explanation beside it.",
+      "tags": [
+        "Visuals"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "direction": "row",
+          "regions": [
+            {
+              "name": "body",
+              "size": 3,
+              "accepts": [
+                "code"
+              ],
+              "flow": "column"
+            },
+            {
+              "name": "aside",
+              "size": 2,
+              "accepts": [
+                "text",
+                "list"
+              ],
+              "role": "supporting",
+              "flow": "column",
+              "anchor": "middle"
+            }
+          ]
+        }
+      ],
+      "description": "Show a code example or technical excerpt. Keep the excerpt focused and use the title or caption to explain its purpose.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/code.svg"
+      },
+      "id": "code",
+      "label": "Code",
+      "category": "Visuals",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "code",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: code"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "aside: text, list"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "code",
+        "text",
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Hero",
+      "summary": "A lead message and its supporting points beside a full-height picture.",
+      "tags": [
+        "Mixed"
+      ],
+      "direction": "row",
+      "regions": [
+        {
+          "direction": "column",
+          "size": 3,
+          "regions": [
+            {
+              "name": "title"
+            },
+            {
+              "name": "lead",
+              "size": "auto",
+              "accepts": [
+                "text",
+                "quote",
+                "metric"
+              ],
+              "max": 1
+            },
+            {
+              "name": "body",
+              "accepts": [
+                "text",
+                "list",
+                "metric",
+                "group"
+              ],
+              "role": "supporting",
+              "flow": "auto"
+            }
+          ]
+        },
+        {
+          "name": "media",
+          "size": 2,
+          "accepts": [
+            "image",
+            "video",
+            "diagram"
+          ],
+          "role": "media",
+          "max": 1,
+          "bleed": true
+        }
+      ],
+      "description": "Combine a prominent visual or message with supporting content. Use it when one element should lead the audience into the details.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/hero.svg"
+      },
+      "id": "hero",
+      "label": "Hero",
+      "category": "Mixed",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "hero",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "lead: text, quote, metric"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "body: text, list, metric, group"
+        },
+        {
+          "role": "media",
+          "placeholder": "media: image, video, diagram"
+        }
+      ],
+      "spatialCategory": "3 regions",
+      "contentTypeTags": [
+        "text",
+        "quote",
+        "metric",
+        "list",
+        "image",
+        "video",
+        "diagram"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Dashboard",
+      "summary": "Headline numbers over charts.",
+      "tags": [
+        "Mixed"
+      ],
+      "design": {
+        "contentBox": false
+      },
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "lead",
+          "size": 2,
+          "accepts": [
+            "metric"
+          ],
+          "role": "supporting",
+          "flow": "row"
+        },
+        {
+          "name": "body",
+          "size": 3,
+          "accepts": [
+            "chart",
+            "table"
+          ],
+          "flow": "grid"
+        }
+      ],
+      "description": "Bring several related measures and visuals into one overview. Keep labels and units consistent so the audience can scan the state quickly.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/dashboard.svg"
+      },
+      "id": "dashboard",
+      "label": "Dashboard",
+      "category": "Mixed",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "dashboard",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "supporting",
+          "placeholder": "lead: metric"
+        },
+        {
+          "role": "primary",
+          "placeholder": "body: chart, table"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "metric",
+        "chart",
+        "table"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Team",
+      "summary": "People: photo, name and role cards.",
+      "tags": [
+        "Mixed"
+      ],
+      "design": {
+        "listBullet": "none",
+        "contentBox": true
+      },
+      "direction": "column",
+      "anchor": "middle",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "group",
+            "image",
+            "text",
+            "quote",
+            "list"
+          ],
+          "flow": "grid"
+        }
+      ],
+      "description": "Introduce people and their roles. Use consistent names, descriptions and portraits when available.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/team.svg"
+      },
+      "id": "team",
+      "label": "Team",
+      "category": "Mixed",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "team",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: group, image, text, quote, list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "text",
+        "quote",
+        "list"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Logos",
+      "summary": "Customer, partner or sponsor logos in a grid of up to 12.",
+      "tags": [
+        "Mixed"
+      ],
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "image",
+            "text",
+            "group"
+          ],
+          "role": "media",
+          "flow": "grid",
+          "anchor": "middle",
+          "max": 12
+        }
+      ],
+      "description": "Present organizations, partners or customers as a group. Use a consistent visual scale and add context when the relationship is not obvious.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/logos.svg"
+      },
+      "design": {
+        "imageFit": "contain"
+      },
+      "id": "logos",
+      "label": "Logos",
+      "category": "Mixed",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "logos",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "body: image, text, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "text"
+      ]
+    }
+  ]
+}

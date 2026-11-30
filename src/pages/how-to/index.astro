@@ -1,0 +1,89 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/how-to/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { getAllArticles } from "@/lib/articles";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+
+const metadata: PageMetadata = {
+  title: "How-To Guides | Slide Reference",
+  description:
+    "Practical guides for creating better PowerPoint presentations — layouts, color, typography, and more.",
+  alternates: { canonical: "/how-to" },
+  openGraph: {
+    title: "How-To Guides | Slide Reference",
+    description:
+      "Practical guides for creating better PowerPoint presentations.",
+    url: `${site.origin}/how-to`,
+  },
+};
+
+const articles = getAllArticles();
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pt-8 pb-16">
+        <div class="wrap">
+          <div class="mb-12">
+            <p class="text-sm text-accent font-medium uppercase tracking-widest mb-3">
+              How-To Guides
+            </p>
+            <h1 class="font-serif text-4xl md:text-5xl text-foreground mb-4">
+              Create Better Presentations
+            </h1>
+            <p class="text-lg text-muted-foreground leading-relaxed">
+              Practical techniques for layout, color, typography, and storytelling
+              — everything you need to design slides that communicate clearly.
+            </p>
+          </div>
+
+          {articles.length === 0 ? (
+            <p class="text-muted-foreground">No articles yet.</p>
+          ) : (
+            <ul class="divide-y divide-border">
+              {articles.map((article) => (
+                <li  class="py-8">
+                  <a
+                    href={`/how-to/${article.slug}`}
+                    class="group block"
+                  >
+                    <div class="flex items-start justify-between gap-4">
+                      <div class="min-w-0">
+                        <h2 class="text-xl font-medium text-foreground group-hover:text-accent transition-colors mb-2">
+                          {article.title}
+                        </h2>
+                        <p class="text-muted-foreground leading-relaxed mb-3">
+                          {article.description}
+                        </p>
+                        <div class="flex items-center gap-4 text-xs text-muted-foreground">
+                          {article.publishedAt && (
+                            <time datetime={article.publishedAt}>
+                              {new Date(article.publishedAt).toLocaleDateString(
+                                "en-US",
+                                { year: "numeric", month: "long", day: "numeric" }
+                              )}
+                            </time>
+                          )}
+                          {article.readingTime && (
+                            <span>{article.readingTime}</span>
+                          )}
+                        </div>
+                      </div>
+                      <span class="shrink-0 text-muted-foreground group-hover:text-accent transition-colors mt-1">
+                        →
+                      </span>
+                    </div>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

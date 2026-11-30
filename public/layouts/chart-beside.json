@@ -1,0 +1,75 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "chart-beside",
+  "name": "Chart beside",
+  "summary": "A chart with the takeaway beside it.",
+  "tags": [
+    "Visuals"
+  ],
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "direction": "row",
+      "regions": [
+        {
+          "name": "body",
+          "size": 3,
+          "accepts": [
+            "chart",
+            "diagram"
+          ],
+          "max": 1
+        },
+        {
+          "name": "aside",
+          "size": 2,
+          "accepts": [
+            "text",
+            "list",
+            "metric",
+            "quote",
+            "chart"
+          ],
+          "role": "supporting",
+          "flow": "column",
+          "anchor": "middle"
+        }
+      ]
+    }
+  ],
+  "description": "Pair a chart with an explanation of its result. Keep the text focused on the pattern or decision supported by the data.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/chart-beside.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/chart-beside",
+    "label": "Chart beside",
+    "category": "Visuals",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "chart-beside",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: chart, diagram"
+      },
+      {
+        "role": "supporting",
+        "placeholder": "aside: text, list, metric, quote, chart"
+      }
+    ],
+    "spatialCategory": "2 regions",
+    "contentTypeTags": [
+      "chart",
+      "diagram",
+      "text",
+      "list",
+      "metric",
+      "quote"
+    ]
+  }
+}

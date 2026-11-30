@@ -1,0 +1,131 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/icons/[set]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { CopySnippetButton } from "@/components/copy-snippet-button";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { IconBrowser, type IconTile } from "@/components/icon-browser";
+import { getIconSet, iconSampleDocument, iconSets, iconSvgAttributes, loadIconSet } from "@/lib/icon-sets";
+import { SITE_URL } from "@/lib/reference-data";
+import { PREVIEW, SAMPLE_ICONS } from "@/src/page-parts/icons-set";
+
+export function getStaticPaths() {
+  const params = (() => {
+return iconSets.map((set) => ({ set: set.id }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const set = getIconSet((Astro.params as { set: string }).set);
+if (!set) return {};
+return {
+    title: `${set.name} Icons | OPF Icon Sets`,
+    description: `${set.summary} ${set.iconCount.toLocaleString("en-US")} icons (${set.license}), referenced in OPF as ${set.id}:<name>.`,
+    alternates: { canonical: `/icons/${set.id}` },
+    openGraph: { title: `${set.name} Icons | OPF Icon Sets`, description: set.summary, url: `${SITE_URL}/icons/${set.id}`, type: "website" },
+  };
+})();
+
+const set = getIconSet((Astro.params as { set: string }).set);
+const record = set ? await loadIconSet(set.id) : undefined;
+if (!set || !record) return new Response(null, { status: 404 });
+const svg = iconSvgAttributes(record);
+const initial: IconTile[] = Object.entries(record.icons).slice(0, PREVIEW).map(([name, path]) => ({ set: set.id, name, path }));
+const sample = JSON.stringify(await iconSampleDocument(set, SAMPLE_ICONS), null, 2);
+const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    name: `${set.name} icons`,
+    description: set.summary,
+    url: `${SITE_URL}/icons/${set.id}`,
+    inDefinedTermSet: { "@type": "DefinedTermSet", name: `${site.name} Icon Sets`, url: `${SITE_URL}/icons` },
+    additionalProperty: [
+      { "@type": "PropertyValue", name: "Reference prefix", value: `${set.id}:` },
+      { "@type": "PropertyValue", name: "Icons", value: set.iconCount },
+      { "@type": "PropertyValue", name: "License", value: set.license },
+      { "@type": "PropertyValue", name: "Version", value: set.version },
+    ],
+  };
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <Breadcrumb parent={{ href: "/icons", label: "Icons" }} current={set.name} />
+          <header class="mb-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_360px] lg:items-start">
+            <div class="max-w-3xl">
+              <h1 class="mb-4 text-balance font-serif text-4xl text-foreground md:text-5xl">{set.name}</h1>
+              <p class="mb-4 text-lg leading-relaxed text-muted-foreground">{set.summary}</p>
+              <p class="text-sm leading-relaxed text-muted-foreground">
+                Reference an icon as <code class="font-mono">{set.id}:&lt;name&gt;</code>, for example{" "}
+                <code class="font-mono">{set.id}:rocket</code>. Select an icon below to copy its reference.
+              </p>
+            </div>
+            <dl class="grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2 rounded-lg border border-border bg-card p-5 text-sm">
+              <dt class="text-muted-foreground">Icons</dt>
+              <dd class="text-foreground">{set.iconCount.toLocaleString("en-US")}</dd>
+              <dt class="text-muted-foreground">License</dt>
+              <dd class="text-foreground">{record.license}</dd>
+              <dt class="text-muted-foreground">Source</dt>
+              <dd class="truncate text-foreground">
+                <a href={record.homepage} class="text-accent underline-offset-4 hover:underline" rel="noopener noreferrer">
+                  {record.package}
+                </a>{" "}
+                {record.version}
+              </dd>
+              <dt class="text-muted-foreground">Style</dt>
+              <dd class="text-foreground">
+                {record.style === "stroke" ? `Outline, ${record.strokeWidth ?? 2} px strokes` : "Filled"} on a {record.viewBox[2]} px grid
+              </dd>
+              <dt class="text-muted-foreground">Record</dt>
+              <dd>
+                <a href={set.file} class="font-mono text-xs text-accent underline-offset-4 hover:underline">
+                  {set.file}
+                </a>
+              </dd>
+            </dl>
+          </header>
+
+          <section aria-labelledby="icon-set-browse-heading">
+            <h2 id="icon-set-browse-heading" class="sr-only">
+              {set.name} icons
+            </h2>
+            <IconBrowser client:load sets={[{ id: set.id, name: set.name, file: set.file, svg }]} initial={initial} autoLoad />
+          </section>
+
+          <section class="mt-16 border-t border-border pt-8" aria-labelledby="icon-set-opf-heading">
+            <div class="mb-4 flex flex-wrap items-baseline justify-between gap-4">
+              <h2 id="icon-set-opf-heading" class="font-serif text-2xl text-foreground">
+                OPF Config
+              </h2>
+              <CopySnippetButton client:load snippet={sample} dimension="icons" slug={set.id} />
+            </div>
+            <p class="mb-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+              A list of three entries with {set.name} icons. The deck embeds the three icons it draws (with the set&apos;s license)
+              under <code class="font-mono">catalogs.default.iconSets</code>, so it renders without the icon sets registered.
+            </p>
+            <pre class="max-h-[28rem] overflow-auto rounded-lg border border-border bg-card p-4 font-mono text-xs text-foreground"><code>{sample}</code></pre>
+          </section>
+
+          <section class="mt-12 border-t border-border pt-8" aria-labelledby="icon-set-license-heading">
+            <h2 id="icon-set-license-heading" class="mb-4 font-serif text-2xl text-foreground">
+              License
+            </h2>
+            <p class="mb-3 text-sm text-muted-foreground">{record.copyright}</p>
+            <pre class="max-h-64 overflow-auto whitespace-pre-wrap rounded-lg border border-border bg-card p-4 font-mono text-xs text-muted-foreground">{record.licenseText}</pre>
+          </section>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

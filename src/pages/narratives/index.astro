@@ -1,0 +1,22 @@
+---
+// Ported from the Next.js page app/narratives/page.tsx (D-59). The accordion is the island; header and footer are the
+// shared shell.
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import { NarrativesBrowser } from "@/components/narratives-browser";
+
+const metadata: PageMetadata = {
+  title: "Narratives | OPF Presentation Storytelling Reference",
+  description:
+    "Browse OPF presentation narratives, from problem-solution to business reviews. Compare story structures, beats, and recommended slide layouts.",
+  alternates: { canonical: "/narratives" },
+};
+---
+
+<Base metadata={metadata}>
+  <Header client:load />
+  <NarrativesBrowser client:load />
+  <Footer />
+</Base>

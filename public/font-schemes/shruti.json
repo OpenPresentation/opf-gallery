@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "shruti",
+  "name": "Shruti",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "gu"
+  ],
+  "major": "Shruti",
+  "minor": "Shruti",
+  "textSample": "આ શ્રુતિ ફોન્ટમાં લખાયું છે",
+  "type": "sans-serif",
+  "description": "Shruti is a sans serif OPF font scheme for complex script presentations, using Shruti for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/shruti",
+    "heading": "Shruti",
+    "body": "Shruti",
+    "style": "Shruti",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "આ શ્રુતિ ફોન્ટમાં લખાયું છે",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Shruti\", sans-serif",
+    "bodyStack": "\"Shruti\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Gujarati typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

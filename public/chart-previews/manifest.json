@@ -1,0 +1,150 @@
+{
+  "contract": "opf-gallery-chart-previews/v1",
+  "renderer": {
+    "name": "@openpresentation/opf-render",
+    "version": "0.37.1"
+  },
+  "padding": 24,
+  "charts": {
+    "100pct-stacked-area": {
+      "opf": "7d9977f8f38c48acbfac33b8b427e6fad09886789d992f78cb789c4a076980d0",
+      "svg": "68bd6f8a935debd533728553b19c4cb10a7a5d6f4c19675d61bab7a4a8bd2b37",
+      "diagnostics": {}
+    },
+    "100pct-stacked-bar": {
+      "opf": "119be21bf336b94f2e10f08540ba8efcfae1a0b685d406234296990e3f2eaf7c",
+      "svg": "f800186edb97874e6e2769587dc9cc4336c507852ddb84842b953ea573027888",
+      "diagnostics": {}
+    },
+    "100pct-stacked-column": {
+      "opf": "ab151b6429d75fed5a4b2798acd273eaa1157ba47fcc5c16b2ea4ac36f6c61f0",
+      "svg": "a944e9dea0239a871d83c25cd84f0c162f2eeae08d44b8f7137d82880e2ed048",
+      "diagnostics": {}
+    },
+    "area": {
+      "opf": "d3871bc3f86653ddc175a0b4b22ee67796d2d35c53150cef071873570be67b02",
+      "svg": "9765856ff959fd54fb49d8473c6cd50cd91a49969658d51a5f044868a287a63c",
+      "diagnostics": {}
+    },
+    "bar": {
+      "opf": "c912910877e7f44278c6ef3db1f657ff30534ea09026623edb1b25ac46dde636",
+      "svg": "09f58d6c28d8978cbd6ac59ae1c4163e42a8f95f8649f0b5063974f9fa7045b5",
+      "diagnostics": {}
+    },
+    "box-and-whisker": {
+      "opf": "c668d501808d479fd9485b525ecab615c6b443f81b5d4f0f97e306a0401cc2ea",
+      "svg": "2a2942ed262d3847f94185e07a54a85f26114d993296988a8fa2d128cfdcde72",
+      "diagnostics": {}
+    },
+    "bullet": {
+      "opf": "5046d2927acda22154ff605d9e393f9356bb73a2d64edd6bd1cc15c653c44448",
+      "svg": "a094413631b38cfdab6aa5dc850e6e888a45261fd7a4c67ae584797b3664c173",
+      "diagnostics": {}
+    },
+    "column": {
+      "opf": "6e1bfcb2b814f9aad11120711383ad8030e07021f025b612352bd999a2385287",
+      "svg": "2528196bc8f1f6a14fca15ddb36b4c8f0cf7902d0bed8f457dfb48f6e89a0dbf",
+      "diagnostics": {}
+    },
+    "combo": {
+      "opf": "0fa26cf3aa4f4f1332b56a55819abba5800c88a29b13b603381f92408c7c341c",
+      "svg": "7209c2d2cc65fbe4533bc35d65fbf81c36cfe6653868461af06bb42f08ecc69c",
+      "diagnostics": {}
+    },
+    "doughnut": {
+      "opf": "ff51d8a4f8c786b1156d04a57286c0963f16d9f8fec9be77f7e1c04117a3cbf9",
+      "svg": "06caf73e869074508751b078707df8b11f285269a9737216cc4f29414c6b9fb7",
+      "diagnostics": {}
+    },
+    "filled-radar": {
+      "opf": "79bac24a8b068226cdc37b11c4011564d929f30b37fcb375e743a58b1749effb",
+      "svg": "7e41093b6c5bffdc7f08f60af0c3693c9c4acb0f38769092faf72714b8c743f1",
+      "diagnostics": {}
+    },
+    "funnel": {
+      "opf": "a346c90be756e3c6dbbb9c78c79397aff1859eebc33592d4a2091fe39d6855b9",
+      "svg": "2b2ecd3146c37ff2dd9d80b683aed549d9c140425042562105eb8c4ad7cc06a8",
+      "diagnostics": {}
+    },
+    "histogram": {
+      "opf": "563066b43b32d4f96e96fd4a05d781a0d7a833003bb8d1cbd11c56f096d5a01b",
+      "svg": "923fffae72c8abfdde1d45e091e8c05a9119e97efa37a2c796417c4f49f9fdc3",
+      "diagnostics": {}
+    },
+    "line": {
+      "opf": "cdf56c2a5172a80d499ac15a1caa00d78415e334eb96a09ddf32d9c3f6f92c50",
+      "svg": "da9d77f576c74d0bfdcd5ba0e9054fcdfe9c1906e17c12d661b8099cadaf82ca",
+      "diagnostics": {}
+    },
+    "line-with-markers": {
+      "opf": "78f37b565264dec0e43873a58f4ceb2c218252e7a21478575253ae7891b4e4a0",
+      "svg": "0af31df692efbe6b2f10318d5d93f0e13443af3609287e995072590d1f155ae5",
+      "diagnostics": {}
+    },
+    "pareto": {
+      "opf": "d95aca8b775ea4dd8afe66ad32cb87da333b85de2b7678b4f87ddf064ed58321",
+      "svg": "e1f1d18320a31af585716837ce1fa416e256576aab875f20730df2b35021dd41",
+      "diagnostics": {}
+    },
+    "pie": {
+      "opf": "16695c082e2ae22b85258757d2b3deb30ebe4e8c917753bb8d0b7f91c0ca4970",
+      "svg": "ae4b2a5c5fe9384025316a8c8f3c3e72f72d4969317fe758c339f1fbdaef28de",
+      "diagnostics": {}
+    },
+    "radar": {
+      "opf": "bf6495d665faa821d0a38eef2ce775e9d32cdd0be73a6ee8cf3e1125e5cc23e5",
+      "svg": "9a8845f0aca6c34f969d8d272b79f7c9f45e58813b19daa1fd8c00a13076b872",
+      "diagnostics": {}
+    },
+    "radar-with-markers": {
+      "opf": "7225870a1583d2c0930a47630052c11f81c152f97b62f66acdf644f9016c5f9c",
+      "svg": "05812eac3fc955b3593aa31106c035bc55c8ef269fbe6400d87ba09af99ef7a7",
+      "diagnostics": {}
+    },
+    "scatter": {
+      "opf": "0682e35681189406c4d615177fba93f191bb62322e41f1c1274810afbec79b7c",
+      "svg": "fd801238a3ac1461293b9805aac5914cc723993cce266f5b7f20fc69ba9d75bb",
+      "diagnostics": {}
+    },
+    "stacked-area": {
+      "opf": "7aa2c77543023a9b1588a473170326c1cfa64ca46e51aa7bee483d544e68a034",
+      "svg": "61d3f350e2a2aef78193f874f1247b5da0e20936d0cdfcbbc45bb79e508a0b6b",
+      "diagnostics": {}
+    },
+    "stacked-bar": {
+      "opf": "f58677ad78a47d7d6990e1733a0a67ba8e5f6395dba5924a661a408d9376307c",
+      "svg": "2faf0c254313278ed448e7ea82d7068e4a4fac4ff84271a4c8c970e78c73f62f",
+      "diagnostics": {}
+    },
+    "stacked-column": {
+      "opf": "c58c1b74e264ae7de82e1a2d16cb7535e15aefab43ab546bf11e047da015ebec",
+      "svg": "0746cbdfda4796f9cd3ba5643ba6e0ec9d0b57b5b5b88c7e4645729265643532",
+      "diagnostics": {}
+    },
+    "stacked-line": {
+      "opf": "28af47257a85632fb059010acdda7c1245277618f3762109ebedfc766d737d7a",
+      "svg": "d134b8f930890a40edc7e604c5e579f26834e684dd786d2168d615830de64209",
+      "diagnostics": {}
+    },
+    "stacked-line-with-markers": {
+      "opf": "be7833649445ee776acf3b9f248a1ed1541b77c83105fe89ddd67803da958ed0",
+      "svg": "6c0290b9a5ee288cb6fc44dccbcbf91eb76b3f8c6528f864b38486634adcddb7",
+      "diagnostics": {}
+    },
+    "treemap": {
+      "opf": "4f95138f4b8316cea6d36772d3abadb88f24c4034b9d1aa133741e4c5ba77da3",
+      "svg": "7dbf638d976cdd404dd568b616fbef54e3d529399ee159f23a9cf5a7f7ed280d",
+      "diagnostics": {}
+    },
+    "waterfall": {
+      "opf": "b13cb8265fa66de8d466569e91dc70fa9c54c3a94be2f8f7fd3dc86ae1ecd1f8",
+      "svg": "ddffea3c8b5025db314f10754bbcea56c3b1a0a1ccd16a8d670114a2e25b321b",
+      "diagnostics": {}
+    },
+    "world": {
+      "opf": "6519b2fc0310fd58d0f770861de83457dcdad6ce5c4a6e6151e8ac9e70ca7dec",
+      "svg": "137b61fa46dd1bdb0be656979bcf2596258493d9bb31d1cdd12f2add049ff92d",
+      "diagnostics": {}
+    }
+  }
+}

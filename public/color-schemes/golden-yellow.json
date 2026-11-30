@@ -1,0 +1,48 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-color-scheme/v1",
+  "id": "golden-yellow",
+  "name": "Golden Yellow",
+  "accent1": "#BD8B00",
+  "accent2": "#5EC4C4",
+  "accent3": "#3E506B",
+  "accent4": "#E23A59",
+  "accent5": "#0F5E8C",
+  "accent6": "#D5D0A1",
+  "dark1": "#000000",
+  "dark2": "#3D2E02",
+  "followedHyperlink": "#44ADAD",
+  "hyperlink": "#E23A59",
+  "light1": "#FFFFFF",
+  "light2": "#F9F3DC",
+  "summary": "Bright yellow and teal accents for optimistic, high-visibility decks.",
+  "description": "A warm yellow palette balanced by teal and navy. It is expressive, optimistic, and useful for bright public-facing stories.",
+  "tags": [
+    "optimistic",
+    "bright",
+    "friendly",
+    "creative",
+    "visible"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/colors/golden-yellow",
+    "usage": "Education decks, consumer campaigns, innovation updates, event recaps",
+    "psychology": "Yellow creates optimism and visibility; teal and navy add enough contrast for presentation structure.",
+    "moodTags": [
+      "optimistic",
+      "bright",
+      "friendly",
+      "creative",
+      "visible"
+    ],
+    "industryFit": [
+      "education",
+      "consumer brands",
+      "media",
+      "events",
+      "nonprofits"
+    ],
+    "wcagAaCompliant": true,
+    "contrastLevel": "AAA",
+    "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "kalinga",
+  "name": "Kalinga",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "or"
+  ],
+  "major": "Kalinga",
+  "minor": "Kalinga",
+  "textSample": "ଏହା କଳିଙ୍ଗ ଫଣ୍ଟରେ ଲେଖାଯାଇଛି",
+  "type": "sans-serif",
+  "description": "Kalinga is a sans serif OPF font scheme for complex script presentations, using Kalinga for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/kalinga",
+    "heading": "Kalinga",
+    "body": "Kalinga",
+    "style": "Kalinga",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ଏହା କଳିଙ୍ଗ ଫଣ୍ଟରେ ଲେଖାଯାଇଛି",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Kalinga\", sans-serif",
+    "bodyStack": "\"Kalinga\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Odia typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

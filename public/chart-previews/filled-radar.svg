@@ -1,0 +1,33 @@
+<svg aria-label="Filled Radar" aria-roledescription="slide" height="720" role="group" viewBox="33.6 86.92 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#011842" height="682.2" opacity="1" width="1212.8" x="33.6" y="86.92"/>
+<g><path d="M 640 395.623 L 662.908 405.112 L 672.397 428.02 L 662.908 450.928 L 640 460.417 L 617.092 450.928 L 607.603 428.02 L 617.092 405.112 Z" fill="none" stroke="#434343" stroke-width="1.333"/>
+<path d="M 640 363.227 L 685.816 382.204 L 704.793 428.02 L 685.816 473.836 L 640 492.813 L 594.184 473.836 L 575.207 428.02 L 594.184 382.204 Z" fill="none" stroke="#434343" stroke-width="1.333"/>
+<path d="M 640 330.83 L 708.724 359.296 L 737.19 428.02 L 708.724 496.744 L 640 525.21 L 571.276 496.744 L 542.81 428.02 L 571.276 359.296 Z" fill="none" stroke="#434343" stroke-width="1.333"/>
+<path d="M 640 298.433 L 731.632 336.388 L 769.587 428.02 L 731.632 519.652 L 640 557.607 L 548.368 519.652 L 510.413 428.02 L 548.368 336.388 Z" fill="none" stroke="#434343" stroke-width="1.333"/>
+<path d="M 640 266.037 L 754.54 313.48 L 801.983 428.02 L 754.54 542.56 L 640 590.003 L 525.46 542.56 L 478.017 428.02 L 525.46 313.48 Z" fill="none" stroke="#434343" stroke-width="1.333"/>
+<path d="M 640 233.64 L 777.447 290.573 L 834.38 428.02 L 777.447 565.467 L 640 622.4 L 502.553 565.467 L 445.62 428.02 L 502.553 290.573 Z" fill="none" stroke="#434343" stroke-width="1.333"/>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="640" y1="428.02" y2="233.64"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="640" xml:space="preserve" y="218.44">Q1 2024</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="777.447" y1="428.02" y2="290.573"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="783.104" xml:space="preserve" y="277.716">Q2 2024</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="834.38" y1="428.02" y2="428.02"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="842.38" xml:space="preserve" y="435.82">Q3 2024</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="777.447" y1="428.02" y2="565.467"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="783.104" xml:space="preserve" y="593.924">Q4 2024</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="640" y1="428.02" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="640" xml:space="preserve" y="653.2">Q1 2025</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="502.553" y1="428.02" y2="565.467"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="496.896" xml:space="preserve" y="593.924">Q2 2025</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="445.62" y1="428.02" y2="428.02"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="437.62" xml:space="preserve" y="435.82">Q3 2025</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="640" x2="502.553" y1="428.02" y2="290.573"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="496.896" xml:space="preserve" y="277.716">Q4 2025</text></g>
+<path d="M 640 289.312 L 745.951 322.069 L 801.941 428.02 L 659.501 447.521 L 640 476.432 L 606.148 461.872 L 504.303 428.02 L 582.932 370.952 Z" fill="#3189C3"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="435.82">0</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="403.423">20000</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="371.027">40000</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="338.63">60000</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="306.233">80000</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="273.837">100000</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="636" xml:space="preserve" y="241.44">120000</text></g></g>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "sakkal-majalla",
+  "name": "Sakkal Majalla",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "ar",
+    "ur",
+    "fa"
+  ],
+  "major": "Sakkal Majalla",
+  "minor": "Sakkal Majalla",
+  "textSample": "هذا كتاب رائع",
+  "type": "sans-serif",
+  "description": "Sakkal Majalla is a sans serif OPF font scheme for complex script presentations, using Sakkal Majalla for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/sakkal-majalla",
+    "heading": "Sakkal Majalla",
+    "body": "Sakkal Majalla",
+    "style": "Sakkal Majalla",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "هذا كتاب رائع",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Sakkal Majalla\", sans-serif",
+    "bodyStack": "\"Sakkal Majalla\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Arabic, Urdu, Persian typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

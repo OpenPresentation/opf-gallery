@@ -1,0 +1,66 @@
+---
+// The "OPF Config" block of a catalog detail page: the generated OPF document, a copy button (the only island here),
+// editor and Inspector deep links, and the registry descriptor link.
+import { ExternalLink, FileJson } from "lucide-react";
+import { CopySnippetButton } from "@/components/copy-snippet-button";
+import { buildRegistryUrl, getRegistryCategoryForSourceSlug } from "@/lib/registry";
+import type { CatalogDimensionSlug } from "@/lib/reference-data";
+import { buildEditorUrl, buildPlaygroundUrl, type OpfDimension } from "@/lib/opf-snippets";
+import { cn } from "@/lib/utils";
+
+interface Props {
+  dimension: OpfDimension;
+  slug: string;
+  snippet: string;
+  className?: string;
+}
+
+const { dimension, slug, snippet, className } = Astro.props;
+const playgroundUrl = buildPlaygroundUrl(dimension, slug);
+const editorUrl = buildEditorUrl(dimension, slug);
+const registryCategory = getRegistryCategoryForSourceSlug(dimension as CatalogDimensionSlug);
+const registryDescriptorUrl = registryCategory ? buildRegistryUrl(registryCategory, slug) : null;
+---
+
+<div class={cn("border-t border-border pt-8", className)}>
+  <section aria-labelledby="opf-snippet-heading">
+    <div class="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+      <h2 id="opf-snippet-heading" class="font-serif text-2xl text-foreground">OPF Config</h2>
+      <span class="min-w-0 text-xs font-mono [overflow-wrap:anywhere] text-muted-foreground">{dimension}:{slug}</span>
+    </div>
+    <div class="rounded-lg border border-border bg-card overflow-hidden">
+      <div class="flex items-center justify-between gap-3 border-b border-border px-4 py-2">
+        <span class="text-xs uppercase tracking-widest text-muted-foreground" title="Open Presentation Format">OPF JSON</span>
+        <CopySnippetButton client:load snippet={snippet} dimension={dimension} slug={slug} />
+      </div>
+      <pre class="px-4 py-4 text-sm font-mono text-foreground overflow-x-auto"><code>{snippet}</code></pre>
+    </div>
+    <div class="mt-4 flex flex-wrap gap-3">
+      <a
+        href={editorUrl}
+        class="inline-flex min-h-11 items-center gap-2 rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background transition-colors hover:bg-foreground/90">Open in visual editor</a>
+      <a
+        href={playgroundUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex min-h-11 items-center gap-2 rounded-md border border-border bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-muted/40">Open in Inspector<ExternalLink className="h-3.5 w-3.5" aria-hidden="true" /></a>
+      <p class="basis-full mt-0 text-xs text-muted-foreground">
+        Load this config in the gallery's visual editor, or in the Inspector at pptx.dev.
+      </p>
+    </div>
+  </section>
+  {
+    registryDescriptorUrl ? (
+      <div class="mt-6 flex flex-wrap items-center justify-end gap-3 border-t border-border pt-4">
+        <a
+          href={registryDescriptorUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex min-h-11 items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+        >
+          <FileJson className="h-4 w-4 shrink-0" aria-hidden="true" />View registry.json<span aria-hidden="true">→</span>
+        </a>
+      </div>
+    ) : null
+  }
+</div>

@@ -1,0 +1,235 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/colors/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import { ChartSeriesColors } from "@/components/chart-series-colors";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import {
+  SITE_URL,
+  colorLegacyAliases,
+  colorBestPractices,
+  colorPalettes,
+  getCanonicalColorSlug,
+  getColorBySlug,
+  getColorRouteSlug,
+  getColorSwatches,
+} from "@/lib/reference-data";
+import { buildOpfSnippet } from "@/lib/opf-snippets";
+import { OPF_CORE_VERSION } from "@/lib/opf-core-version";
+import { buildOgImageMetadata } from "@/lib/og";
+import { getRelativeLuminance, getContrastRatio, getReadableSwatchTextColor } from "@/src/page-parts/colors-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return [
+    ...colorPalettes.map((palette) => ({ slug: getColorRouteSlug(palette) })),
+    ...Object.keys(colorLegacyAliases).map((slug) => ({ slug })),
+  ];
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const palette = getColorBySlug(slug);
+if (!palette) return {};
+const routeSlug = getColorRouteSlug(palette);
+const og = buildOgImageMetadata({
+    title: palette.name,
+    eyebrow: "Color Schemes",
+    description: palette.description,
+  });
+return {
+    title: `${palette.name} Color Scheme | OPF Color Schemes`,
+    description: palette.description,
+    alternates: { canonical: `/colors/${routeSlug}` },
+    openGraph: { images: og.ogImages },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const palette = getColorBySlug(slug);
+if (!palette) return new Response(null, { status: 404 });
+const routeSlug = getColorRouteSlug(palette);
+const swatches = getColorSwatches(palette);
+const canonicalSlug = getCanonicalColorSlug(slug);
+const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: `${palette.name} Color Scheme`,
+    description: palette.description,
+    url: `${SITE_URL}/colors/${routeSlug}`,
+    keywords: [...palette.moodTags, ...palette.industryFit],
+    genre: "OPF Color Scheme",
+    isPartOf: {
+      "@type": "WebSite",
+      name: site.name,
+      url: SITE_URL,
+    },
+  };
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pt-8 pb-16">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/colors", label: "Color Schemes" }}
+            current={palette.name}
+          />
+
+          <article class="space-y-8">
+            <script is:inline
+              type="application/ld+json"
+              set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+            />
+            <header class="space-y-4">
+              <p class="text-xs uppercase tracking-widest text-accent">Color Scheme</p>
+              <h1 class="font-serif text-4xl md:text-5xl text-foreground">{palette.name}</h1>
+              <p class="text-lg text-muted-foreground leading-relaxed">{palette.description}</p>
+              {slug !== canonicalSlug ? (
+                <p class="text-sm text-muted-foreground">
+                  Legacy slug <code class="font-mono">{slug}</code> now resolves to OPF id{" "}
+                  <code class="font-mono">{routeSlug}</code>.
+                </p>
+              ) : null}
+            </header>
+
+            <section class="border border-border rounded-lg overflow-hidden">
+              <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
+                {swatches.map((swatch) => (
+                  <div
+                    
+                    class="min-h-28 p-3 flex flex-col justify-end"
+                    style={{ backgroundColor: swatch.hex }}
+                  >
+                    <span
+                      class="text-xs font-mono"
+                      style={{ color: getReadableSwatchTextColor(swatch.hex) }}
+                    >
+                      {swatch.label}
+                    </span>
+                    <span
+                      class="text-[11px] font-mono"
+                      style={{ color: getReadableSwatchTextColor(swatch.hex) }}
+                    >
+                      {swatch.hex}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <section class="rounded-lg border border-border bg-muted/20 p-5 text-sm text-muted-foreground leading-relaxed">
+              <h2 class="font-medium text-foreground mb-2">Content color references (ColorRef)</h2>
+              <p>
+                Swatches above are the hex catalog values for this scheme. In OPF documents, content can also
+                reference those slots by name (for example <code class="font-mono text-foreground">accent1</code>,{" "}
+                <code class="font-mono text-foreground">textSecondary</code>) or define deck-level{" "}
+                <code class="font-mono text-foreground">variables</code> and use{" "}
+                <code class="font-mono text-foreground">var:&lt;id&gt;</code> in rich text and styled table cells.
+                The OPF Config below demonstrates named runs, variables, and styled-cell ColorRef using{" "}
+                <code class="font-mono text-foreground">@openpresentation/opf</code> {OPF_CORE_VERSION}. See the{" "}
+                <a
+                  class="text-accent underline"
+                  href="https://www.openpresentation.org/docs/reference/format-card"
+                >
+                  Format card
+                </a>
+                . Use the published CLI&apos;s{" "}
+                <code class="font-mono text-foreground">opf embed</code> command to embed the catalog records a deck
+                references (the snippets here already embed theirs) for portable offline decks; remote media and data remain separate.
+              </p>
+            </section>
+
+            <ChartSeriesColors
+              heading="Chart series colors"
+              accents={swatches.slice(0, 6)}
+            />
+
+            <section>
+              <OpfSnippet
+                dimension="color-schemes"
+                slug={routeSlug}
+                snippet={buildOpfSnippet("color-schemes", routeSlug)}
+                className="min-w-0 border-t-0 pt-0"
+              />
+            </section>
+
+            <section class="grid gap-6 md:grid-cols-3">
+              <div class="bg-card rounded-lg border border-border p-6">
+                <h2 class="font-medium text-foreground mb-2">Best Use Cases</h2>
+                <p class="text-sm text-muted-foreground leading-relaxed">{palette.usage}</p>
+              </div>
+              <div class="bg-card rounded-lg border border-border p-6">
+                <h2 class="font-medium text-foreground mb-2">Color Psychology</h2>
+                <p class="text-sm text-muted-foreground leading-relaxed">{palette.psychology}</p>
+              </div>
+              <div class="bg-card rounded-lg border border-border p-6">
+                <div class="mb-2 flex items-center justify-between gap-3">
+                  <h2 class="font-medium text-foreground">Accessibility</h2>
+                  <span class="rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 text-xs font-medium text-accent">
+                    WCAG {palette.contrastLevel}
+                  </span>
+                </div>
+                <p class="text-sm text-muted-foreground leading-relaxed">{palette.contrastNote}</p>
+              </div>
+            </section>
+
+            <section class="grid gap-6 md:grid-cols-2">
+              <div class="bg-card rounded-lg border border-border p-6">
+                <h2 class="font-medium text-foreground mb-3">Mood Tags</h2>
+                <div class="flex flex-wrap gap-2">
+                  {palette.moodTags.map((tag) => (
+                    <span
+                      
+                      class="rounded-full border border-border px-3 py-1 text-xs text-muted-foreground"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              <div class="bg-card rounded-lg border border-border p-6">
+                <h2 class="font-medium text-foreground mb-3">Industry Fit</h2>
+                <div class="flex flex-wrap gap-2">
+                  {palette.industryFit.map((industry) => (
+                    <span
+                      
+                      class="rounded-full border border-border px-3 py-1 text-xs text-muted-foreground"
+                    >
+                      {industry}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="font-serif text-2xl text-foreground mb-6">General Color Tips</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                {colorBestPractices.map((tip, index) => (
+                  <div  class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-accent/10 text-accent text-xs flex items-center justify-center flex-shrink-0 mt-0.5">
+                      {index + 1}
+                    </span>
+                    <div>
+                      <h3 class="font-medium text-foreground mb-1">{tip.title}</h3>
+                      <p class="text-sm text-muted-foreground">{tip.description}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          </article>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

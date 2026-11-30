@@ -1,0 +1,211 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/font-schemes/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+// Bundled, self-hosted preview faces (was the route layout.tsx): the open replacement for each licensed family a scheme
+// names, plus the open families themselves. Loaded only on these pages; see scripts/sync-preview-fonts.mjs.
+import "@/styles/preview-fonts/all.css";
+import type { PageMetadata } from "@/lib/metadata";
+import type { CSSProperties } from "react";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import { FontReplacementPanel } from "@/components/font-replacement-panel";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import {
+  allFontSchemes,
+  fontSchemeRules,
+  fontSchemeSizeGuide,
+  getFontSchemeBySlug,
+  getFontSchemeRouteSlug,
+  getLanguageByTag,
+  SITE_URL,
+  type FontScheme,
+} from "@/lib/reference-data";
+import { exportCaveat } from "@/lib/font-replacements";
+import { buildOpfSnippet } from "@/lib/opf-snippets";
+import { buildOgImageMetadata } from "@/lib/og";
+import { previewFontStack } from "@/lib/preview-fonts";
+import { fontStyle, DetailRow, structuredDataForScheme } from "@/src/page-parts/font-schemes-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return allFontSchemes.map((scheme) => ({ slug: getFontSchemeRouteSlug(scheme) }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const scheme = getFontSchemeBySlug(slug);
+if (!scheme) return {};
+const routeSlug = getFontSchemeRouteSlug(scheme);
+const og = buildOgImageMetadata({
+    title: scheme.name,
+    eyebrow: "Font Schemes",
+    description: scheme.description,
+  });
+return {
+    title: `${scheme.name} Font Scheme | OPF Presentation Fonts`,
+    description: scheme.description,
+    alternates: { canonical: `/font-schemes/${routeSlug}` },
+    openGraph: {
+      title: `${scheme.name} Font Scheme | ${site.name}`,
+      description: scheme.description,
+      url: `${SITE_URL}/font-schemes/${routeSlug}`,
+      type: "article",
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const scheme = getFontSchemeBySlug(slug);
+if (!scheme) return new Response(null, { status: 404 });
+const routeSlug = getFontSchemeRouteSlug(scheme);
+const previewText = scheme.sampleText || "The quick brown fox jumps over the lazy dog.";
+const languages = scheme.languages.length
+    ? scheme.languages.map((tag) => getLanguageByTag(tag)?.name ?? tag).join(", ")
+    : "Latin";
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pb-16 pt-8">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/font-schemes", label: "Font Schemes" }}
+            current={scheme.name}
+          />
+
+          <article class="space-y-8">
+            <header class="space-y-4">
+              <p class="text-xs uppercase tracking-widest text-accent">
+                {scheme.legacy ? "Legacy Font Scheme" : "OPF Font Scheme"}
+              </p>
+              <h1 class="font-serif text-4xl text-foreground md:text-5xl">
+                {scheme.name}
+              </h1>
+              <p class="max-w-3xl text-lg leading-relaxed text-muted-foreground">
+                {scheme.description}
+              </p>
+            </header>
+
+            <section class="rounded-lg border border-border bg-card p-5 sm:p-8">
+              <div class="min-h-56 space-y-6">
+                <div>
+                  <p class="mb-2 text-xs uppercase tracking-widest text-muted-foreground">
+                    Heading Font
+                  </p>
+                  <h2
+                    class="text-[clamp(1.875rem,10vw,3rem)] leading-tight text-foreground md:text-6xl md:leading-none"
+                    style={fontStyle(scheme.headingStack, scheme.headingWeight)}
+                  >
+                    {scheme.heading}
+                  </h2>
+                </div>
+                <div>
+                  <p class="mb-2 text-xs uppercase tracking-widest text-muted-foreground">
+                    Body Font
+                  </p>
+                  <p
+                    class="max-w-3xl text-lg leading-relaxed text-muted-foreground"
+                    style={fontStyle(scheme.bodyStack, scheme.bodyWeight)}
+                  >
+                    {scheme.body}: {previewText}
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <FontReplacementPanel scheme={scheme} />
+
+            <section>
+              <OpfSnippet
+                dimension="font-schemes"
+                slug={routeSlug}
+                snippet={buildOpfSnippet("font-schemes", routeSlug)}
+                className="min-w-0 border-t-0 pt-0"
+              />
+            </section>
+
+            <section class="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+              <div class="grid gap-6 md:grid-cols-2">
+                <div class="rounded-lg border border-border bg-card p-6">
+                  <h2 class="mb-2 font-medium text-foreground">Use For</h2>
+                  <p class="text-sm leading-relaxed text-muted-foreground">{scheme.whenToUse}</p>
+                </div>
+                <div class="rounded-lg border border-border bg-card p-6">
+                  <h2 class="mb-2 font-medium text-foreground">Avoid For</h2>
+                  <p class="text-sm leading-relaxed text-muted-foreground">{scheme.avoid}</p>
+                </div>
+              </div>
+
+              <dl class="rounded-lg border border-border bg-muted/20 px-6">
+                <DetailRow label="OPF ID" value={routeSlug} />
+                <DetailRow label="Type" value={scheme.typeLabel} />
+                <DetailRow label="Language Coverage" value={languages} />
+                <DetailRow label="Readability" value={`${scheme.readabilityScore}/10`} />
+                <DetailRow label="License" value={scheme.license} />
+              </dl>
+              <p class="mt-4 text-sm text-muted-foreground">
+                This preview uses the named font if it is installed on your device, otherwise the
+                open replacement from the OPF font policy, bundled with this site
+                (metric-compatible where one exists, otherwise a visual look-alike with different
+                text widths). License-restricted (proprietary) fonts are never bundled or
+                embedded; the bundled faces are listed in{" "}
+                <a href="/preview-fonts/LICENSES.txt" class="underline decoration-accent/40 underline-offset-4 hover:decoration-accent">
+                  their license notice
+                </a>
+                . OPF exports name the font you selected, so PowerPoint shows the real font when it
+                is installed or available as an Office cloud font{exportCaveat()}.
+              </p>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-4 font-serif text-2xl text-foreground">Type Size Reference</h2>
+              <div class="mb-8 overflow-x-auto">
+                <table class="w-full">
+                  <thead>
+                    <tr class="border-b border-border">
+                      <th class="py-3 text-left text-sm font-medium text-foreground">Element</th>
+                      <th class="py-3 text-left text-sm font-medium text-foreground">Size</th>
+                      <th class="py-3 text-left text-sm font-medium text-foreground">Purpose</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {fontSchemeSizeGuide.map((item) => (
+                      <tr  class="border-b border-border/50">
+                        <td class="py-3 text-sm text-foreground">{item.element}</td>
+                        <td class="py-3 font-mono text-sm text-accent">{item.size}</td>
+                        <td class="py-3 text-sm text-muted-foreground">{item.purpose}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+
+              <h2 class="mb-4 font-serif text-2xl text-foreground">Font Scheme Rules</h2>
+              <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                {fontSchemeRules.map((item) => (
+                  <div  class="space-y-2">
+                    <h3 class="font-medium text-foreground">{item.rule}</h3>
+                    <p class="text-sm leading-relaxed text-muted-foreground">
+                      {item.explanation}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          </article>
+        </div>
+      </main>
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(structuredDataForScheme(scheme))}
+      />
+      <Footer />
+    
+</Base>

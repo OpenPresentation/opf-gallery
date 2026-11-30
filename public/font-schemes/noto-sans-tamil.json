@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-tamil",
+  "name": "Noto Sans Tamil",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "ta"
+  ],
+  "major": "Noto Sans Tamil",
+  "minor": "Noto Sans Tamil",
+  "textSample": "இது அழகாக இருக்கிறது",
+  "type": "sans-serif",
+  "description": "Noto Sans Tamil is a sans serif OPF font scheme for complex script presentations, using Noto Sans Tamil for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-tamil",
+    "heading": "Noto Sans Tamil",
+    "body": "Noto Sans Tamil",
+    "style": "Noto Sans Tamil",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "இது அழகாக இருக்கிறது",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Tamil\", sans-serif",
+    "bodyStack": "\"Noto Sans Tamil\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Tamil",
+      "Noto Sans Tamil"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-tamil@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Tamil typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

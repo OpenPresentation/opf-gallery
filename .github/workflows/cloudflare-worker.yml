@@ -1,0 +1,63 @@
+name: Cloudflare Worker build
+
+# CF-02, D-59: opf.gallery is an Astro site on Cloudflare Workers (docs/cloudflare.md). This job keeps that build, the Workers
+# limits and the Worker-only routing unit tests from rotting.
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-worker-${{ github.ref }}
+  cancel-in-progress: true
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/workflows/cloudflare-worker.yml"
+      - "wrangler.jsonc"
+      - "astro.config.mjs"
+      - "cloudflare/**"
+      - "scripts/cf-*.mjs"
+      - "src/**"
+      - "lib/**"
+      - "components/**"
+      - "package.json"
+      - "pnpm-lock.yaml"
+  workflow_dispatch:
+
+jobs:
+  worker-build:
+    # RR-40: a fixed image; ubuntu-latest moves to Ubuntu 26 from 2026-10-19.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: 10.33.2
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "24"
+          cache: "pnpm"
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Workers routing unit tests
+        run: pnpm exec vitest run tests/cloudflare-negotiation.test.ts tests/media.test.ts tests/worker-routing.test.ts
+
+      - name: Build for Workers
+        run: pnpm cf:build
+
+      - name: Check the Workers limits
+        run: |
+          node scripts/cf-check-limits.mjs
+          test -s dist/client/_headers
+
+      - name: Deploy dry run
+        run: pnpm exec wrangler deploy --dry-run

@@ -1,0 +1,329 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import { OPF_CORE_VERSION } from "@/lib/opf-core-version";
+import { dimensions } from "@/src/page-parts/docs";
+
+const metadata: PageMetadata = {
+  title: `How it works | ${site.name}`,
+  description:
+    `Explore OPF defaults, publish an organization collection, and use the editor or JSON endpoints at ${site.host}.`,
+  alternates: { canonical: "/docs" },
+  openGraph: {
+    title: `How it works | ${site.name}`,
+    description:
+      "Browse reusable OPF design records, previews and editable presentations.",
+    url: `${site.origin}/docs`,
+    type: "article",
+  },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-16">
+        <div class="wrap"><div class="max-w-3xl">
+          <p class="mb-4 inline-block text-xs font-medium uppercase tracking-[0.2em] text-accent">
+            Docs
+          </p>
+          <h1 class="font-serif text-4xl md:text-5xl tracking-tight text-foreground leading-tight md:leading-none">
+            How {site.host} works
+          </h1>
+          <p class="mt-6 text-lg text-muted-foreground leading-relaxed">
+            {site.host} publishes reusable OPF design choices and editable presentations. Browse the default catalog, open a deck in the editor, or read its design records as JSON.
+          </p>
+
+          <section class="mt-12" id="company-galleries">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">Company galleries and collections</h2>
+            <p class="text-muted-foreground leading-relaxed mb-4">
+              Your organization can run this gallery on its own domain or use the same code for a dedicated hosted instance.
+              Set <code>OPF_GALLERY_ORIGIN</code> to the gallery URL and <code>OPF_GALLERY_NAME</code> to its display name when building.
+            </p>
+            <p class="text-muted-foreground leading-relaxed">
+              Put your design records in <code>collection/catalog.json</code> and the presentations you want to publish in
+              <code>collection/decks/*.opf.json</code>. A deck can select an organization palette with
+              <code>organization:estuary</code>. Rebuild to publish the <a class="underline" href="/collection">collection</a>.
+              Each downloaded presentation includes the records it uses.
+            </p>
+          </section>
+
+          <section class="mt-12">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              Two audiences, one catalog
+            </h2>
+            <p class="text-muted-foreground leading-relaxed mb-4">
+              The gallery serves two co-equal audiences. Every page is designed for both.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+              <div class="rounded-lg border border-border p-6 bg-card">
+                <h3 class="font-serif text-lg text-foreground mb-2">Humans</h3>
+                <p class="text-sm text-muted-foreground leading-relaxed">
+                  Browse real presentation designs visually. Use named design choices as a shared
+                  vocabulary when describing what you want, to a colleague or to an AI agent.
+                </p>
+              </div>
+              <div class="rounded-lg border border-border p-6 bg-card">
+                <h3 class="font-serif text-lg text-foreground mb-2">AI agents</h3>
+                <p class="text-sm text-muted-foreground leading-relaxed">
+                  Query the catalog during presentation generation. The JSON endpoints expose design records and sample documents that agents can read and reuse.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              The OPF contract
+            </h2>
+            <p class="text-muted-foreground leading-relaxed mb-4">
+              OPF (Open Presentation Format) is the open presentation format specified at{" "}
+              <a
+                href="https://www.openpresentation.org"
+                class="text-foreground underline decoration-accent/50 hover:decoration-accent"
+              >
+                openpresentation.org
+              </a>
+              . An OPF document describes a presentation as a collection of named choices —
+              &ldquo;use the <code class="text-xs">slate-gray</code> color scheme,
+              the <code class="text-xs">aptos</code> font scheme, the{" "}
+              <code class="text-xs">problem-solution</code> narrative&rdquo; — instead of a pile
+              of raw pixels.
+            </p>
+            <p class="text-muted-foreground leading-relaxed mb-4">
+              Those names need a canonical home. Somewhere an agent or a human can look them up and
+              see what they mean. That&rsquo;s the gallery.
+            </p>
+            <p class="text-muted-foreground leading-relaxed">
+              Use the record ID shown in the OPF example when referencing a default. A gallery page can also describe a technique, such as an image treatment, without defining a catalog record.
+            </p>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              Gallery dimensions
+            </h2>
+            <p class="text-muted-foreground leading-relaxed mb-6">
+              These sections cover default design records, OPF vocabulary and practical examples.
+            </p>
+            <div class="rounded-lg border border-border overflow-hidden">
+              <table class="w-full text-sm">
+                <thead class="bg-muted/30">
+                  <tr>
+                    <th class="text-left font-medium text-foreground px-4 py-3">Dimension</th>
+                    <th class="text-left font-medium text-foreground px-4 py-3">Covers</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {dimensions.map((d) => (
+                    <tr  class="border-t border-border">
+                      <td class="px-4 py-3 align-top">
+                        {d.href ? (
+                          <a href={d.href} class="text-foreground hover:text-accent underline decoration-accent/30 hover:decoration-accent">
+                            {d.name}
+                          </a>
+                        ) : (
+                          <span class="text-foreground">{d.name}</span>
+                        )}
+                      </td>
+                      <td class="px-4 py-3 align-top text-muted-foreground">{d.note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              For AI agents
+            </h2>
+            <p class="text-muted-foreground leading-relaxed mb-4">
+              The gallery is built to be consumed programmatically. Today you can rely on:
+            </p>
+            <ul class="text-muted-foreground space-y-2 list-disc pl-6 mb-6">
+              <li>
+                Stable URL structure: <code class="text-xs">/{`{dimension}`}</code> for index,
+                <code class="text-xs"> /{`{dimension}`}/{`{slug}`}</code> for detail.
+              </li>
+              <li>
+                Per-item metadata on every page: JSON-LD structured data, Open Graph tags, and
+                canonical URLs.
+              </li>
+              <li>
+                <code class="text-xs">sitemap.xml</code> enumerating every catalog page and
+                how-to article.
+              </li>
+              <li>
+                <code class="text-xs">llms.txt</code> discovery at{" "}
+                <code class="text-xs">{site.host}/llms.txt</code>.
+              </li>
+              <li>
+                JSON API routes per live dimension
+                (e.g. <code class="text-xs">/api/layouts.json</code>,{" "}
+                <code class="text-xs">/api/charts.json</code>) with structured catalog data.
+              </li>
+            </ul>
+            <p class="mt-4 text-muted-foreground leading-relaxed">
+              Full endpoint and registry-format documentation lives in the{" "}
+              <a
+                href="/docs/api"
+                class="text-foreground underline decoration-accent/50 hover:decoration-accent"
+              >
+                API &amp; registry reference
+              </a>
+              .
+            </p>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              Catalog and local editing
+            </h2>
+            <ul class="text-muted-foreground space-y-3 list-disc pl-6">
+              <li>
+                <strong class="text-foreground">Catalog references.</strong> Gallery items
+                describe named design choices. A deck names one by its id, and every OPF snippet here
+                embeds the record it names under <code class="text-xs">catalogs.default</code>, so
+                the deck renders the same anywhere. Open an item in the editor to use it in a deck.
+              </li>
+              <li>
+                <strong class="text-foreground">Local slide editing.</strong> The{" "}
+                <a href="/editor" class="text-foreground underline decoration-accent/50 hover:decoration-accent">
+                  visual OPF editor
+                </a>{" "}
+                supports OPF import, content and property edits, live preview, undo/redo, and
+                PowerPoint export in your browser. Save OPF to keep your changes; OPF stays the
+                source of truth. By default body text is exported one box per wrapped line, so
+                editing a paragraph in PowerPoint does not reflow it; the opt-in native body mode
+                (<code class="text-xs">bodyText: "native"</code>) writes one editable paragraph
+                body per text region instead. Review exported slides in PowerPoint with the chosen
+                fonts installed.
+              </li>
+              <li>
+                <strong class="text-foreground">LibreOffice.</strong> Opening OPF&apos;s PPTX in LibreOffice Impress is
+                experimental; OPF checks it nightly in LibreOffice 26.8 on Linux. With OPF&apos;s open fonts, or a{" "}
+                <code class="text-xs">typefaces: &quot;safe&quot;</code> export, text, lists, images, tables and common charts
+                open complete and inside their boxes. Treemap, waterfall, funnel and box-and-whisker charts need{" "}
+                <code class="text-xs">charts: &quot;picture&quot;</code>.
+              </li>
+
+            </ul>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              Rendering notes
+            </h2>
+            <ul class="text-muted-foreground space-y-3 list-disc pl-6">
+              <li>
+                <strong class="text-foreground">Table text.</strong> Table cell text asks for the
+                body size (about 19 pt) instead of a fixed 12 pt, so a table no longer looks small
+                beside the bullets. The whole table shrinks together toward{" "}
+                <code class="text-xs">composition.minFontSizePx</code> when its text and rows do not
+                fit the box. A table cell style can set <code class="text-xs">bold</code>, so a
+                number cell can be bold and still use its number{" "}
+                <code class="text-xs">format</code>.
+              </li>
+              <li>
+                <strong class="text-foreground">Slide tag.</strong> The tag (the small eyebrow
+                above a title) follows <code class="text-xs">titleAlignment</code>, like the
+                title, so a layout that centres its content no longer centres the tag over a
+                left-aligned title. A slide that sets{" "}
+                <code class="text-xs">design.contentAlignment</code> keeps the tag on content
+                alignment.
+              </li>
+              <li>
+                <strong class="text-foreground">Color variants.</strong> A deck, or a single slide,
+                can run on another background of its one color scheme with{" "}
+                <code class="text-xs">design.variant</code> (<code class="text-xs">light1</code>,{" "}
+                <code class="text-xs">light2</code>, <code class="text-xs">dark1</code> or{" "}
+                <code class="text-xs">dark2</code>; the object form reorders the accents), as
+                PowerPoint&apos;s color map does. Dark is a variant of a theme, not a theme of its own:{" "}
+                <code class="text-xs">{`{ "design": { "theme": "classic", "variant": "dark1" } }`}</code>.
+                Picture and gradient backgrounds take a <code class="text-xs">appearance</code> of{" "}
+                <code class="text-xs">dark</code> or <code class="text-xs">light</code> instead.
+                The{" "}
+                <a href="/themes" class="text-foreground underline decoration-accent/50 hover:decoration-accent">
+                  theme pages
+                </a>{" "}
+                list each theme&apos;s variants.
+              </li>
+              <li>
+                <strong class="text-foreground">Version.</strong> This site uses core {OPF_CORE_VERSION}.
+              </li>
+            </ul>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              Ecosystem
+            </h2>
+            <p class="text-muted-foreground leading-relaxed mb-6">
+              {site.host} sits alongside a small family of tools that all speak OPF:
+            </p>
+            <div class="space-y-4">
+              <div class="rounded-lg border border-border p-5 bg-card">
+                <h3 class="font-serif text-lg text-foreground mb-1">
+                  <a
+                    href="https://www.openpresentation.org"
+                    class="hover:text-accent underline decoration-accent/30 hover:decoration-accent"
+                  >
+                    openpresentation.org
+                  </a>
+                </h3>
+                <p class="text-sm text-muted-foreground">
+                  The open format: specification, JSON Schemas, CLI and agent skills,
+                  published by OpenPresentation. The gallery package supplies the default catalog.
+                </p>
+              </div>
+              <div class="rounded-lg border border-border p-5 bg-card">
+                <h3 class="font-serif text-lg text-foreground mb-1">
+                  <a
+                    href="https://openpresentation.com"
+                    class="hover:text-accent underline decoration-accent/30 hover:decoration-accent"
+                  >
+                    openpresentation.com
+                  </a>
+                </h3>
+                <p class="text-sm text-muted-foreground">
+                  The separate hosted developer-platform project for presentation compute, storage, AI, APIs and MCP.
+                </p>
+              </div>
+              <div class="rounded-lg border border-border p-5 bg-card">
+                <h3 class="font-serif text-lg text-foreground mb-1"><a href="https://www.pptx.gallery" class="hover:text-accent underline decoration-accent/30 hover:decoration-accent">pptx.gallery</a></h3>
+                <p class="text-sm text-muted-foreground">
+                  The companion gallery for PowerPoint.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section class="mt-16">
+            <h2 class="font-serif text-2xl md:text-3xl text-foreground mb-4">
+              Start browsing
+            </h2>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a
+                href="/#catalog"
+                class="inline-block bg-foreground text-background px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity"
+              >
+                Gallery dimensions
+              </a>
+              <a
+                href="/how-to"
+                class="inline-block border border-border text-foreground px-6 py-3 rounded-lg font-semibold hover:bg-muted/30 transition-colors"
+              >
+                How-to articles
+              </a>
+            </div>
+          </section>
+        </div></div>
+      </main>
+      <Footer />
+    
+</Base>

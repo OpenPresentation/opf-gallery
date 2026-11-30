@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans",
+  "name": "Noto Sans",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "ru",
+    "uk",
+    "sr-Cyrl",
+    "tg"
+  ],
+  "major": "Noto Sans",
+  "minor": "Noto Sans",
+  "textSample": "Universal and clear",
+  "type": "sans-serif",
+  "description": "Noto Sans is a sans serif OPF font scheme for complex script presentations, using Noto Sans for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans",
+    "heading": "Noto Sans",
+    "body": "Noto Sans",
+    "style": "Noto Sans",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "Universal and clear",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans\", sans-serif",
+    "bodyStack": "\"Noto Sans\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans",
+      "Noto Sans"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Russian, Ukrainian, Serbian (Cyrillic), Tajik typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

@@ -1,0 +1,157 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/icons/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { Shapes } from "lucide-react";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { IconBrowser, type IconBrowserSet, type IconTile } from "@/components/icon-browser";
+import { iconSets, iconSvgAttributes, loadIconSet, totalIconCount } from "@/lib/icon-sets";
+import { SITE_URL } from "@/lib/reference-data";
+import { PREVIEW_PER_SET } from "@/src/page-parts/icons";
+
+const metadata: PageMetadata = {
+  title: "Icons | OPF Icon Sets",
+  description: `Browse and search the ${totalIconCount.toLocaleString("en-US")} icons of the OPF icon sets (Lucide and Tabler). Copy an icon's reference, such as lucide:rocket, into a list entry, a metric or a group.`,
+  keywords: ["OPF icons", "presentation icons", "Lucide icons", "Tabler icons", "slide icons", "icon reference"],
+  alternates: { canonical: "/icons" },
+  openGraph: {
+    title: "Icons | OPF Icon Sets",
+    description: "The icon sets an OPF deck names as set:name, with search and copyable references.",
+    url: `${SITE_URL}/icons`,
+    type: "website",
+  },
+};
+
+const records = await Promise.all(iconSets.map((set) => loadIconSet(set.id)));
+const sets: IconBrowserSet[] = iconSets.map((set, at) => ({ id: set.id, name: set.name, file: set.file, svg: iconSvgAttributes(records[at]!) }));
+const initial: IconTile[] = iconSets.flatMap((set, at) =>
+    Object.entries(records[at]!.icons).slice(0, PREVIEW_PER_SET).map(([name, path]) => ({ set: set.id, name, path })),
+  );
+const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    name: `${site.name} Icon Sets`,
+    description: "The icon sets an OPF deck references as set:name.",
+    url: `${SITE_URL}/icons`,
+    hasDefinedTerm: iconSets.map((set) => ({
+      "@type": "DefinedTerm",
+      name: set.name,
+      termCode: set.id,
+      description: set.summary,
+      url: `${SITE_URL}/icons/${set.id}`,
+    })),
+  };
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase tracking-widest text-accent">Icons</p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Name an Icon, Let the Deck Draw It
+              </h1>
+              <p class="text-lg leading-relaxed text-muted-foreground">
+                An OPF <code class="font-mono text-base">icon</code> names a drawing in an icon set as{" "}
+                <code class="font-mono text-base">set:name</code>. It marks a list entry, a metric or a group, on a chip in the
+                deck&apos;s accent color; PowerPoint gets editable native shapes in the theme&apos;s accent.
+              </p>
+            </div>
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <Shapes className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">{totalIconCount.toLocaleString("en-US")} icons</p>
+                  <p class="text-xs text-muted-foreground">{iconSets.length} open-source sets</p>
+                </div>
+              </div>
+              <pre class="overflow-x-auto rounded-md bg-muted/50 p-3 font-mono text-xs text-foreground">{`{ "text": "Offline mode",
+  "icon": "lucide:wifi-off" }`}</pre>
+            </aside>
+          </section>
+
+          <section aria-labelledby="icon-sets-heading" class="mb-12">
+            <h2 id="icon-sets-heading" class="mb-6 font-serif text-2xl text-foreground">
+              Icon Sets
+            </h2>
+            <ul class="grid gap-4 md:grid-cols-2">
+              {iconSets.map((set) => (
+                <li >
+                  <a
+                    href={`/icons/${set.id}`}
+                    class="block h-full rounded-lg border border-border bg-card p-5 transition-colors hover:border-accent/40"
+                    data-icon-set={set.id}
+                  >
+                    <p class="mb-1 font-medium text-foreground">{set.name}</p>
+                    <p class="mb-3 text-sm leading-relaxed text-muted-foreground">{set.summary}</p>
+                    <p class="font-mono text-xs text-muted-foreground">
+                      {set.id}: · {set.iconCount.toLocaleString("en-US")} icons · {set.license} · {set.version}
+                    </p>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section aria-labelledby="icon-search-heading">
+            <h2 id="icon-search-heading" class="mb-4 font-serif text-2xl text-foreground">
+              Search Every Set
+            </h2>
+            <IconBrowser client:load sets={sets} initial={initial} autoLoad={false} />
+          </section>
+
+          <section class="mt-16 rounded-lg border border-border bg-card p-8" aria-labelledby="icon-use-heading">
+            <h2 id="icon-use-heading" class="mb-4 font-serif text-2xl text-foreground">
+              Where an Icon Goes
+            </h2>
+            <div class="grid gap-6 md:grid-cols-3">
+              <article>
+                <h3 class="mb-2 text-sm font-medium text-foreground">List entries</h3>
+                <p class="text-sm leading-relaxed text-muted-foreground">
+                  <code class="font-mono">items[].icon</code> puts the chip in place of the bullet. A short list that is the
+                  whole body draws as icon cards.
+                </p>
+              </article>
+              <article>
+                <h3 class="mb-2 text-sm font-medium text-foreground">Metrics</h3>
+                <p class="text-sm leading-relaxed text-muted-foreground">
+                  <code class="font-mono">metric.icon</code> sits above the value.
+                </p>
+              </article>
+              <article>
+                <h3 class="mb-2 text-sm font-medium text-foreground">Groups</h3>
+                <p class="text-sm leading-relaxed text-muted-foreground">
+                  A group&apos;s <code class="font-mono">icon</code> heads its card. A deck can also carry its own SVG icons in{" "}
+                  <code class="font-mono">icons</code>.
+                </p>
+              </article>
+            </div>
+            <p class="mt-6 text-sm leading-relaxed text-muted-foreground">
+              Hosts register the sets as <code class="font-mono">galleryIconSets()</code> from{" "}
+              <code class="font-mono">@openpresentation/gallery/icon-sets</code>, which reads only the icons a deck
+              draws. The record files are{" "}
+              <a href="/icon-sets/index.json" class="text-accent underline-offset-4 hover:underline">
+                /icon-sets/index.json
+              </a>{" "}
+              and <code class="font-mono">/icon-sets/&lt;set&gt;.json</code>.
+            </p>
+            <p class="mt-4 text-sm text-muted-foreground">
+              Read <a href="/how-to/use-icons-and-shapes-in-opf" class="text-accent underline-offset-4 hover:underline">Use Icons and Shapes in OPF</a> for examples and portable sharing.
+            </p>
+          </section>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

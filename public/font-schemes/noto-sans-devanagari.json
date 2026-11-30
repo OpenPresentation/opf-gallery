@@ -1,0 +1,43 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-devanagari",
+  "name": "Noto Sans Devanagari",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "hi",
+    "ne"
+  ],
+  "major": "Noto Sans Devanagari",
+  "minor": "Noto Sans Devanagari",
+  "textSample": "यह बहुत अच्छा",
+  "type": "sans-serif",
+  "description": "Noto Sans Devanagari is a sans serif OPF font scheme for complex script presentations, using Noto Sans Devanagari for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-devanagari",
+    "heading": "Noto Sans Devanagari",
+    "body": "Noto Sans Devanagari",
+    "style": "Noto Sans Devanagari",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "यह बहुत अच्छा",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Devanagari\", sans-serif",
+    "bodyStack": "\"Noto Sans Devanagari\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Devanagari",
+      "Noto Sans Devanagari"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-devanagari@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Hindi, Nepali typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

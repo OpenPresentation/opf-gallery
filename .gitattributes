@@ -1,0 +1,31 @@
+public/opf-editor/*.json text eol=lf
+public/opf-editor/*.js text eol=lf
+public/opf-editor/*.css text eol=lf
+public/opf-editor/*.html text eol=lf
+public/opf-editor/*.txt text eol=lf
+data/opf-spec.json text eol=lf
+# Published OPF default catalog (scripts/build-opf-catalog.mjs); byte-stable on every platform.
+public/audiences/*.json text eol=lf
+public/chart-types/*.json text eol=lf
+public/color-schemes/*.json text eol=lf
+public/font-schemes/*.json text eol=lf
+public/languages/*.json text eol=lf
+public/layouts/*.json text eol=lf
+public/narratives/*.json text eol=lf
+public/purposes/*.json text eol=lf
+public/social-platforms/*.json text eol=lf
+public/themes/*.json text eol=lf
+public/tones/*.json text eol=lf
+data/opf-records/*.json text eol=lf
+
+# FF-31: unmodified upstream font files and their license texts are hashed byte-for-byte; never convert line endings.
+fonts/upstream/** -text
+
+# Exact published/document-matching SVG preview bytes on every OS.
+public/layout-previews/*.svg -text
+public/layout-examples/*.svg -text
+public/chart-previews/*.svg -text
+public/diagram-previews/*.svg -text
+
+# Manifest keys and checksums cover the exact chart media bytes.
+public/media/** -text

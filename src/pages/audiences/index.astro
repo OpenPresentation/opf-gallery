@@ -1,0 +1,144 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/audiences/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { ArrowRight, Users } from "lucide-react";
+import { CatalogItemActions } from "@/components/catalog-item-actions";
+import { AudiencePreview } from "@/components/audience-preview";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { SlideCard } from "@/components/slide-card";
+import { audienceBestPractices, audienceItems } from "@/lib/reference-data";
+import { densityCounts } from "@/src/page-parts/audiences";
+
+const metadata: PageMetadata = {
+  title: "Audiences | OPF Audience Reference",
+  description:
+    "Browse OPF audience profiles for presentations, including generation hints, recommended tones, chart density, narratives, color schemes, and layouts.",
+  keywords: [
+    "OPF audiences",
+    "presentation audience profiles",
+    "executive presentation design",
+    "investor deck audience",
+    "presentation tone recommendations",
+  ],
+  alternates: { canonical: "/audiences" },
+  openGraph: {
+    title: "Audiences | OPF Audience Reference",
+    description:
+      "Audience profiles for OPF presentations with generation hints, recommended tones, density, narrative, color, and layout recommendations.",
+    url: `${site.origin}/audiences`,
+    type: "website",
+  },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase tracking-widest text-accent">
+                Audiences
+              </p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Match the Deck to the Room
+              </h1>
+              <p class="text-lg leading-relaxed text-muted-foreground">
+                Audience is an OPF design choice. Use these profiles to set
+                seniority, technical fluency, decision power, attention budget,
+                tone, density, narrative structure, color scheme, and layout
+                defaults before slides are generated.
+              </p>
+            </div>
+
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <Users className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">
+                    {audienceItems.length} audience profiles
+                  </p>
+                  <p class="text-xs text-muted-foreground">
+                    OPF generation hints and density guidance
+                  </p>
+                </div>
+              </div>
+              <dl class="grid grid-cols-3 gap-3 text-center text-xs">
+                {(["low", "medium", "high"] as const).map((density) => (
+                  <div  class="rounded-md bg-muted/50 px-2 py-3">
+                    <dt class="capitalize text-muted-foreground">{density}</dt>
+                    <dd class="mt-1 font-mono text-sm text-foreground">
+                      {densityCounts[density] ?? 0}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </aside>
+          </section>
+
+          <section aria-labelledby="audiences-catalog-heading">
+            <h2 id="audiences-catalog-heading" class="sr-only">
+              Audience Profiles
+            </h2>
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              {audienceItems.map((audience) => (
+                <div >
+                <a
+                  href={`/audiences/${audience.id}`}
+                  class="group block"
+                >
+                  <SlideCard
+                    adaptive
+                    title={audience.name}
+                    description={audience.description}
+                    tags={[
+                      `${audience.recommendedChartDensity} density`,
+                      `${audience.attentionBudgetMinutes} min budget`,
+                    ]}
+                  >
+                    <AudiencePreview audience={audience} />
+                  </SlideCard>
+                </a>
+                <CatalogItemActions dimension="audiences" slug={audience.id} />
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section class="mt-16 rounded-lg bg-muted/30 p-8">
+            <div class="mb-6 flex items-center justify-between gap-4">
+              <h2 class="font-serif text-2xl text-foreground">
+                Audience Design Rules
+              </h2>
+              <ArrowRight className="h-4 w-4 text-accent" aria-hidden="true" />
+            </div>
+            <div class="grid gap-6 md:grid-cols-3">
+              {audienceBestPractices.map((practice, index) => (
+                <article  class="flex gap-3">
+                  <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs text-accent">
+                    {index + 1}
+                  </span>
+                  <div>
+                    <h3 class="mb-1 font-medium text-foreground">
+                      {practice.title}
+                    </h3>
+                    <p class="text-sm leading-relaxed text-muted-foreground">
+                      {practice.description}
+                    </p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

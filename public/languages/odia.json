@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-language/v1",
+  "id": "odia",
+  "name": "Odia",
+  "code": "ORI",
+  "bcp47": "or",
+  "ooxmlLang": "or-IN",
+  "script": "Orya",
+  "direction": "ltr",
+  "fontScheme": "nirmala-ui",
+  "googleFontScheme": "noto-sans-oriya",
+  "x-gallery": {
+    "page": "https://opf.gallery/languages/odia"
+  }
+}

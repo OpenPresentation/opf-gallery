@@ -1,0 +1,17 @@
+---
+/**
+ * Breadcrumb for a catalog detail page: the dimension index, then the current item.
+ *
+ * Every crumb link keeps a 44 px touch target (the `tap` hit area) and a long item name wraps as a whole phrase.
+ * The crumb drops a trailing parenthetical (`SCQA (Situation–…)` reads `SCQA`); the full name stays as the accessible name.
+ */
+interface Props {
+  parent: { href: string; label: string };
+  current: string;
+  separator?: string;
+}
+const { parent, current, separator = ">" } = Astro.props;
+const label = current.replace(/\s*\([^)]*\)\s*$/, "") || current;
+---
+
+<nav aria-label="Breadcrumb" class="mb-10 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground"><a href={parent.href} class="tap transition-colors hover:text-foreground">{parent.label}</a><span aria-hidden="true">{separator}</span><span aria-current="page" aria-label={current} title={current} class="min-w-0 text-foreground">{label}</span></nav>

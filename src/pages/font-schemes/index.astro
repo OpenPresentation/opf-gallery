@@ -1,0 +1,154 @@
+---
+// Ported from the Next.js page app/font-schemes/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+// Bundled, self-hosted preview faces (was the route layout.tsx): the open replacement for each licensed family a scheme
+// names, plus the open families themselves. Loaded only on these pages; see scripts/sync-preview-fonts.mjs.
+import "@/styles/preview-fonts/all.css";
+import type { PageMetadata } from "@/lib/metadata";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import { FontSchemeCard, FontSchemesGrid } from "@/components/font-schemes-grid";
+import { FontReplacementOverview } from "@/components/font-replacement-panel";
+import { exportCaveat, getSchemeFontSummaryMap } from "@/lib/font-replacements";
+import {
+  allFontSchemes,
+  fontSchemeRules,
+  fontSchemes,
+  fontSchemeSizeGuide,
+  getFontSchemeRouteSlug,
+  legacyFontSchemes,
+} from "@/lib/reference-data";
+import { languageCounts, fontRolesBySlug } from "@/src/page-parts/font-schemes";
+
+const metadata: PageMetadata = {
+  title: "Font Schemes | OPF Presentation Design Reference",
+  description:
+    `Browse all ${fontSchemes.length} OPF font schemes with heading and body font previews, readability guidance, license notes, and usage recommendations.`,
+  keywords: [
+    "OPF font schemes",
+    "PowerPoint font schemes",
+    "presentation font pairing",
+    "slide typography",
+    "presentation fonts",
+    "type hierarchy",
+  ],
+  alternates: { canonical: "/font-schemes" },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <section>
+          <div class="wrap">
+            <div class="mb-12 max-w-3xl">
+              <p class="mb-2 text-sm uppercase tracking-widest text-accent">
+                Font Schemes
+              </p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                OPF font choices with stable names
+              </h1>
+              <p class="text-lg leading-relaxed text-muted-foreground">
+                Font Schemes define the heading and body typefaces an OPF document can reference by
+                name. This catalog mirrors the {fontSchemes.length} font schemes published by the OpenPresentation gallery, with readable
+                previews and license notes for each choice. Previews show the named font if it is
+                installed on your device, otherwise the open replacement from the OPF font policy,
+                bundled with this site (metric-compatible where one exists, otherwise a
+                visual look-alike). OPF exports name the font you selected, so PowerPoint shows the
+                real one{exportCaveat()}.
+              </p>
+            </div>
+
+            <div class="mb-12 grid grid-cols-1 gap-4 sm:grid-cols-3">
+              {Object.entries(languageCounts).map(([label, count]) => (
+                <div  class="rounded-lg border border-border bg-muted/20 p-5">
+                  <p class="text-3xl font-serif text-foreground">{count}</p>
+                  <p class="mt-1 text-sm text-muted-foreground">{label} schemes</p>
+                </div>
+              ))}
+            </div>
+
+            <FontReplacementOverview />
+
+            <div class="mb-16">
+              <h2 class="mb-8 font-serif text-2xl text-foreground">
+                OPF Font Schemes
+              </h2>
+              <FontSchemesGrid client:load
+                schemes={fontSchemes}
+                fontRoles={fontRolesBySlug}
+              />
+            </div>
+
+            <div class="mb-16">
+              <h2 class="mb-4 font-serif text-2xl text-foreground">
+                Legacy Curated Pairings
+              </h2>
+              <p class="mb-8 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+                These {legacyFontSchemes.length} original gallery slugs remain available so existing links and OPF
+                references keep resolving while the canonical catalog moves to upstream Font
+                Schemes.
+              </p>
+              <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+                {legacyFontSchemes.map((scheme) => (
+                  <FontSchemeCard
+                    
+                    scheme={scheme}
+                    fontRoles={fontRolesBySlug[getFontSchemeRouteSlug(scheme)]}
+                  />
+                ))}
+              </div>
+            </div>
+
+            <div class="mb-16 rounded-lg bg-muted/30 p-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Size Reference Guide
+              </h2>
+              <div class="overflow-x-auto">
+                <table class="w-full">
+                  <thead>
+                    <tr class="border-b border-border">
+                      <th class="py-3 text-left text-sm font-medium text-foreground">Element</th>
+                      <th class="py-3 text-left text-sm font-medium text-foreground">Size</th>
+                      <th class="py-3 text-left text-sm font-medium text-foreground">Purpose</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {fontSchemeSizeGuide.map((item) => (
+                      <tr  class="border-b border-border/50">
+                        <td class="py-3 text-sm text-foreground">{item.element}</td>
+                        <td class="py-3 font-mono text-sm text-accent">{item.size}</td>
+                        <td class="py-3 text-sm text-muted-foreground">{item.purpose}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="border-t border-border pt-16">
+              <h2 class="mb-8 font-serif text-2xl text-foreground">
+                Essential Font Scheme Rules
+              </h2>
+              <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                {fontSchemeRules.map((item, index) => (
+                  <div  class="space-y-2">
+                    <span class="text-sm font-medium text-accent">
+                      0{index + 1}
+                    </span>
+                    <h3 class="font-medium text-foreground">{item.rule}</h3>
+                    <p class="text-sm leading-relaxed text-muted-foreground">
+                      {item.explanation}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    
+</Base>

@@ -1,0 +1,98 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/layouts/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import {
+  getLayoutBySlug,
+  getLayoutDescription,
+  getLayoutRouteSlug,
+  getLayoutTitle,
+  layouts,
+  type LayoutItem,
+} from "@/lib/reference-data";
+import { LayoutsGrid } from "@/components/layouts-grid";
+import { getLayoutExamples } from "@/lib/layout-examples";
+import { FEATURED_LAYOUT_SLUGS, featuredLayouts, FeaturedLayoutLink } from "@/src/page-parts/layouts";
+
+const metadata: PageMetadata = {
+  title: "OPF Slide Layouts | PowerPoint Layout Reference",
+  description:
+    "Explore OPF slide layout patterns and canonical OPF variants for PowerPoint decks, with content zones, copyable configuration, and crawlable layout references.",
+  keywords: [
+    "OPF slide layouts",
+    "slide layouts",
+    "PowerPoint layouts",
+    "presentation design",
+    "title slide",
+    "two column layout",
+    "data visualization slides",
+    "agenda slide",
+    "SWOT analysis slide",
+    "timeline slide",
+    "diagram slide",
+    "pricing table slide",
+  ],
+  alternates: { canonical: "/layouts" },
+  openGraph: {
+    title: `OPF Slide Layouts | ${site.name}`,
+    description:
+      "Browse canonical OPF layout slugs for presentation decks, including two-column, data visualization, quote, title, chart, and image-heavy slide structures.",
+    url: `${site.origin}/layouts`,
+    type: "website",
+  },
+};
+
+const previews = Object.fromEntries(getLayoutExamples().map(({id, preview}) => [id, preview]));
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <section>
+          <div class="wrap">
+            <div class="mb-12 max-w-3xl">
+              <p class="text-sm uppercase tracking-widest text-accent mb-2">
+                Slide Layouts
+              </p>
+              <h1 class="font-serif text-4xl md:text-5xl text-foreground mb-6 text-balance">
+                The Foundation of Every Great Presentation
+              </h1>
+              <p class="text-lg text-muted-foreground leading-relaxed">
+                Layouts determine how your audience processes information. Choose
+                structures that serve your content and guide viewers through your
+                narrative with clarity and purpose, from conceptual archetypes to
+                exact OPF layout slugs.
+              </p>
+            </div>
+
+            <section class="mb-10 border-y border-border py-6" aria-labelledby="layout-paths">
+              <div class="mb-5 max-w-3xl">
+                <h2 id="layout-paths" class="font-serif text-2xl text-foreground">
+                  Core layout paths
+                </h2>
+                <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Start with the most common presentation structures before filtering the full OPF
+                  catalog.
+                </p>
+              </div>
+              <div class="grid gap-4 md:grid-cols-3">
+                {featuredLayouts.map((layout) => (
+                  <FeaturedLayoutLink  layout={layout} />
+                ))}
+              </div>
+            </section>
+
+            <LayoutsGrid client:load
+              layouts={layouts}
+              previews={previews}
+            />
+          </div>
+        </section>
+      </main>
+      <Footer />
+    
+</Base>

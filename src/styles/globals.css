@@ -1,0 +1,174 @@
+/* ============================================================
+   OPF.gallery design system — cool white / violet, editorial.
+   Ported from the Claude Design handoff (index.html).
+   Tailwind semantic tokens are HSL triplets; the raw design
+   palette below (hex) drives the slide/preview/section classes.
+
+   Tailwind 4 (through @tailwindcss/vite), translated from the Tailwind 3 config of the Next.js site so the pages render
+   as they did:
+   - The theme below is the old tailwind.config.ts (fonts, colors, the clamped text-4xl, radii) and the typography plugin.
+   - Tailwind 3 kept the design classes (`@layer components`) and the utilities in one cascade, components first, so a
+     design rule with a more specific selector beat a utility. Tailwind 4 puts them in separate native layers, where a
+     utility always wins. components.css is therefore imported into the utilities layer, before the generated utilities,
+     which restores the Tailwind 3 order and specificity rules.
+   - The compatibility rules restore the Tailwind 3 defaults that Tailwind 4 changed (placeholder color, button cursor,
+     table cell padding, hover on touch screens) and its space-y / divide-y selectors (tailwind3-spacing.css). A
+     responsive text size after a base leading-* used to reset the line height; Tailwind 4 keeps the leading, so those
+     few class lists name the line height for the breakpoint (e.g. `md:text-5xl md:leading-none`).
+   Sources are listed explicitly, as the old `content` globs were, so nothing outside the site's code adds classes.
+   ============================================================ */
+@layer theme, base, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "./components.css" layer(utilities);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@import "./tailwind3-spacing.css" layer(utilities);
+@import "./fonts.css";
+
+@source "../../components";
+@source "../../lib";
+@source "../";
+
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-editorial);
+  --font-display: var(--font-inter-tight), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-border: hsl(var(--border));
+
+  /* Tailwind 3's line heights: lengths, not Tailwind 4's ratios. A ratio is inherited as a ratio, so a form field (16 px
+     on phones) inside text-sm grew from the 20 px line Tailwind 3 gave it to 22.9 px. */
+  --text-xs--line-height: 1rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base--line-height: 1.5rem;
+  --text-lg--line-height: 1.75rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl--line-height: 2rem;
+  --text-3xl--line-height: 2.25rem;
+
+  /* 36 px page titles shrink to ~29 px at 320 px so a long title does not break into four short lines. */
+  --text-4xl: clamp(1.8rem, 1.1rem + 3.5vw, 2.25rem);
+  --text-4xl--line-height: 2.5rem;
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+}
+
+/* Tailwind 3 applied hover styles on every device; Tailwind 4 only where the primary pointer can hover. */
+@custom-variant hover (&:hover);
+
+:root {
+  /* Tailwind semantic tokens (consumed via hsl(var(--token))) */
+  --background: 240 100% 99%;
+  --foreground: 240 38% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 38% 12%;
+  --muted: 240 24% 96%;
+  --muted-foreground: 240 16% 50%;
+  --accent: 251 100% 65%;
+  --accent-foreground: 0 0% 100%;
+  --border: 240 24% 92%;
+  --radius: 0.875rem;
+
+  /* Raw design palette (hex) */
+  --bg: #FAFAFE;
+  --surface: #FFFFFF;
+  --surface-muted: #F3F3F9;
+  --border-strong: #D6D6E5;
+
+  --ink-50: #F7F7FB;
+  --ink-100: #F1F1F7;
+  --ink-200: #E1E1ED;
+  --ink-300: #C1C1D6;
+  --ink-400: #9393B8;
+  --ink-500: #6B6B95;
+  --ink-600: #4A4A75;
+  --ink-700: #2E2E55;
+  --ink-800: #1D1D3A;
+  --ink-900: #13132A;
+  --ink-950: #0B0B1A;
+
+  --accent-2: #5A38EC;
+  --accent-50: #F4F2FF;
+  --accent-100: #E6E1FF;
+
+  --font-display: var(--font-inter-tight), system-ui, sans-serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+  --font-editorial: var(--font-fraunces), Georgia, serif;
+
+  --maxw: 1280px;
+  --gutter: 32px;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --gutter: 20px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "ss01", "cv11";
+    text-rendering: optimizeLegibility;
+  }
+  /* Anchor default lives in @layer base so Tailwind link utilities
+     (text-accent, underline, hover:*) in @layer utilities still win. */
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  /* Mobile layout pass: headings balance their lines, prose avoids a one-word last line, and an unbreakable word wraps
+     instead of widening its box. */
+  h1, h2, h3, h4 { text-wrap: balance; overflow-wrap: break-word; }
+  p, li, dd, blockquote, figcaption { text-wrap: pretty; overflow-wrap: break-word; }
+  /* A grid track sized by content (the implicit single column of a plain `grid`) must be able to shrink below the
+     min-content width of a long id or URL, or the whole page grows wider than the screen. */
+  .grid > * { min-width: 0; }
+  /* An Astro island is display: contents, so its root element is the grid item. */
+  .grid > astro-island > * { min-width: 0; }
+  pre { overscroll-behavior-x: contain; tab-size: 2; }
+
+  /* Tailwind 3 defaults that Tailwind 4 changed. Tailwind 4's preflight zeroes every padding; Tailwind 3 kept the
+     browser's 1px table cell padding. */
+  th,
+  td {
+    padding: 1px;
+  }
+  input::placeholder,
+  textarea::placeholder {
+    color: #9ca3af;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Custom scrollbar (after the utilities, as in the Tailwind 3 stylesheet). */
+@layer utilities {
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: hsl(var(--muted)); }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted-foreground) / 0.3);
+    border-radius: 5px;
+  }
+  ::-webkit-scrollbar-thumb:hover { background: hsl(var(--muted-foreground) / 0.5); }
+}

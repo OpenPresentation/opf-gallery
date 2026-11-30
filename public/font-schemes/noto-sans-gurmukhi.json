@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-gurmukhi",
+  "name": "Noto Sans Gurmukhi",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "pa-Guru"
+  ],
+  "major": "Noto Sans Gurmukhi",
+  "minor": "Noto Sans Gurmukhi",
+  "textSample": "ਇਹ ਬਹੁਤ ਸੋਹਣਾ ਹੈ",
+  "type": "sans-serif",
+  "description": "Noto Sans Gurmukhi is a sans serif OPF font scheme for complex script presentations, using Noto Sans Gurmukhi for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-gurmukhi",
+    "heading": "Noto Sans Gurmukhi",
+    "body": "Noto Sans Gurmukhi",
+    "style": "Noto Sans Gurmukhi",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ਇਹ ਬਹੁਤ ਸੋਹਣਾ ਹੈ",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Gurmukhi\", sans-serif",
+    "bodyStack": "\"Noto Sans Gurmukhi\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Gurmukhi",
+      "Noto Sans Gurmukhi"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-gurmukhi@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Punjabi (Gurmukhi) typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

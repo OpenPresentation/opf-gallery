@@ -1,0 +1,55 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "scorecard",
+  "name": "Scorecard",
+  "summary": "Headline measures with their targets and status.",
+  "tags": [
+    "Numbers"
+  ],
+  "design": {
+    "contentBox": true
+  },
+  "direction": "column",
+  "anchor": "middle",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "name": "body",
+      "accepts": [
+        "metric",
+        "text",
+        "list",
+        "group"
+      ],
+      "flow": "grid",
+      "metrics": "tile"
+    }
+  ],
+  "description": "Summarize performance across comparable measures. State the criteria consistently so the audience can assess the result.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/scorecard.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/scorecard",
+    "label": "Scorecard",
+    "category": "Numbers",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "scorecard",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: metric, text, list, group"
+      }
+    ],
+    "spatialCategory": "1 regions",
+    "contentTypeTags": [
+      "metric",
+      "text",
+      "list"
+    ]
+  }
+}

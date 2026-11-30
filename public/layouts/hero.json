@@ -1,0 +1,91 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "hero",
+  "name": "Hero",
+  "summary": "A lead message and its supporting points beside a full-height picture.",
+  "tags": [
+    "Mixed"
+  ],
+  "direction": "row",
+  "regions": [
+    {
+      "direction": "column",
+      "size": 3,
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "lead",
+          "size": "auto",
+          "accepts": [
+            "text",
+            "quote",
+            "metric"
+          ],
+          "max": 1
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "text",
+            "list",
+            "metric",
+            "group"
+          ],
+          "role": "supporting",
+          "flow": "auto"
+        }
+      ]
+    },
+    {
+      "name": "media",
+      "size": 2,
+      "accepts": [
+        "image",
+        "video",
+        "diagram"
+      ],
+      "role": "media",
+      "max": 1,
+      "bleed": true
+    }
+  ],
+  "description": "Combine a prominent visual or message with supporting content. Use it when one element should lead the audience into the details.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/hero.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/hero",
+    "label": "Hero",
+    "category": "Mixed",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "hero",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "lead: text, quote, metric"
+      },
+      {
+        "role": "supporting",
+        "placeholder": "body: text, list, metric, group"
+      },
+      {
+        "role": "media",
+        "placeholder": "media: image, video, diagram"
+      }
+    ],
+    "spatialCategory": "3 regions",
+    "contentTypeTags": [
+      "text",
+      "quote",
+      "metric",
+      "list",
+      "image",
+      "video",
+      "diagram"
+    ]
+  }
+}

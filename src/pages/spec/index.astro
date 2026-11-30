@@ -1,0 +1,19 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/spec/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import { SpecExplorer } from "@/components/spec-explorer";
+import reference from "@/data/opf-spec.json";
+import editorManifest from "@/public/opf-editor/manifest.json";
+import {specDocumentationFields, filenameDocumentationSource} from "@/lib/spec-documentation.mjs";
+
+const metadata: PageMetadata = {title:`OPF specification | ${site.name}`,description:"Every property in the OPF presentation and catalog schemas, with types, choices, descriptions, and authoring links.",alternates:{canonical:"/spec"}};
+
+---
+
+<Base metadata={metadata}>
+<Header client:load/><main class="wrap py-12"><p class="text-xs font-medium uppercase tracking-widest text-accent">Open Presentation Format</p><h1 class="mt-3 text-balance font-serif text-4xl tracking-tight">The complete OPF reference</h1><p class="mt-4 max-w-3xl text-muted-foreground">Browse {reference.fieldCount} property definitions across {Object.keys(reference.schemas).length} schemas. These definitions come from the same OPF schema used by the editor. Optional fields, nested structures, catalog records, and extensions are included.</p><div class="mt-3 flex flex-wrap gap-x-6 text-sm"><a class="inline-flex min-h-11 items-center text-accent underline underline-offset-4" href="/editor">Open the visual editor</a><a class="inline-flex min-h-11 items-center text-accent underline underline-offset-4" href="/api/opf-spec.json">Structured JSON reference</a></div><div class="my-8 rounded-lg border border-border bg-muted/40 p-5 text-sm text-muted-foreground"><strong class="text-foreground">Every property can be inspected and edited.</strong> Each schema property is discoverable here and through All properties in the editor, and its value is stored with the presentation. The preview and PowerPoint export draw layouts, text, charts, tables, images, and the catalog choices shown across this gallery.</div><SpecExplorer client:load fields={specDocumentationFields(reference,editorManifest)}/><p class="mt-8 break-all text-xs text-muted-foreground">Schema SHA-256: {reference.schemaDigest} · <a class="underline" href={filenameDocumentationSource}>Filename command documentation</a></p><script is:inline type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"TechArticle",headline:"Complete OPF specification reference",url:`${site.origin}/spec`,description:`${reference.fieldCount} OPF property definitions`,about:"Open Presentation Format"}).replace(/</g,"\u003c")}/></main><Footer/>
+</Base>

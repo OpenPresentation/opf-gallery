@@ -1,0 +1,156 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/tones/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { ArrowRight, Quote } from "lucide-react";
+import { CatalogItemActions } from "@/components/catalog-item-actions";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { SlideCard } from "@/components/slide-card";
+import { TonePreview } from "@/components/tone-preview";
+import { toneItems } from "@/lib/reference-data";
+import { allTags, narrativeReferenceCount } from "@/src/page-parts/tones";
+
+const metadata: PageMetadata = {
+  title: "Tones | OPF Tone Reference",
+  description:
+    "Browse OPF presentation tones for AI-generated decks, including voice cues, anti-patterns, sample phrases, and narrative recommendations.",
+  keywords: [
+    "OPF tones",
+    "presentation tone",
+    "AI presentation voice",
+    "presentation writing style",
+    "deck generation tone",
+  ],
+  alternates: { canonical: "/tones" },
+  openGraph: {
+    title: "Tones | OPF Tone Reference",
+    description:
+      "Presentation voice profiles for OPF decks, with generation cues, anti-patterns, sample phrases, and narrative fit.",
+    url: `${site.origin}/tones`,
+    type: "website",
+  },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase text-accent">
+                Tones
+              </p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Set the Voice Before Slides Are Written
+              </h1>
+              <p class="text-pretty text-lg leading-relaxed text-muted-foreground">
+                Tone is an OPF catalog choice for the root <code class="text-sm">tone</code> field.
+                Use these records to shape generated presentation copy with voice cues,
+                phrases to avoid, sample language, and narrative pairings.
+              </p>
+            </div>
+
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex size-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <Quote className="size-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">
+                    {toneItems.length} OPF tone records
+                  </p>
+                  <p class="text-xs text-muted-foreground">
+                    Voice cues and anti-patterns for generated decks
+                  </p>
+                </div>
+              </div>
+              <dl class="grid grid-cols-2 gap-3 text-center text-xs">
+                <div class="rounded-md bg-background/60 px-2 py-3">
+                  <dt class="text-foreground">Tags</dt>
+                  <dd class="mt-1 font-mono tabular-nums text-sm text-foreground">
+                    {allTags.size}
+                  </dd>
+                </div>
+                <div class="rounded-md bg-background/60 px-2 py-3">
+                  <dt class="text-foreground">Narratives</dt>
+                  <dd class="mt-1 font-mono tabular-nums text-sm text-foreground">
+                    {narrativeReferenceCount}
+                  </dd>
+                </div>
+              </dl>
+            </aside>
+          </section>
+
+          <section aria-labelledby="tones-catalog-heading">
+            <h2 id="tones-catalog-heading" class="sr-only">
+              Tone Records
+            </h2>
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              {toneItems.map((tone) => (
+                <div >
+                <a
+                  href={`/tones/${tone.id}`}
+                  class="group block"
+                >
+                  <SlideCard
+                    adaptive
+                    title={tone.name}
+                    description={tone.summary ?? tone.description ?? ""}
+                    tags={[
+                      tone.id,
+                      `${tone.voiceCues?.length ?? 0} voice cues`,
+                    ]}
+                  >
+                    <TonePreview tone={tone} />
+                  </SlideCard>
+                </a>
+                <CatalogItemActions dimension="tones" slug={tone.id} />
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section class="mt-16 rounded-lg border border-border bg-card p-8">
+            <div class="mb-6 flex items-center justify-between gap-4">
+              <h2 class="font-serif text-2xl text-foreground">
+                Tone Records Carry Generation Instructions
+              </h2>
+              <ArrowRight className="size-4 text-accent" aria-hidden="true" />
+            </div>
+            <div class="grid gap-6 md:grid-cols-3">
+              <article>
+                <h3 class="mb-2 text-sm font-medium text-foreground">
+                  Voice cues
+                </h3>
+                <p class="text-pretty text-sm leading-relaxed text-muted-foreground">
+                  Imperatives that tell an agent how the slide copy should sound.
+                </p>
+              </article>
+              <article>
+                <h3 class="mb-2 text-sm font-medium text-foreground">
+                  Anti-patterns
+                </h3>
+                <p class="text-pretty text-sm leading-relaxed text-muted-foreground">
+                  Phrases, registers, and writing habits to avoid for the selected tone.
+                </p>
+              </article>
+              <article>
+                <h3 class="mb-2 text-sm font-medium text-foreground">
+                  Sample phrases
+                </h3>
+                <p class="text-pretty text-sm leading-relaxed text-muted-foreground">
+                  Short examples that make the tone concrete for humans and few-shot prompts.
+                </p>
+              </article>
+            </div>
+          </section>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

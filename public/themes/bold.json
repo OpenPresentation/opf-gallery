@@ -1,0 +1,73 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-theme/v1",
+  "id": "bold",
+  "name": "Bold",
+  "background": {
+    "type": "theme",
+    "slot": "light1"
+  },
+  "colorScheme": "burnt-orange",
+  "description": "A vibrant, high-energy theme with bold colors and a dynamic, attention-grabbing style. Great for presentations that need to stand out.",
+  "fontScheme": "impact",
+  "dimensions": "widescreen",
+  "variants": [
+    {
+      "id": "light",
+      "name": "Light",
+      "variant": "light1"
+    },
+    {
+      "id": "light-alt",
+      "name": "Light alt",
+      "variant": {
+        "background": "light1",
+        "accents": [
+          "accent3",
+          "accent1",
+          "accent2",
+          "accent4",
+          "accent5",
+          "accent6"
+        ]
+      }
+    },
+    {
+      "id": "dark",
+      "name": "Dark",
+      "variant": "dark1"
+    },
+    {
+      "id": "dark-alt",
+      "name": "Dark alt",
+      "variant": {
+        "background": "dark1",
+        "accents": [
+          "accent4",
+          "accent1",
+          "accent2",
+          "accent3",
+          "accent5",
+          "accent6"
+        ]
+      }
+    }
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/themes/bold",
+    "mood": "Energetic, warm, attention-grabbing",
+    "bestFor": [
+      "Sales and revenue presentations",
+      "Brand and marketing strategy",
+      "Events and launch announcements",
+      "Creative industry pitches",
+      "Motivational presentations"
+    ],
+    "avoid": [
+      "Conservative or risk-averse contexts",
+      "Industries where subtlety signals professionalism"
+    ],
+    "references": {
+      "defaultLayoutSlug": "cover"
+    }
+  }
+}

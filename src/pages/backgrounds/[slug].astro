@@ -1,0 +1,115 @@
+---
+// Ported from the Next.js page app/backgrounds/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import {
+  backgroundBestPractices,
+  backgroundItems,
+  getBackgroundBySlug,
+} from "@/lib/reference-data";
+import { buildOpfSnippet } from "@/lib/opf-snippets";
+import { buildOgImageMetadata } from "@/lib/og";
+import { BackgroundPreview } from "@/src/page-parts/backgrounds-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return backgroundItems.map((item) => ({ slug: item.slug }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const background = getBackgroundBySlug(slug);
+if (!background) return {};
+const og = buildOgImageMetadata({
+    title: background.name,
+    eyebrow: "Backgrounds",
+    description: background.description,
+  });
+return {
+    title: `${background.name} Background | Slide Design Reference`,
+    description: background.description,
+    alternates: { canonical: `/backgrounds/${background.slug}` },
+    openGraph: { images: og.ogImages },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const background = getBackgroundBySlug(slug);
+if (!background) return new Response(null, { status: 404 });
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pt-8 pb-16">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/backgrounds", label: "Backgrounds" }}
+            current={background.name}
+          />
+
+          <article class="space-y-8">
+            <header class="space-y-4">
+              <p class="text-xs uppercase tracking-widest text-accent">Background Style</p>
+              <h1 class="font-serif text-4xl md:text-5xl text-foreground">{background.name}</h1>
+              <p class="text-lg text-muted-foreground leading-relaxed">
+                {background.description}
+              </p>
+            </header>
+
+            <section class="aspect-[16/9] rounded-lg overflow-hidden border border-border">
+              <BackgroundPreview type={background.preview} />
+            </section>
+
+            <section class="bg-card rounded-lg border border-border p-6">
+              <h2 class="font-medium text-foreground mb-2">Best Use Cases</h2>
+              <p class="text-sm text-muted-foreground">{background.usage}</p>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="font-serif text-2xl text-foreground mb-4">Specific Tips</h2>
+              <ul class="space-y-2">
+                {background.tips.map((tip) => (
+                  <li  class="flex items-start gap-2 text-sm text-muted-foreground">
+                    <span class="text-accent mt-1">-</span>
+                    {tip}
+                  </li>
+                ))}
+              </ul>
+            </section>
+
+            <OpfSnippet
+              dimension="backgrounds"
+              slug={background.slug}
+              snippet={buildOpfSnippet("backgrounds", background.slug)}
+            />
+
+            <section class="border-t border-border pt-8">
+              <h2 class="font-serif text-2xl text-foreground mb-6">General Best Practices</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                {backgroundBestPractices.map((tip, index) => (
+                  <div  class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-accent/10 text-accent text-xs flex items-center justify-center flex-shrink-0 mt-0.5">
+                      {index + 1}
+                    </span>
+                    <div>
+                      <h3 class="font-medium text-foreground mb-1">{tip.title}</h3>
+                      <p class="text-sm text-muted-foreground">{tip.description}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          </article>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

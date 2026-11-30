@@ -1,0 +1,52 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "text",
+  "name": "Text",
+  "summary": "Prose. Several blocks sit side by side when short and stack when long.",
+  "tags": [
+    "Text"
+  ],
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "name": "body",
+      "accepts": [
+        "text",
+        "list",
+        "quote",
+        "code",
+        "group"
+      ],
+      "flow": "auto"
+    }
+  ],
+  "description": "Explain one idea in continuous prose. Use paragraphs or flowing blocks for detail that needs to be read in sequence.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/text.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/text",
+    "label": "Text",
+    "category": "Text",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "text",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: text, list, quote, code, group"
+      }
+    ],
+    "spatialCategory": "1 regions",
+    "contentTypeTags": [
+      "text",
+      "list",
+      "quote",
+      "code"
+    ]
+  }
+}

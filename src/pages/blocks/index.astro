@@ -1,0 +1,164 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/blocks/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { ArrowRight, Blocks } from "lucide-react";
+import { CatalogItemActions } from "@/components/catalog-item-actions";
+import { ContentBlockPreview } from "@/components/content-block-preview";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { SlideCard } from "@/components/slide-card";
+import {
+  contentBlockBestPractices,
+  contentBlockCategories,
+  contentBlockItems,
+  getColorBySlug,
+} from "@/lib/reference-data";
+import { categoryCounts, categoryNameFor } from "@/src/page-parts/blocks";
+
+const metadata: PageMetadata = {
+  title: "Content Blocks | OPF Design Reference",
+  description:
+    "Browse OPF content blocks for presentations. Each block is a pre-composed slide section with layout, color scheme, font scheme, background, narrative references, and copyable OPF.",
+  keywords: [
+    "OPF content blocks",
+    "presentation content blocks",
+    "pitch deck sections",
+    "KPI dashboard slide",
+    "presentation section patterns",
+  ],
+  alternates: { canonical: "/blocks" },
+  openGraph: {
+    title: `Content Blocks | ${site.name}`,
+    description:
+      "Pre-composed OPF slide sections with previews, constituent references, and copyable OPF snippets.",
+    url: `${site.origin}/blocks`,
+    type: "website",
+  },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase tracking-widest text-accent">
+                Content Blocks
+              </p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Copy Whole OPF Slide Sections
+              </h1>
+              <p class="text-pretty text-lg leading-relaxed text-muted-foreground">
+                Content Blocks are pre-composed slide sections: pitch intros,
+                KPI dashboards, comparison tables, timelines, team grids, quote
+                slides, and closings. Each one connects the layout, color
+                scheme, font scheme, background, and narrative references an
+                OPF document needs.
+              </p>
+            </div>
+
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex size-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <Blocks className="size-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">
+                    {contentBlockItems.length} blocks
+                  </p>
+                  <p class="text-xs text-muted-foreground">
+                    Copyable OPF sections
+                  </p>
+                </div>
+              </div>
+              <p class="text-pretty text-sm leading-relaxed text-muted-foreground">
+                Blocks ship as valid OPF presentation fragments, not static
+                templates or downloadable files.
+              </p>
+            </aside>
+          </section>
+
+          <section class="mb-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {categoryCounts.map((category) => (
+              <article  class="rounded-lg border border-border bg-card p-5">
+                <p class="mb-2 text-xs uppercase tracking-widest text-accent">
+                  {category.name}
+                </p>
+                <p class="mb-3 text-pretty text-sm leading-relaxed text-muted-foreground">
+                  {category.description}
+                </p>
+                <p class="text-xs font-medium text-foreground">
+                  {category.count} blocks
+                </p>
+              </article>
+            ))}
+          </section>
+
+          <section aria-labelledby="blocks-catalog-heading">
+            <h2 id="blocks-catalog-heading" class="sr-only">
+              Content Block Catalog
+            </h2>
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              {contentBlockItems.map((item) => {
+                const colorScheme = getColorBySlug(item.references.colorSchemeSlug);
+
+                return (
+                  <div >
+                  <a href={`/blocks/${item.slug}`} class="group block">
+                    <SlideCard
+                      adaptive
+                      title={item.name}
+                      description={item.description}
+                      tags={[
+                        categoryNameFor(item.category),
+                        `${item.slideCount} slide${item.slideCount === 1 ? "" : "s"}`,
+                        item.density,
+                      ]}
+                    >
+                      <ContentBlockPreview item={item} colorScheme={colorScheme} />
+                    </SlideCard>
+                  </a>
+                  <CatalogItemActions dimension="blocks" slug={item.slug} />
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        </div>
+
+        <div class="wrap">
+          <section class="mt-16 rounded-lg bg-muted/30 p-8">
+            <div class="mb-6 flex items-center justify-between gap-4">
+              <h2 class="font-serif text-2xl text-foreground">
+                Block Composition Rules
+              </h2>
+              <ArrowRight className="size-4 text-accent" aria-hidden="true" />
+            </div>
+            <div class="grid gap-6 md:grid-cols-3">
+              {contentBlockBestPractices.map((practice, index) => (
+                <article  class="flex gap-3">
+                  <span class="mt-0.5 flex size-6 flex-shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs text-accent">
+                    {index + 1}
+                  </span>
+                  <div>
+                    <h3 class="mb-1 font-medium text-foreground">
+                      {practice.title}
+                    </h3>
+                    <p class="text-pretty text-sm leading-relaxed text-muted-foreground">
+                      {practice.description}
+                    </p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

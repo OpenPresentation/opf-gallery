@@ -1,0 +1,49 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "gallery",
+  "name": "Gallery",
+  "summary": "One to six framed pictures: a screenshot, a diagram, a photo set.",
+  "tags": [
+    "Visuals"
+  ],
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "name": "body",
+      "accepts": [
+        "image",
+        "video",
+        "group"
+      ],
+      "role": "media",
+      "flow": "grid"
+    }
+  ],
+  "description": "Show several related visuals together. Use consistent captions and ordering to make the relationship between them clear.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/gallery.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/gallery",
+    "label": "Gallery",
+    "category": "Visuals",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "gallery",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "media",
+        "placeholder": "body: image, video, group"
+      }
+    ],
+    "spatialCategory": "1 regions",
+    "contentTypeTags": [
+      "image",
+      "video"
+    ]
+  }
+}

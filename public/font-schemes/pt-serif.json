@@ -1,0 +1,40 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "pt-serif",
+  "name": "PT Serif",
+  "app": "google-slides",
+  "scriptGroup": "latin",
+  "languages": [],
+  "major": "PT Serif",
+  "minor": "PT Serif",
+  "textSample": "Elegant and timeless",
+  "type": "sans-serif",
+  "description": "PT Serif is a sans serif OPF font scheme for Latin presentations, using PT Serif for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/pt-serif",
+    "heading": "PT Serif",
+    "body": "PT Serif",
+    "style": "PT Serif",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Latin",
+    "sampleText": "Elegant and timeless",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"PT Serif\", serif",
+    "bodyStack": "\"PT Serif\", serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "PT Serif",
+      "PT Serif"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/pt-serif@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Business presentations, product decks, sales narratives, internal strategy, and general-purpose slides.",
+    "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
+  }
+}

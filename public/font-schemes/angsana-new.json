@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "angsana-new",
+  "name": "Angsana New",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "th"
+  ],
+  "major": "Angsana New",
+  "minor": "Angsana New",
+  "textSample": "ภาษาไทยสวยมาก",
+  "type": "sans-serif",
+  "description": "Angsana New is a sans serif OPF font scheme for complex script presentations, using Angsana New for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/angsana-new",
+    "heading": "Angsana New",
+    "body": "Angsana New",
+    "style": "Angsana New",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ภาษาไทยสวยมาก",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Angsana New\", sans-serif",
+    "bodyStack": "\"Angsana New\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Thai typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "fangsong",
+  "name": "FangSong",
+  "app": "powerpoint",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "zh-Hans"
+  ],
+  "major": "FangSong",
+  "minor": "FangSong",
+  "textSample": "这是用仿宋字体写的",
+  "type": "serif",
+  "description": "FangSong is a serif OPF font scheme for East Asian presentations, using FangSong for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/fangsong",
+    "heading": "FangSong",
+    "body": "FangSong",
+    "style": "FangSong",
+    "typeLabel": "Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "这是用仿宋字体写的",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"FangSong\", sans-serif",
+    "bodyStack": "\"FangSong\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Decks that need reliable Chinese (simplified) rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

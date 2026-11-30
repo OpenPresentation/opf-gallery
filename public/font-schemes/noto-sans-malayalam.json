@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-malayalam",
+  "name": "Noto Sans Malayalam",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "ml"
+  ],
+  "major": "Noto Sans Malayalam",
+  "minor": "Noto Sans Malayalam",
+  "textSample": "ഇത് മനോഹരമാണ്",
+  "type": "sans-serif",
+  "description": "Noto Sans Malayalam is a sans serif OPF font scheme for complex script presentations, using Noto Sans Malayalam for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-malayalam",
+    "heading": "Noto Sans Malayalam",
+    "body": "Noto Sans Malayalam",
+    "style": "Noto Sans Malayalam",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ഇത് മനോഹരമാണ്",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Malayalam\", sans-serif",
+    "bodyStack": "\"Noto Sans Malayalam\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Malayalam",
+      "Noto Sans Malayalam"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-malayalam@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Malayalam typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

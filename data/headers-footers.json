@@ -1,0 +1,393 @@
+{
+  "category": "headers-footers",
+  "lastResearched": "2026-04-23",
+  "inventoryNote": "Header and footer zones are native OPF furniture: each zone (design.header and design.footer, left, center and right) takes a text with {{ }} variables, a date with its dateFormat, a logo image and socials. {{slide.number}}, {{deck.slideCount}} and {{slide.section}} are the per-slide built-ins; {{organization.name}} is the deck-wide one. Each pattern here is expressed with them (the slide-number text, header content and footer content below use that syntax) and renders in the preview and the exported PowerPoint, where {{slide.number}} is a native slide-number field (also with words around it) and a current date is a native date field where PowerPoint has one in its format. The zones sit on the content inset (the slide's padding, the body's own left and right edge) as three columns with a small gutter; a zone with no content lends its column to its neighbors, so a lone zone spans the content width, left and right share the free center, and a center zone stays centered and widens symmetrically. Zone text that wraps past two lines raises the opf/furniture-wraps warning.",
+  "categories": [
+    {
+      "slug": "navigation",
+      "name": "Navigation",
+      "description": "Slide numbers, section labels, and progress cues that help readers locate themselves in long decks."
+    },
+    {
+      "slug": "context",
+      "name": "Context",
+      "description": "Date, version, and appendix markers that make exported or printed decks easier to interpret later."
+    },
+    {
+      "slug": "branding",
+      "name": "Branding",
+      "description": "Subtle organization, client, or event identifiers that keep a deck attributed without competing with content."
+    },
+    {
+      "slug": "compliance",
+      "name": "Compliance",
+      "description": "Legal, confidentiality, classification, and usage lines for controlled distribution contexts."
+    }
+  ],
+  "items": [
+    {
+      "slug": "slide-number-only",
+      "name": "Slide Number Only",
+      "description": "A minimal bottom-right slide number for decks that need navigation without extra metadata.",
+      "useCase": "Long internal or client decks where people need to reference specific slides during review.",
+      "category": "navigation",
+      "config": {
+        "slideNumbers": true,
+        "slideNumberText": "{{slide.number}}",
+        "dateFormat": null,
+        "logoPosition": null,
+        "legalLine": null,
+        "classificationLine": null,
+        "headerContent": null,
+        "footerContent": null,
+        "hideOnTitleSlide": true
+      },
+      "preview": {
+        "headerLeft": null,
+        "headerCenter": null,
+        "headerRight": null,
+        "footerLeft": null,
+        "footerCenter": null,
+        "footerRight": "14",
+        "badge": null
+      },
+      "whenToUse": "Use when the deck is primarily read or discussed live and the only persistent reference needed is the slide number.",
+      "whenToAvoid": "Avoid when exported PDFs need owner, date, confidentiality, or client context on every page.",
+      "bestPractices": [
+        "Use muted text at 8-10pt equivalent size.",
+        "Keep the number outside the core content grid.",
+        "Hide the number on the title slide unless the deck is a formal packet."
+      ],
+      "relatedHowTos": ["headers-footers-slide-numbers", "how-to-add-slide-numbers-and-footers"]
+    },
+    {
+      "slug": "slide-number-progress",
+      "name": "Slide Number Progress",
+      "description": "A bottom-right current-over-total marker that shows how far the audience is through the deck.",
+      "useCase": "Workshops, training decks, and board packets where completion progress reduces orientation friction.",
+      "category": "navigation",
+      "config": {
+        "slideNumbers": true,
+        "slideNumberText": "{{slide.number}} / {{deck.slideCount}}",
+        "dateFormat": null,
+        "logoPosition": null,
+        "legalLine": null,
+        "classificationLine": null,
+        "headerContent": null,
+        "footerContent": null,
+        "hideOnTitleSlide": true
+      },
+      "preview": {
+        "headerLeft": null,
+        "headerCenter": null,
+        "headerRight": null,
+        "footerLeft": null,
+        "footerCenter": null,
+        "footerRight": "14 / 36",
+        "badge": null
+      },
+      "whenToUse": "Use when the audience benefits from knowing deck length, especially in facilitated sessions.",
+      "whenToAvoid": "Avoid in short pitch decks where progress text can make the experience feel longer than it is.",
+      "bestPractices": [
+        "Use progress numbering only when the total slide count is stable.",
+        "Keep the separator simple.",
+        "Do not combine progress format with a dense multi-field footer."
+      ],
+      "relatedHowTos": ["headers-footers-slide-numbers"]
+    },
+    {
+      "slug": "section-marker-header",
+      "name": "Section Marker Header",
+      "description": "A quiet top-left section label that tells readers which part of the deck they are in.",
+      "useCase": "Strategy, research, and annual planning decks with several major sections.",
+      "category": "navigation",
+      "config": {
+        "slideNumbers": true,
+        "slideNumberText": "{{slide.number}}",
+        "dateFormat": null,
+        "logoPosition": null,
+        "legalLine": null,
+        "classificationLine": null,
+        "headerContent": "{{slide.section}}",
+        "footerContent": null,
+        "hideOnTitleSlide": true
+      },
+      "preview": {
+        "headerLeft": "Market Analysis",
+        "headerCenter": null,
+        "headerRight": null,
+        "footerLeft": null,
+        "footerCenter": null,
+        "footerRight": "14",
+        "badge": null
+      },
+      "whenToUse": "Use when each slide should retain section context after being exported, printed, or excerpted.",
+      "whenToAvoid": "Avoid when section names are long enough to compete with the slide title.",
+      "bestPractices": [
+        "Use section labels, not full agenda paths.",
+        "Align the label to the title grid so it feels intentional.",
+        "Change the label only at section boundaries."
+      ],
+      "relatedHowTos": ["headers-footers-slide-numbers", "how-to-use-slide-sections-and-structure"]
+    },
+    {
+      "slug": "dated-footer",
+      "name": "Dated Footer",
+      "description": "A compact footer with a fixed or generated date stamp plus a slide number.",
+      "useCase": "Recurring reports, status updates, and operating reviews where readers need to know the deck date.",
+      "category": "context",
+      "config": {
+        "slideNumbers": true,
+        "slideNumberText": "{{slide.number}}",
+        "dateFormat": "MMM d, yyyy",
+        "logoPosition": null,
+        "legalLine": null,
+        "classificationLine": null,
+        "headerContent": null,
+        "footerContent": "{date}",
+        "hideOnTitleSlide": true
+      },
+      "preview": {
+        "headerLeft": null,
+        "headerCenter": null,
+        "headerRight": null,
+        "footerLeft": "Apr 23, 2026",
+        "footerCenter": null,
+        "footerRight": "14",
+        "badge": null
+      },
+      "whenToUse": "Use when multiple versions of similar recurring decks will circulate after the meeting.",
+      "whenToAvoid": "Avoid auto-updating dates for archived board or legal packets where the delivery date must remain fixed.",
+      "bestPractices": [
+        "Prefer a fixed date for final PDFs and board packets.",
+        "Use short month names to keep the footer compact.",
+        "Pair the date with slide numbers only; avoid adding extra labels."
+      ],
+      "relatedHowTos": ["headers-footers-slide-numbers", "how-to-add-slide-numbers-and-footers"]
+    },
+    {
+      "slug": "brand-logo-footer",
+      "name": "Brand Logo Footer",
+      "description": "A small brand mark or company name in the footer paired with a slide number.",
+      "useCase": "Sales, conference, and external-facing decks where attribution should persist across shared slides.",
+      "category": "branding",
+      "config": {
+        "slideNumbers": true,
+        "slideNumberText": "{{slide.number}}",
+        "dateFormat": null,
+        "logoPosition": "bottom-left",
+        "legalLine": null,
+        "classificationLine": null,
+        "headerContent": null,
+        "footerContent": "{{organization.name}}",
+        "hideOnTitleSlide": true
+      },
+      "preview": {
+        "headerLeft": null,
+        "headerCenter": null,
+        "headerRight": null,
+        "footerLeft": "Acme",
+        "footerCenter": null,
+        "footerRight": "14",
+        "badge": null
+      },
+      "whenToUse": "Use when individual slides may be clipped, forwarded, or quoted outside the full deck.",
+      "whenToAvoid": "Avoid when a large logo on the title slide already establishes brand and repeated marks would feel heavy.",
+      "bestPractices": [
+        "Keep the logo optically smaller than body text.",
+        "Use a monochrome mark unless brand rules require color.",
+        "Do not place logos in both header and footer on the same slide."
+      ],
+      "relatedHowTos": ["headers-footers-slide-numbers"]
+    },
+    {
+      "slug": "client-delivery-footer",
+      "name": "Client Delivery Footer",
+      "description": "A prepared-for footer that names the client, presenter, or engagement alongside the slide number.",
+      "useCase": "Consulting deliverables and agency presentations sent as formal client packets.",
+      "category": "branding",
+      "config": {
+        "slideNumbers": true,
+        "slideNumberText": "{{slide.number}}",
+        "dateFormat": "MMM yyyy",
+        "logoPosition": null,
+        "legalLine": null,
+        "classificationLine": null,
+        "headerContent": null,
+        "footerContent": "Prepared for {clientName}",
+        "hideOnTitleSlide": false
+      },
+      "preview": {
+        "headerLeft": null,
+        "headerCenter": null,
+        "headerRight": null,
+        "footerLeft": "Prepared for Northstar Health",
+        "footerCenter": "Apr 2026",
+        "footerRight": "14",
+        "badge": null
+      },
+      "whenToUse": "Use when the deck is a deliverable and should clearly carry client context in every exported slide.",
+      "whenToAvoid": "Avoid for live talks where repeated client attribution adds clutter without helping navigation.",
+      "bestPractices": [
+        "Use the legal or contractual client name only when required.",
+        "Keep client attribution on the left and numbering on the right.",
+        "Avoid adding presenter, agency, date, and client all at once unless the deck is a formal record."
+      ],
+      "relatedHowTos": ["headers-footers-slide-numbers"]
+    },
+    {
+      "slug": "confidential-legal-footer",
+      "name": "Confidential Legal Footer",
+      "description": "A single-line confidentiality or usage notice in the footer with optional slide numbering.",
+      "useCase": "Investor, board, legal, HR, and customer decks with controlled distribution.",
+      "category": "compliance",
+      "config": {
+        "slideNumbers": true,
+        "slideNumberText": "{{slide.number}}",
+        "dateFormat": null,
+        "logoPosition": null,
+        "legalLine": "Confidential - do not distribute",
+        "classificationLine": null,
+        "headerContent": null,
+        "footerContent": "{legalLine}",
+        "hideOnTitleSlide": false
+      },
+      "preview": {
+        "headerLeft": null,
+        "headerCenter": null,
+        "headerRight": null,
+        "footerLeft": "Confidential - do not distribute",
+        "footerCenter": null,
+        "footerRight": "14",
+        "badge": null
+      },
+      "whenToUse": "Use when distribution constraints matter and every page needs the same legal reminder.",
+      "whenToAvoid": "Avoid in public talks, recruiting decks, or web-published materials where legal copy undermines trust.",
+      "bestPractices": [
+        "Use the shortest approved legal phrase.",
+        "Keep the line muted but readable.",
+        "Do not mix multiple confidentiality labels on the same slide."
+      ],
+      "relatedHowTos": ["headers-footers-slide-numbers", "how-to-add-slide-numbers-and-footers"]
+    },
+    {
+      "slug": "classification-banner",
+      "name": "Classification Banner",
+      "description": "A top classification label for highly controlled materials, paired with a restrained footer.",
+      "useCase": "Security, policy, legal, or regulated decks where the classification must be visible before content.",
+      "category": "compliance",
+      "config": {
+        "slideNumbers": true,
+        "slideNumberText": "{{slide.number}}",
+        "dateFormat": null,
+        "logoPosition": null,
+        "legalLine": "Handle according to company policy",
+        "classificationLine": "Internal Use Only",
+        "headerContent": "{classificationLine}",
+        "footerContent": "{legalLine}",
+        "hideOnTitleSlide": false
+      },
+      "preview": {
+        "headerLeft": null,
+        "headerCenter": "Internal Use Only",
+        "headerRight": null,
+        "footerLeft": "Handle according to company policy",
+        "footerCenter": null,
+        "footerRight": "14",
+        "badge": "classification"
+      },
+      "whenToUse": "Use only when policy requires classification before the viewer reads the slide content.",
+      "whenToAvoid": "Avoid for ordinary confidential decks; a banner consumes attention and visual space.",
+      "bestPractices": [
+        "Use the exact approved classification vocabulary.",
+        "Keep banner height small and consistent.",
+        "Reserve accent color for the classification label only."
+      ],
+      "relatedHowTos": ["headers-footers-slide-numbers"]
+    },
+    {
+      "slug": "version-control-footer",
+      "name": "Version Control Footer",
+      "description": "A footer that combines version, date, and slide number for draft-heavy review cycles.",
+      "useCase": "Product specs, board drafts, legal review packets, and project plans with many revision rounds.",
+      "category": "context",
+      "config": {
+        "slideNumbers": true,
+        "slideNumberText": "{{slide.number}}",
+        "dateFormat": "yyyy-MM-dd",
+        "logoPosition": null,
+        "legalLine": null,
+        "classificationLine": null,
+        "headerContent": null,
+        "footerContent": "v{version} - {date}",
+        "hideOnTitleSlide": false
+      },
+      "preview": {
+        "headerLeft": null,
+        "headerCenter": null,
+        "headerRight": null,
+        "footerLeft": "v0.8",
+        "footerCenter": "2026-04-23",
+        "footerRight": "14",
+        "badge": null
+      },
+      "whenToUse": "Use when people will compare drafts and need a visible version marker outside file names.",
+      "whenToAvoid": "Avoid on final presentation decks unless version history is still relevant to the audience.",
+      "bestPractices": [
+        "Use ISO dates when precision matters.",
+        "Drop the version marker from final customer-facing decks.",
+        "Keep version text out of the title area."
+      ],
+      "relatedHowTos": ["headers-footers-slide-numbers"]
+    },
+    {
+      "slug": "appendix-numbering",
+      "name": "Appendix Numbering",
+      "description": "A separate appendix numbering format that distinguishes backup slides from the main story.",
+      "useCase": "Board packets, financial models, and technical decks with substantial backup material.",
+      "category": "navigation",
+      "config": {
+        "slideNumbers": true,
+        "slideNumberText": "A-{{slide.number}}",
+        "dateFormat": null,
+        "logoPosition": null,
+        "legalLine": null,
+        "classificationLine": null,
+        "headerContent": "Appendix",
+        "footerContent": null,
+        "hideOnTitleSlide": true
+      },
+      "preview": {
+        "headerLeft": "Appendix",
+        "headerCenter": null,
+        "headerRight": null,
+        "footerLeft": null,
+        "footerCenter": null,
+        "footerRight": "A-4",
+        "badge": null
+      },
+      "whenToUse": "Use when appendix slides are likely to be referenced separately from the main narrative.",
+      "whenToAvoid": "Avoid if the deck has only one or two backup slides; a separate numbering system adds ceremony.",
+      "bestPractices": [
+        "Start appendix numbering only after a clear appendix divider.",
+        "Use a simple prefix such as A-1, A-2, A-3.",
+        "Keep appendix labels consistent with the table of contents."
+      ],
+      "relatedHowTos": ["headers-footers-slide-numbers", "how-to-use-slide-sections-and-structure"]
+    }
+  ],
+  "bestPractices": [
+    {
+      "title": "Keep Metadata Subordinate",
+      "description": "Headers and footers should be the quietest repeatable elements on the slide. If they compete with the title or chart, reduce size, contrast, or density."
+    },
+    {
+      "title": "Use Master-Level Consistency",
+      "description": "Position, type size, and color should remain stable across the deck. Exceptions belong on title, divider, or full-bleed image slides."
+    },
+    {
+      "title": "Treat Legal Text as a Constraint",
+      "description": "Use only the shortest approved legal or classification phrase. Repeated compliance copy is necessary in some contexts, but it should not become the visual center."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "contract": "opf-gallery-editor-wasm/v1",
+  "renderer": {
+    "name": "@openpresentation/opf-render",
+    "version": "0.37.1"
+  },
+  "package": {
+    "name": "harfbuzzjs",
+    "version": "1.6.4",
+    "license": "MIT",
+    "source": "https://github.com/harfbuzz/harfbuzzjs"
+  },
+  "files": [
+    {
+      "file": "harfbuzz-subset.wasm",
+      "sha256": "62415fe6bad92ef16f3e5d2dbed6c66a4adec7f5a59c6d27084811c92cce1ba5"
+    },
+    {
+      "file": "harfbuzz.wasm",
+      "sha256": "6eeed8e1bc9ad7773038e48ff8f9e07e0ad228572c594b45e5357e9c2f7a0b2e"
+    }
+  ]
+}

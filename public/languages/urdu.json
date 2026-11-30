@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-language/v1",
+  "id": "urdu",
+  "name": "Urdu",
+  "code": "URD",
+  "bcp47": "ur",
+  "ooxmlLang": "ur-PK",
+  "script": "Arab",
+  "direction": "rtl",
+  "fontScheme": "times-new-roman-arial",
+  "googleFontScheme": "noto-nastaliq-urdu",
+  "x-gallery": {
+    "page": "https://opf.gallery/languages/urdu"
+  }
+}

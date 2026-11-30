@@ -1,0 +1,43 @@
+{
+  "resourceGETs": 2,
+  "projection": "Synthetic provider response fields for offline qualification tests.",
+  "results": [
+    {
+      "site": "gallery",
+      "deploymentId": "0000000d-0000-4000-8000-00000000000d",
+      "assetsConfig": {
+        "html_handling": "none",
+        "not_found_handling": "none",
+        "run_worker_first": false,
+        "base_path": "/"
+      },
+      "rate": null,
+      "policyEqual": {
+        "assets": true,
+        "rate": null
+      }
+    },
+    {
+      "site": "org",
+      "deploymentId": "00000012-0000-4000-8000-000000000012",
+      "assetsConfig": {
+        "html_handling": "auto-trailing-slash",
+        "not_found_handling": "none",
+        "run_worker_first": true,
+        "base_path": "/"
+      },
+      "rate": {
+        "namespace_id": "1234567",
+        "namespaceType": "string",
+        "simple": {
+          "limit": 600,
+          "period": 60
+        }
+      },
+      "policyEqual": {
+        "assets": true,
+        "rate": true
+      }
+    }
+  ]
+}

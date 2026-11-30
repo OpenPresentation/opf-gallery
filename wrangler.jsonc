@@ -1,0 +1,41 @@
+{
+	// opf.gallery Worker: Astro 7 through @astrojs/cloudflare (D-59; docs/cloudflare.md). Bindings only; no secrets here.
+	// No account_id and no routes on purpose: the owner attaches opf.gallery and optionally www.opf.gallery to this Worker.
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// A thin entry around Astro's handler: the www redirect, /media from static assets, the Accept: application/json catalog
+	// negotiation, the site redirects and the response headers of the prerendered files (cloudflare/worker.ts).
+	"main": "./cloudflare/worker.ts",
+	"name": "opf-gallery",
+	"compatibility_date": "2026-10-03",
+	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+	"assets": {
+		"directory": "./dist",
+		"binding": "ASSETS",
+		// Serve only exact paths: /opf-editor and /opf-editor/ redirect to /opf-editor/index.html, as before, instead of the
+		// Workers default of redirecting /opf-editor/index.html to /opf-editor/. Pages are resolved by the Worker
+		// (/layouts/cover -> layouts/cover.html).
+		"html_handling": "none",
+		// The Worker answers every request except the hashed build output and the files of the vendored editor bundle, which
+		// the platform serves directly (their headers come from _headers, written by scripts/cf-assets-headers.mjs). Paths
+		// without a dot (/opf-editor, /opf-editor/, LICENSE_FONT) still reach the Worker, which redirects or serves them.
+		"run_worker_first": ["/*", "!/_astro/*", "!/opf-editor/*.*"]
+	},
+	"services": [
+		{
+			// Kept from the OpenNext build under the same name (a self-reference; the service name must equal "name"). The
+			// Astro Worker does not call it.
+			"binding": "WORKER_SELF_REFERENCE",
+			"service": "opf-gallery"
+		}
+	],
+	"analytics_engine_datasets": [
+		{
+			// Server-side registry hits (cloudflare/registry-hits.ts).
+			"binding": "REGISTRY_HITS",
+			"dataset": "opf_gallery_registry_hits"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}

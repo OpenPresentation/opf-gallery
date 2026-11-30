@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-language/v1",
+  "id": "chittagonian",
+  "name": "Chittagonian",
+  "code": "CTG",
+  "bcp47": "ctg",
+  "ooxmlLang": "bn-BD",
+  "script": "Beng",
+  "direction": "ltr",
+  "fontScheme": "nirmala-ui",
+  "googleFontScheme": "noto-sans-bengali",
+  "x-gallery": {
+    "page": "https://opf.gallery/languages/chittagonian"
+  }
+}

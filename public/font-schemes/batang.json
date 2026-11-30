@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "batang",
+  "name": "Batang",
+  "app": "powerpoint",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "ko"
+  ],
+  "major": "BatangChe",
+  "minor": "Batang",
+  "textSample": "이것은 바탕 폰트로 쓰여졌습니다",
+  "type": "serif",
+  "description": "Batang is a serif OPF font scheme for East Asian presentations, using BatangChe for headings with Batang for body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/batang",
+    "heading": "BatangChe",
+    "body": "Batang",
+    "style": "Batang",
+    "typeLabel": "Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "이것은 바탕 폰트로 쓰여졌습니다",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"BatangChe\", serif",
+    "bodyStack": "\"Batang\", serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Decks that need reliable Korean rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

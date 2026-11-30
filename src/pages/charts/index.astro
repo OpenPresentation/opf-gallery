@@ -1,0 +1,119 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/charts/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { BarChart3 } from "lucide-react";
+import { ChartSeriesColors } from "@/components/chart-series-colors";
+import { ChartsGrid } from "@/components/charts-grid";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { chartCategories, chartItems, chartNotes } from "@/lib/reference-data";
+import { simpleCount, advancedCount } from "@/src/page-parts/charts";
+
+const metadata: PageMetadata = {
+  title: "Charts | OPF Chart Preset Reference",
+  description:
+    `Browse the ${site.name} chart reference: 28 OPF chart presets, one per chart type OPF renders and exports natively plus the column-and-line combo, with canonical type, complexity, series, category, and sample-data metadata.`,
+  keywords: [
+    "OPF charts",
+    "presentation chart types",
+    "PowerPoint chart reference",
+    "chart selection guide",
+    "data visualization presentations",
+  ],
+  alternates: { canonical: "/charts" },
+  openGraph: {
+    title: "Charts | OPF Chart Preset Reference",
+    description:
+      "Browse OPF chart presets with data requirements, usage guidance, and canonical sample data.",
+    url: `${site.origin}/charts`,
+    type: "website",
+  },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase tracking-widest text-accent">
+                Charts
+              </p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Choose the Chart That Matches the Question
+              </h1>
+              <p class="text-lg leading-relaxed text-muted-foreground">
+                Charts turn data into an argument. Use this OPF reference to
+                select a chart by analytical purpose, understand the data shape
+                it expects, and copy a chart.type snippet with sample data.
+              </p>
+            </div>
+
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <BarChart3 className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">
+                    {chartItems.length} OPF chart presets
+                  </p>
+                  <p class="text-xs text-muted-foreground">
+                    {simpleCount} simple, {advancedCount} advanced data shapes
+                  </p>
+                </div>
+              </div>
+              <p class="text-sm leading-relaxed text-muted-foreground">
+                Each preset follows the OPF chart schema and exposes canonical
+                sample data for agents and developers.
+              </p>
+            </aside>
+          </section>
+
+          <section class="mb-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {chartCategories.slice(0, 4).map((category) => (
+              <article  class="rounded-lg border border-border bg-card p-5">
+                <p class="mb-2 text-xs uppercase tracking-widest text-accent">
+                  {category.name}
+                </p>
+                <p class="text-sm leading-relaxed text-muted-foreground">
+                  {category.description}
+                </p>
+              </article>
+            ))}
+          </section>
+
+          <ChartsGrid client:load
+            charts={chartItems}
+            categories={chartCategories}
+          />
+
+          <ChartSeriesColors className="mt-16" />
+
+          <section class="mt-16 rounded-lg border border-border bg-card p-8">
+            <h2 class="mb-4 font-serif text-2xl text-foreground">
+              OPF Catalog Notes
+            </h2>
+            <div class="grid gap-6 md:grid-cols-2">
+              {chartNotes.map((note) => (
+                <article >
+                  <h3 class="mb-2 text-sm font-medium text-foreground">
+                    {note.title}
+                  </h3>
+                  <p class="text-sm leading-relaxed text-muted-foreground">
+                    {note.detail}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </section>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

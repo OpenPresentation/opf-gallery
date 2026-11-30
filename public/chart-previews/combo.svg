@@ -1,0 +1,43 @@
+<svg aria-label="Combo: Column and Line" aria-roledescription="slide" height="720" role="group" viewBox="33.6 86.92 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#011842" height="682.2" opacity="1" width="1212.8" x="33.6" y="86.92"/>
+<g><rect fill="#3189C3" height="12" width="12" x="67.6" y="212.64"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="87.6" xml:space="preserve" y="226.44">Revenue</text></g>
+<polyline fill="none" points="178.356,218.64 206.356,218.64" stroke="#91BCE6" stroke-width="2.667"/>
+<circle cx="192.356" cy="218.64" fill="#91BCE6" r="4" stroke="#91BCE6" stroke-width="1"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="214.356" xml:space="preserve" y="226.44">Margin</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="255.855" xml:space="preserve" y="645.2">Q1 2025</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="515.471" xml:space="preserve" y="645.2">Q2 2025</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="775.086" xml:space="preserve" y="645.2">Q3 2025</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="1034.702" xml:space="preserve" y="645.2">Q4 2025</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="126.047" x2="1164.509" y1="622.4" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="119.047" xml:space="preserve" y="630.2">$0.0</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="126.047" x2="1164.509" y1="561.773" y2="561.773"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="119.047" xml:space="preserve" y="569.573">$5.0</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="126.047" x2="1164.509" y1="501.147" y2="501.147"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="119.047" xml:space="preserve" y="508.947">$10.0</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="126.047" x2="1164.509" y1="440.52" y2="440.52"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="119.047" xml:space="preserve" y="448.32">$15.0</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="126.047" x2="1164.509" y1="379.893" y2="379.893"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="119.047" xml:space="preserve" y="387.693">$20.0</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="126.047" x2="1164.509" y1="319.267" y2="319.267"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="119.047" xml:space="preserve" y="327.067">$25.0</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="126.047" x2="1164.509" y1="258.64" y2="258.64"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="119.047" xml:space="preserve" y="266.44">$30.0</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="1171.509" xml:space="preserve" y="630.2">0%</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="1171.509" xml:space="preserve" y="539.26">10%</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="1171.509" xml:space="preserve" y="448.32">20%</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="1171.509" xml:space="preserve" y="357.38">30%</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="1171.509" xml:space="preserve" y="266.44">40%</text></g>
+<rect fill="#3189C3" height="150.354" width="103.846" x="203.932" y="472.046"/>
+<rect fill="#3189C3" height="219.469" width="103.846" x="463.547" y="402.931"/>
+<rect fill="#3189C3" height="263.12" width="103.846" x="723.163" y="359.28"/>
+<rect fill="#3189C3" height="318.896" width="103.846" x="982.779" y="303.504"/>
+<polyline fill="none" points="255.855,340.486 515.471,313.204 775.086,358.674 1034.702,285.922" stroke="#91BCE6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.667"/>
+<circle cx="255.855" cy="340.486" fill="#91BCE6" r="4" stroke="#91BCE6" stroke-width="1"/>
+<circle cx="515.471" cy="313.204" fill="#91BCE6" r="4" stroke="#91BCE6" stroke-width="1"/>
+<circle cx="775.086" cy="358.674" fill="#91BCE6" r="4" stroke="#91BCE6" stroke-width="1"/>
+<circle cx="1034.702" cy="285.922" fill="#91BCE6" r="4" stroke="#91BCE6" stroke-width="1"/>
+<line stroke="#595959" stroke-width="1.333" x1="126.047" x2="126.047" y1="258.64" y2="622.4"/>
+<line stroke="#595959" stroke-width="1.333" x1="1164.509" x2="1164.509" y1="258.64" y2="622.4"/>
+<line stroke="#595959" stroke-width="1.333" x1="126.047" x2="1164.509" y1="622.4" y2="622.4"/></g>
+</svg>

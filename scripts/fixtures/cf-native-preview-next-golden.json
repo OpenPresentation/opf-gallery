@@ -1,0 +1,221 @@
+{
+	"head": "54ae2a4c23b5d40d7588bd6485e77425ce667cb1",
+	"tree": "932366120184ac44330121b1898c5ad580bd37f4",
+	"buildConfig": {
+		"name": "opf-gallery",
+		"main": "<source>/.cf-preview-entry/worker.mjs",
+		"compatibility_date": "2026-10-03",
+		"compatibility_flags": [
+			"nodejs_compat",
+			"global_fetch_strictly_public"
+		],
+		"upload_source_maps": false,
+		"minify": false,
+		"no_bundle": false,
+		"assets": {
+			"directory": "<source>/.open-next/assets",
+			"binding": "ASSETS",
+			"html_handling": "none"
+		},
+		"observability": {
+			"enabled": true
+		},
+		"previews": {}
+	},
+	"entryWrapper": "export { default } from \"../cloudflare/worker.mjs\";\nexport * from \"../cloudflare/worker.mjs\";\n",
+	"productionBuildConfig": {
+		"name": "opf-gallery",
+		"main": "<source>/cloudflare/worker.mjs",
+		"compatibility_date": "2026-10-03",
+		"compatibility_flags": [
+			"nodejs_compat",
+			"global_fetch_strictly_public"
+		],
+		"upload_source_maps": false,
+		"minify": false,
+		"no_bundle": false,
+		"assets": {
+			"directory": "<source>/.open-next/assets",
+			"binding": "ASSETS",
+			"html_handling": "none"
+		},
+		"observability": {
+			"enabled": true
+		},
+		"services": [
+			{
+				"binding": "WORKER_SELF_REFERENCE",
+				"service": "opf-gallery"
+			}
+		],
+		"analytics_engine_datasets": [
+			{
+				"binding": "REGISTRY_HITS",
+				"dataset": "opf_gallery_registry_hits"
+			}
+		]
+	},
+	"manifest": {
+		"schema": 1,
+		"repository": "OpenPresentation/opf-gallery",
+		"pr": 18,
+		"head": "54ae2a4c23b5d40d7588bd6485e77425ce667cb1",
+		"worker": "opf-gallery",
+		"preview": "pr-18",
+		"account": "0123456789abcdef0123456789abcdef",
+		"mode": "preview",
+		"tree": "932366120184ac44330121b1898c5ad580bd37f4",
+		"runtimeVersion": "0.34.2",
+		"applicationBuildConfigHash": "65d030343dedf287201af417f6d94eff8cd10f248d1083e78d087972bf444f2a",
+		"wrangler": "4.157.0",
+		"sourceConfigSha256": "17e70b0b768e91d276a177356907091bb82ec9591035625117993585ddc70e67",
+		"files": [
+			{
+				"path": "assets/index.html",
+				"bytes": 12,
+				"sha256": "1a3b7b86758a77ae9c3c1800cfae232f687a30d1327ff045058b9be5398fd138"
+			},
+			{
+				"path": "modules/worker.js",
+				"bytes": 56,
+				"sha256": "66fbb784bd8f243d6c867a80fbaab4cdc5e65b1311d3875b2943efcd77623de0"
+			}
+		],
+		"moduleBytes": 56,
+		"inventorySha256": "47d959a860b30188bb320c814e206fa70a9ff49c911afacfaa9e6c0096bb9687"
+	},
+	"uploadConfig": {
+		"name": "opf-gallery",
+		"main": "<artifact>/modules/worker.js",
+		"compatibility_date": "2026-10-03",
+		"compatibility_flags": [
+			"nodejs_compat",
+			"global_fetch_strictly_public"
+		],
+		"upload_source_maps": false,
+		"minify": false,
+		"no_bundle": true,
+		"assets": {
+			"directory": "<artifact>/assets",
+			"binding": "ASSETS",
+			"html_handling": "none"
+		},
+		"observability": {
+			"enabled": true
+		},
+		"previews": {},
+		"find_additional_modules": true,
+		"rules": [
+			{
+				"type": "CompiledWasm",
+				"globs": [
+					"**/*.wasm"
+				],
+				"fallthrough": true
+			},
+			{
+				"type": "Data",
+				"globs": [
+					"**/*.bin"
+				],
+				"fallthrough": true
+			},
+			{
+				"type": "Text",
+				"globs": [
+					"**/*.txt",
+					"**/*.html",
+					"**/*.json"
+				],
+				"fallthrough": true
+			}
+		]
+	},
+	"productionManifest": {
+		"schema": 1,
+		"repository": "OpenPresentation/opf-gallery",
+		"pr": 18,
+		"head": "54ae2a4c23b5d40d7588bd6485e77425ce667cb1",
+		"worker": "opf-gallery",
+		"preview": "pr-18",
+		"account": "0123456789abcdef0123456789abcdef",
+		"mode": "production",
+		"tree": "932366120184ac44330121b1898c5ad580bd37f4",
+		"runtimeVersion": "0.34.2",
+		"applicationBuildConfigHash": "65d030343dedf287201af417f6d94eff8cd10f248d1083e78d087972bf444f2a",
+		"wrangler": "4.157.0",
+		"sourceConfigSha256": "17e70b0b768e91d276a177356907091bb82ec9591035625117993585ddc70e67",
+		"files": [
+			{
+				"path": "assets/index.html",
+				"bytes": 12,
+				"sha256": "1a3b7b86758a77ae9c3c1800cfae232f687a30d1327ff045058b9be5398fd138"
+			},
+			{
+				"path": "modules/worker.js",
+				"bytes": 56,
+				"sha256": "66fbb784bd8f243d6c867a80fbaab4cdc5e65b1311d3875b2943efcd77623de0"
+			}
+		],
+		"moduleBytes": 56,
+		"inventorySha256": "47d959a860b30188bb320c814e206fa70a9ff49c911afacfaa9e6c0096bb9687"
+	},
+	"productionUploadConfig": {
+		"name": "opf-gallery",
+		"main": "<production>/modules/worker.js",
+		"compatibility_date": "2026-10-03",
+		"compatibility_flags": [
+			"nodejs_compat",
+			"global_fetch_strictly_public"
+		],
+		"upload_source_maps": false,
+		"minify": false,
+		"no_bundle": true,
+		"assets": {
+			"directory": "<production>/assets",
+			"binding": "ASSETS",
+			"html_handling": "none"
+		},
+		"observability": {
+			"enabled": true
+		},
+		"find_additional_modules": true,
+		"rules": [
+			{
+				"type": "CompiledWasm",
+				"globs": [
+					"**/*.wasm"
+				],
+				"fallthrough": true
+			},
+			{
+				"type": "Data",
+				"globs": [
+					"**/*.bin"
+				],
+				"fallthrough": true
+			},
+			{
+				"type": "Text",
+				"globs": [
+					"**/*.txt",
+					"**/*.html",
+					"**/*.json"
+				],
+				"fallthrough": true
+			}
+		],
+		"services": [
+			{
+				"binding": "WORKER_SELF_REFERENCE",
+				"service": "opf-gallery"
+			}
+		],
+		"analytics_engine_datasets": [
+			{
+				"binding": "REGISTRY_HITS",
+				"dataset": "opf_gallery_registry_hits"
+			}
+		]
+	}
+}

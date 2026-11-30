@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "vrinda",
+  "name": "Vrinda",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "bn"
+  ],
+  "major": "Vrinda",
+  "minor": "Vrinda",
+  "textSample": "এটি ভ্রিন্দা ফন্টে লেখা হয়েছে।",
+  "type": "sans-serif",
+  "description": "Vrinda is a sans serif OPF font scheme for complex script presentations, using Vrinda for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/vrinda",
+    "heading": "Vrinda",
+    "body": "Vrinda",
+    "style": "Vrinda",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "এটি ভ্রিন্দা ফন্টে লেখা হয়েছে।",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Vrinda\", sans-serif",
+    "bodyStack": "\"Vrinda\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Bengali typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

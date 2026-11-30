@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-kannada",
+  "name": "Noto Sans Kannada",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "kn"
+  ],
+  "major": "Noto Sans Kannada",
+  "minor": "Noto Sans Kannada",
+  "textSample": "ಇದು ಸುಂದರ ಪುಸ್ತಕ",
+  "type": "sans-serif",
+  "description": "Noto Sans Kannada is a sans serif OPF font scheme for complex script presentations, using Noto Sans Kannada for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-kannada",
+    "heading": "Noto Sans Kannada",
+    "body": "Noto Sans Kannada",
+    "style": "Noto Sans Kannada",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ಇದು ಸುಂದರ ಪುಸ್ತಕ",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Kannada\", sans-serif",
+    "bodyStack": "\"Noto Sans Kannada\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Kannada",
+      "Noto Sans Kannada"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-kannada@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Kannada typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

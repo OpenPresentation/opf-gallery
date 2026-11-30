@@ -1,0 +1,57 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "pillars",
+  "name": "Pillars",
+  "summary": "Related ideas arranged in equal columns.",
+  "tags": [
+    "Groups of items"
+  ],
+  "design": {
+    "contentBox": true,
+    "listBullet": "none"
+  },
+  "direction": "column",
+  "anchor": "middle",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "name": "body",
+      "accepts": [
+        "text",
+        "list",
+        "metric",
+        "image",
+        "group"
+      ],
+      "flow": "grid"
+    }
+  ],
+  "description": "Show the main themes or principles behind an idea. Give each item a short heading and a comparable amount of detail.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/pillars.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/pillars",
+    "label": "Pillars",
+    "category": "Groups of items",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "pillars",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: text, list, metric, image, group"
+      }
+    ],
+    "spatialCategory": "1 regions",
+    "contentTypeTags": [
+      "text",
+      "list",
+      "metric",
+      "image"
+    ]
+  }
+}

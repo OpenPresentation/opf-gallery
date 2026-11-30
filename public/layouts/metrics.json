@@ -1,0 +1,66 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "metrics",
+  "name": "Metrics",
+  "summary": "One to six headline numbers, with an optional note.",
+  "tags": [
+    "Numbers"
+  ],
+  "design": {
+    "contentAlignment": "center"
+  },
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "name": "body",
+      "accepts": [
+        "metric",
+        "group"
+      ],
+      "flow": "grid",
+      "anchor": "middle"
+    },
+    {
+      "name": "aside",
+      "size": "auto",
+      "accepts": [
+        "text",
+        "list"
+      ],
+      "role": "supporting",
+      "max": 1
+    }
+  ],
+  "description": "Highlight a small set of important numbers. Give each number a label and the context needed to interpret it.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/metrics.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/metrics",
+    "label": "Metrics",
+    "category": "Numbers",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "metrics",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: metric, group"
+      },
+      {
+        "role": "supporting",
+        "placeholder": "aside: text, list"
+      }
+    ],
+    "spatialCategory": "2 regions",
+    "contentTypeTags": [
+      "metric",
+      "text",
+      "list"
+    ]
+  }
+}

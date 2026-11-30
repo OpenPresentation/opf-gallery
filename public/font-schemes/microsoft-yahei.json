@@ -1,0 +1,40 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "microsoft-yahei",
+  "name": "Microsoft Yahei",
+  "app": "powerpoint",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "zh-Hans",
+    "zh-Hant",
+    "ja",
+    "ko"
+  ],
+  "major": "Microsoft YaHei",
+  "minor": "Microsoft YaHei",
+  "textSample": "这是用微软雅黑字体写的",
+  "type": "sans-serif",
+  "description": "Microsoft Yahei is a sans serif OPF font scheme for East Asian presentations, using Microsoft YaHei for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/microsoft-yahei",
+    "heading": "Microsoft YaHei",
+    "body": "Microsoft YaHei",
+    "style": "Microsoft Yahei",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "这是用微软雅黑字体写的",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Microsoft YaHei\", sans-serif",
+    "bodyStack": "\"Microsoft YaHei\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Decks that need reliable Chinese (simplified), Chinese (traditional), Japanese, Korean rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

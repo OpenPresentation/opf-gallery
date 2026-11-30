@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "id": "arial", "name": "Arial", "heading": "Arial", "body": "Arial", "major": "Arial", "minor": "Arial" },
+    { "id": "aptos", "name": "Aptos", "heading": "Aptos", "body": "Aptos", "major": "Aptos", "minor": "Aptos" },
+    { "id": "emoji-mix", "name": "Emoji Mix", "heading": "Segoe UI Emoji", "body": "Roboto", "major": "Segoe UI Emoji", "minor": "Roboto" },
+    { "id": "cambria", "name": "Cambria", "heading": "Cambria", "body": "cambria", "major": "Cambria", "minor": "Cambria" }
+  ],
+  "legacyItems": [
+    { "slug": "legacy-pair", "name": "Legacy Pair", "heading": "Source Sans Pro", "body": "Arimo", "major": "Source Sans Pro", "minor": "Arimo" }
+  ]
+}

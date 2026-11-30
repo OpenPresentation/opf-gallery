@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-georgian",
+  "name": "Noto Sans Georgian",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "ka"
+  ],
+  "major": "Noto Sans Georgian",
+  "minor": "Noto Sans Georgian",
+  "textSample": "ეს ულამაზესი სახლში",
+  "type": "sans-serif",
+  "description": "Noto Sans Georgian is a sans serif OPF font scheme for complex script presentations, using Noto Sans Georgian for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-georgian",
+    "heading": "Noto Sans Georgian",
+    "body": "Noto Sans Georgian",
+    "style": "Noto Sans Georgian",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ეს ულამაზესი სახლში",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Georgian\", serif",
+    "bodyStack": "\"Noto Sans Georgian\", serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Georgian",
+      "Noto Sans Georgian"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-georgian@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Georgian typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

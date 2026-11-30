@@ -1,0 +1,4067 @@
+{
+  "schemaVersion": 1,
+  "notice": "All people, quotations and business figures in these examples are illustrative.",
+  "examples": [
+    {
+      "id": "cover",
+      "title": "Cover",
+      "description": "Open with one clear message and a supporting visual; keep detailed evidence for later.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture cover",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "cover",
+            "title": "A smaller pilot. A clearer decision.",
+            "subtitle": "A six-week pilot with two teams",
+            "blocks": [
+              {
+                "region": "media",
+                "image": {
+                  "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTAwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InMiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM3YWE3ZTYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNjZmUwZjUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEwMCIgZmlsbD0idXJsKCNzKSIvPjxwYXRoIGQ9Ik0wIDYyIFE0MCA0MCA4MCA1OCBUMTYwIDUwIFYxMDAgSDAgWiIgZmlsbD0iIzNmOGE1NSIvPjxwYXRoIGQ9Ik0wIDc4IFE1MCA2NCAxMDAgNzYgVDE2MCA3MiBWMTAwIEgwIFoiIGZpbGw9IiMyZjZiNDIiLz48L3N2Zz4=",
+                  "alt": "Illustrative landscape with two green ridges"
+                }
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "cover": {
+                "name": "Cover",
+                "summary": "The opening slide: title, subtitle and an optional picture.",
+                "tags": [
+                  "Openers and closers"
+                ],
+                "design": {
+                  "titleAlignment": "start",
+                  "contentAlignment": "start"
+                },
+                "direction": "row",
+                "regions": [
+                  {
+                    "name": "title",
+                    "anchor": "bottom",
+                    "rule": true
+                  },
+                  {
+                    "name": "media",
+                    "accepts": [
+                      "image",
+                      "video"
+                    ],
+                    "role": "media",
+                    "max": 1,
+                    "bleed": true
+                  }
+                ],
+                "description": "Open a presentation with its subject and a short introduction. Add a picture when it helps establish the context.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/cover.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/cover.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 44.5625,
+          "height": 81.95555555555556
+        },
+        {
+          "name": "media",
+          "x": 50.9375,
+          "y": 0,
+          "width": 49.0625,
+          "height": 100
+        }
+      ]
+    },
+    {
+      "id": "section",
+      "title": "Section",
+      "description": "Mark a change of subject and give the audience a moment to reset.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture section",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "section",
+            "title": "Test before scaling",
+            "subtitle": "Part 2: the evidence"
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "section": {
+                "name": "Section",
+                "summary": "A divider between parts: the section title and an optional subtitle.",
+                "tags": [
+                  "Openers and closers"
+                ],
+                "design": {
+                  "titleAlignment": "start",
+                  "contentAlignment": "start",
+                  "variant": "accent1"
+                },
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title",
+                    "size": 1,
+                    "anchor": "bottom",
+                    "rule": true
+                  }
+                ],
+                "description": "Introduce the next part of a presentation. Use the subtitle to connect the new section to the overall argument.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/section.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/section.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 81.95555555555556
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda",
+      "description": "Show the discussion sequence before moving into the evidence; with the title position set to start, a short agenda sits beside its title, and the full width suits longer entries.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture agenda",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "agenda",
+            "title": "From the problem to the next decision",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  "Define the problem",
+                  "Review the pilot evidence",
+                  "Agree the next decision"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "agenda": {
+                "name": "Agenda",
+                "summary": "What the talk covers: the parts, as one list that flows into columns when long.",
+                "tags": [
+                  "Openers and closers"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list",
+                      "text"
+                    ],
+                    "flow": "column",
+                    "arrangement": "numbered",
+                    "anchor": "middle"
+                  }
+                ],
+                "description": "Set expectations by listing the parts of a talk. Longer agendas flow across columns while preserving their order.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/agenda.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/agenda.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "statement",
+      "title": "Statement",
+      "description": "Give one assertion the full slide, without competing supporting panels.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture statement",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "statement",
+            "title": "Start small enough to learn quickly",
+            "blocks": [
+              {
+                "region": "body",
+                "text": "Learn with two teams before expanding the rollout."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "statement": {
+                "name": "Statement",
+                "summary": "One message, large and alone.",
+                "tags": [
+                  "Openers and closers"
+                ],
+                "design": {
+                  "titleAlignment": "start",
+                  "contentAlignment": "start",
+                  "variant": "surface"
+                },
+                "direction": "column",
+                "anchor": "middle",
+                "regions": [
+                  {
+                    "name": "title",
+                    "rule": true
+                  },
+                  {
+                    "name": "body",
+                    "size": "auto",
+                    "accepts": [
+                      "text",
+                      "quote",
+                      "metric"
+                    ],
+                    "max": 1
+                  }
+                ],
+                "description": "Give one important assertion room to stand alone. Keep supporting detail on a following slide.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/statement.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/statement.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 31.12083333333333,
+          "width": 90.99999999999999,
+          "height": 27.77777777777778
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 62.231944444444444,
+          "width": 90.99999999999999,
+          "height": 6.269444444444444
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Closing",
+      "description": "End with an explicit decision or next action rather than introducing another topic.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture closing",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "closing",
+            "title": "Agree the pilot team and start date",
+            "blocks": [
+              {
+                "region": "body",
+                "text": "Next step: name the pilot lead and agree the start date."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "closing": {
+                "name": "Closing",
+                "summary": "The last slide: thanks, the call to action and contact details.",
+                "tags": [
+                  "Openers and closers"
+                ],
+                "design": {
+                  "titleAlignment": "start",
+                  "contentAlignment": "start",
+                  "imageFit": "contain",
+                  "variant": "brand"
+                },
+                "direction": "column",
+                "anchor": "bottom",
+                "regions": [
+                  {
+                    "name": "title",
+                    "rule": true
+                  },
+                  {
+                    "name": "body",
+                    "size": "auto",
+                    "accepts": [
+                      "text",
+                      "list",
+                      "image"
+                    ],
+                    "role": "supporting",
+                    "flow": "auto"
+                  }
+                ],
+                "description": "End with the action the audience should take. Include contact details or a brief thank-you when useful.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/closing.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/closing.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 52.575,
+          "width": 90.99999999999999,
+          "height": 27.77777777777778
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 83.6861111111111,
+          "width": 90.99999999999999,
+          "height": 6.269444444444444
+        }
+      ]
+    },
+    {
+      "id": "text",
+      "title": "Text",
+      "description": "Explain one connected argument with a clear heading and short supporting copy.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture text",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "text",
+            "title": "Learn before scaling",
+            "blocks": [
+              {
+                "region": "body",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              },
+              {
+                "region": "body",
+                "text": "Keep the scope narrow, collect feedback weekly and give each decision a named owner."
+              },
+              {
+                "region": "body",
+                "text": "Compare the results with the baseline. Expand only when the evidence supports the next step."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "text": {
+                "name": "Text",
+                "summary": "Prose. Several blocks sit side by side when short and stack when long.",
+                "tags": [
+                  "Text"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "text",
+                      "list",
+                      "quote",
+                      "code",
+                      "group"
+                    ],
+                    "flow": "auto"
+                  }
+                ],
+                "description": "Explain one idea in continuous prose. Use paragraphs or flowing blocks for detail that needs to be read in sequence.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/text.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/text.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 36.61944444444445,
+          "width": 90.99999999999999,
+          "height": 38.86666666666666
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "title": "List",
+      "description": "Present distinct actions or points that readers can scan in sequence.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture list",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "list",
+            "title": "Make the next step explicit",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  "Close the audit gaps",
+                  "Pilot with two teams",
+                  "Report every week"
+                ]
+              },
+              {
+                "region": "body",
+                "items": [
+                  "Hire two engineers",
+                  "Ship the mobile beta",
+                  "Retire the old portal"
+                ]
+              },
+              {
+                "region": "body",
+                "items": [
+                  "Agree the budget",
+                  "Name the owners",
+                  "Review in March"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "list": {
+                "name": "List",
+                "summary": "Bulleted or numbered points; one long list flows into columns.",
+                "tags": [
+                  "Text"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list",
+                      "text",
+                      "group"
+                    ],
+                    "flow": "auto"
+                  }
+                ],
+                "description": "Present several related points in a clear sequence. Use bullets for independent points or numbered items for an ordered list.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/list.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/list.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 35.18055555555556,
+          "width": 90.99999999999999,
+          "height": 41.74444444444445
+        }
+      ]
+    },
+    {
+      "id": "quote",
+      "title": "Quote",
+      "description": "Give an attributed statement room to be read; distinguish quotation from your own analysis.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture quote",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "quote",
+            "title": "A shared view makes decisions easier",
+            "blocks": [
+              {
+                "region": "body",
+                "quote": {
+                  "text": "We can now see where participants need help.",
+                  "attribution": "Pilot lead",
+                  "source": "Illustrative quotation"
+                }
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "quote": {
+                "name": "Quote",
+                "summary": "One or more quotations with attribution and photo.",
+                "tags": [
+                  "Text"
+                ],
+                "design": {
+                  "variant": "surface"
+                },
+                "direction": "column",
+                "anchor": "middle",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "size": "auto",
+                    "accepts": [
+                      "quote",
+                      "group"
+                    ],
+                    "flow": "grid"
+                  }
+                ],
+                "description": "Highlight a quotation and its source. Use the attribution to explain who said it and why their perspective matters.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/quote.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/quote.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 25.58611111111111,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 38.06944444444445,
+          "width": 90.99999999999999,
+          "height": 35.96666666666666
+        }
+      ]
+    },
+    {
+      "id": "two-column",
+      "title": "Two columns",
+      "description": "Place two complementary perspectives side by side; keep the relationship explicit.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture two-column",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "two-column",
+            "title": "Opportunity and constraints",
+            "blocks": [
+              {
+                "region": "first",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              },
+              {
+                "region": "second",
+                "text": "Keep the scope narrow, collect feedback weekly and give each decision a named owner."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "two-column": {
+                "name": "Two columns",
+                "summary": "Two independent columns of any content.",
+                "tags": [
+                  "Text"
+                ],
+                "design": {
+                  "imageFit": "contain",
+                  "contentBox": true
+                },
+                "direction": "column",
+                "anchor": "middle",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "direction": "row",
+                    "regions": [
+                      {
+                        "name": "first",
+                        "accepts": [
+                          "text",
+                          "list",
+                          "quote",
+                          "code",
+                          "image",
+                          "shape",
+                          "video",
+                          "chart",
+                          "table",
+                          "metric",
+                          "timeline",
+                          "group",
+                          "diagram"
+                        ],
+                        "max": 1
+                      },
+                      {
+                        "name": "second",
+                        "accepts": [
+                          "text",
+                          "list",
+                          "quote",
+                          "code",
+                          "image",
+                          "shape",
+                          "video",
+                          "chart",
+                          "table",
+                          "metric",
+                          "timeline",
+                          "group",
+                          "diagram"
+                        ],
+                        "max": 1
+                      }
+                    ]
+                  }
+                ],
+                "description": "Place two bodies of content beside each other. Use it for paired explanations or an argument with supporting evidence. Pictures remain visible in full unless an explicit fit overrides the layout default.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/two-column.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/two-column.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "first",
+          "x": 4.5,
+          "y": 39.337500000000006,
+          "width": 44.5625,
+          "height": 33.43055555555555
+        },
+        {
+          "name": "second",
+          "x": 50.9375,
+          "y": 39.337500000000006,
+          "width": 44.5625,
+          "height": 33.43055555555555
+        }
+      ]
+    },
+    {
+      "id": "three-column",
+      "title": "Three columns",
+      "description": "Set three parallel points side by side; use fewer columns when the content needs more width.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture three-column",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "three-column",
+            "title": "Scope, evidence and the next decision",
+            "blocks": [
+              {
+                "region": "first",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              },
+              {
+                "region": "second",
+                "text": "Keep the scope narrow, collect feedback weekly and give each decision a named owner."
+              },
+              {
+                "region": "third",
+                "text": "Compare the results with the baseline. Expand only when the evidence supports the next step."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "three-column": {
+                "name": "Three columns",
+                "summary": "Three independent columns of any content.",
+                "tags": [
+                  "Text"
+                ],
+                "design": {
+                  "imageFit": "contain",
+                  "contentBox": true
+                },
+                "direction": "column",
+                "anchor": "middle",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "direction": "row",
+                    "regions": [
+                      {
+                        "name": "first",
+                        "accepts": [
+                          "text",
+                          "list",
+                          "quote",
+                          "code",
+                          "image",
+                          "shape",
+                          "video",
+                          "chart",
+                          "table",
+                          "metric",
+                          "timeline",
+                          "group",
+                          "diagram"
+                        ],
+                        "max": 1
+                      },
+                      {
+                        "name": "second",
+                        "accepts": [
+                          "text",
+                          "list",
+                          "quote",
+                          "code",
+                          "image",
+                          "shape",
+                          "video",
+                          "chart",
+                          "table",
+                          "metric",
+                          "timeline",
+                          "group",
+                          "diagram"
+                        ],
+                        "max": 1
+                      },
+                      {
+                        "name": "third",
+                        "accepts": [
+                          "text",
+                          "list",
+                          "quote",
+                          "code",
+                          "image",
+                          "shape",
+                          "video",
+                          "chart",
+                          "table",
+                          "metric",
+                          "timeline",
+                          "group",
+                          "diagram"
+                        ],
+                        "max": 1
+                      }
+                    ]
+                  }
+                ],
+                "description": "Place three independent bodies of content beside each other. Keep equivalent comparisons parallel and use fewer columns when content needs more width. Pictures remain visible in full unless an explicit fit overrides the layout default.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/three-column.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/three-column.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "first",
+          "x": 4.5,
+          "y": 29.73472222222222,
+          "width": 29.083333359374997,
+          "height": 52.63611111111112
+        },
+        {
+          "name": "second",
+          "x": 35.458333359375,
+          "y": 29.73472222222222,
+          "width": 29.083333359374997,
+          "height": 52.63611111111112
+        },
+        {
+          "name": "third",
+          "x": 66.416666640625,
+          "y": 29.73472222222222,
+          "width": 29.083333359374997,
+          "height": 52.63611111111112
+        }
+      ]
+    },
+    {
+      "id": "pillars",
+      "title": "Pillars",
+      "description": "Show a small set of conditions that jointly support the recommendation.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture pillars",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "pillars",
+            "title": "Three conditions for a useful pilot",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "Clear scope",
+                    "description": "Two teams and one workflow keep the pilot focused."
+                  }
+                ]
+              },
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "Consistent measures",
+                    "description": "Track completion and task time against a baseline."
+                  }
+                ]
+              },
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "An explicit decision",
+                    "description": "Agree the evidence needed before expanding."
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "pillars": {
+                "name": "Pillars",
+                "summary": "Related ideas arranged in equal columns.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "design": {
+                  "contentBox": true,
+                  "listBullet": "none"
+                },
+                "direction": "column",
+                "anchor": "middle",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "text",
+                      "list",
+                      "metric",
+                      "image",
+                      "group"
+                    ],
+                    "flow": "grid"
+                  }
+                ],
+                "description": "Show the main themes or principles behind an idea. Give each item a short heading and a comparable amount of detail.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/pillars.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/pillars.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 28.578083333333332,
+          "width": 90.99999999999999,
+          "height": 54.9493888888889
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Comparison",
+      "description": "Compare alternatives on the same criteria and state the resulting recommendation.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture comparison",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "comparison",
+            "title": "Choose the smallest useful test",
+            "blocks": [
+              {
+                "region": "first",
+                "text": "Option A: focused pilot\nTwo teams, six weeks. Low setup cost and a clear baseline."
+              },
+              {
+                "region": "second",
+                "text": "Option B: broad rollout\nAll teams, three months. Wider reach with greater coordination needs."
+              },
+              {
+                "region": "aside",
+                "text": "Recommendation: establish the evidence with Option A before committing to Option B."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "comparison": {
+                "name": "Comparison",
+                "summary": "Two options side by side (before and after, pros and cons, us and them), with an optional verdict.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "design": {
+                  "contentBox": false
+                },
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "direction": "row",
+                    "size": "auto",
+                    "regions": [
+                      {
+                        "name": "first",
+                        "accepts": [
+                          "text",
+                          "list",
+                          "metric",
+                          "image",
+                          "chart",
+                          "table",
+                          "group",
+                          "diagram"
+                        ],
+                        "max": 1
+                      },
+                      {
+                        "name": "second",
+                        "accepts": [
+                          "text",
+                          "list",
+                          "metric",
+                          "image",
+                          "chart",
+                          "table",
+                          "group",
+                          "diagram"
+                        ],
+                        "max": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "aside",
+                    "size": "auto",
+                    "accepts": [
+                      "text"
+                    ],
+                    "role": "supporting",
+                    "max": 1
+                  }
+                ],
+                "description": "Compare alternatives using parallel information. Keep the same criteria and level of detail for every option.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/comparison.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/comparison.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "first",
+          "x": 4.5,
+          "y": 32.49444444444445,
+          "width": 44.5625,
+          "height": 25.077777777777776
+        },
+        {
+          "name": "second",
+          "x": 50.9375,
+          "y": 32.49444444444445,
+          "width": 44.5625,
+          "height": 25.077777777777776
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "title": "Process",
+      "description": "Explain the phases of a process in order; a short list of one- or two-word steps draws as boxes joined by arrows in one row.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture process",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "process",
+            "title": "Three steps from evidence to decision",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "Establish a baseline",
+                    "description": "Measure the current completion rate and task time.",
+                    "start": 1
+                  }
+                ],
+                "numbering": "arabic"
+              },
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "Run the pilot",
+                    "description": "Test with two teams and review feedback each week.",
+                    "start": 2
+                  }
+                ],
+                "numbering": "arabic"
+              },
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "Decide what to scale",
+                    "description": "Compare outcomes with the baseline and agree the next step.",
+                    "start": 3
+                  }
+                ],
+                "numbering": "arabic"
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "process": {
+                "name": "Process",
+                "summary": "Steps in order, in one row.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "design": {
+                  "contentBox": false
+                },
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "timeline",
+                      "list",
+                      "text",
+                      "metric",
+                      "group",
+                      "diagram"
+                    ],
+                    "flow": "row",
+                    "arrangement": "steps"
+                  }
+                ],
+                "description": "Explain an ordered sequence of steps. Give each step a clear action and enough context to understand the transition. A list of 2 to 8 steps of one or two words each draws as boxes joined by arrows.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/process.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/process.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 28.116277777777775,
+          "width": 90.99999999999999,
+          "height": 55.873
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "Timeline",
+      "description": "Show ordered milestones and their timing; give each event a distinct label.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture timeline",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "timeline",
+            "title": "Six weeks to an informed decision",
+            "blocks": [
+              {
+                "region": "lead",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              },
+              {
+                "region": "body",
+                "timeline": {
+                  "events": [
+                    {
+                      "when": "Week 1",
+                      "what": "Baseline"
+                    },
+                    {
+                      "when": "Weeks 2–5",
+                      "what": "Pilot"
+                    },
+                    {
+                      "when": "Week 6",
+                      "what": "Review and decide"
+                    }
+                  ]
+                }
+              },
+              {
+                "region": "aside",
+                "text": "Keep the scope narrow, collect feedback weekly and give each decision a named owner."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "timeline": {
+                "name": "Timeline",
+                "summary": "Dated events or a roadmap along one axis, with optional notes.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "lead",
+                    "size": "auto",
+                    "accepts": [
+                      "text"
+                    ],
+                    "role": "supporting",
+                    "max": 1
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "timeline",
+                      "diagram"
+                    ],
+                    "flow": "column"
+                  },
+                  {
+                    "name": "aside",
+                    "size": "auto",
+                    "accepts": [
+                      "text",
+                      "list",
+                      "metric"
+                    ],
+                    "role": "supporting",
+                    "flow": "auto"
+                  }
+                ],
+                "description": "Show events or milestones in chronological order. Label each item with a date or stage and a concise description.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/timeline.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/timeline.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "lead",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 9.488888888888889
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 33.30555555555556,
+          "width": 90.99999999999999,
+          "height": 44.138888888888886
+        },
+        {
+          "name": "aside",
+          "x": 4.5,
+          "y": 80.77777777777779,
+          "width": 90.99999999999999,
+          "height": 10.844444444444443
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "FAQ",
+      "description": "Answer a few related questions with a separate answer for each.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture faq",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "faq",
+            "title": "What the pilot involves",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "Who takes part?",
+                    "description": "Two field teams, with 52 participants in total."
+                  }
+                ]
+              },
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "How long does it run?",
+                    "description": "Six weeks, including a baseline measurement."
+                  }
+                ]
+              },
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "What happens next?",
+                    "description": "Review completion and task time before expanding."
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "faq": {
+                "name": "FAQ",
+                "summary": "Questions with their answers.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "design": {
+                  "contentBox": false,
+                  "listBullet": "none"
+                },
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list",
+                      "text",
+                      "group"
+                    ],
+                    "flow": "column"
+                  }
+                ],
+                "description": "Answer the questions an audience is likely to ask. Pair each question with a direct answer and group related questions together.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/faq.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/faq.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 21.758333333333333,
+          "width": 90.99999999999999,
+          "height": 68.86666666666666
+        }
+      ]
+    },
+    {
+      "id": "pyramid",
+      "title": "Pyramid",
+      "description": "Show levels that build on each other, the narrow top first; write one short entry per level.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture pyramid",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "pyramid",
+            "title": "What the pilot builds on",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  "Goal",
+                  "Evidence",
+                  "Pilot teams",
+                  "Shared baseline"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "pyramid": {
+                "name": "Pyramid",
+                "summary": "Levels that build on each other, as a pyramid, the first at the top.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list"
+                    ],
+                    "max": 1,
+                    "arrangement": "pyramid"
+                  }
+                ],
+                "description": "Show a hierarchy of 1 to 8 levels, from the narrow top (the peak, the few, the goal) to the broad base (the foundation, the many). Write one short list entry per level, the top level first.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/pyramid.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/pyramid.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "inverted-pyramid",
+      "title": "Inverted pyramid",
+      "description": "Show levels that narrow from a broad pool to a selected few, the widest first; write one short entry per level.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture inverted-pyramid",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "inverted-pyramid",
+            "title": "From possibilities to a decision",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  "Possibilities",
+                  "Qualified options",
+                  "Shortlist",
+                  "Decision"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "inverted-pyramid": {
+                "name": "Inverted pyramid",
+                "summary": "Levels that narrow to a point, with the widest first.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list"
+                    ],
+                    "max": 1,
+                    "arrangement": "inverted-pyramid"
+                  }
+                ],
+                "description": "Show 1 to 8 levels narrowing from the broad top (the many, the starting pool) to the tip below (the selected few, the result). Write one short list entry per level in top-to-bottom order. Export uses editable native shapes.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/inverted-pyramid.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/inverted-pyramid.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "matrix",
+      "title": "Matrix",
+      "description": "Divide one whole into four parts, one short entry per quadrant.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture matrix",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "matrix",
+            "title": "Four ways to run the pilot",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  "Small, fast",
+                  "Small, slow",
+                  "Broad, fast",
+                  "Broad, slow"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "matrix": {
+                "name": "Matrix",
+                "summary": "Four parts of a whole, as the quadrants of a square beside the title.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "design": {
+                  "titlePosition": "start"
+                },
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list"
+                    ],
+                    "max": 1,
+                    "arrangement": "matrix"
+                  }
+                ],
+                "description": "Show four parts that together make a whole, or the four cases of two choices, as a 2 x 2 matrix. Write four short list entries, in the order top left, top right, bottom left, bottom right; another count is drawn as a grid of cards.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/matrix.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/matrix.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 35.65,
+          "height": 83.62222222222223
+        },
+        {
+          "name": "body",
+          "x": 42.025,
+          "y": 8,
+          "width": 53.47500000000001,
+          "height": 83.62222222222223
+        }
+      ]
+    },
+    {
+      "id": "cycle",
+      "title": "Cycle",
+      "description": "Show steps that repeat as a loop; keep each stage to a few words.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture cycle",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "cycle",
+            "title": "How each pilot round feeds the next",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  "Plan",
+                  "Pilot",
+                  "Measure",
+                  "Adjust"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "cycle": {
+                "name": "Cycle",
+                "summary": "Steps that repeat, as a loop of nodes with arrows beside the title.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "design": {
+                  "titlePosition": "start"
+                },
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list"
+                    ],
+                    "max": 1,
+                    "arrangement": "cycle"
+                  }
+                ],
+                "description": "Show 2 to 8 steps that repeat, where the last leads back to the first (a review loop, a product lifecycle, a feedback cycle). Write one short list entry per step, in order; the first is drawn at the top and the rest clockwise, with an arrow from each to the next.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/cycle.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/cycle.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 35.65,
+          "height": 83.62222222222223
+        },
+        {
+          "name": "body",
+          "x": 42.025,
+          "y": 8,
+          "width": 53.47500000000001,
+          "height": 83.62222222222223
+        }
+      ]
+    },
+    {
+      "id": "chevrons",
+      "title": "Chevrons",
+      "description": "Show stages in order as a row of chevrons; name each stage briefly.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture chevrons",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "chevrons",
+            "title": "Four stages of the pilot",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  "Baseline",
+                  "Pilot",
+                  "Review",
+                  "Decide"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "chevrons": {
+                "name": "Chevrons",
+                "summary": "Stages in order, as a row of chevrons.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list"
+                    ],
+                    "max": 1,
+                    "arrangement": "chevrons"
+                  }
+                ],
+                "description": "Show 1 to 8 stages that follow one another, each leading into the next. Write one short list entry per stage, in order; a word or two reads best inside a chevron.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/chevrons.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/chevrons.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "vertical-process",
+      "title": "Vertical process",
+      "description": "Show steps in order as boxes joined by arrows in a column beside the title.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture vertical-process",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "vertical-process",
+            "title": "How a team joins the pilot",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  "Nominate",
+                  "Train",
+                  "Start"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "vertical-process": {
+                "name": "Vertical process",
+                "summary": "Steps in order, as boxes joined by arrows in a column beside the title.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "design": {
+                  "titlePosition": "start"
+                },
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list"
+                    ],
+                    "max": 1,
+                    "arrangement": "vertical-process"
+                  }
+                ],
+                "description": "Show 1 to 8 steps that follow one another from top to bottom, each a box with an arrow to the next, beside the title. Write one short list entry per step, in order.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/vertical-process.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/vertical-process.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 35.65,
+          "height": 83.62222222222223
+        },
+        {
+          "name": "body",
+          "x": 42.025,
+          "y": 8,
+          "width": 53.47500000000001,
+          "height": 83.62222222222223
+        }
+      ]
+    },
+    {
+      "id": "org-chart",
+      "title": "Organization chart",
+      "description": "Show who reports to whom under one leader; name each role briefly.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture org-chart",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "org-chart",
+            "title": "Give the pilot a clear reporting structure",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "Pilot lead",
+                    "level": 0
+                  },
+                  {
+                    "text": "Delivery",
+                    "level": 1
+                  },
+                  {
+                    "text": "Evidence",
+                    "level": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "org-chart": {
+                "name": "Organization chart",
+                "summary": "A single-root team structure, with reporting lines and child depths.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list"
+                    ],
+                    "max": 1,
+                    "arrangement": "org-chart"
+                  }
+                ],
+                "description": "Show one organization or reporting tree with 1 to 8 short entries. Use one list: the first entry is the level-zero root and each child sets its zero-based level. Keep parents before their children, without skipping a depth. Mark an assistant with \"assistant\": true among its manager's reports; separate roots need a diagram instead, and unsupported trees retain the complete list with a finding.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/org-chart.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/org-chart.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "hierarchy",
+      "title": "Hierarchy",
+      "description": "Break one subject into its parts under a single root; keep each entry to a few words.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture hierarchy",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "hierarchy",
+            "title": "Break the pilot into focused workstreams",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "Pilot",
+                    "level": 0
+                  },
+                  {
+                    "text": "Delivery",
+                    "level": 1
+                  },
+                  {
+                    "text": "Design",
+                    "level": 2
+                  },
+                  {
+                    "text": "Build",
+                    "level": 2
+                  },
+                  {
+                    "text": "Evidence",
+                    "level": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "hierarchy": {
+                "name": "Hierarchy",
+                "summary": "A single-root hierarchy drawn as connected pairs of rounded cards.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list"
+                    ],
+                    "max": 1,
+                    "arrangement": "hierarchy"
+                  }
+                ],
+                "description": "Show a classification or work breakdown with 1 to 8 short entries. Use one list: the first entry is the level-zero root and each child sets its zero-based level. Keep parents before children and do not skip a depth. Unsupported forests, jumps, descriptions or long labels retain the complete list with a finding instead of changing relationships or shrinking text.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/hierarchy.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/hierarchy.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "venn",
+      "title": "Venn",
+      "description": "Show how a few sets overlap, one short label per set; say in the title what the overlap means.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture venn",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "venn",
+            "title": "Three conditions for a useful pilot",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  "Clear scope",
+                  "Evidence",
+                  "Shared goal"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "venn": {
+                "name": "Venn",
+                "summary": "One to seven overlapping sets, with one short label per set.",
+                "tags": [
+                  "Groups of items"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "list"
+                    ],
+                    "max": 1,
+                    "arrangement": "venn"
+                  }
+                ],
+                "description": "Show overlap among 1 to 7 sets using one flat list of short labels. The list order identifies the sets; no overlap values are implied. One to four sets have labels inside the circles, and five to seven beside them. Long labels, nested entries or unsupported counts retain the complete list with a finding instead of shrinking the text.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/venn.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/venn.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "metrics",
+      "title": "Metrics",
+      "description": "Show a few different measures with precise labels, units and context.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture metrics",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "metrics",
+            "title": "Pilot outcomes in three measures",
+            "blocks": [
+              {
+                "region": "body",
+                "metric": {
+                  "value": 52,
+                  "label": "Trial participants",
+                  "description": "Illustrative six-week pilot"
+                }
+              },
+              {
+                "region": "body",
+                "metric": {
+                  "value": "84%",
+                  "label": "Task completion",
+                  "description": "Up from 68% at baseline"
+                }
+              },
+              {
+                "region": "body",
+                "metric": {
+                  "value": "6.2",
+                  "unit": "min",
+                  "label": "Median task time",
+                  "description": "Down from 9.4 min"
+                }
+              },
+              {
+                "region": "aside",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              }
+            ],
+            "design": {
+              "titleAlignment": "center"
+            }
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "metrics": {
+                "name": "Metrics",
+                "summary": "One to six headline numbers, with an optional note.",
+                "tags": [
+                  "Numbers"
+                ],
+                "design": {
+                  "contentAlignment": "center"
+                },
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "metric",
+                      "group"
+                    ],
+                    "flow": "grid",
+                    "anchor": "middle"
+                  },
+                  {
+                    "name": "aside",
+                    "size": "auto",
+                    "accepts": [
+                      "text",
+                      "list"
+                    ],
+                    "role": "supporting",
+                    "max": 1
+                  }
+                ],
+                "description": "Highlight a small set of important numbers. Give each number a label and the context needed to interpret it.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/metrics.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/metrics.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 53.65
+        }
+      ]
+    },
+    {
+      "id": "scorecard",
+      "title": "Scorecard",
+      "description": "Compare each measure with a target or threshold; make the direction of improvement clear.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture scorecard",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "scorecard",
+            "title": "Track performance against a target",
+            "blocks": [
+              {
+                "region": "body",
+                "metric": {
+                  "value": 52,
+                  "label": "Trial participants",
+                  "description": "Target: 50 participants"
+                }
+              },
+              {
+                "region": "body",
+                "metric": {
+                  "value": "84%",
+                  "label": "Task completion",
+                  "description": "Target: at least 80%"
+                }
+              },
+              {
+                "region": "body",
+                "metric": {
+                  "value": "6.2",
+                  "unit": "min",
+                  "label": "Median task time",
+                  "description": "Target: under 7 min"
+                }
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "scorecard": {
+                "name": "Scorecard",
+                "summary": "Headline measures with their targets and status.",
+                "tags": [
+                  "Numbers"
+                ],
+                "design": {
+                  "contentBox": true
+                },
+                "direction": "column",
+                "anchor": "middle",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "metric",
+                      "text",
+                      "list",
+                      "group"
+                    ],
+                    "flow": "grid",
+                    "metrics": "tile"
+                  }
+                ],
+                "description": "Summarize performance across comparable measures. State the criteria consistently so the audience can assess the result.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/scorecard.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/scorecard.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "image",
+      "title": "Image",
+      "description": "Let one visual carry the message and explain what the audience should notice.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture image",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "image",
+            "title": "Give the visual room to speak",
+            "blocks": [
+              {
+                "region": "media",
+                "image": {
+                  "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTAwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InMiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM3YWE3ZTYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNjZmUwZjUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEwMCIgZmlsbD0idXJsKCNzKSIvPjxwYXRoIGQ9Ik0wIDYyIFE0MCA0MCA4MCA1OCBUMTYwIDUwIFYxMDAgSDAgWiIgZmlsbD0iIzNmOGE1NSIvPjxwYXRoIGQ9Ik0wIDc4IFE1MCA2NCAxMDAgNzYgVDE2MCA3MiBWMTAwIEgwIFoiIGZpbGw9IiMyZjZiNDIiLz48L3N2Zz4=",
+                  "alt": "Illustrative landscape with two green ridges"
+                }
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "image": {
+                "name": "Image",
+                "summary": "One picture, filling the slide or shown whole, under an optional title.",
+                "tags": [
+                  "Visuals"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "media",
+                    "accepts": [
+                      "image",
+                      "video",
+                      "diagram"
+                    ],
+                    "role": "media",
+                    "max": 1,
+                    "bleed": true
+                  }
+                ],
+                "description": "Let one picture carry the message. A photo close to the frame's shape fills it with a light crop (at most 7.5% off each edge); any other picture, a diagram or an SVG is shown whole at its own proportions (fit auto). Add a short title or caption to explain what the audience should notice. For a full-bleed crop of any picture, set the image block's fit to cover; to never crop, contain.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/image.svg"
+                },
+                "design": {
+                  "imageFit": "auto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/image.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "media",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "image-beside",
+      "title": "Image beside",
+      "description": "Pair a meaningful visual with the short explanation it needs.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture image-beside",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "image-beside",
+            "title": "Explain what the audience should notice",
+            "blocks": [
+              {
+                "region": "media",
+                "image": {
+                  "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTAwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InMiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM3YWE3ZTYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNjZmUwZjUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEwMCIgZmlsbD0idXJsKCNzKSIvPjxwYXRoIGQ9Ik0wIDYyIFE0MCA0MCA4MCA1OCBUMTYwIDUwIFYxMDAgSDAgWiIgZmlsbD0iIzNmOGE1NSIvPjxwYXRoIGQ9Ik0wIDc4IFE1MCA2NCAxMDAgNzYgVDE2MCA3MiBWMTAwIEgwIFoiIGZpbGw9IiMyZjZiNDIiLz48L3N2Zz4=",
+                  "alt": "Illustrative landscape with two green ridges"
+                }
+              },
+              {
+                "region": "body",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "image-beside": {
+                "name": "Image beside",
+                "summary": "A picture or video beside text.",
+                "tags": [
+                  "Visuals"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "direction": "row",
+                    "regions": [
+                      {
+                        "name": "media",
+                        "accepts": [
+                          "image",
+                          "video",
+                          "diagram"
+                        ],
+                        "role": "media",
+                        "max": 1,
+                        "anchor": "middle"
+                      },
+                      {
+                        "name": "body",
+                        "accepts": [
+                          "text",
+                          "list",
+                          "metric",
+                          "quote",
+                          "group"
+                        ],
+                        "flow": "auto",
+                        "anchor": "middle"
+                      }
+                    ]
+                  }
+                ],
+                "description": "Explain a visual alongside its supporting text. Use the text to direct attention to the meaningful parts of the image.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/image-beside.svg"
+                },
+                "design": {
+                  "imageFit": "contain"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/image-beside.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "media",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 44.5625,
+          "height": 71.1388888888889
+        },
+        {
+          "name": "body",
+          "x": 50.9375,
+          "y": 20.48333333333333,
+          "width": 44.5625,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "gallery",
+      "title": "Gallery",
+      "description": "Compare a small curated set of visuals, with a purpose for showing them together.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture gallery",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "gallery",
+            "title": "Compare three visual directions",
+            "blocks": [
+              {
+                "region": "body",
+                "image": {
+                  "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTAwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InMiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM3YWE3ZTYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNjZmUwZjUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEwMCIgZmlsbD0idXJsKCNzKSIvPjxwYXRoIGQ9Ik0wIDYyIFE0MCA0MCA4MCA1OCBUMTYwIDUwIFYxMDAgSDAgWiIgZmlsbD0iIzNmOGE1NSIvPjxwYXRoIGQ9Ik0wIDc4IFE1MCA2NCAxMDAgNzYgVDE2MCA3MiBWMTAwIEgwIFoiIGZpbGw9IiMyZjZiNDIiLz48L3N2Zz4=",
+                  "alt": "Blue and green landscape palette"
+                }
+              },
+              {
+                "region": "body",
+                "image": {
+                  "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTAwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InMiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNkNDliNzQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmYWU1Y2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEwMCIgZmlsbD0idXJsKCNzKSIvPjxwYXRoIGQ9Ik0wIDYyIFE0MCA0MCA4MCA1OCBUMTYwIDUwIFYxMDAgSDAgWiIgZmlsbD0iI2I5NmI1MCIvPjxwYXRoIGQ9Ik0wIDc4IFE1MCA2NCAxMDAgNzYgVDE2MCA3MiBWMTAwIEgwIFoiIGZpbGw9IiM4NTRiNDgiLz48L3N2Zz4=",
+                  "alt": "Warm earth landscape palette"
+                }
+              },
+              {
+                "region": "body",
+                "image": {
+                  "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTAwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InMiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM5YThmYmUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlZWU4ZjUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEwMCIgZmlsbD0idXJsKCNzKSIvPjxwYXRoIGQ9Ik0wIDYyIFE0MCA0MCA4MCA1OCBUMTYwIDUwIFYxMDAgSDAgWiIgZmlsbD0iIzc1NmI5NiIvPjxwYXRoIGQ9Ik0wIDc4IFE1MCA2NCAxMDAgNzYgVDE2MCA3MiBWMTAwIEgwIFoiIGZpbGw9IiM1MTQ3NjciLz48L3N2Zz4=",
+                  "alt": "Purple landscape palette"
+                }
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "gallery": {
+                "name": "Gallery",
+                "summary": "One to six framed pictures: a screenshot, a diagram, a photo set.",
+                "tags": [
+                  "Visuals"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "image",
+                      "video",
+                      "group"
+                    ],
+                    "role": "media",
+                    "flow": "grid"
+                  }
+                ],
+                "description": "Show several related visuals together. Use consistent captions and ordering to make the relationship between them clear.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/gallery.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/gallery.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "chart",
+      "title": "Chart",
+      "description": "Show one quantitative pattern; label the measure, unit and compared entities.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture chart",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "chart",
+            "title": "Completion rose through the pilot",
+            "subtitle": "Share of tasks completed, by week of the pilot",
+            "blocks": [
+              {
+                "region": "body",
+                "chart": {
+                  "type": "column",
+                  "axisTitles": {
+                    "category": "Week",
+                    "value": "Task completion"
+                  },
+                  "data": {
+                    "columns": [
+                      "Week",
+                      {
+                        "name": "Task completion",
+                        "format": "0%"
+                      }
+                    ],
+                    "rows": [
+                      [
+                        "1",
+                        0.68
+                      ],
+                      [
+                        "2",
+                        0.72
+                      ],
+                      [
+                        "3",
+                        0.76
+                      ],
+                      [
+                        "4",
+                        0.84
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "region": "aside",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "chart": {
+                "name": "Chart",
+                "summary": "One to six charts, with an optional note.",
+                "tags": [
+                  "Visuals"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "chart",
+                      "group",
+                      "diagram"
+                    ],
+                    "flow": "grid"
+                  },
+                  {
+                    "name": "aside",
+                    "size": "auto",
+                    "accepts": [
+                      "text"
+                    ],
+                    "role": "supporting",
+                    "max": 1
+                  }
+                ],
+                "description": "Give a chart enough space to show its evidence. Use the title to state the conclusion and labels to explain the measures.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/chart.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/chart.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 15.561111111111112
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 26.894444444444442,
+          "width": 90.99999999999999,
+          "height": 51.90555555555556
+        },
+        {
+          "name": "aside",
+          "x": 4.5,
+          "y": 82.13333333333334,
+          "width": 90.99999999999999,
+          "height": 9.488888888888889
+        }
+      ]
+    },
+    {
+      "id": "chart-beside",
+      "title": "Chart beside",
+      "description": "Pair a quantitative display with the interpretation the audience should take from it.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture chart-beside",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "chart-beside",
+            "title": "The largest gain came in week four",
+            "blocks": [
+              {
+                "region": "body",
+                "chart": {
+                  "type": "column",
+                  "axisTitles": {
+                    "category": "Week",
+                    "value": "Task completion"
+                  },
+                  "data": {
+                    "columns": [
+                      "Week",
+                      {
+                        "name": "Task completion",
+                        "format": "0%"
+                      }
+                    ],
+                    "rows": [
+                      [
+                        "1",
+                        0.68
+                      ],
+                      [
+                        "2",
+                        0.72
+                      ],
+                      [
+                        "3",
+                        0.76
+                      ],
+                      [
+                        "4",
+                        0.84
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "region": "aside",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "chart-beside": {
+                "name": "Chart beside",
+                "summary": "A chart with the takeaway beside it.",
+                "tags": [
+                  "Visuals"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "direction": "row",
+                    "regions": [
+                      {
+                        "name": "body",
+                        "size": 3,
+                        "accepts": [
+                          "chart",
+                          "diagram"
+                        ],
+                        "max": 1
+                      },
+                      {
+                        "name": "aside",
+                        "size": 2,
+                        "accepts": [
+                          "text",
+                          "list",
+                          "metric",
+                          "quote",
+                          "chart"
+                        ],
+                        "role": "supporting",
+                        "flow": "column",
+                        "anchor": "middle"
+                      }
+                    ]
+                  }
+                ],
+                "description": "Pair a chart with an explanation of its result. Keep the text focused on the pattern or decision supported by the data.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/chart-beside.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/chart-beside.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 53.47500000000001,
+          "height": 71.1388888888889
+        },
+        {
+          "name": "aside",
+          "x": 59.85,
+          "y": 20.48333333333333,
+          "width": 35.65,
+          "height": 71.1388888888889
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "title": "Table",
+      "description": "Compare entries using consistent columns; retain units and align numeric values for inspection.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture table",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "table",
+            "title": "Compare outcomes on consistent measures",
+            "blocks": [
+              {
+                "region": "body",
+                "table": {
+                  "columns": [
+                    "Team",
+                    {
+                      "name": "Participants",
+                      "format": "0"
+                    },
+                    {
+                      "name": "Completion",
+                      "format": "0%"
+                    },
+                    {
+                      "name": "Median time (min)",
+                      "format": "0.0"
+                    }
+                  ],
+                  "rows": [
+                    [
+                      "A",
+                      28,
+                      0.89,
+                      5.8
+                    ],
+                    [
+                      "B",
+                      24,
+                      0.79,
+                      6.7
+                    ]
+                  ]
+                }
+              },
+              {
+                "region": "aside",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "table": {
+                "name": "Table",
+                "summary": "A table across the slide, with an optional note.",
+                "tags": [
+                  "Visuals"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "table"
+                    ],
+                    "flow": "column"
+                  },
+                  {
+                    "name": "aside",
+                    "size": "auto",
+                    "accepts": [
+                      "text"
+                    ],
+                    "role": "supporting",
+                    "max": 1
+                  }
+                ],
+                "description": "Present structured data that benefits from precise comparison. Use clear row and column headings and concise cell content.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/table.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/table.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 37.275,
+          "width": 90.99999999999999,
+          "height": 21.683333333333334
+        },
+        {
+          "name": "aside",
+          "x": 4.5,
+          "y": 79.08333333333333,
+          "width": 90.99999999999999,
+          "height": 12.538888888888888
+        }
+      ]
+    },
+    {
+      "id": "table-beside",
+      "title": "Table beside",
+      "description": "Put a table beside the message or qualification needed to interpret it.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture table-beside",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "table-beside",
+            "title": "Team B needs targeted support",
+            "blocks": [
+              {
+                "region": "body",
+                "table": {
+                  "columns": [
+                    "Team",
+                    {
+                      "name": "Participants",
+                      "format": "0"
+                    },
+                    {
+                      "name": "Completion",
+                      "format": "0%"
+                    },
+                    {
+                      "name": "Median time (min)",
+                      "format": "0.0"
+                    }
+                  ],
+                  "rows": [
+                    [
+                      "A",
+                      28,
+                      0.89,
+                      5.8
+                    ],
+                    [
+                      "B",
+                      24,
+                      0.79,
+                      6.7
+                    ]
+                  ]
+                }
+              },
+              {
+                "region": "aside",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "table-beside": {
+                "name": "Table beside",
+                "summary": "A table with commentary beside it.",
+                "tags": [
+                  "Visuals"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "direction": "row",
+                    "regions": [
+                      {
+                        "name": "body",
+                        "size": 3,
+                        "accepts": [
+                          "table"
+                        ],
+                        "max": 1
+                      },
+                      {
+                        "name": "aside",
+                        "size": 2,
+                        "accepts": [
+                          "text",
+                          "list",
+                          "metric",
+                          "quote"
+                        ],
+                        "role": "supporting",
+                        "flow": "column"
+                      }
+                    ]
+                  }
+                ],
+                "description": "Place a table beside its interpretation. Use the supporting text to explain the conclusion without repeating every cell.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/table-beside.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/table-beside.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 39.78888888888889,
+          "width": 53.47500000000001,
+          "height": 32.52777777777778
+        },
+        {
+          "name": "aside",
+          "x": 59.85,
+          "y": 39.78888888888889,
+          "width": 35.65,
+          "height": 32.52777777777778
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Code",
+      "description": "Show a short implementation that the audience can actually inspect.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture code",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "code",
+            "title": "Keep the implementation easy to inspect",
+            "blocks": [
+              {
+                "region": "body",
+                "code": {
+                  "language": "javascript",
+                  "source": "const total = items.reduce((sum, item) => sum + item.value, 0);\nconsole.log(total);"
+                }
+              },
+              {
+                "region": "aside",
+                "text": "The reducer adds each item’s value to a running sum. Starting at zero also makes an empty list return zero."
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "code": {
+                "name": "Code",
+                "summary": "Source code with the explanation beside it.",
+                "tags": [
+                  "Visuals"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "direction": "row",
+                    "regions": [
+                      {
+                        "name": "body",
+                        "size": 3,
+                        "accepts": [
+                          "code"
+                        ],
+                        "flow": "column"
+                      },
+                      {
+                        "name": "aside",
+                        "size": 2,
+                        "accepts": [
+                          "text",
+                          "list"
+                        ],
+                        "role": "supporting",
+                        "flow": "column",
+                        "anchor": "middle"
+                      }
+                    ]
+                  }
+                ],
+                "description": "Show a code example or technical excerpt. Keep the excerpt focused and use the title or caption to explain its purpose.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/code.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/code.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 40.170833333333334,
+          "width": 53.47500000000001,
+          "height": 31.763888888888886
+        },
+        {
+          "name": "aside",
+          "x": 59.85,
+          "y": 40.170833333333334,
+          "width": 35.65,
+          "height": 31.763888888888886
+        }
+      ]
+    },
+    {
+      "id": "hero",
+      "title": "Hero",
+      "description": "Introduce one central idea with a dominant image and concise supporting copy.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture hero",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "hero",
+            "title": "One team. One outcome.",
+            "blocks": [
+              {
+                "region": "lead",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              },
+              {
+                "region": "body",
+                "text": "Keep the scope narrow, collect feedback weekly and give each decision a named owner."
+              },
+              {
+                "region": "body",
+                "text": "Compare the results with the baseline. Expand only when the evidence supports the next step."
+              },
+              {
+                "region": "body",
+                "text": "Test with two teams for six weeks. Measure task completion and time before deciding what to scale."
+              },
+              {
+                "region": "media",
+                "image": {
+                  "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTAwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InMiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM3YWE3ZTYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNjZmUwZjUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEwMCIgZmlsbD0idXJsKCNzKSIvPjxwYXRoIGQ9Ik0wIDYyIFE0MCA0MCA4MCA1OCBUMTYwIDUwIFYxMDAgSDAgWiIgZmlsbD0iIzNmOGE1NSIvPjxwYXRoIGQ9Ik0wIDc4IFE1MCA2NCAxMDAgNzYgVDE2MCA3MiBWMTAwIEgwIFoiIGZpbGw9IiMyZjZiNDIiLz48L3N2Zz4=",
+                  "alt": "Illustrative landscape with two green ridges"
+                }
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "hero": {
+                "name": "Hero",
+                "summary": "A lead message and its supporting points beside a full-height picture.",
+                "tags": [
+                  "Mixed"
+                ],
+                "direction": "row",
+                "regions": [
+                  {
+                    "direction": "column",
+                    "size": 3,
+                    "regions": [
+                      {
+                        "name": "title"
+                      },
+                      {
+                        "name": "lead",
+                        "size": "auto",
+                        "accepts": [
+                          "text",
+                          "quote",
+                          "metric"
+                        ],
+                        "max": 1
+                      },
+                      {
+                        "name": "body",
+                        "accepts": [
+                          "text",
+                          "list",
+                          "metric",
+                          "group"
+                        ],
+                        "role": "supporting",
+                        "flow": "auto"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "media",
+                    "size": 2,
+                    "accepts": [
+                      "image",
+                      "video",
+                      "diagram"
+                    ],
+                    "role": "media",
+                    "max": 1,
+                    "bleed": true
+                  }
+                ],
+                "description": "Combine a prominent visual or message with supporting content. Use it when one element should lead the audience into the details.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/hero.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/hero.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 53.47500000000001,
+          "height": 9.15
+        },
+        {
+          "name": "lead",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 53.47500000000001,
+          "height": 14.233333333333334
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 38.05,
+          "width": 53.47500000000001,
+          "height": 53.57222222222222
+        },
+        {
+          "name": "media",
+          "x": 59.85,
+          "y": 0,
+          "width": 40.15,
+          "height": 100
+        }
+      ]
+    },
+    {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "description": "Combine a few measures and charts with distinct purposes, consistent units and a clear takeaway.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture dashboard",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "dashboard",
+            "title": "Pilot performance at a glance",
+            "blocks": [
+              {
+                "region": "lead",
+                "metric": {
+                  "value": 52,
+                  "label": "Trial participants",
+                  "description": "Illustrative six-week pilot"
+                }
+              },
+              {
+                "region": "lead",
+                "metric": {
+                  "value": "84%",
+                  "label": "Task completion",
+                  "description": "Up from 68% at baseline"
+                }
+              },
+              {
+                "region": "lead",
+                "metric": {
+                  "value": "6.2",
+                  "unit": "min",
+                  "label": "Median task time",
+                  "description": "Down from 9.4 min"
+                }
+              },
+              {
+                "region": "body",
+                "chart": {
+                  "type": "column",
+                  "axisTitles": {
+                    "category": "Week",
+                    "value": "Task completion"
+                  },
+                  "data": {
+                    "columns": [
+                      "Week",
+                      {
+                        "name": "Task completion",
+                        "format": "0%"
+                      }
+                    ],
+                    "rows": [
+                      [
+                        "1",
+                        0.68
+                      ],
+                      [
+                        "2",
+                        0.72
+                      ],
+                      [
+                        "3",
+                        0.76
+                      ],
+                      [
+                        "4",
+                        0.84
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "region": "body",
+                "chart": {
+                  "type": "bar",
+                  "axisTitles": {
+                    "value": "Median task time (min)"
+                  },
+                  "data": {
+                    "columns": [
+                      "Team",
+                      {
+                        "name": "Median task time (min)",
+                        "format": "0.0"
+                      }
+                    ],
+                    "rows": [
+                      [
+                        "A",
+                        5.8
+                      ],
+                      [
+                        "B",
+                        6.7
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "dashboard": {
+                "name": "Dashboard",
+                "summary": "Headline numbers over charts.",
+                "tags": [
+                  "Mixed"
+                ],
+                "design": {
+                  "contentBox": false
+                },
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "lead",
+                    "size": 2,
+                    "accepts": [
+                      "metric"
+                    ],
+                    "role": "supporting",
+                    "flow": "row"
+                  },
+                  {
+                    "name": "body",
+                    "size": 3,
+                    "accepts": [
+                      "chart",
+                      "table"
+                    ],
+                    "flow": "grid"
+                  }
+                ],
+                "description": "Bring several related measures and visuals into one overview. Keep labels and units consistent so the audience can scan the state quickly.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/dashboard.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/dashboard.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "lead",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 27.12222222222222
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 50.93888888888889,
+          "width": 90.99999999999999,
+          "height": 40.68333333333334
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "Team",
+      "description": "Name the people and their responsibilities, rather than repeating a general priority.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture team",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "team",
+            "title": "Give each workstream a clear owner",
+            "blocks": [
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "Ana Ruiz",
+                    "description": "Pilot lead\nCoordinates the two teams and weekly reviews."
+                  }
+                ]
+              },
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "Sam Lee",
+                    "description": "Product lead\nTurns participant feedback into product changes."
+                  }
+                ]
+              },
+              {
+                "region": "body",
+                "items": [
+                  {
+                    "text": "Kai Moreau",
+                    "description": "Analytics lead\nMeasures completion and task time consistently."
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "team": {
+                "name": "Team",
+                "summary": "People: photo, name and role cards.",
+                "tags": [
+                  "Mixed"
+                ],
+                "design": {
+                  "listBullet": "none",
+                  "contentBox": true
+                },
+                "direction": "column",
+                "anchor": "middle",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "group",
+                      "image",
+                      "text",
+                      "quote",
+                      "list"
+                    ],
+                    "flow": "grid"
+                  }
+                ],
+                "description": "Introduce people and their roles. Use consistent names, descriptions and portraits when available.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/team.svg"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/team.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 29.360916666666665,
+          "width": 90.99999999999999,
+          "height": 53.38372222222222
+        }
+      ]
+    },
+    {
+      "id": "logos",
+      "title": "Logos",
+      "description": "Recognize partners or contributors without turning the slide into a long list.",
+      "document": {
+        "$schema": "https://openpresentation.org/schema/opf/v1",
+        "name": "Layout fixture logos",
+        "design": {
+          "background": "light1",
+          "footer": {
+            "start": {
+              "text": "Illustrative example • fictional data"
+            }
+          }
+        },
+        "slides": [
+          {
+            "layout": "logos",
+            "title": "Recognize the partners",
+            "blocks": [
+              {
+                "region": "body",
+                "image": {
+                  "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgNjAwIDI0MCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIyNDAiIGZpbGw9IiNmMGYwZjAiLz48cGF0aCBkPSJNMjIwIDE3MFY3MGwxNjAgMTAwVjcwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjM0NDUiIHN0cm9rZS13aWR0aD0iMjQiLz48L3N2Zz4=",
+                  "alt": "NORTH, fictional geometric mark"
+                }
+              },
+              {
+                "region": "body",
+                "image": {
+                  "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgNjAwIDI0MCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIyNDAiIGZpbGw9IiNmMGYwZjAiLz48cGF0aCBkPSJNMjMwIDYwaDE0MHYyNEgyNTR2MzRoOTZ2MjRoLTk2djM4aC0yNHoiIGZpbGw9IiMyNjM0NDUiLz48L3N2Zz4=",
+                  "alt": "FIELD, fictional geometric mark"
+                }
+              },
+              {
+                "region": "body",
+                "image": {
+                  "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgNjAwIDI0MCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIyNDAiIGZpbGw9IiNmMGYwZjAiLz48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxMjAiIHI9IjcyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjM0NDUiIHN0cm9rZS13aWR0aD0iMjAiLz48cGF0aCBkPSJNMjYwIDEyMGg4ME0zMDAgODB2ODAiIHN0cm9rZT0iIzI2MzQ0NSIgc3Ryb2tlLXdpZHRoPSIxOCIvPjwvc3ZnPg==",
+                  "alt": "STUDIO, fictional geometric mark"
+                }
+              }
+            ]
+          }
+        ],
+        "catalogs": {
+          "default": {
+            "source": "https://www.pptx.gallery",
+            "layouts": {
+              "logos": {
+                "name": "Logos",
+                "summary": "Customer, partner or sponsor logos in a grid of up to 12.",
+                "tags": [
+                  "Mixed"
+                ],
+                "direction": "column",
+                "regions": [
+                  {
+                    "name": "title"
+                  },
+                  {
+                    "name": "body",
+                    "accepts": [
+                      "image",
+                      "text",
+                      "group"
+                    ],
+                    "role": "media",
+                    "flow": "grid",
+                    "anchor": "middle",
+                    "max": 12
+                  }
+                ],
+                "description": "Present organizations, partners or customers as a group. Use a consistent visual scale and add context when the relationship is not obvious.",
+                "preview": {
+                  "vectorSrc": "https://www.pptx.gallery/layout-previews/logos.svg"
+                },
+                "design": {
+                  "imageFit": "contain"
+                }
+              }
+            }
+          }
+        }
+      },
+      "preview": "/layout-previews/logos.svg",
+      "regions": [
+        {
+          "name": "title",
+          "x": 4.5,
+          "y": 8,
+          "width": 90.99999999999999,
+          "height": 9.15
+        },
+        {
+          "name": "body",
+          "x": 4.5,
+          "y": 20.48333333333333,
+          "width": 90.99999999999999,
+          "height": 71.1388888888889
+        }
+      ]
+    }
+  ]
+}

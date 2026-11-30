@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-sc",
+  "name": "Noto Sans SC",
+  "app": "google-slides",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "zh-Hans",
+    "zh-Hant",
+    "ja",
+    "ko"
+  ],
+  "major": "Noto Sans SC",
+  "minor": "Noto Sans SC",
+  "textSample": "这是美丽的",
+  "type": "sans-serif",
+  "description": "Noto Sans SC is a sans serif OPF font scheme for East Asian presentations, using Noto Sans SC for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-sc",
+    "heading": "Noto Sans SC",
+    "body": "Noto Sans SC",
+    "style": "Noto Sans SC",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "这是美丽的",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans SC\", sans-serif",
+    "bodyStack": "\"Noto Sans SC\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans SC",
+      "Noto Sans SC"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource-variable/noto-sans-sc@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Decks that need reliable Chinese (simplified), Chinese (traditional), Japanese, Korean rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

@@ -1,0 +1,127 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/languages/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+// Bundled, self-hosted preview faces (was the route layout.tsx): the open replacement for each licensed family a scheme
+// names, plus the open families themselves. Loaded only on these pages; see scripts/sync-preview-fonts.mjs.
+import "@/styles/preview-fonts/all.css";
+import type { PageMetadata } from "@/lib/metadata";
+import { Globe2, Languages } from "lucide-react";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { LanguageCatalog } from "@/components/language-catalog";
+import {
+  getLanguageMeta,
+  languageScriptGroups,
+  type LanguageScriptFamily,
+} from "@/lib/language-metadata";
+import { languageItems } from "@/lib/reference-data";
+import { scriptCounts, scriptSummary, uniqueDefaultFontSchemes } from "@/src/page-parts/languages";
+
+const metadata: PageMetadata = {
+  title: "Languages | OPF Language Reference",
+  description:
+    "Browse the languages OPF knows: the BCP-47 tag a deck's language field takes, script families, direction, and default font-scheme hints.",
+  keywords: [
+    "OPF languages",
+    "presentation language",
+    "BCP-47 presentation",
+    "PowerPoint language metadata",
+    "AI presentation localization",
+  ],
+  alternates: { canonical: "/languages" },
+  openGraph: {
+    title: "Languages | OPF Language Reference",
+    description:
+      "OPF language records for generated decks, with BCP-47 tags and default font-scheme hints.",
+    url: `${site.origin}/languages`,
+    type: "website",
+  },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase text-accent">
+                Languages
+              </p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Resolve Language Before Slides Render
+              </h1>
+              <p class="text-pretty text-lg leading-relaxed text-muted-foreground">
+                Language is an OPF root field for presentation content. Write the
+                BCP-47 tag shown here so renderers can choose locale-aware
+                proofing, direction, and default font-scheme hints.
+              </p>
+            </div>
+
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex size-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <Globe2 className="size-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">
+                    {languageItems.length} OPF language records
+                  </p>
+                  <p class="text-xs text-muted-foreground">
+                    BCP-47 tags, scripts, and font defaults
+                  </p>
+                </div>
+              </div>
+              <dl class="grid grid-cols-2 gap-3 text-center text-xs">
+                {scriptSummary.slice(0, 3).map((group) => (
+                  <div
+                    
+                    class="rounded-md bg-background/60 px-2 py-3"
+                  >
+                    <dt class="text-foreground">{group.label}</dt>
+                    <dd class="mt-1 font-mono tabular-nums text-sm text-foreground">
+                      {group.count}
+                    </dd>
+                  </div>
+                ))}
+                <div class="rounded-md bg-background/60 px-2 py-3">
+                  <dt class="text-foreground">Font hints</dt>
+                  <dd class="mt-1 font-mono tabular-nums text-sm text-foreground">
+                    {uniqueDefaultFontSchemes.size}
+                  </dd>
+                </div>
+              </dl>
+            </aside>
+          </section>
+
+          <section class="mb-10 rounded-lg border border-border bg-card p-6">
+            <div class="flex items-start gap-4">
+              <span class="mt-1 flex size-10 shrink-0 items-center justify-center rounded-md bg-accent/10 text-accent">
+                <Languages className="size-5" aria-hidden="true" />
+              </span>
+              <div>
+                <h2 class="font-serif text-2xl text-foreground">
+                  A Deck Names Its Language by BCP-47 Tag
+                </h2>
+                <p class="mt-3 text-pretty text-sm leading-relaxed text-muted-foreground">
+                  An OPF document&apos;s <code>language</code> is a BCP-47 tag such as{" "}
+                  <code>en-US</code> or <code>zh-Hans</code>, an engine vocabulary the
+                  OPF schema validates directly; a font scheme&apos;s languages list
+                  holds the same tags. The lowercase <code>id</code> (
+                  <code>english-us</code>) only names this gallery&apos;s page.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <LanguageCatalog client:load
+            languages={languageItems}
+          />
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

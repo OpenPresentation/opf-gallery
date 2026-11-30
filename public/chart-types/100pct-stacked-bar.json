@@ -1,0 +1,115 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+  "id": "100pct-stacked-bar",
+  "name": "100% Stacked Bar",
+  "mappings": {
+    "openxml": {
+      "element": "barChart",
+      "barDir": "bar",
+      "grouping": "percentStacked",
+      "composition": "single"
+    }
+  },
+  "group": "Bar",
+  "groupSort": 4,
+  "series": 2,
+  "complexity": "simple",
+  "x-gallery": {
+    "page": "https://opf.gallery/charts/100pct-stacked-bar",
+    "type": "PERCENTS_STACKED_BAR",
+    "categories": 6,
+    "seriesGroups": 1,
+    "useSecondaryCategories": false,
+    "workbookRange": "Sheet1!$A$1:$G$4",
+    "columns": [
+      "Series 1",
+      "Value 1",
+      "Value 2",
+      "Value 3"
+    ],
+    "dataColumns": [
+      {
+        "name": "Series 1",
+        "role": "categoryLabel",
+        "type": "string",
+        "position": "row0_col0"
+      },
+      {
+        "name": "Value 1",
+        "role": "series",
+        "type": "number",
+        "position": "row1_col0"
+      },
+      {
+        "name": "Value 2",
+        "role": "series",
+        "type": "number",
+        "position": "row2_col0"
+      },
+      {
+        "name": "Value 3",
+        "role": "series",
+        "type": "number",
+        "position": "row3_col0"
+      }
+    ],
+    "sampleData": {
+      "headers": [
+        "Series 1",
+        "Q1 2024",
+        "Q2 2024",
+        "Q3 2024",
+        "Q4 2024",
+        "Q1 2025",
+        "Q2 2025"
+      ],
+      "rows": [
+        [
+          "Value 1",
+          67154,
+          10221,
+          78146,
+          80575,
+          97900,
+          35825
+        ],
+        [
+          "Value 2",
+          57739,
+          66531,
+          19171,
+          97062,
+          53279,
+          91678
+        ],
+        [
+          "Value 3",
+          51145,
+          96951,
+          26334,
+          49363,
+          76469,
+          50538
+        ]
+      ]
+    },
+    "use_case": "Rank or compare categories when horizontal labels need room.",
+    "data_requirements": "3 series, 6 categories, flat category/series workbook",
+    "recommended_color_schemes": [
+      "corporate-trust",
+      "elegant-neutral"
+    ],
+    "when_to_use": "Use when category names are long, ranking is the main story, or progress should read left to right.",
+    "when_to_avoid": "Avoid for dense time-series narratives where a line or area chart communicates direction better.",
+    "best_practices": [
+      "Sort bars by value when ranking",
+      "Use a single accent for the key item",
+      "Keep category labels readable"
+    ],
+    "pagePreview": {
+      "src": "https://opf.gallery/media/chart-previews/100pct-stacked-bar.ed4e3cf802d8.png",
+      "vectorSrc": "https://opf.gallery/media/chart-previews/100pct-stacked-bar.f800186edb97.svg"
+    },
+    "pageDescription": "100% Stacked Bar is an OPF bar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
+  }
+}

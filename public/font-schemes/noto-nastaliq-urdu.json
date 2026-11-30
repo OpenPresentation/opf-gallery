@@ -1,0 +1,43 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-nastaliq-urdu",
+  "name": "Noto Nastaliq Urdu",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "ur",
+    "pa-Arab"
+  ],
+  "major": "Noto Nastaliq Urdu",
+  "minor": "Noto Nastaliq Urdu",
+  "textSample": "یہ خوبصورت ہے",
+  "type": "sans-serif",
+  "description": "Noto Nastaliq Urdu is a sans serif OPF font scheme for complex script presentations, using Noto Nastaliq Urdu for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-nastaliq-urdu",
+    "heading": "Noto Nastaliq Urdu",
+    "body": "Noto Nastaliq Urdu",
+    "style": "Noto Nastaliq Urdu",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "یہ خوبصورت ہے",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Nastaliq Urdu\", sans-serif",
+    "bodyStack": "\"Noto Nastaliq Urdu\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Nastaliq Urdu",
+      "Noto Nastaliq Urdu"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource-variable/noto-nastaliq-urdu@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Urdu, Punjabi (Shahmukhi) typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "category": "backgrounds",
+  "items": [
+    {
+      "slug": "solid-color",
+      "name": "Solid Color",
+      "description": "Clean and distraction-free. Let your content take center stage.",
+      "usage": "Data-heavy slides, text content, formal presentations",
+      "preview": "bg-foreground",
+      "tips": [
+        "Use your brand's primary or secondary color for consistency",
+        "Dark backgrounds work well for projection; light backgrounds for screen sharing",
+        "Ensure sufficient contrast with your text color"
+      ]
+    },
+    {
+      "slug": "subtle-gradient",
+      "name": "Subtle Gradient",
+      "description": "Adds depth without overwhelming. Creates visual interest while maintaining professionalism.",
+      "usage": "Title slides, section dividers, key messages",
+      "preview": "gradient",
+      "tips": [
+        "Keep gradients subtle-dramatic color shifts distract from content",
+        "Use analogous colors (neighboring on the color wheel) for harmony",
+        "Position the lighter area where your main content sits"
+      ]
+    },
+    {
+      "slug": "geometric-pattern",
+      "name": "Geometric Pattern",
+      "description": "Modern and dynamic. Subtle patterns that add texture without competing with content.",
+      "usage": "Tech presentations, innovation topics, creative briefs",
+      "preview": "geometric",
+      "tips": [
+        "Keep patterns low-opacity so they don't overwhelm content",
+        "Align pattern elements with your grid for visual harmony",
+        "Use consistent pattern styles throughout the deck"
+      ]
+    },
+    {
+      "slug": "photography",
+      "name": "Photography",
+      "description": "Emotional and immersive. High-quality imagery that reinforces your message.",
+      "usage": "Storytelling, brand presentations, impact moments",
+      "preview": "photo",
+      "tips": [
+        "Use high-resolution images (at least 1920x1080)",
+        "Add a dark overlay to ensure text readability",
+        "Choose images that support, not distract from, your message"
+      ]
+    },
+    {
+      "slug": "abstract-shapes",
+      "name": "Abstract Shapes",
+      "description": "Contemporary and artistic. Organic forms that feel fresh and creative.",
+      "usage": "Design presentations, creative pitches, modern brands",
+      "preview": "abstract",
+      "tips": [
+        "Position shapes in corners or edges, not behind key content",
+        "Use shapes in your brand colors for cohesion",
+        "Less is more-one or two shapes per slide maximum"
+      ]
+    },
+    {
+      "slug": "minimal-texture",
+      "name": "Minimal Texture",
+      "description": "Subtle paper or fabric textures that add warmth and tactile quality.",
+      "usage": "Premium presentations, luxury brands, editorial content",
+      "preview": "texture",
+      "tips": [
+        "Keep texture very subtle-it should be felt, not seen",
+        "Paper textures work well for editorial or creative content",
+        "Test on different screens to ensure texture renders properly"
+      ]
+    }
+  ],
+  "bestPractices": [
+    {
+      "title": "Accessibility First",
+      "description": "Ensure 4.5:1 contrast ratio between text and background for readability."
+    },
+    {
+      "title": "Purposeful Imagery",
+      "description": "Use imagery that supports your message, never as decoration alone."
+    },
+    {
+      "title": "Test Your Slides",
+      "description": "Consider how backgrounds will appear on different projectors and screens."
+    },
+    {
+      "title": "Content Priority",
+      "description": "Less is more-busy backgrounds distract from your content."
+    }
+  ]
+}

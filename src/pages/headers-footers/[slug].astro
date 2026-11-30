@@ -1,0 +1,212 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/headers-footers/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { HeaderFooterPreview } from "@/components/header-footer-preview";
+import Footer from "@/src/components/Footer.astro";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import { FurnitureZoneGeometry } from "@/components/furniture-zone-geometry";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import { getAllArticles } from "@/lib/articles";
+import { buildOgImageMetadata } from "@/lib/og";
+import { buildHeaderFooterOpfSnippet, buildPlaygroundUrl } from "@/lib/opf-snippets";
+import {
+  SITE_URL,
+  getHeaderFooterBySlug,
+  headerFooterCategories,
+  headerFooterItems,
+  type HeaderFooterItem,
+} from "@/lib/reference-data";
+import { InfoPanel, ConfigRow, buildHeaderFooterJsonLd } from "@/src/page-parts/headers-footers-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return headerFooterItems.map((item) => ({ slug: item.slug }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const item = getHeaderFooterBySlug(slug);
+if (!item) return {};
+const og = buildOgImageMetadata({
+    title: item.name,
+    eyebrow: "Headers & Footers",
+    description: item.description,
+  });
+return {
+    title: `${item.name} | OPF Header & Footer Reference`,
+    description: item.description,
+    alternates: { canonical: `/headers-footers/${item.slug}` },
+    openGraph: {
+      title: `${item.name} | ${site.name} Headers & Footers`,
+      description: item.description,
+      url: `${SITE_URL}/headers-footers/${item.slug}`,
+      type: "article",
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const item = getHeaderFooterBySlug(slug);
+if (!item) return new Response(null, { status: 404 });
+const category = headerFooterCategories.find((entry) => entry.slug === item.category);
+const articles = getAllArticles().filter((article) =>
+    item.relatedHowTos.includes(article.slug),
+  );
+const jsonLd = buildHeaderFooterJsonLd(item);
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pb-16 pt-8">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/headers-footers", label: "Headers & Footers" }}
+            current={item.name}
+          />
+
+          <article class="space-y-8">
+            <header class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_440px] lg:items-start">
+              <div class="space-y-4">
+                <p class="text-xs uppercase tracking-widest text-accent">
+                  {category?.name ?? item.category} Pattern
+                </p>
+                <h1 class="font-serif text-4xl text-foreground md:text-5xl">
+                  {item.name}
+                </h1>
+                <p class="text-lg leading-relaxed text-muted-foreground">
+                  {item.description}
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
+                    {item.slug}
+                  </span>
+                </div>
+              </div>
+
+              <div class="preview-frame rounded-lg border border-border bg-card">
+                <HeaderFooterPreview item={item} detail />
+              </div>
+            </header>
+
+            <section class="grid gap-6 md:grid-cols-3">
+              <InfoPanel title="Use Case" body={item.useCase} />
+              <InfoPanel title="When to Use" body={item.whenToUse} />
+              <InfoPanel title="When to Avoid" body={item.whenToAvoid} />
+            </section>
+
+            <section class="grid gap-6 lg:grid-cols-[minmax(0,1fr)_360px]">
+              <div class="rounded-lg border border-border bg-card p-6">
+                <h2 class="mb-5 font-serif text-2xl text-foreground">
+                  OPF Config Options
+                </h2>
+                <dl class="divide-y divide-border text-sm">
+                  <ConfigRow label="Slide numbers" value={item.config.slideNumbers ? "Enabled" : "Disabled"} />
+                  <ConfigRow label="Slide number text" value={item.config.slideNumberText} />
+                  <ConfigRow label="Date format" value={item.config.dateFormat} />
+                  <ConfigRow label="Logo position" value={item.config.logoPosition} />
+                  <ConfigRow label="Legal line" value={item.config.legalLine} />
+                  <ConfigRow label="Classification line" value={item.config.classificationLine} />
+                  <ConfigRow label="Header content" value={item.config.headerContent} />
+                  <ConfigRow label="Footer content" value={item.config.footerContent} />
+                  <ConfigRow label="Hide on title slide" value={item.config.hideOnTitleSlide ? "Yes" : "No"} />
+                </dl>
+              </div>
+
+              <aside class="rounded-lg border border-border bg-muted/30 p-6">
+                <h2 class="mb-3 text-sm font-medium text-foreground">
+                  OPF Fields
+                </h2>
+                <p class="text-sm leading-relaxed text-muted-foreground">
+                  This pattern is written with the OPF header and footer furniture fields below.
+                </p>
+                <p class="mt-4 text-xs leading-relaxed text-muted-foreground">
+                  Fields:{" "}
+                  <code class="text-foreground">design.header</code> and{" "}
+                  <code class="text-foreground">design.footer</code> zones: a{" "}
+                  <code class="text-foreground">text</code> that holds the variables{" "}
+                  <code class="text-foreground">{"{{slide.number}}"}</code>,{" "}
+                  <code class="text-foreground">{"{{deck.slideCount}}"}</code>,{" "}
+                  <code class="text-foreground">{"{{slide.section}}"}</code> and{" "}
+                  <code class="text-foreground">{"{{organization.name}}"}</code>, a date with{" "}
+                  <code class="text-foreground">dateFormat</code>, and a logo image.
+                </p>
+              </aside>
+            </section>
+
+            <FurnitureZoneGeometry />
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Best Practices
+              </h2>
+              <div class="grid gap-4 md:grid-cols-3">
+                {item.bestPractices.map((practice, index) => (
+                  <div  class="flex gap-3">
+                    <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs text-accent">
+                      {index + 1}
+                    </span>
+                    <p class="text-sm leading-relaxed text-muted-foreground">
+                      {practice}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {articles.length > 0 && (
+              <section class="rounded-lg border border-border bg-card p-6">
+                <h2 class="mb-4 font-serif text-2xl text-foreground">
+                  Related How-to Articles
+                </h2>
+                <div class="grid gap-3 md:grid-cols-2">
+                  {articles.map((article) => (
+                    <a
+                      
+                      href={`/how-to/${article.slug}`}
+                      class="rounded-md border border-border bg-background p-4 transition-colors hover:border-accent/30"
+                    >
+                      <h3 class="text-sm font-medium text-foreground">
+                        {article.title}
+                      </h3>
+                      <p class="mt-2 text-xs leading-relaxed text-muted-foreground">
+                        {article.description}
+                      </p>
+                    </a>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            <OpfSnippet
+              dimension="headers-footers"
+              slug={item.slug}
+              snippet={buildHeaderFooterOpfSnippet(item)}
+            />
+
+            <p class="text-xs text-muted-foreground">
+              Playground deep link:{" "}
+              <a
+                href={buildPlaygroundUrl("headers-footers", item.slug)}
+                class="text-foreground underline decoration-accent/40 hover:decoration-accent"
+              >
+                {`config=headers-footers:${item.slug}`}
+              </a>
+            </p>
+          </article>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

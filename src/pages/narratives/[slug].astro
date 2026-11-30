@@ -1,0 +1,305 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/narratives/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import {
+  getColorBySlug,
+  getColorRouteSlug,
+  getLayoutRouteSlug,
+  getLayoutTitle,
+  getNarrativeBySlug,
+  layouts,
+  narrativeItems,
+  SITE_URL,
+} from "@/lib/reference-data";
+import { buildOpfSnippet } from "@/lib/opf-snippets";
+import { buildOgImageMetadata } from "@/lib/og";
+
+export function getStaticPaths() {
+  const params = (() => {
+return narrativeItems.map((item) => ({ slug: item.id }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const narrative = getNarrativeBySlug(slug);
+if (!narrative) return {};
+const og = buildOgImageMetadata({
+    title: narrative.name,
+    eyebrow: "Narratives",
+    description: narrative.summary,
+  });
+return {
+    title: `${narrative.name} Framework | Presentation Storytelling`,
+    description: narrative.summary,
+    alternates: { canonical: `/narratives/${narrative.id}` },
+    openGraph: { images: og.ogImages },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const narrative = getNarrativeBySlug(slug);
+if (!narrative) return new Response(null, { status: 404 });
+const exampleDeckTypes = narrative.exampleDeckTypes ?? [];
+const durationLabel = `${narrative.duration.min}-${narrative.duration.max} minutes`;
+const relatedLayouts = (narrative.recommendedLayouts ?? []).flatMap((layoutSlug) => {
+    const layout = layouts.find((item) => getLayoutRouteSlug(item) === layoutSlug);
+    return layout ? [layout] : [];
+  });
+const relatedColorSchemes = (narrative.recommendedColorSchemes ?? []).flatMap((colorSlug) => {
+    const colorScheme = getColorBySlug(colorSlug);
+    return colorScheme ? [colorScheme] : [];
+  });
+const jsonLd = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: narrative.name,
+    description: narrative.description,
+    url: `${SITE_URL}/narratives/${narrative.id}`,
+    genre: "Presentation narrative framework",
+    keywords: [
+      "OPF",
+      "presentation narrative",
+      narrative.id,
+      ...narrative.tags,
+      ...narrative.audienceFit,
+      ...exampleDeckTypes,
+    ],
+    isPartOf: {
+      "@type": "WebSite",
+      name: site.name,
+      url: SITE_URL,
+    },
+    additionalProperty: [
+      {
+        "@type": "PropertyValue",
+        name: "OPF field",
+        value: "narrative",
+      },
+      {
+        "@type": "PropertyValue",
+        name: "OPF id",
+        value: narrative.id,
+      },
+      ...(narrative.slideCountRange
+        ? [
+            {
+              "@type": "PropertyValue",
+              name: "Slide count guidance",
+              value: narrative.slideCountRange,
+            },
+          ]
+        : []),
+      {
+        "@type": "PropertyValue",
+        name: "Duration guidance",
+        value: durationLabel,
+      },
+    ],
+  }).replace(/</g, "\\u003c");
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pt-8 pb-16">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/narratives", label: "Narratives" }}
+            current={narrative.name}
+          />
+
+          <article class="space-y-8">
+            <script is:inline
+              type="application/ld+json"
+              set:html={jsonLd}
+            />
+
+            <header class="space-y-4">
+              <p class="text-xs uppercase tracking-widest text-accent">Story Framework</p>
+              <h1 class="font-serif text-4xl md:text-5xl text-foreground">{narrative.name}</h1>
+              <p class="text-lg text-muted-foreground leading-relaxed">{narrative.description}</p>
+            </header>
+
+            <section>
+              <h2 class="font-serif text-2xl text-foreground mb-4">Beat Diagram</h2>
+              <ol class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {narrative.beats.map((beat, index) => (
+                  <li  class="rounded-lg border border-border bg-card p-4">
+                    <span class="mb-3 flex h-7 w-7 items-center justify-center rounded-full bg-accent/10 text-xs font-medium text-accent">
+                      {index + 1}
+                    </span>
+                    <span class="text-sm font-medium text-foreground">
+                      {beat.name}
+                    </span>
+                    {(beat.layout || beat.type) && (
+                      <span class="mt-2 block text-xs text-muted-foreground">
+                        {[beat.layout, beat.type].filter(Boolean).join(" / ")}
+                      </span>
+                    )}
+                  </li>
+                ))}
+              </ol>
+            </section>
+
+            <section>
+              <OpfSnippet
+                dimension="narratives"
+                slug={narrative.id}
+                snippet={buildOpfSnippet("narratives", narrative.id)}
+                className="min-w-0 border-t-0 pt-0"
+              />
+            </section>
+
+            <section class="grid gap-6 md:grid-cols-3">
+              <div class="bg-card rounded-lg border border-border p-6">
+                <h2 class="font-medium text-foreground mb-2">Pace</h2>
+                {narrative.slideCountRange && (
+                  <p class="text-sm text-muted-foreground">{narrative.slideCountRange}</p>
+                )}
+                <p class={narrative.slideCountRange ? "mt-1 text-sm text-muted-foreground" : "text-sm text-muted-foreground"}>
+                  {durationLabel}
+                </p>
+                <p class="mt-2 text-xs text-muted-foreground">
+                  {`${narrative.beats.length} beats, one slide each`}
+                </p>
+              </div>
+              <div class="bg-card rounded-lg border border-border p-6">
+                <h2 class="font-medium text-foreground mb-2">Audience Fit</h2>
+                <div class="flex flex-wrap gap-2">
+                  {narrative.audienceFit.map((audience) => (
+                    <span
+                      
+                      class="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground"
+                    >
+                      {audience}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              {narrative.rhetoricalTone ? (
+                <div class="bg-card rounded-lg border border-border p-6">
+                  <h2 class="font-medium text-foreground mb-2">Tone</h2>
+                  <p class="text-sm text-muted-foreground">{narrative.rhetoricalTone}</p>
+                </div>
+              ) : (
+                <div class="bg-card rounded-lg border border-border p-6">
+                  <h2 class="font-medium text-foreground mb-2">Tags</h2>
+                  <div class="flex flex-wrap gap-2">
+                    {narrative.tags.map((tag) => (
+                      <span
+                        
+                        class="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </section>
+
+            {(narrative.bestFor || exampleDeckTypes.length > 0 || narrative.example) && (
+              <section class="grid gap-6 md:grid-cols-2">
+                {narrative.bestFor && (
+                  <div class="bg-card rounded-lg border border-border p-6">
+                    <h2 class="font-medium text-foreground mb-2">Best For</h2>
+                    <p class="text-sm text-muted-foreground">{narrative.bestFor}</p>
+                  </div>
+                )}
+                {exampleDeckTypes.length > 0 && (
+                  <div class="bg-card rounded-lg border border-border p-6">
+                    <h2 class="font-medium text-foreground mb-2">Example Deck Types</h2>
+                    <p class="text-sm text-muted-foreground">
+                      {exampleDeckTypes.join(", ")}
+                    </p>
+                  </div>
+                )}
+                {narrative.example && (
+                  <div class="bg-card rounded-lg border border-border p-6">
+                    <h2 class="font-medium text-foreground mb-2">Example</h2>
+                    <p class="text-sm text-muted-foreground">{narrative.example}</p>
+                  </div>
+                )}
+              </section>
+            )}
+
+            <section class="border-t border-border pt-8">
+              <h2 class="font-serif text-2xl text-foreground mb-6">Beat-by-Beat Guide</h2>
+              <div class="space-y-4">
+                {narrative.beats.map((beat, index) => (
+                  <div  class="flex gap-4">
+                    <span class="w-6 h-6 rounded-full bg-accent/10 text-accent text-xs flex items-center justify-center flex-shrink-0 mt-0.5">
+                      {index + 1}
+                    </span>
+                    <div>
+                      <h3 class="font-medium text-foreground text-sm mb-1">{beat.name}</h3>
+                      <p class="text-sm text-muted-foreground leading-relaxed">{beat.description}</p>
+                      {beat.instructions && (
+                        <p class="mt-2 text-xs text-muted-foreground">
+                          Instruction: {beat.instructions}
+                        </p>
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {(relatedLayouts.length > 0 || relatedColorSchemes.length > 0) && (
+            <section class="border-t border-border pt-8">
+              <h2 class="font-serif text-2xl text-foreground mb-6">Recommended Pairings</h2>
+              <div class="grid gap-6 md:grid-cols-2">
+                {relatedLayouts.length > 0 && (
+                <div class="rounded-lg border border-border bg-card p-6">
+                  <h3 class="font-medium text-foreground mb-4">Layouts</h3>
+                  <div class="flex flex-wrap gap-2">
+                    {relatedLayouts.map((layout) => {
+                      const routeSlug = getLayoutRouteSlug(layout);
+
+                      return (
+                        <a
+                          
+                          href={`/layouts/${routeSlug}`}
+                          class="tap rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground transition-colors hover:text-accent"
+                        >
+                          {getLayoutTitle(layout)}
+                        </a>
+                      );
+                    })}
+                  </div>
+                </div>
+                )}
+                {relatedColorSchemes.length > 0 && (
+                <div class="rounded-lg border border-border bg-card p-6">
+                  <h3 class="font-medium text-foreground mb-4">Color Schemes</h3>
+                  <div class="flex flex-wrap gap-2">
+                    {relatedColorSchemes.map((colorScheme) => (
+                      <a
+                        
+                        href={`/colors/${getColorRouteSlug(colorScheme)}`}
+                        class="tap rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground transition-colors hover:text-accent"
+                      >
+                        {colorScheme.name}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+                )}
+              </div>
+            </section>
+            )}
+          </article>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

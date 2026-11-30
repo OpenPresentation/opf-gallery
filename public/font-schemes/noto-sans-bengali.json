@@ -1,0 +1,43 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-bengali",
+  "name": "Noto Sans Bengali",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "bn",
+    "ctg"
+  ],
+  "major": "Noto Sans Bengali",
+  "minor": "Noto Sans Bengali",
+  "textSample": "এটা সুন্দর বই",
+  "type": "sans-serif",
+  "description": "Noto Sans Bengali is a sans serif OPF font scheme for complex script presentations, using Noto Sans Bengali for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-bengali",
+    "heading": "Noto Sans Bengali",
+    "body": "Noto Sans Bengali",
+    "style": "Noto Sans Bengali",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "এটা সুন্দর বই",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Bengali\", sans-serif",
+    "bodyStack": "\"Noto Sans Bengali\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Bengali",
+      "Noto Sans Bengali"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/noto-sans-bengali@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Bengali, Chittagonian typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

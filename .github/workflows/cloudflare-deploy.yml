@@ -1,0 +1,277 @@
+name: Cloudflare deploy
+
+# Actions is the sole deploy authority. A current successful default commit and an
+# accepted exact-tree native PR Preview are mandatory for both automatic and manual runs.
+# "Current successful" means a push run of "Validate gallery registry" on the tip of main, so a manual
+# run deploys only a tip whose own push changed a validated path. A refused deploy is not repaired by
+# running a workflow again: see "After a refused production deploy" in docs/cloudflare.md.
+on:
+  workflow_run:
+    workflows: ['Validate gallery registry']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+env:
+  OPF_GALLERY_ACCOUNT_ID: ${{ vars.OPF_GALLERY_ACCOUNT_ID }}
+  OPF_GALLERY_WORKERS_SUBDOMAIN: ${{ vars.OPF_GALLERY_WORKERS_SUBDOMAIN }}
+  OPF_GALLERY_WORKER_ID: ${{ vars.OPF_GALLERY_WORKER_ID }}
+
+permissions:
+  contents: read
+  actions: read
+  pull-requests: read
+  deployments: read
+concurrency:
+  group: cloudflare-production-opf-gallery
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    if: github.repository == 'OpenPresentation/opf-gallery' && vars.OPF_GALLERY_WORKER_ID != '' && vars.OPF_GALLERY_PRODUCTION_ENABLED == 'true' && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.event == 'push' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.conclusion == 'success'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      head: ${{ steps.plan.outputs.head }}
+    steps:
+      - name: Trusted default-branch gate
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Require current successful CI and the merged exact-tree deployed qualification
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOY_HEAD: ${{ github.event.workflow_run.head_sha || github.sha }}
+        run: |
+          node scripts/cf-native-preview.mjs production-plan "$DEPLOY_HEAD" production-plan.json
+          echo "head=$DEPLOY_HEAD" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: production-plan
+          path: production-plan.json
+          if-no-files-found: error
+          retention-days: 30
+
+  build:
+    needs: gate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    steps:
+      - name: Trusted packaging tools
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          path: trusted
+          persist-credentials: false
+      - name: Fresh exact default-commit build; no deployment credentials
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.gate.outputs.head }}
+          path: source
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: production-plan
+          path: plan
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: '10.33.2'
+          run_install: false
+      # Trusted tools read the build layout (OpenNext or Astro) from the committed tree before any source code runs.
+      - name: Detect the committed build layout
+        id: layout
+        run: node trusted/scripts/cf-native-preview.mjs layout source
+      - name: Build and enforce mandatory Worker packaging limits
+        working-directory: source
+        env:
+          BUILD_LAYOUT: ${{ steps.layout.outputs.layout }}
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm cf:build
+          if [ "$BUILD_LAYOUT" = next ]; then pnpm exec opennextjs-cloudflare populateCache local; fi
+          node scripts/cf-check-limits.mjs
+      - name: Bundle this production build once without upload or runtime secrets
+        run: |
+          node trusted/scripts/cf-native-preview.mjs production-build-config source source/.cf-production-build.json
+          cd source
+          pnpm exec wrangler deploy --dry-run --config .cf-production-build.json --outdir .cf-preview-bundle
+      - name: Seal the complete artifact and exact default source identity
+        run: node trusted/scripts/cf-native-preview.mjs seal-production source production-artifact plan/production-plan.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: production-bundle
+          path: production-artifact/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
+
+  upload:
+    needs: [gate, build]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment:
+      name: production
+      deployment: false
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+      deployments: write
+    steps:
+      - name: Fresh trusted uploader; artifact data is never executed
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: '10.33.2'
+          run_install: false
+      - name: Install only the trusted default lock without lifecycle scripts
+        working-directory: trusted
+        run: pnpm install --frozen-lockfile --ignore-scripts
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: production-bundle
+          path: production-artifact
+      # The read-only job token: the layout is read from the exact head's Git tree, never from the artifact.
+      - name: Verify exact source and every module/asset before exposing the upload token
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node trusted/scripts/cf-native-preview.mjs verify production-artifact '${{ needs.gate.outputs.head }}' production
+      - name: Serialize exact-current-head production upload and record actual immutable IDs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.OPF_GALLERY_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: node trusted/scripts/cf-native-preview.mjs production-upload production-artifact production-receipt.json trusted/node_modules/wrangler/bin/wrangler.js '${{ needs.gate.outputs.head }}'
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: production-receipt
+          path: |
+            production-receipt.json
+            production-artifact/manifest.json
+          if-no-files-found: error
+          retention-days: 90
+
+  qualify:
+    needs: [gate, upload]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    permissions:
+      contents: read
+    steps:
+      - name: Trusted receipt tools
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          path: trusted
+          persist-credentials: false
+      - name: Exact source for public assertions; no Cloudflare credentials
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.gate.outputs.head }}
+          path: source
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: production-receipt
+          path: receipt
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: '10.33.2'
+          run_install: false
+      - name: Bind exact production source tree and immutable URL
+        id: immutable
+        run: |
+          node trusted/scripts/cf-native-preview.mjs qualification-source source receipt/production-receipt.json production
+          node trusted/scripts/cf-native-preview.mjs production-url receipt/production-receipt.json
+      - name: Resolve the fixed canonical production URL
+        id: canonical
+        run: node trusted/scripts/cf-native-preview.mjs production-url receipt/production-receipt.json canonical
+      # No X-Robots-Tag noindex/none, no robots meta noindex and live's robots.txt on opf.gallery. Cloudflare adds
+      # noindex to every *.workers.dev Preview and version URL by itself, so only the canonical host is checked.
+      - name: Canonical production stays indexable
+        env:
+          GALLERY_BASE: ${{ steps.canonical.outputs.url }}
+        run: node trusted/scripts/cf-production-indexable.mjs "$GALLERY_BASE"
+      - name: Prepare source-bound checks without deployment credentials
+        working-directory: source
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm prepare:script-fonts
+          pnpm prepare:lazy-fonts
+          pnpm prepare:editor-wasm
+          pnpm exec playwright install --with-deps chromium
+      - name: Qualify the immutable uploaded version
+        working-directory: source
+        env:
+          GALLERY_BASE: ${{ steps.immutable.outputs.url }}
+          CI: 'true'
+        run: |
+          pnpm exec playwright test tests/e2e/layouts.spec.ts tests/e2e/current-presentation-contracts.spec.ts tests/e2e/editor.spec.ts tests/e2e/diagrams.spec.ts tests/e2e/chart-previews.spec.ts --output=test-results/production-immutable
+          pnpm verify:deployed-editor
+      - name: Qualify the canonical public rollout against the same source
+        working-directory: source
+        env:
+          GALLERY_BASE: ${{ steps.canonical.outputs.url }}
+          CI: 'true'
+        run: |
+          pnpm exec playwright test tests/e2e/layouts.spec.ts tests/e2e/current-presentation-contracts.spec.ts tests/e2e/editor.spec.ts tests/e2e/diagrams.spec.ts tests/e2e/chart-previews.spec.ts --output=test-results/production-canonical
+          pnpm verify:deployed-editor
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: production-qualification
+          path: source/test-results/
+          if-no-files-found: warn
+          retention-days: 30
+
+  production-checks:
+    needs: upload
+    uses: ./.github/workflows/production-checks.yml
+
+  report:
+    needs: [upload, qualify, production-checks]
+    if: always() && needs.upload.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      deployments: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: production-receipt
+          path: receipt
+      - name: Publish success only after immutable and canonical deployed qualification
+        env:
+          GH_TOKEN: ${{ github.token }}
+          QUALIFICATION_RESULT: ${{ needs.qualify.result == 'success' && needs.production-checks.result == 'success' && 'success' || 'failure' }}
+        run: node scripts/cf-native-preview.mjs report-production receipt/production-receipt.json "$QUALIFICATION_RESULT"

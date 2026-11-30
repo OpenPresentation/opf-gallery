@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "pmingliu",
+  "name": "PMingLiU",
+  "app": "powerpoint",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "zh-Hant"
+  ],
+  "major": "PMingLiU",
+  "minor": "PMingLiU",
+  "textSample": "這是以新細明體字型撰寫的",
+  "type": "serif",
+  "description": "PMingLiU is a serif OPF font scheme for East Asian presentations, using PMingLiU for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/pmingliu",
+    "heading": "PMingLiU",
+    "body": "PMingLiU",
+    "style": "PMingLiU",
+    "typeLabel": "Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "這是以新細明體字型撰寫的",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"PMingLiU\", serif",
+    "bodyStack": "\"PMingLiU\", serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Decks that need reliable Chinese (traditional) rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

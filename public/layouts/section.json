@@ -1,0 +1,39 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "section",
+  "name": "Section",
+  "summary": "A divider between parts: the section title and an optional subtitle.",
+  "tags": [
+    "Openers and closers"
+  ],
+  "design": {
+    "titleAlignment": "start",
+    "contentAlignment": "start",
+    "variant": "accent1"
+  },
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title",
+      "size": 1,
+      "anchor": "bottom",
+      "rule": true
+    }
+  ],
+  "description": "Introduce the next part of a presentation. Use the subtitle to connect the new section to the overall argument.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/section.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/section",
+    "label": "Section",
+    "category": "Openers and closers",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "section",
+    "groupDefault": true,
+    "zones": [],
+    "spatialCategory": "0 regions",
+    "contentTypeTags": []
+  }
+}

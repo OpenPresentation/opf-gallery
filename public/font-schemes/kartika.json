@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "kartika",
+  "name": "Kartika",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "ml"
+  ],
+  "major": "Kartika",
+  "minor": "Kartika",
+  "textSample": "ഇത് കാർത്തിക ഫോണ്ടിൽ എഴുതിയിരിക്കുന്നു",
+  "type": "sans-serif",
+  "description": "Kartika is a sans serif OPF font scheme for complex script presentations, using Kartika for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/kartika",
+    "heading": "Kartika",
+    "body": "Kartika",
+    "style": "Kartika",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ഇത് കാർത്തിക ഫോണ്ടിൽ എഴുതിയിരിക്കുന്നു",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Kartika\", sans-serif",
+    "bodyStack": "\"Kartika\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Malayalam typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

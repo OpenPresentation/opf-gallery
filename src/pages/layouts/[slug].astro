@@ -1,0 +1,283 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/layouts/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { LayoutExplorer } from "@/components/layout-explorer";
+import { getLayoutExplorerItem } from "@/lib/layout-examples";
+import { DynamicCompositionPreview } from "@/components/dynamic-composition-preview";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import {
+  SITE_URL,
+  getLayoutDescription,
+  getLayoutDetails,
+  getLayoutBySlug,
+  getLayoutRouteSlug,
+  getLayoutContent,
+  getLayoutKindLabel,
+  getLayoutTags,
+  getLayoutTitle,
+  layouts,
+  type LayoutItem,
+  type LayoutZone,
+} from "@/lib/reference-data";
+import { layoutEntries, layoutStructure } from "@openpresentation/opf/composition";
+import { buildOgImageMetadata } from "@/lib/og";
+import { regionTree } from "@/lib/region-tree";
+import { buildLayoutSeoDescription, humanize, getLayoutZones, getRelatedLayouts, buildLayoutJsonLd, OpfField } from "@/src/page-parts/layouts-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return layouts.map((layout) => ({ slug: getLayoutRouteSlug(layout) }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const layout = getLayoutBySlug(slug);
+if (!layout) return {};
+const routeSlug = getLayoutRouteSlug(layout);
+const title = getLayoutTitle(layout);
+const description = buildLayoutSeoDescription(layout);
+const og = buildOgImageMetadata({ title, eyebrow: "Layouts", description });
+return {
+    title: `${title} Slide Layout | OPF Reference`,
+    description,
+    keywords: [
+      `${title} slide layout`,
+      `${title} PowerPoint layout`,
+      `${routeSlug} OPF layout`,
+      "OPF slide layout",
+      "presentation design",
+      ...getLayoutTags(layout),
+      ...(layout.contentTypeTags ?? []),
+    ],
+    alternates: { canonical: `/layouts/${routeSlug}` },
+    openGraph: {
+      title: `${title} Slide Layout | ${site.name}`,
+      description,
+      url: `/layouts/${routeSlug}`,
+      type: "article",
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const layout = getLayoutBySlug(slug);
+if (!layout) return new Response(null, { status: 404 });
+const zones = getLayoutZones(layout);
+const structure = layoutStructure(layout);
+const routeSlug = getLayoutRouteSlug(layout);
+const title = getLayoutTitle(layout);
+const description = getLayoutDescription(layout);
+const tags = getLayoutTags(layout);
+const example = getLayoutExplorerItem(layout.id);
+const snippet = JSON.stringify(example.document, null, 2);
+const bestFit = layout.contentTypeTags?.length
+    ? layout.contentTypeTags
+    : tags;
+const relatedLayouts = getRelatedLayouts(layout);
+const jsonLd = buildLayoutJsonLd(layout, snippet);
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+      <main class="pt-8 pb-16">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/layouts", label: "Layouts" }}
+            current={title}
+          />
+
+          <article class="space-y-8">
+            <header class="space-y-4">
+              <p class="text-xs uppercase tracking-widest text-accent">
+                Layout Pattern
+              </p>
+              <h1 class="font-serif text-4xl md:text-5xl text-foreground">
+                {title}
+              </h1>
+              <p class="text-lg text-muted-foreground leading-relaxed">
+                {description}
+              </p>
+              <div class="flex flex-wrap gap-2">
+                {tags.map((tag) => (
+                  <span
+                    
+                    class="text-xs px-2 py-1 rounded-full bg-muted text-muted-foreground"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </header>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="font-serif text-2xl text-foreground mb-4">
+                How to Use It
+              </h2>
+              <p class="text-muted-foreground leading-relaxed">
+                {getLayoutDetails(layout)}
+              </p>
+            </section>
+
+            {/* A wrapper box: an island is display: contents, and space-y-8 spaces its children by margin. */}
+            <div><LayoutExplorer client:load item={example} tree={regionTree(layout)} /></div>
+            <details class="border-t border-border pt-6">
+              <summary class="cursor-pointer text-sm font-medium text-muted-foreground">
+                Layout structure and reference fields
+              </summary>
+              <aside class="mt-5 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                <div>
+                  <h3 class="text-sm font-medium uppercase tracking-widest text-muted-foreground">
+                    Region Roles
+                  </h3>
+                  <dl class="mt-3 space-y-3">
+                    {zones.map((zone) => (
+                      <div
+                        
+                        class="rounded-lg border border-border bg-card p-3"
+                      >
+                        <dt class="text-sm font-medium text-foreground">
+                          {humanize(zone.role)}
+                        </dt>
+                        <dd class="mt-1 text-sm text-muted-foreground">
+                          {zone.placeholder}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+
+                {structure ? (
+                  <div>
+                    <h3 class="text-sm font-medium uppercase tracking-widest text-muted-foreground">
+                      Structure
+                    </h3>
+                    <p class="mt-2 font-mono text-sm text-foreground">
+                      {structure}
+                    </p>
+                    <p class="mt-1 text-xs text-muted-foreground">
+                      Blocks bind to regions by accepted kind and role. A region
+                      pin chooses an explicit destination.
+                    </p>
+                  </div>
+                ) : null}
+
+                <div>
+                  <h3 class="text-sm font-medium uppercase tracking-widest text-muted-foreground">
+                    Spatial Category
+                  </h3>
+                  <p class="mt-2 text-sm text-foreground">
+                    {humanize(layout.spatialCategory ?? layout.category)}
+                  </p>
+                </div>
+
+                <div>
+                  <h3 class="text-sm font-medium uppercase tracking-widest text-muted-foreground">
+                    Best Fit
+                  </h3>
+                  <div class="mt-3 flex flex-wrap gap-2">
+                    {bestFit.map((tag) => (
+                      <span
+                        
+                        class="rounded-full bg-muted px-2.5 py-1 text-xs text-muted-foreground"
+                      >
+                        {humanize(tag)}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="text-sm font-medium uppercase tracking-widest text-muted-foreground">
+                    OPF Fields
+                  </h3>
+                  <dl class="mt-3 grid grid-cols-2 gap-3 text-sm">
+                    <OpfField label="ID" value={routeSlug} />
+                    <OpfField label="Master" value={layout.master} />
+                    <OpfField
+                      label="Index"
+                      value={String(layout.masterSlideIndex)}
+                      numeric
+                    />
+                    <OpfField label="Type" value={getLayoutKindLabel(layout)} />
+                    <OpfField
+                      label="Count"
+                      value={String(getLayoutContent(layout).count)}
+                      numeric
+                    />
+                  </dl>
+                </div>
+              </aside>
+            </details>
+
+            <details class="border-t border-border pt-6">
+              <summary class="cursor-pointer text-sm font-medium text-muted-foreground">
+                How automatic composition differs
+              </summary>
+              <div class="mt-5">
+                <DynamicCompositionPreview client:visible />
+              </div>
+            </details>
+            {relatedLayouts.length ? (
+              <section
+                class="border-t border-border pt-8"
+                aria-labelledby="related-layouts"
+              >
+                <div class="mb-5 max-w-3xl">
+                  <h2
+                    id="related-layouts"
+                    class="font-serif text-2xl text-foreground"
+                  >
+                    Related Layouts
+                  </h2>
+                  <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
+                    Similar OPF layout slugs with matching content types,
+                    spatial patterns, or presentation use cases.
+                  </p>
+                </div>
+                <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                  {relatedLayouts.map((relatedLayout) => {
+                    const relatedSlug = getLayoutRouteSlug(relatedLayout);
+
+                    return (
+                      <a
+                        
+                        href={`/layouts/${relatedSlug}`}
+                        class="group block rounded-lg border border-border bg-card p-5 transition-colors hover:border-accent/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2"
+                      >
+                        <p class="text-xs uppercase tracking-widest text-accent">
+                          {humanize(relatedLayout.category)}
+                        </p>
+                        <h3 class="mt-3 font-serif text-xl text-foreground transition-colors group-hover:text-accent">
+                          {getLayoutTitle(relatedLayout)}
+                        </h3>
+                        <p class="mt-2 line-clamp-3 text-sm leading-relaxed text-muted-foreground">
+                          {getLayoutDescription(relatedLayout)}
+                        </p>
+                        <p class="mt-4 truncate font-mono text-xs text-muted-foreground">
+                          /layouts/{relatedSlug}
+                        </p>
+                      </a>
+                    );
+                  })}
+                </div>
+              </section>
+            ) : null}
+          </article>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

@@ -1,0 +1,115 @@
+---
+// Ported from the Next.js page app/backgrounds/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import { CatalogItemActions } from "@/components/catalog-item-actions";
+import { backgroundBestPractices, backgroundItems } from "@/lib/reference-data";
+import { BackgroundPreview } from "@/src/page-parts/backgrounds";
+
+const metadata: PageMetadata = {
+  alternates: { canonical: "/backgrounds" },
+  title: "Backgrounds | PowerPoint Design Reference",
+  description:
+    "Explore background design options for presentations. From solid colors to photography, find the perfect backdrop for your slide content.",
+  keywords: [
+    "presentation backgrounds",
+    "PowerPoint backgrounds",
+    "slide backgrounds",
+    "gradient backgrounds",
+    "presentation design",
+  ],
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <section>
+          <div class="wrap">
+            <div class="mb-12 max-w-3xl">
+              <p class="text-sm uppercase tracking-widest text-accent mb-2">
+                Backgrounds
+              </p>
+              <h1 class="font-serif text-4xl md:text-5xl text-foreground mb-6 text-balance">
+                Set the Stage for Your Content
+              </h1>
+              <p class="text-lg text-muted-foreground leading-relaxed">
+                The backdrop sets the stage for your content. Choose backgrounds
+                that enhance readability and reinforce your visual identity
+                without competing for attention.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+              {backgroundItems.map((bg) => (
+                <div >
+                <a href={`/backgrounds/${bg.slug}`} class="block group">
+                  <article>
+                    <div class="aspect-[16/9] rounded-lg overflow-hidden border border-border mb-4 transition-all duration-300 group-hover:shadow-lg group-hover:border-accent/20">
+                      <BackgroundPreview type={bg.preview} />
+                    </div>
+                    <h2 class="font-medium text-foreground mb-1">{bg.name}</h2>
+                    <p class="text-sm text-muted-foreground leading-relaxed mb-2">
+                      {bg.description}
+                    </p>
+                    <p class="text-xs text-muted-foreground/70 uppercase tracking-wide">
+                      {bg.usage}
+                    </p>
+                  </article>
+                </a>
+                <CatalogItemActions dimension="backgrounds" slug={bg.slug} />
+                </div>
+              ))}
+            </div>
+
+            {/* Detailed Tips Per Background */}
+            <div class="border-t border-border pt-16 mb-16">
+              <h2 class="font-serif text-3xl text-foreground mb-8">
+                Background-Specific Tips
+              </h2>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                {backgroundItems.map((bg) => (
+                  <article  class="space-y-3">
+                    <h3 class="font-medium text-foreground">{bg.name}</h3>
+                    <ul class="space-y-2">
+                      {bg.tips.map((tip, index) => (
+                        <li  class="flex items-start gap-2 text-sm text-muted-foreground">
+                          <span class="text-accent mt-1">-</span>
+                          {tip}
+                        </li>
+                      ))}
+                    </ul>
+                  </article>
+                ))}
+              </div>
+            </div>
+
+            {/* General Tips */}
+            <div class="bg-card rounded-lg border border-border p-8">
+              <h2 class="font-serif text-xl text-foreground mb-6">
+                Background Best Practices
+              </h2>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {backgroundBestPractices.map((tip, index) => (
+                  <div  class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-accent/10 text-accent text-xs flex items-center justify-center flex-shrink-0 mt-0.5">
+                      {index + 1}
+                    </span>
+                    <div>
+                      <h3 class="font-medium text-foreground mb-1">{tip.title}</h3>
+                      <p class="text-sm text-muted-foreground">{tip.description}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    
+</Base>

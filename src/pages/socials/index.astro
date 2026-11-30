@@ -1,0 +1,124 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/socials/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { ArrowRight, Share2 } from "lucide-react";
+import { CatalogItemActions } from "@/components/catalog-item-actions";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { SocialPlatformGlyph } from "@/components/social-platform-glyph";
+import { socialPlatformItems, type SocialPlatformItem } from "@/lib/reference-data";
+import { orientationCounts, SummaryMetric, SocialCard, Practice, getAudienceOrientation, orientationLabel } from "@/src/page-parts/socials";
+
+const metadata: PageMetadata = {
+  title: `10 Social Platforms for Presenter Footers | ${site.name}`,
+  description:
+    "Browse OPF social platform records for LinkedIn, X, GitHub, and more. Resolve Organization.socials and Speaker.socials ids into brand colors and URL patterns.",
+  keywords: [
+    "OPF social platforms",
+    "presentation social media icons",
+    "PowerPoint presenter footer social handles",
+    "LinkedIn X GitHub presentation footer",
+    "social platform URL patterns",
+  ],
+  alternates: { canonical: "/socials" },
+  openGraph: {
+    title: "Socials | OPF Social Platform Reference",
+    description:
+      "Social platform records for OPF presenter and organization metadata, including brand colors, handle prefixes, and URL patterns.",
+    url: `${site.origin}/socials`,
+    type: "website",
+  },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase text-accent">
+                Socials
+              </p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Where Your Audience Lives
+              </h1>
+              <p class="text-pretty text-lg leading-relaxed text-muted-foreground">
+                Socials is an OPF reference dimension for platform ids and
+                handles. Use keys such as <code class="text-sm">linkedin</code>,{" "}
+                <code class="text-sm">x</code>, or <code class="text-sm">github</code>{" "}
+                in Organization.socials or Speaker.socials. A header or footer
+                zone with <code class="text-sm">socials: true</code>{" "}
+                renders the primary organization&apos;s profile URLs in preview and
+                PPTX (core 0.11.1 and later with the matching renderer and PPTX
+                releases); glyphs and brand colors are catalog metadata only.
+              </p>
+            </div>
+
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex size-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <Share2 className="size-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">
+                    {socialPlatformItems.length} social platforms
+                  </p>
+                  <p class="text-xs text-muted-foreground">
+                    OPF catalog kind: socialPlatforms
+                  </p>
+                </div>
+              </div>
+              <dl class="grid grid-cols-3 gap-2 text-center text-xs">
+                <SummaryMetric label="Pro" value={orientationCounts.professional} />
+                <SummaryMetric label="Consumer" value={orientationCounts.consumer} />
+                <SummaryMetric label="Dev" value={orientationCounts.developer} />
+              </dl>
+            </aside>
+          </section>
+
+          <section aria-labelledby="socials-catalog-heading">
+            <h2 id="socials-catalog-heading" class="sr-only">
+              Social Platform Records
+            </h2>
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {socialPlatformItems.map((social) => (
+                <SocialCard  social={social} />
+              ))}
+            </div>
+          </section>
+
+          <section class="mt-16 rounded-lg bg-muted/30 p-8">
+            <div class="mb-6 flex items-center justify-between gap-4">
+              <h2 class="font-serif text-2xl text-foreground">
+                Social Metadata Rules
+              </h2>
+              <ArrowRight className="size-4 text-accent" aria-hidden="true" />
+            </div>
+            <div class="grid gap-6 md:grid-cols-3">
+              <Practice
+                index={1}
+                title="Use platform ids"
+                description="OPF stores stable lowercase keys such as linkedin and github, not display names that can drift across rebrands."
+              />
+              <Practice
+                index={2}
+                title="Keep handles selective"
+                description="One to three social handles in a footer is usually enough. More turns metadata into visual noise."
+              />
+              <Practice
+                index={3}
+                title="Let the catalog resolve"
+                description="Engines use the platform record's URL pattern and handle prefix to render and link the profile URL. Brand color is catalog metadata for authoring UIs; the preview and the PPTX do not draw it, or a platform glyph."
+              />
+            </div>
+          </section>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

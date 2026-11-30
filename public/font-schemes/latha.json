@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "latha",
+  "name": "Latha",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "ta"
+  ],
+  "major": "Latha",
+  "minor": "Latha",
+  "textSample": "இது லதா எழுத்துருவில் எழுதப்பட்டுள்ளது",
+  "type": "sans-serif",
+  "description": "Latha is a sans serif OPF font scheme for complex script presentations, using Latha for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/latha",
+    "heading": "Latha",
+    "body": "Latha",
+    "style": "Latha",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "இது லதா எழுத்துருவில் எழுதப்பட்டுள்ளது",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Latha\", sans-serif",
+    "bodyStack": "\"Latha\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Tamil typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

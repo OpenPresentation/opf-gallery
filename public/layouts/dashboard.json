@@ -1,0 +1,65 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "dashboard",
+  "name": "Dashboard",
+  "summary": "Headline numbers over charts.",
+  "tags": [
+    "Mixed"
+  ],
+  "design": {
+    "contentBox": false
+  },
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "name": "lead",
+      "size": 2,
+      "accepts": [
+        "metric"
+      ],
+      "role": "supporting",
+      "flow": "row"
+    },
+    {
+      "name": "body",
+      "size": 3,
+      "accepts": [
+        "chart",
+        "table"
+      ],
+      "flow": "grid"
+    }
+  ],
+  "description": "Bring several related measures and visuals into one overview. Keep labels and units consistent so the audience can scan the state quickly.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/dashboard.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/dashboard",
+    "label": "Dashboard",
+    "category": "Mixed",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "dashboard",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "supporting",
+        "placeholder": "lead: metric"
+      },
+      {
+        "role": "primary",
+        "placeholder": "body: chart, table"
+      }
+    ],
+    "spatialCategory": "2 regions",
+    "contentTypeTags": [
+      "metric",
+      "chart",
+      "table"
+    ]
+  }
+}

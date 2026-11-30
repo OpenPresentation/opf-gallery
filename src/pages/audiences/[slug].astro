@@ -1,0 +1,223 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/audiences/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { AudiencePreview } from "@/components/audience-preview";
+import Footer from "@/src/components/Footer.astro";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import {
+  SITE_URL,
+  audienceItems,
+  getAudienceBySlug,
+  getColorAccentSwatches,
+  getColorBySlug,
+  getColorRouteSlug,
+  getLayoutRouteSlug,
+  getLayoutTitle,
+  layouts,
+  narrativeItems,
+  type AudienceItem,
+} from "@/lib/reference-data";
+import { buildAudienceOpfSnippet } from "@/lib/opf-snippets";
+import { buildOgImageMetadata } from "@/lib/og";
+import { InfoPanel, RecommendationPanel, formatIndustries, formatList, formatLabel, buildAudienceJsonLd } from "@/src/page-parts/audiences-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return audienceItems.map((audience) => ({ slug: audience.id }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const audience = getAudienceBySlug(slug);
+if (!audience) return {};
+const og = buildOgImageMetadata({
+    title: audience.name,
+    eyebrow: "Audiences",
+    description: audience.description,
+  });
+return {
+    title: `${audience.name} | OPF Audience Reference`,
+    description: audience.description,
+    alternates: { canonical: `/audiences/${audience.id}` },
+    openGraph: {
+      title: `${audience.name} | ${site.name} Audiences`,
+      description: audience.description,
+      url: `${SITE_URL}/audiences/${audience.id}`,
+      type: "article",
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const audience = getAudienceBySlug(slug);
+if (!audience) return new Response(null, { status: 404 });
+const recommendedColors = [
+    ...new Map(
+      audience.recommendedColorSchemeSlugs
+        .map((colorSlug) => getColorBySlug(colorSlug))
+        .filter((palette): palette is NonNullable<typeof palette> => Boolean(palette))
+        .map((palette) => [getColorRouteSlug(palette), palette]),
+    ).values(),
+  ];
+const recommendedNarratives = narrativeItems.filter((narrative) =>
+    audience.recommendedNarratives.includes(narrative.id),
+  );
+const recommendedLayouts = layouts.filter((layout) =>
+    audience.recommendedLayoutSlugs.includes(getLayoutRouteSlug(layout)),
+  );
+const jsonLd = buildAudienceJsonLd(audience);
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pb-16 pt-8">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/audiences", label: "Audiences" }}
+            current={audience.name}
+          />
+
+          <article class="space-y-8">
+            <header class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_440px] lg:items-start">
+              <div class="space-y-4">
+                <p class="text-xs uppercase tracking-widest text-accent">
+                  OPF Audience
+                </p>
+                <h1 class="font-serif text-4xl text-foreground md:text-5xl">
+                  {audience.name}
+                </h1>
+                <p class="text-lg leading-relaxed text-muted-foreground">
+                  {audience.description}
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
+                    {audience.id}
+                  </span>
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs capitalize text-muted-foreground">
+                    {audience.decisionPower.replace("-", " ")}
+                  </span>
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs capitalize text-muted-foreground">
+                    {audience.recommendedChartDensity} density
+                  </span>
+                </div>
+              </div>
+
+              <div class="preview-frame rounded-lg border border-border bg-card">
+                <AudiencePreview audience={audience} />
+              </div>
+            </header>
+
+            <section class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+              <InfoPanel title="Seniority" body={formatLabel(audience.seniority)} />
+              <InfoPanel title="Technical Fluency" body={formatLabel(audience.technicalFluency)} />
+              <InfoPanel title="Decision Power" body={formatLabel(audience.decisionPower)} />
+              <InfoPanel title="Attention Budget" body={`${audience.attentionBudgetMinutes} minutes`} />
+            </section>
+
+            <section class="grid gap-6 md:grid-cols-3">
+              <InfoPanel title="Recommended Tones" body={formatList(audience.recommendedTones)} />
+              <InfoPanel title="Slide Count" body={audience.slideCountGuidance} />
+              <InfoPanel title="Industry Fit" body={formatIndustries(audience.industries)} />
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Design Principles
+              </h2>
+              <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+                {audience.keyDesignPrinciples.map((principle, index) => (
+                  <div  class="flex gap-3">
+                    <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs text-accent">
+                      {index + 1}
+                    </span>
+                    <p class="text-sm leading-relaxed text-muted-foreground">
+                      {principle}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Recommended Companions
+              </h2>
+              <div class="grid gap-6 lg:grid-cols-3">
+                <RecommendationPanel title="Color Schemes">
+                  {recommendedColors.map((palette) => (
+                    <a
+                      
+                      href={`/colors/${getColorRouteSlug(palette)}`}
+                      class="flex min-h-11 items-center justify-between gap-4 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                    >
+                      <span>{palette.name}</span>
+                      <span class="flex h-4 w-20 overflow-hidden rounded-full border border-border">
+                        {getColorAccentSwatches(palette).map((swatch) => (
+                          <span  class="flex-1" style={{ backgroundColor: swatch.hex }} />
+                        ))}
+                      </span>
+                    </a>
+                  ))}
+                </RecommendationPanel>
+
+                <RecommendationPanel title="Narratives">
+                  {recommendedNarratives.map((narrative) => (
+                    <a
+                      
+                      href={`/narratives/${narrative.id}`}
+                      class="flex min-h-11 flex-wrap items-center gap-x-2 text-sm transition-colors hover:text-accent"
+                    >
+                      <span class="text-foreground">{narrative.name}</span>
+                      <span class="mt-1 block text-xs text-muted-foreground">
+                        {narrative.slideCountRange ??
+                          `${narrative.duration.min}-${narrative.duration.max} minutes`}
+                      </span>
+                    </a>
+                  ))}
+                </RecommendationPanel>
+
+                <RecommendationPanel title="Layouts">
+                  {recommendedLayouts.map((layout) => {
+                    const routeSlug = getLayoutRouteSlug(layout);
+
+                    return (
+                      <a
+                        
+                        href={`/layouts/${routeSlug}`}
+                        class="flex min-h-11 flex-wrap items-center gap-x-2 text-sm transition-colors hover:text-accent"
+                      >
+                        <span class="text-foreground">{getLayoutTitle(layout)}</span>
+                        <span class="ml-2 text-xs text-muted-foreground">
+                          {layout.category}
+                        </span>
+                      </a>
+                    );
+                  })}
+                </RecommendationPanel>
+              </div>
+            </section>
+
+            <OpfSnippet
+              dimension="audiences"
+              slug={audience.id}
+              snippet={buildAudienceOpfSnippet(audience)}
+            />
+          </article>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

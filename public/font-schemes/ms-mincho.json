@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "ms-mincho",
+  "name": "MS Mincho",
+  "app": "powerpoint",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "ja"
+  ],
+  "major": "MS Mincho",
+  "minor": "MS Mincho",
+  "textSample": "これはMS明朝フォントで書かれています",
+  "type": "serif",
+  "description": "MS Mincho is a serif OPF font scheme for East Asian presentations, using MS Mincho for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/ms-mincho",
+    "heading": "MS Mincho",
+    "body": "MS Mincho",
+    "style": "MS Mincho",
+    "typeLabel": "Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "これはMS明朝フォントで書かれています",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"MS Mincho\", serif",
+    "bodyStack": "\"MS Mincho\", serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Decks that need reliable Japanese rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "code",
+  "name": "Code",
+  "summary": "Source code with the explanation beside it.",
+  "tags": [
+    "Visuals"
+  ],
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "direction": "row",
+      "regions": [
+        {
+          "name": "body",
+          "size": 3,
+          "accepts": [
+            "code"
+          ],
+          "flow": "column"
+        },
+        {
+          "name": "aside",
+          "size": 2,
+          "accepts": [
+            "text",
+            "list"
+          ],
+          "role": "supporting",
+          "flow": "column",
+          "anchor": "middle"
+        }
+      ]
+    }
+  ],
+  "description": "Show a code example or technical excerpt. Keep the excerpt focused and use the title or caption to explain its purpose.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/code.svg"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/code",
+    "label": "Code",
+    "category": "Visuals",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "code",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "primary",
+        "placeholder": "body: code"
+      },
+      {
+        "role": "supporting",
+        "placeholder": "aside: text, list"
+      }
+    ],
+    "spatialCategory": "2 regions",
+    "contentTypeTags": [
+      "code",
+      "text",
+      "list"
+    ]
+  }
+}

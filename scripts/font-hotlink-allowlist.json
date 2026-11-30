@@ -1,0 +1,8 @@
+{
+  "allow": [
+    {
+      "path": "tests/preview-fonts.test.ts",
+      "reason": "Lists the forbidden font CDN hosts so the preview-font test can assert none is referenced."
+    }
+  ]
+}

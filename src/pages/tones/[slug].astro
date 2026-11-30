@@ -1,0 +1,172 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/tones/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Footer from "@/src/components/Footer.astro";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import { TonePreview } from "@/components/tone-preview";
+import {
+  SITE_URL,
+  getToneBySlug,
+  toneItems,
+  type ToneItem,
+} from "@/lib/reference-data";
+import { buildToneOpfSnippet } from "@/lib/opf-snippets";
+import { buildOgImageMetadata } from "@/lib/og";
+import { InfoPanel, ListPanel, buildToneJsonLd } from "@/src/page-parts/tones-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return toneItems.map((tone) => ({ slug: tone.id }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const tone = getToneBySlug(slug);
+if (!tone) return {};
+const description = tone.summary ?? tone.description ?? tone.name;
+const og = buildOgImageMetadata({ title: tone.name, eyebrow: "Tones", description });
+return {
+    title: `${tone.name} | OPF Tone Reference`,
+    description,
+    alternates: { canonical: `/tones/${tone.id}` },
+    openGraph: {
+      title: `${tone.name} | ${site.name} Tones`,
+      description,
+      url: `${SITE_URL}/tones/${tone.id}`,
+      type: "article",
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const tone = getToneBySlug(slug);
+if (!tone) return new Response(null, { status: 404 });
+const voiceCues = tone.voiceCues ?? [];
+const avoid = tone.avoid ?? [];
+const samplePhrases = tone.samplePhrases ?? [];
+const recommendedNarratives = tone.recommendedNarratives ?? [];
+const jsonLd = buildToneJsonLd(tone);
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pb-16 pt-8">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/tones", label: "Tones" }}
+            current={tone.name}
+          />
+
+          <article class="space-y-8">
+            <header class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_440px] lg:items-start">
+              <div class="space-y-4">
+                <p class="text-xs uppercase text-accent">
+                  OPF Tone
+                </p>
+                <h1 class="text-balance font-serif text-4xl text-foreground md:text-5xl">
+                  {tone.name}
+                </h1>
+                <p class="text-pretty text-lg leading-relaxed text-muted-foreground">
+                  {tone.description ?? tone.summary}
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="max-w-full [overflow-wrap:anywhere] rounded-full bg-muted px-3 py-1 text-xs text-foreground">
+                    {tone.id}
+                  </span>
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs text-foreground">
+                    {voiceCues.length} voice cues
+                  </span>
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs text-foreground">
+                    {samplePhrases.length} sample phrases
+                  </span>
+                </div>
+              </div>
+
+              <div class="preview-frame rounded-lg border border-border bg-card">
+                <TonePreview tone={tone} />
+              </div>
+            </header>
+
+            <section class="grid gap-6 md:grid-cols-3">
+              <InfoPanel title="Summary" body={tone.summary ?? tone.name} />
+              <InfoPanel title="OPF Field" body="tone" />
+              <InfoPanel title="Schema" body="https://openpresentation.org/schema/opf-tone/v1" />
+            </section>
+
+            <section class="grid gap-6 lg:grid-cols-2">
+              <ListPanel title="Voice Cues" items={voiceCues} />
+              <ListPanel title="Avoid" items={avoid} />
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Sample Phrases
+              </h2>
+              <div class="grid gap-4 md:grid-cols-3">
+                {samplePhrases.map((phrase) => (
+                  <blockquote
+                    
+                    class="rounded-lg border border-border bg-card p-5 text-pretty text-sm leading-relaxed text-muted-foreground"
+                  >
+                    &ldquo;{phrase}&rdquo;
+                  </blockquote>
+                ))}
+              </div>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Recommended Narrative IDs
+              </h2>
+              <div class="flex flex-wrap gap-2">
+                {recommendedNarratives.map((narrative) => (
+                  <code
+                    
+                    class="rounded-full bg-muted px-3 py-1 text-xs text-foreground"
+                  >
+                    {narrative}
+                  </code>
+                ))}
+              </div>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Tags
+              </h2>
+              <div class="flex flex-wrap gap-2">
+                {(tone.tags ?? []).map((tag) => (
+                  <span
+                    
+                    class="rounded-full bg-muted px-3 py-1 text-xs text-foreground"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </section>
+
+            <OpfSnippet
+              dimension="tones"
+              slug={tone.id}
+              snippet={buildToneOpfSnippet(tone)}
+            />
+          </article>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

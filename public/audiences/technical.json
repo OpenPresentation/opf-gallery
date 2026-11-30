@@ -1,0 +1,52 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-audience/v1",
+  "id": "technical",
+  "name": "Technical",
+  "summary": "Engineers, data scientists, and technical specialists requiring precision, methodology details, and system-level understanding.",
+  "description": "Engineers, data scientists, and technical specialists who expect precision, methodology, and system-level understanding. Show the methodology and cite data sources, prefer technical diagrams to metaphors, and do not shy away from dense information. Chart density can be high; 20-40 slides is normal.",
+  "seniority": "ic",
+  "technicalFluency": "high",
+  "decisionPower": "advisory",
+  "attentionBudgetMinutes": 45,
+  "recommendedNarratives": [
+    "data-story",
+    "situation-complication-resolution"
+  ],
+  "recommendedTones": [
+    "technical",
+    "authoritative",
+    "conversational"
+  ],
+  "tags": [
+    "internal",
+    "technical",
+    "practitioner"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/audiences/technical",
+    "recommendedChartDensity": "high",
+    "recommendedColorSchemeSlugs": [
+      "ocean-depth",
+      "innovation-purple"
+    ],
+    "recommendedLayoutSlugs": [
+      "text",
+      "chart",
+      "process",
+      "chart-beside"
+    ],
+    "slideCountGuidance": "20-40 slides",
+    "keyDesignPrinciples": [
+      "Show methodology",
+      "Include data sources",
+      "Technical diagrams over metaphors",
+      "Dense information density acceptable"
+    ],
+    "industries": [
+      "technology",
+      "engineering",
+      "research",
+      "data science"
+    ]
+  }
+}

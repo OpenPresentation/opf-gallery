@@ -1,0 +1,193 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/image-treatments/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { ExternalLink } from "lucide-react";
+import Footer from "@/src/components/Footer.astro";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import { ImageTreatmentPreview } from "@/components/image-treatment-preview";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import { getAllArticles } from "@/lib/articles";
+import {
+  SITE_URL,
+  getImageTreatmentBySlug,
+  imageTreatmentBestPractices,
+  imageTreatmentItems,
+  type ImageTreatmentItem,
+} from "@/lib/reference-data";
+import { buildImageTreatmentOpfSnippet } from "@/lib/image-treatment-snippets";
+import { buildPlaygroundUrl } from "@/lib/opf-snippets";
+import { buildOgImageMetadata } from "@/lib/og";
+import { InfoPanel, buildImageTreatmentJsonLd } from "@/src/page-parts/image-treatments-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return imageTreatmentItems.map((treatment) => ({ slug: treatment.slug }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const treatment = getImageTreatmentBySlug(slug);
+if (!treatment) return {};
+const og = buildOgImageMetadata({
+    title: treatment.name,
+    eyebrow: "Image Treatments",
+    description: treatment.description,
+  });
+return {
+    title: `${treatment.name} | OPF Image Treatment Reference`,
+    description: treatment.description,
+    alternates: { canonical: `/image-treatments/${treatment.slug}` },
+    openGraph: {
+      title: `${treatment.name} | ${site.name} Image Treatments`,
+      description: treatment.description,
+      url: `${SITE_URL}/image-treatments/${treatment.slug}`,
+      type: "article",
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const treatment = getImageTreatmentBySlug(slug);
+if (!treatment) return new Response(null, { status: 404 });
+const articles = getAllArticles().filter((article) =>
+    treatment.relatedArticleSlugs.includes(article.slug),
+  );
+const jsonLd = buildImageTreatmentJsonLd(treatment);
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pb-16 pt-8">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/image-treatments", label: "Image Treatments" }}
+            current={treatment.name}
+          />
+
+          <article class="space-y-8">
+            <header class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_440px] lg:items-start">
+              <div class="space-y-4">
+                <p class="text-xs uppercase tracking-widest text-accent">
+                  OPF Image Treatment
+                </p>
+                <h1 class="font-serif text-4xl text-foreground md:text-5xl">
+                  {treatment.name}
+                </h1>
+                <p class="text-lg leading-relaxed text-muted-foreground">
+                  {treatment.description}
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
+                    {treatment.slug}
+                  </span>
+                </div>
+              </div>
+
+              <div class="aspect-[16/9] overflow-hidden rounded-lg border border-border bg-card">
+                <ImageTreatmentPreview treatment={treatment} />
+              </div>
+            </header>
+
+            <section class="grid gap-6 md:grid-cols-3">
+              <InfoPanel title="Best Fit" body={treatment.bestFitContentType} />
+              <InfoPanel title="Photography Guidance" body={treatment.photographyGuidance} />
+              <InfoPanel title="Avoid" body={treatment.avoid} />
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Treatment Practices
+              </h2>
+              <div class="grid gap-4 md:grid-cols-3">
+                {treatment.bestPractices.map((practice, index) => (
+                  <div  class="flex gap-3">
+                    <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs text-accent">
+                      {index + 1}
+                    </span>
+                    <p class="text-sm leading-relaxed text-muted-foreground">
+                      {practice}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <OpfSnippet
+              dimension="image-treatments"
+              slug={treatment.slug}
+              snippet={buildImageTreatmentOpfSnippet(treatment)}
+            />
+
+            <section class="border-t border-border pt-8">
+              <div class="mb-6 flex items-baseline justify-between gap-4">
+                <h2 class="font-serif text-2xl text-foreground">
+                  Related How-To Articles
+                </h2>
+                <a
+                  href={buildPlaygroundUrl("image-treatments", treatment.slug)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hidden items-center gap-1 text-xs text-muted-foreground transition-colors hover:text-foreground sm:inline-flex"
+                >
+                  Playground deep link
+                  <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                </a>
+              </div>
+              <div class="grid gap-4 md:grid-cols-3">
+                {articles.map((article) => (
+                  <a
+                    
+                    href={`/how-to/${article.slug}`}
+                    class="rounded-lg border border-border bg-card p-5 transition-colors hover:border-accent/30"
+                  >
+                    <h3 class="mb-2 text-sm font-medium text-foreground">
+                      {article.title}
+                    </h3>
+                    <p class="text-sm leading-relaxed text-muted-foreground">
+                      {article.description}
+                    </p>
+                  </a>
+                ))}
+              </div>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                General Image Rules
+              </h2>
+              <div class="grid gap-6 md:grid-cols-4">
+                {imageTreatmentBestPractices.map((practice, index) => (
+                  <div  class="flex gap-3">
+                    <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs text-accent">
+                      {index + 1}
+                    </span>
+                    <div>
+                      <h3 class="mb-1 text-sm font-medium text-foreground">
+                        {practice.title}
+                      </h3>
+                      <p class="text-sm leading-relaxed text-muted-foreground">
+                        {practice.description}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          </article>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

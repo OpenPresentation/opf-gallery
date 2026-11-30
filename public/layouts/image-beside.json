@@ -1,0 +1,79 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+  "id": "image-beside",
+  "name": "Image beside",
+  "summary": "A picture or video beside text.",
+  "tags": [
+    "Visuals"
+  ],
+  "direction": "column",
+  "regions": [
+    {
+      "name": "title"
+    },
+    {
+      "direction": "row",
+      "regions": [
+        {
+          "name": "media",
+          "accepts": [
+            "image",
+            "video",
+            "diagram"
+          ],
+          "role": "media",
+          "max": 1,
+          "anchor": "middle"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "text",
+            "list",
+            "metric",
+            "quote",
+            "group"
+          ],
+          "flow": "auto",
+          "anchor": "middle"
+        }
+      ]
+    }
+  ],
+  "description": "Explain a visual alongside its supporting text. Use the text to direct attention to the meaningful parts of the image.",
+  "preview": {
+    "vectorSrc": "https://www.pptx.gallery/layout-previews/image-beside.svg"
+  },
+  "design": {
+    "imageFit": "contain"
+  },
+  "x-gallery": {
+    "page": "https://opf.gallery/layouts/image-beside",
+    "label": "Image beside",
+    "category": "Visuals",
+    "master": "OPF",
+    "masterSlideIndex": 0,
+    "groupHash": "image-beside",
+    "groupDefault": true,
+    "zones": [
+      {
+        "role": "media",
+        "placeholder": "media: image, video, diagram"
+      },
+      {
+        "role": "primary",
+        "placeholder": "body: text, list, metric, quote, group"
+      }
+    ],
+    "spatialCategory": "2 regions",
+    "contentTypeTags": [
+      "image",
+      "video",
+      "diagram",
+      "text",
+      "list",
+      "metric",
+      "quote"
+    ]
+  }
+}

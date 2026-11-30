@@ -1,0 +1,281 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/blocks/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { ContentBlockPreview } from "@/components/content-block-preview";
+import Footer from "@/src/components/Footer.astro";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import { buildOgImageMetadata } from "@/lib/og";
+import { buildContentBlockOpfSnippet, buildPlaygroundUrl } from "@/lib/opf-snippets";
+import {
+  SITE_URL,
+  contentBlockCategories,
+  contentBlockItems,
+  getBackgroundBySlug,
+  getColorBySlug,
+  getColorRouteSlug,
+  getContentBlockBySlug,
+  getFontSchemeBySlug,
+  getFontSchemeRouteSlug,
+  getLayoutBySlug,
+  getLayoutDescription,
+  getLayoutTitle,
+  getNarrativeBySlug,
+  type ContentBlockItem,
+} from "@/lib/reference-data";
+import { InfoPanel, MetaRow, buildContentBlockJsonLd } from "@/src/page-parts/blocks-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return contentBlockItems.map((item) => ({ slug: item.slug }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const item = getContentBlockBySlug(slug);
+if (!item) return {};
+const og = buildOgImageMetadata({
+    title: item.name,
+    eyebrow: "Content Blocks",
+    description: item.description,
+  });
+return {
+    title: `${item.name} | OPF Content Block Reference`,
+    description: item.description,
+    alternates: { canonical: `/blocks/${item.slug}` },
+    openGraph: {
+      title: `${item.name} | ${site.name} Content Blocks`,
+      description: item.description,
+      url: `${SITE_URL}/blocks/${item.slug}`,
+      type: "article",
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const item = getContentBlockBySlug(slug);
+if (!item) return new Response(null, { status: 404 });
+const category = contentBlockCategories.find((entry) => entry.slug === item.category);
+const colorScheme = getColorBySlug(item.references.colorSchemeSlug);
+const fontScheme = getFontSchemeBySlug(item.references.fontSchemeSlug);
+const background = getBackgroundBySlug(item.references.backgroundSlug);
+const layout = getLayoutBySlug(item.references.layoutSlug);
+const narrative = getNarrativeBySlug(item.references.narrativeSlug);
+const previewColorScheme = colorScheme;
+const references = [
+    {
+      label: "Layout",
+      title: layout ? getLayoutTitle(layout) : item.references.layoutSlug,
+      slug: item.references.layoutSlug,
+      href: `/layouts/${item.references.layoutSlug}`,
+      description: layout ? getLayoutDescription(layout) : undefined,
+    },
+    {
+      label: "Color Scheme",
+      title: colorScheme?.name ?? item.references.colorSchemeSlug,
+      slug: colorScheme ? getColorRouteSlug(colorScheme) : item.references.colorSchemeSlug,
+      href: `/colors/${colorScheme ? getColorRouteSlug(colorScheme) : item.references.colorSchemeSlug}`,
+      description: colorScheme?.description,
+    },
+    {
+      label: "Font Scheme",
+      title: fontScheme?.name ?? item.references.fontSchemeSlug,
+      slug: fontScheme ? getFontSchemeRouteSlug(fontScheme) : item.references.fontSchemeSlug,
+      href: `/font-schemes/${fontScheme ? getFontSchemeRouteSlug(fontScheme) : item.references.fontSchemeSlug}`,
+      description: fontScheme?.description,
+    },
+    {
+      label: "Background",
+      title: background?.name ?? item.references.backgroundSlug,
+      slug: item.references.backgroundSlug,
+      href: `/backgrounds/${item.references.backgroundSlug}`,
+      description: background?.description,
+    },
+    {
+      label: "Narrative",
+      title: narrative?.name ?? item.references.narrativeSlug,
+      slug: item.references.narrativeSlug,
+      href: `/narratives/${item.references.narrativeSlug}`,
+      description: narrative?.description,
+    },
+  ];
+const jsonLd = buildContentBlockJsonLd(item, references);
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pb-16 pt-8">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/blocks", label: "Content Blocks" }}
+            current={item.name}
+          />
+
+          <article class="space-y-8">
+            <header class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_460px] lg:items-start">
+              <div class="space-y-4">
+                <p class="text-xs uppercase tracking-widest text-accent">
+                  {category?.name ?? item.category} Block
+                </p>
+                <h1 class="text-balance font-serif text-4xl text-foreground md:text-5xl">
+                  {item.name}
+                </h1>
+                <p class="text-pretty text-lg leading-relaxed text-muted-foreground">
+                  {item.description}
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
+                    {item.slug}
+                  </span>
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
+                    {item.slideCount} slide{item.slideCount === 1 ? "" : "s"}
+                  </span>
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
+                    {item.density} density
+                  </span>
+                </div>
+              </div>
+
+              <div class="preview-frame rounded-lg border border-border bg-card">
+                <ContentBlockPreview item={item} colorScheme={previewColorScheme} detail />
+              </div>
+            </header>
+
+            <section>
+              <OpfSnippet
+                dimension="blocks"
+                slug={item.slug}
+                snippet={buildContentBlockOpfSnippet(item)}
+                className="min-w-0 border-t-0 pt-0"
+              />
+            </section>
+
+            <section class="grid gap-6 md:grid-cols-3">
+              <InfoPanel title="Use Case" body={item.useCase} />
+              <InfoPanel title="When to Use" body={item.whenToUse} />
+              <InfoPanel title="When to Avoid" body={item.whenToAvoid} />
+            </section>
+
+            <section class="grid gap-6 lg:grid-cols-[minmax(0,1fr)_360px]">
+              <div class="rounded-lg border border-border bg-card p-6">
+                <h2 class="mb-5 font-serif text-2xl text-foreground">
+                  Constituent References
+                </h2>
+                <div class="grid gap-3 md:grid-cols-2">
+                  {references.map((reference) => (
+                    <a
+                      
+                      href={reference.href}
+                      class="rounded-md border border-border bg-background p-4 transition-colors hover:border-accent/30"
+                    >
+                      <p class="mb-1 text-xs uppercase tracking-widest text-muted-foreground">
+                        {reference.label}
+                      </p>
+                      <h3 class="text-sm font-medium text-foreground">
+                        {reference.title}
+                      </h3>
+                      <p class="mt-1 font-mono text-xs text-muted-foreground">
+                        {reference.slug}
+                      </p>
+                    </a>
+                  ))}
+                </div>
+              </div>
+
+              <aside class="rounded-lg border border-border bg-muted/30 p-6">
+                <h2 class="mb-3 text-sm font-medium text-foreground">
+                  OPF Section Shape
+                </h2>
+                <p class="text-pretty text-sm leading-relaxed text-muted-foreground">
+                  This block copies as a complete OPF presentation document
+                  with deck-level <code class="text-xs">name</code>,
+                  <code class="text-xs"> description</code>,
+                  <code class="text-xs"> design</code>, and
+                  <code class="text-xs"> slides</code>. It does not require
+                  a dedicated top-level <code class="text-xs">block</code>{" "}
+                  field in OPF.
+                </p>
+                <dl class="mt-5 space-y-3 text-sm">
+                  <MetaRow label="Tone" value={item.tone} />
+                  <MetaRow label="Density" value={item.density} />
+                  <MetaRow label="Narrative" value={item.references.narrativeSlug} />
+                </dl>
+              </aside>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Block Structure
+              </h2>
+              <div class="grid gap-4 md:grid-cols-2">
+                {item.opf.slides.map((slide) => (
+                  <article  class="rounded-lg border border-border bg-card p-5">
+                    <p class="mb-2 text-xs uppercase tracking-widest text-accent">
+                      {slide.layoutSlug ?? item.references.layoutSlug}
+                    </p>
+                    <h3 class="font-medium text-foreground">{slide.title}</h3>
+                    {slide.subtitle && (
+                      <p class="mt-2 text-pretty text-sm leading-relaxed text-muted-foreground">
+                        {slide.subtitle}
+                      </p>
+                    )}
+                    {slide.bullets && (
+                      <ul class="mt-4 space-y-2">
+                        {slide.bullets.slice(0, 4).map((point) => (
+                          <li  class="flex gap-2 text-sm text-muted-foreground">
+                            <span class="mt-1 text-accent">-</span>
+                            <span>{point}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </article>
+                ))}
+              </div>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Best Practices
+              </h2>
+              <div class="grid gap-4 md:grid-cols-3">
+                {item.bestPractices.map((practice, index) => (
+                  <div  class="flex gap-3">
+                    <span class="mt-0.5 flex size-6 flex-shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs text-accent">
+                      {index + 1}
+                    </span>
+                    <p class="text-pretty text-sm leading-relaxed text-muted-foreground">
+                      {practice}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <p class="text-xs text-muted-foreground">
+              Playground deep link:{" "}
+              <a
+                href={buildPlaygroundUrl("blocks", item.slug)}
+                class="text-foreground underline decoration-accent/40 hover:decoration-accent"
+              >
+                {`config=blocks:${item.slug}`}
+              </a>
+            </p>
+          </article>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

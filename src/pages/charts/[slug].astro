@@ -1,0 +1,221 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/charts/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { ChartSeriesColors } from "@/components/chart-series-colors";
+import { ChartPreview } from "@/components/chart-preview";
+import Footer from "@/src/components/Footer.astro";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import {
+  SITE_URL,
+  allFontSchemes,
+  chartCategories,
+  chartItems,
+  getChartBySlug,
+  getColorAccentSwatches,
+  getColorBySlug,
+  getColorRouteSlug,
+  getFontSchemeRouteSlug,
+  type ChartItem,
+} from "@/lib/reference-data";
+import { buildChartOpfSnippet } from "@/lib/opf-snippets";
+import { buildOgImageMetadata } from "@/lib/og";
+import { FONT_RECOMMENDATIONS, InfoPanel, buildChartJsonLd } from "@/src/page-parts/charts-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return chartItems.map((chart) => ({ slug: chart.id }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const chart = getChartBySlug(slug);
+if (!chart) return {};
+const og = buildOgImageMetadata({
+    title: chart.name,
+    eyebrow: "Charts",
+    description: chart.description,
+  });
+return {
+    title: `${chart.name} | OPF Chart Preset Reference`,
+    description: chart.description,
+    alternates: { canonical: `/charts/${chart.id}` },
+    openGraph: {
+      title: `${chart.name} | ${site.name} Charts`,
+      description: chart.description,
+      url: `${SITE_URL}/charts/${chart.id}`,
+      type: "article",
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const chart = getChartBySlug(slug);
+if (!chart) return new Response(null, { status: 404 });
+const category = chartCategories.find((item) => item.name === chart.group);
+const categorySlug = category?.slug ?? "other";
+const recommendedColors = [
+    ...new Map(
+      chart.recommended_color_schemes
+        .map((colorSlug) => getColorBySlug(colorSlug))
+        .filter((palette): palette is NonNullable<typeof palette> => Boolean(palette))
+        .map((palette) => [getColorRouteSlug(palette), palette]),
+    ).values(),
+  ];
+const recommendedFonts = allFontSchemes.filter((pairing) =>
+    (FONT_RECOMMENDATIONS[categorySlug] ?? ["modern-professional"]).includes(getFontSchemeRouteSlug(pairing)),
+  );
+const jsonLd = buildChartJsonLd(chart);
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pb-16 pt-8">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/charts", label: "Charts" }}
+            current={chart.name}
+          />
+
+          <article class="space-y-8">
+            <header class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_440px] lg:items-start">
+              <div class="space-y-4">
+                <p class="text-xs uppercase tracking-widest text-accent">
+                  {category?.name ?? chart.group} Chart Preset
+                </p>
+                <h1 class="font-serif text-4xl text-foreground md:text-5xl">
+                  {chart.name}
+                </h1>
+                <p class="text-lg leading-relaxed text-muted-foreground">
+                  {chart.description}
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="max-w-full [overflow-wrap:anywhere] rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
+                    {chart.id}
+                  </span>
+                  <span class="max-w-full [overflow-wrap:anywhere] rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
+                    OPF type: {chart.type}
+                  </span>
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
+                    {chart.complexity}
+                  </span>
+                </div>
+              </div>
+
+              <div class="aspect-[16/9] overflow-hidden rounded-lg border border-border bg-card">
+                <ChartPreview chart={chart} />
+              </div>
+            </header>
+
+            <section class="grid gap-6 md:grid-cols-3">
+              <InfoPanel title="Use Case" body={chart.use_case} />
+              <InfoPanel title="Data Requirements" body={chart.data_requirements} />
+              <InfoPanel title="Group" body={category?.description ?? chart.group} />
+            </section>
+
+            <section class="grid gap-6 md:grid-cols-2">
+              <InfoPanel title="Series" body={`${chart.series} series across ${chart.categories} categories`} />
+              <InfoPanel title="Workbook Range" body={chart.workbookRange} />
+            </section>
+
+            <section class="grid gap-6 md:grid-cols-2">
+              <InfoPanel title="When to Use" body={chart.when_to_use} />
+              <InfoPanel title="When to Avoid" body={chart.when_to_avoid} />
+            </section>
+
+            <ChartSeriesColors heading="Series colors" />
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Best Practices
+              </h2>
+              <div class="grid gap-4 md:grid-cols-3">
+                {chart.best_practices.map((practice, index) => (
+                  <div  class="flex gap-3">
+                    <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs text-accent">
+                      {index + 1}
+                    </span>
+                    <p class="text-sm leading-relaxed text-muted-foreground">
+                      {practice}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Recommended Companions
+              </h2>
+              <div class="grid gap-6 md:grid-cols-2">
+                <div class="rounded-lg border border-border bg-card p-6">
+                  <h3 class="mb-4 text-sm font-medium text-foreground">
+                    Color Schemes
+                  </h3>
+                  <div class="space-y-3">
+                    {recommendedColors.map((palette) => (
+                      <a
+                        
+                        href={`/colors/${getColorRouteSlug(palette)}`}
+                        class="flex min-h-11 items-center justify-between gap-4 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                      >
+                        <span>{palette.name}</span>
+                        <span class="flex h-4 w-24 overflow-hidden rounded-full border border-border">
+                          {getColorAccentSwatches(palette).map((swatch) => (
+                            <span  class="flex-1" style={{ backgroundColor: swatch.hex }} />
+                          ))}
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+
+                <div class="rounded-lg border border-border bg-card p-6">
+                  <h3 class="mb-4 text-sm font-medium text-foreground">
+                    Font Schemes
+                  </h3>
+                  <div class="space-y-3">
+                    {recommendedFonts.map((pairing) => {
+                      const routeSlug = getFontSchemeRouteSlug(pairing);
+
+                      return (
+                        <a
+                          
+                          href={`/font-schemes/${routeSlug}`}
+                          class="flex min-h-11 flex-wrap items-center gap-x-2 text-sm transition-colors hover:text-accent"
+                        >
+                          <span class="text-foreground">{pairing.name}</span>
+                          <span class="text-muted-foreground">
+                            {pairing.heading} + {pairing.body}
+                          </span>
+                        </a>
+                      );
+                    })}
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <OpfSnippet
+              dimension="charts"
+              slug={chart.id}
+              snippet={buildChartOpfSnippet(chart)}
+            />
+          </article>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

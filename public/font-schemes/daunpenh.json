@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "daunpenh",
+  "name": "DaunPenh",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "km"
+  ],
+  "major": "DaunPenh",
+  "minor": "DaunPenh",
+  "textSample": "ភាសាខ្មែរពិតជាស្រស់ស្អាត",
+  "type": "sans-serif",
+  "description": "DaunPenh is a sans serif OPF font scheme for complex script presentations, using DaunPenh for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/daunpenh",
+    "heading": "DaunPenh",
+    "body": "DaunPenh",
+    "style": "DaunPenh",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "ភាសាខ្មែរពិតជាស្រស់ស្អាត",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"DaunPenh\", sans-serif",
+    "bodyStack": "\"DaunPenh\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Khmer typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

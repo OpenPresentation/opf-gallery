@@ -1,0 +1,188 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/purposes/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Footer from "@/src/components/Footer.astro";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import { PurposePreview } from "@/components/purpose-preview";
+import {
+  SITE_URL,
+  getNarrativeBySlug,
+  getPurposeBySlug,
+  getToneBySlug,
+  purposeItems,
+  type PurposeItem,
+} from "@/lib/reference-data";
+import { buildPurposeOpfSnippet } from "@/lib/opf-snippets";
+import { buildOgImageMetadata } from "@/lib/og";
+import { InfoPanel, ListPanel, buildPurposeJsonLd } from "@/src/page-parts/purposes-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return purposeItems.map((purpose) => ({ slug: purpose.id }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const purpose = getPurposeBySlug(slug);
+if (!purpose) return {};
+const og = buildOgImageMetadata({ title: purpose.name, eyebrow: "Purposes", description: purpose.summary });
+return {
+    title: `${purpose.name} | OPF Purpose Reference`,
+    description: purpose.summary,
+    alternates: { canonical: `/purposes/${purpose.id}` },
+    openGraph: {
+      title: `${purpose.name} | ${site.name} Purposes`,
+      description: purpose.summary,
+      url: `${SITE_URL}/purposes/${purpose.id}`,
+      type: "article",
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const purpose = getPurposeBySlug(slug);
+if (!purpose) return new Response(null, { status: 404 });
+const jsonLd = buildPurposeJsonLd(purpose);
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pb-16 pt-8">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/purposes", label: "Purposes" }}
+            current={purpose.name}
+          />
+
+          <article class="space-y-8">
+            <header class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_440px] lg:items-start">
+              <div class="space-y-4">
+                <p class="text-xs uppercase text-accent">
+                  OPF Purpose
+                </p>
+                <h1 class="text-balance font-serif text-4xl text-foreground md:text-5xl">
+                  {purpose.name}
+                </h1>
+                <p class="text-pretty text-lg leading-relaxed text-muted-foreground">
+                  {purpose.description}
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="max-w-full [overflow-wrap:anywhere] rounded-full bg-muted px-3 py-1 text-xs text-foreground">
+                    {purpose.id}
+                  </span>
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs text-foreground">
+                    {purpose.successCriteria.length} success criteria
+                  </span>
+                  <span class="rounded-full bg-muted px-3 py-1 text-xs text-foreground">
+                    {purpose.recommendedNarratives.length} recommended narratives
+                  </span>
+                </div>
+              </div>
+
+              <div class="preview-frame rounded-lg border border-border bg-card">
+                <PurposePreview purpose={purpose} />
+              </div>
+            </header>
+
+            <section class="grid gap-6 md:grid-cols-3">
+              <InfoPanel title="Outcome" body={purpose.outcome} />
+              <InfoPanel title="OPF Field" body="purpose" />
+              <InfoPanel title="Schema" body="https://openpresentation.org/schema/opf-purpose/v1" />
+            </section>
+
+            <section>
+              <ListPanel title="Success Criteria" items={purpose.successCriteria} />
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Recommended Narratives
+              </h2>
+              <div class="flex flex-wrap gap-2">
+                {purpose.recommendedNarratives.map((narrativeId) =>
+                  getNarrativeBySlug(narrativeId) ? (
+                    <a
+                      
+                      href={`/narratives/${narrativeId}`}
+                      class="tap rounded-full bg-muted px-3 py-1 text-xs text-foreground transition-colors hover:text-accent"
+                    >
+                      <code>{narrativeId}</code>
+                    </a>
+                  ) : (
+                    <code
+                      
+                      class="rounded-full bg-muted px-3 py-1 text-xs text-foreground"
+                    >
+                      {narrativeId}
+                    </code>
+                  ),
+                )}
+              </div>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Recommended Tones
+              </h2>
+              <div class="flex flex-wrap gap-2">
+                {purpose.recommendedTones.map((toneId) =>
+                  getToneBySlug(toneId) ? (
+                    <a
+                      
+                      href={`/tones/${toneId}`}
+                      class="tap rounded-full bg-muted px-3 py-1 text-xs text-foreground transition-colors hover:text-accent"
+                    >
+                      <code>{toneId}</code>
+                    </a>
+                  ) : (
+                    <code
+                      
+                      class="rounded-full bg-muted px-3 py-1 text-xs text-foreground"
+                    >
+                      {toneId}
+                    </code>
+                  ),
+                )}
+              </div>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <h2 class="mb-6 font-serif text-2xl text-foreground">
+                Tags
+              </h2>
+              <div class="flex flex-wrap gap-2">
+                {purpose.tags.map((tag) => (
+                  <span
+                    
+                    class="rounded-full bg-muted px-3 py-1 text-xs text-foreground"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </section>
+
+            <OpfSnippet
+              dimension="purposes"
+              slug={purpose.id}
+              snippet={buildPurposeOpfSnippet(purpose)}
+            />
+          </article>
+        </div>
+      </main>
+      <Footer />
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+      />
+    
+</Base>

@@ -1,0 +1,234 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/themes/[slug]/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Footer from "@/src/components/Footer.astro";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import { Header } from "@/components/header";
+import OpfSnippet from "@/src/components/OpfSnippet.astro";
+import { ThemeSlideMock } from "@/components/theme-slide-mock";
+import { ThemeVariants } from "@/components/theme-variants";
+import {
+  getColorBySlug,
+  getColorRouteSlug,
+  getFontSchemeBySlug,
+  getFontSchemeRouteSlug,
+  getLayoutBySlug,
+  getLayoutDescription,
+  getLayoutTitle,
+  getThemeBySlug,
+  getThemeRouteSlug,
+  SITE_URL,
+  themeItems,
+  type ThemeItem,
+} from "@/lib/reference-data";
+import { buildThemeOpfSnippet } from "@/lib/opf-snippets";
+import { buildOgImageMetadata } from "@/lib/og";
+import { ThemeHeroPreview, ReferenceCard, Token } from "@/src/page-parts/themes-slug";
+
+export function getStaticPaths() {
+  const params = (() => {
+return themeItems.map((theme) => ({ slug: getThemeRouteSlug(theme) }));
+  })();
+  return params.map((p) => ({ params: p }));
+}
+
+const metadata: PageMetadata = await (async () => {
+const { slug } = Astro.params as { slug: string };
+const theme = getThemeBySlug(slug);
+if (!theme) return {};
+const routeSlug = getThemeRouteSlug(theme);
+const og = buildOgImageMetadata({
+    title: theme.name,
+    eyebrow: "Themes",
+    description: theme.description,
+  });
+return {
+    title: `${theme.name} Theme | OPF Design Reference`,
+    description: theme.description,
+    alternates: { canonical: `/themes/${routeSlug}` },
+    openGraph: {
+      title: `${theme.name} Theme | ${site.name}`,
+      description: theme.description,
+      url: `${SITE_URL}/themes/${routeSlug}`,
+      type: "article",
+      images: og.ogImages,
+    },
+    twitter: og.twitter,
+  };
+})();
+
+const { slug } = Astro.params as { slug: string };
+const theme = getThemeBySlug(slug);
+if (!theme) return new Response(null, { status: 404 });
+const routeSlug = getThemeRouteSlug(theme);
+const colorScheme = getColorBySlug(theme.colorScheme);
+const fontScheme = getFontSchemeBySlug(theme.fontScheme);
+const defaultLayout = getLayoutBySlug(theme.references.defaultLayoutSlug);
+const references = [
+    {
+      label: "Color Scheme",
+      title: colorScheme?.name ?? theme.colorScheme,
+      slug: colorScheme ? getColorRouteSlug(colorScheme) : theme.colorScheme,
+      href: `/colors/${colorScheme ? getColorRouteSlug(colorScheme) : theme.colorScheme}`,
+      description: colorScheme?.description,
+    },
+    {
+      label: "Font Scheme",
+      title: fontScheme?.name ?? theme.fontScheme,
+      slug: fontScheme ? getFontSchemeRouteSlug(fontScheme) : theme.fontScheme,
+      href: `/font-schemes/${fontScheme ? getFontSchemeRouteSlug(fontScheme) : theme.fontScheme}`,
+      description: fontScheme?.description,
+    },
+    {
+      label: "Background Slot",
+      title: theme.background,
+      slug: theme.background,
+      description: "OPF background slot resolved from the active color scheme.",
+    },
+    {
+      label: "Dimensions",
+      title: theme.dimensions,
+      slug: theme.dimensions,
+      description: "Default slide dimensions for this theme.",
+    },
+    {
+      label: "Default Layout",
+      title: defaultLayout ? getLayoutTitle(defaultLayout) : theme.references.defaultLayoutSlug,
+      slug: theme.references.defaultLayoutSlug,
+      href: `/layouts/${theme.references.defaultLayoutSlug}`,
+      description: defaultLayout ? getLayoutDescription(defaultLayout) : undefined,
+    },
+  ];
+const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: `${theme.name} Theme`,
+    description: theme.description,
+    url: `${SITE_URL}/themes/${routeSlug}`,
+    identifier: routeSlug,
+    isPartOf: {
+      "@type": "WebSite",
+      name: site.name,
+      url: SITE_URL,
+    },
+    keywords: ["OPF", "presentation theme", "PowerPoint theme", routeSlug],
+    hasPart: references.map((reference) => ({
+      "@type": "CreativeWork",
+      name: reference.title,
+      identifier: reference.slug,
+      ...(reference.href ? { url: `${SITE_URL}${reference.href}` } : {}),
+    })),
+  };
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="pt-8 pb-16">
+        <div class="wrap">
+          <Breadcrumb
+            parent={{ href: "/themes", label: "Themes" }}
+            current={theme.name}
+          />
+
+          <article class="space-y-8">
+            <header class="space-y-4">
+              <p class="text-xs uppercase tracking-widest text-accent">
+                OPF Theme
+              </p>
+              <div class="flex flex-wrap items-center gap-3">
+                <h1 class="font-serif text-4xl text-foreground md:text-5xl">
+                  {theme.name}
+                </h1>
+                <span class="rounded-full bg-accent/10 px-3 py-1 text-xs font-medium uppercase tracking-wide text-accent">
+                  OPF
+                </span>
+              </div>
+              <p class="max-w-3xl text-lg leading-relaxed text-muted-foreground">
+                {theme.description}
+              </p>
+            </header>
+
+            <ThemeHeroPreview theme={theme} />
+
+            <section class="grid gap-6 md:grid-cols-2">
+              <div class="rounded-lg border border-border bg-card p-6">
+                <h2 class="mb-3 font-medium text-foreground">Best For</h2>
+                <ul class="space-y-2">
+                  {theme.bestFor.map((item) => (
+                    <li  class="flex gap-2 text-sm text-muted-foreground">
+                      <span class="mt-1 text-accent">-</span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div class="rounded-lg border border-border bg-card p-6">
+                <h2 class="mb-3 font-medium text-foreground">Avoid For</h2>
+                <ul class="space-y-2">
+                  {theme.avoid.map((item) => (
+                    <li  class="flex gap-2 text-sm text-muted-foreground">
+                      <span class="mt-1 text-accent">-</span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </section>
+
+            <section class="border-t border-border pt-8">
+              <div class="mb-6 flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+                <div>
+                  <h2 class="font-serif text-2xl text-foreground">
+                    Composed References
+                  </h2>
+                  <p class="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+                    These links point to the live gallery entries that represent the
+                    theme&apos;s color, font, background, and default layout choices.
+                  </p>
+                </div>
+              </div>
+              <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+                {references.map((reference) => (
+                  <ReferenceCard
+                    
+                    reference={reference}
+                  />
+                ))}
+              </div>
+            </section>
+
+            <ThemeVariants themeName={theme.name} variants={theme.variants} scheme={colorScheme} />
+
+            <section>
+              <OpfSnippet
+                dimension="themes"
+                slug={routeSlug}
+                snippet={buildThemeOpfSnippet(theme)}
+                className="min-w-0 border-t-0 pt-0"
+              />
+            </section>
+
+            <section class="rounded-lg border border-border bg-card p-6">
+              <h2 class="mb-4 font-serif text-2xl text-foreground">
+                OPF Theme Fields
+              </h2>
+              <div class="grid grid-cols-1 gap-4 text-sm sm:grid-cols-2 lg:grid-cols-4">
+                <Token label="Color Scheme" value={theme.colorScheme} />
+                <Token label="Font Scheme" value={theme.fontScheme} />
+                <Token label="Background" value={theme.background} />
+                <Token label="Dimensions" value={theme.dimensions} />
+              </div>
+            </section>
+          </article>
+        </div>
+      </main>
+      <script is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(jsonLd)}
+      />
+      <Footer />
+    
+</Base>

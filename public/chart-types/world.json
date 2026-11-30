@@ -1,0 +1,98 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+  "id": "world",
+  "name": "Map",
+  "mappings": {
+    "openxml": {
+      "element": "mapChart",
+      "composition": "extension",
+      "notes": "Office extension chart; exact extension markup is renderer-specific."
+    }
+  },
+  "group": "Map",
+  "groupSort": 12,
+  "series": 1,
+  "complexity": "simple",
+  "x-gallery": {
+    "page": "https://opf.gallery/charts/world",
+    "type": "MAP",
+    "categories": 14,
+    "seriesGroups": 1,
+    "useSecondaryCategories": false,
+    "workbookRange": "Sheet1!$A$1:$O$2",
+    "columns": [
+      "Country",
+      "Value"
+    ],
+    "dataColumns": [
+      {
+        "name": "Country",
+        "role": "categoryLabel",
+        "type": "string",
+        "position": "row0_col0"
+      },
+      {
+        "name": "Value",
+        "role": "series",
+        "type": "number",
+        "position": "row1_col0"
+      }
+    ],
+    "sampleData": {
+      "headers": [
+        "Country",
+        "Cat 1",
+        "Cat 2",
+        "Cat 3",
+        "Cat 4",
+        "Cat 5",
+        "Cat 6",
+        "Cat 7",
+        "Cat 8",
+        "Cat 9",
+        "Cat 10",
+        "Cat 11",
+        "Cat 12",
+        "Cat 13",
+        "Cat 14"
+      ],
+      "rows": [
+        [
+          "Value",
+          70305,
+          57428,
+          21551,
+          67240,
+          23875,
+          41891,
+          67104,
+          87184,
+          62487,
+          78676,
+          20308,
+          61873,
+          50668,
+          54500
+        ]
+      ]
+    },
+    "use_case": "Show location-based coverage, concentration, or regional performance.",
+    "data_requirements": "1 series, 14 categories, flat category/series workbook",
+    "recommended_color_schemes": [
+      "corporate-trust",
+      "growth-and-nature"
+    ],
+    "when_to_use": "Use when geography is central to the decision or story.",
+    "when_to_avoid": "Avoid when the ranking matters more than the geographic pattern.",
+    "best_practices": [
+      "Use clear region labels or legends",
+      "Normalize values when comparing differently sized regions",
+      "Call out the business implication of the geography"
+    ],
+    "pagePreview": {
+      "src": "https://opf.gallery/media/chart-previews/world.24172ab9cc1b.png",
+      "vectorSrc": "https://opf.gallery/media/chart-previews/world.137b61fa46dd.svg"
+    },
+    "pageDescription": "Map is an OPF map chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
+  }
+}

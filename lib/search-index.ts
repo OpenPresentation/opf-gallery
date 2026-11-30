@@ -1,0 +1,119 @@
+import { galleryBrand as site } from "./gallery-site.mjs";
+import { referenceDimensions } from "@/lib/reference-dimensions";
+import {
+  getCatalogItemRouteSlug,
+  CATALOG_API_VERSION,
+} from "@/lib/reference-data";
+import { getAllArticles } from "@/lib/articles";
+
+export interface SearchRecord {
+  /** Display title, e.g. "Hero Split" or an article headline. */
+  title: string;
+  /** Site-relative href, e.g. "/layouts/hero-split". */
+  href: string;
+  /** Group label shown next to the result, e.g. "Layouts" or "How-to". */
+  group: string;
+  /** Short supporting text. */
+  description: string;
+  /** Extra match terms (tags, slug) not shown in the UI. */
+  keywords: string;
+}
+
+export interface SearchIndex {
+  version: string;
+  records: SearchRecord[];
+}
+
+const DESCRIPTION_MAX = 140;
+
+function truncate(value: string | undefined | null): string {
+  const text = (value ?? "").replace(/\s+/g, " ").trim();
+  if (text.length <= DESCRIPTION_MAX) return text;
+  return `${text.slice(0, DESCRIPTION_MAX - 1)}…`;
+}
+
+function titleForItem(item: {
+  label?: string;
+  name?: string;
+  title?: string;
+  style?: string;
+  slug?: string;
+  id?: string;
+}): string {
+  return item.label ?? item.name ?? item.title ?? item.style ?? getCatalogItemRouteSlug(item);
+}
+
+function keywordsForItem(item: { tags?: string[]; id?: string; slug?: string }): string {
+  return [getCatalogItemRouteSlug(item), ...(item.tags ?? [])].join(" ");
+}
+
+export function buildSearchIndex(): SearchIndex {
+  const records: SearchRecord[] = [];
+
+  for (const dimension of referenceDimensions) {
+    records.push({
+      title: dimension.name,
+      href: dimension.pagePath,
+      group: "Dimensions",
+      description: truncate(dimension.description),
+      keywords: dimension.slug,
+    });
+
+    // Legacy items (e.g. the four curated font-scheme slugs) still have live
+    // detail pages, so they belong in search alongside the canonical catalog.
+    const legacyItems = "legacyItems" in dimension ? dimension.legacyItems : [];
+
+    for (const item of [...dimension.items, ...legacyItems]) {
+      const candidate = item as {
+        label?: string;
+        name?: string;
+        title?: string;
+        style?: string;
+        slug?: string;
+        id?: string;
+        tags?: string[];
+        summary?: string;
+        description?: string;
+      };
+
+      records.push({
+        title: titleForItem(candidate),
+        href: `${dimension.pagePath}/${getCatalogItemRouteSlug(candidate)}`,
+        group: dimension.name,
+        description: truncate(candidate.summary ?? candidate.description),
+        keywords: keywordsForItem(candidate),
+      });
+    }
+  }
+
+  for (const article of getAllArticles()) {
+    records.push({
+      title: article.title,
+      href: `/how-to/${article.slug}`,
+      group: "How-to",
+      description: truncate(article.description),
+      keywords: [article.slug, ...article.tags].join(" "),
+    });
+  }
+
+  records.push({
+    title: "How it works",
+    href: "/docs",
+    group: "Docs",
+    description: `How to browse the OPF catalog, publish an organization collection at ${site.host}, and use the editor and JSON endpoints.`,
+    keywords: "docs documentation about",
+  });
+
+  records.push({
+    title: "API & registry reference",
+    href: "/docs/api",
+    group: "Docs",
+    description: "JSON endpoints, the OPF registry format, llms.txt, and the stable-slug contract.",
+    keywords: "api registry json llms openapi endpoints",
+  });
+
+  return {
+    version: CATALOG_API_VERSION,
+    records,
+  };
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-language/v1",
+  "id": "bulgarian",
+  "name": "Bulgarian",
+  "code": "BUL",
+  "bcp47": "bg",
+  "ooxmlLang": "bg-BG",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "fontScheme": "aptos",
+  "googleFontScheme": "noto-sans",
+  "x-gallery": {
+    "page": "https://opf.gallery/languages/bulgarian"
+  }
+}

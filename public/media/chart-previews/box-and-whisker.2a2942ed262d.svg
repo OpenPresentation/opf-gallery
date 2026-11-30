@@ -1,0 +1,51 @@
+<svg aria-label="Box &amp; Whisker" aria-roledescription="slide" height="720" role="group" viewBox="33.6 86.92 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#011842" height="682.2" opacity="1" width="1212.8" x="33.6" y="86.92"/>
+<g><g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="236.896" xml:space="preserve" y="645.2">North</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="512.754" xml:space="preserve" y="645.2">South</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="788.613" xml:space="preserve" y="645.2">East</text></g>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="1064.471" xml:space="preserve" y="645.2">West</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="98.967" x2="1202.4" y1="622.4" y2="622.4"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="91.967" xml:space="preserve" y="630.2">0</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="98.967" x2="1202.4" y1="541.648" y2="541.648"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="91.967" xml:space="preserve" y="549.448">10</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="98.967" x2="1202.4" y1="460.896" y2="460.896"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="91.967" xml:space="preserve" y="468.696">20</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="98.967" x2="1202.4" y1="380.144" y2="380.144"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="91.967" xml:space="preserve" y="387.944">30</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="98.967" x2="1202.4" y1="299.392" y2="299.392"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="91.967" xml:space="preserve" y="307.192">40</text></g>
+<line stroke="#434343" stroke-width="1.333" x1="98.967" x2="1202.4" y1="218.64" y2="218.64"/>
+<g><text fill="#B1B1B1" font-family="Intos, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="91.967" xml:space="preserve" y="226.44">50</text></g>
+<line stroke="#595959" stroke-width="1.333" x1="98.967" x2="98.967" y1="218.64" y2="622.4"/>
+<line stroke="#595959" stroke-width="1.333" x1="98.967" x2="1202.4" y1="622.4" y2="622.4"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="236.896" x2="236.896" y1="412.445" y2="432.633"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="236.896" x2="236.896" y1="483.103" y2="509.347"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="202.414" x2="271.379" y1="412.445" y2="412.445"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="202.414" x2="271.379" y1="509.347" y2="509.347"/>
+<rect fill="#3189C3" height="50.47" width="137.929" x="167.932" y="432.633"/>
+<line stroke="#FFFFFF" stroke-width="1.333" x1="167.932" x2="305.861" y1="460.896" y2="460.896"/>
+<path d="M 233.563 442.758 L 240.23 449.425 M 233.563 449.425 L 240.23 442.758" fill="none" stroke="#FFFFFF" stroke-width="1.333"/>
+<circle cx="236.896" cy="259.016" fill="#3189C3" r="4" stroke="#3189C3" stroke-width="1"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="512.754" x2="512.754" y1="339.768" y2="376.106"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="512.754" x2="512.754" y1="434.652" y2="477.046"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="478.272" x2="547.237" y1="339.768" y2="339.768"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="478.272" x2="547.237" y1="477.046" y2="477.046"/>
+<rect fill="#3189C3" height="58.545" width="137.929" x="443.79" y="376.106"/>
+<line stroke="#FFFFFF" stroke-width="1.333" x1="443.79" x2="581.719" y1="408.407" y2="408.407"/>
+<path d="M 509.421 403.728 L 516.088 410.395 M 509.421 410.395 L 516.088 403.728" fill="none" stroke="#FFFFFF" stroke-width="1.333"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="788.613" x2="788.613" y1="468.971" y2="493.197"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="788.613" x2="788.613" y1="531.554" y2="549.723"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="754.13" x2="823.095" y1="468.971" y2="468.971"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="754.13" x2="823.095" y1="549.723" y2="549.723"/>
+<rect fill="#3189C3" height="38.357" width="137.929" x="719.648" y="493.197"/>
+<line stroke="#FFFFFF" stroke-width="1.333" x1="719.648" x2="857.577" y1="509.347" y2="509.347"/>
+<path d="M 785.279 512.07 L 791.946 518.737 M 785.279 518.737 L 791.946 512.07" fill="none" stroke="#FFFFFF" stroke-width="1.333"/>
+<circle cx="788.613" cy="598.174" fill="#3189C3" r="4" stroke="#3189C3" stroke-width="1"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="1064.471" x2="1064.471" y1="291.317" y2="355.918"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="1064.471" x2="1064.471" y1="479.065" y2="541.648"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="1029.989" x2="1098.953" y1="291.317" y2="291.317"/>
+<line stroke="#3189C3" stroke-width="1.333" x1="1029.989" x2="1098.953" y1="541.648" y2="541.648"/>
+<rect fill="#3189C3" height="123.147" width="137.929" x="995.506" y="355.918"/>
+<line stroke="#FFFFFF" stroke-width="1.333" x1="995.506" x2="1133.435" y1="428.595" y2="428.595"/>
+<path d="M 1061.138 416.514 L 1067.804 423.18 M 1061.138 423.18 L 1067.804 416.514" fill="none" stroke="#FFFFFF" stroke-width="1.333"/></g>
+</svg>

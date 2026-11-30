@@ -1,0 +1,134 @@
+---
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+// Ported from the Next.js page app/image-treatments/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { Image, Layers, ScanLine } from "lucide-react";
+import { CatalogItemActions } from "@/components/catalog-item-actions";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { ImageTreatmentPreview } from "@/components/image-treatment-preview";
+import { SlideCard } from "@/components/slide-card";
+import {
+  imageTreatmentBestPractices,
+  imageTreatmentItems,
+} from "@/lib/reference-data";
+
+const metadata: PageMetadata = {
+  title: "Image Treatments | OPF Image Reference",
+  description:
+    "Browse OPF image treatment patterns for presentations, including full-bleed images, overlays, crops, masks, captions, and image-backed slide designs.",
+  keywords: [
+    "OPF image treatments",
+    "presentation image treatments",
+    "full bleed slide image",
+    "PowerPoint image overlays",
+    "presentation photography guidance",
+  ],
+  alternates: { canonical: "/image-treatments" },
+  openGraph: {
+    title: "Image Treatments | OPF Image Reference",
+    description:
+      "Image placement, crop, overlay, mask, caption, and filter patterns for OPF presentation slides.",
+    url: `${site.origin}/image-treatments`,
+    type: "website",
+  },
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <div class="wrap">
+          <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-end">
+            <div class="max-w-3xl">
+              <p class="mb-2 text-sm uppercase tracking-widest text-accent">
+                Image Treatments
+              </p>
+              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
+                Make Presentation Images Behave Like Design Choices
+              </h1>
+              <p class="text-lg leading-relaxed text-muted-foreground">
+                Image Treatments define how OPF slides place, crop, frame, caption,
+                and layer photography or screenshots. Use them to choose the right
+                visual behavior before a deck is rendered.
+              </p>
+            </div>
+
+            <aside class="rounded-lg border border-border bg-card p-5">
+              <div class="mb-4 flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <Image className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-foreground">
+                    {imageTreatmentItems.length} image treatments
+                  </p>
+                  <p class="text-xs text-muted-foreground">
+                    Placement, crop, overlay, and filter patterns
+                  </p>
+                </div>
+              </div>
+            </aside>
+          </section>
+
+          <section aria-labelledby="image-treatments-catalog-heading">
+            <h2 id="image-treatments-catalog-heading" class="sr-only">
+              Image Treatment Catalog
+            </h2>
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              {imageTreatmentItems.map((treatment) => (
+                <div >
+                <a
+                  href={`/image-treatments/${treatment.slug}`}
+                  class="group block"
+                >
+                  <SlideCard
+                    title={treatment.name}
+                    description={treatment.description}
+                    tags={[treatment.bestFitContentType.split(",")[0]]}
+                  >
+                    <ImageTreatmentPreview treatment={treatment} />
+                  </SlideCard>
+                </a>
+                <CatalogItemActions dimension="image-treatments" slug={treatment.slug} />
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section class="mt-16 rounded-lg bg-muted/30 p-8">
+            <div class="mb-6 flex items-center justify-between gap-4">
+              <h2 class="font-serif text-2xl text-foreground">
+                Image Treatment Rules
+              </h2>
+              <div class="flex gap-2 text-accent">
+                <Layers className="h-4 w-4" aria-hidden="true" />
+                <ScanLine className="h-4 w-4" aria-hidden="true" />
+              </div>
+            </div>
+            <div class="grid gap-6 md:grid-cols-4">
+              {imageTreatmentBestPractices.map((practice, index) => (
+                <article  class="flex gap-3">
+                  <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs text-accent">
+                    {index + 1}
+                  </span>
+                  <div>
+                    <h3 class="mb-1 font-medium text-foreground">
+                      {practice.title}
+                    </h3>
+                    <p class="text-sm leading-relaxed text-muted-foreground">
+                      {practice.description}
+                    </p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        </div>
+      </main>
+      <Footer />
+    
+</Base>

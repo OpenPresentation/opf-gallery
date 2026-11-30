@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "segoe-ui-regular",
+  "name": "Segoe UI Regular",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "he"
+  ],
+  "major": "Segoe UI",
+  "minor": "Segoe UI",
+  "textSample": "זה כתוב בגופן Segoe UI",
+  "type": "sans-serif",
+  "description": "Segoe UI Regular is the default OPF font scheme for Hebrew presentations, using Segoe UI for both headings and body text. It ships with Windows and draws Hebrew at about the size of the Latin text beside it.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/segoe-ui-regular",
+    "heading": "Segoe UI",
+    "body": "Segoe UI",
+    "style": "Segoe UI",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "זה כתוב בגופן Segoe UI",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Segoe UI\", \"Noto Sans Hebrew\", sans-serif",
+    "bodyStack": "\"Segoe UI\", \"Noto Sans Hebrew\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Hebrew typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

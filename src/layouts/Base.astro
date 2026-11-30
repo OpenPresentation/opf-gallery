@@ -1,0 +1,57 @@
+---
+// The site shell (was app/layout.tsx): document head from the page's metadata (lib/metadata.ts resolves it as Next.js
+// did), the self-hosted site fonts with their preloads, and the optional Cloudflare Web Analytics beacon.
+import "../styles/globals.css";
+import frauncesItalic from "../fonts/fraunces-latin-wght-italic.woff2?url";
+import frauncesNormal from "../fonts/fraunces-latin-wght-normal.woff2?url";
+import inter from "../fonts/inter-latin-wght-normal.woff2?url";
+import interTight from "../fonts/inter-tight-latin-wght-normal.woff2?url";
+import jetbrainsMono from "../fonts/jetbrains-mono-latin-wght-normal.woff2?url";
+import { cfBeaconToken } from "@/lib/analytics";
+import { resolveMetadata, THEME_COLOR, type PageMetadata } from "@/lib/metadata";
+
+interface Props {
+  metadata?: PageMetadata;
+  /** robots noindex, as Next.js sent on its not-found page. */
+  noindex?: boolean;
+}
+
+const tags = resolveMetadata(Astro.props.metadata ?? {});
+const fontPreloads = [frauncesItalic, frauncesNormal, inter, interTight, jetbrainsMono];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {Astro.props.noindex ? <meta name="robots" content="noindex" /> : null}
+    {fontPreloads.map((href) => <link rel="preload" href={href} as="font" crossorigin="" type="font/woff2" />)}
+    <meta name="theme-color" content={THEME_COLOR} />
+    {
+      tags.map((tag) =>
+        tag.tag === "title" ? (
+          <title>{tag.text}</title>
+        ) : tag.tag === "link" ? (
+          <link rel={tag.rel} href={tag.href} />
+        ) : (
+          <meta name={tag.name} property={tag.property} content={tag.content} />
+        ),
+      )
+    }
+    <slot name="head" />
+  </head>
+  <body class="font-sans">
+    <slot />
+    {
+      cfBeaconToken ? (
+        <script
+          is:inline
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: cfBeaconToken })}
+        />
+      ) : null
+    }
+  </body>
+</html>

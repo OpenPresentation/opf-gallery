@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "miriam",
+  "name": "Miriam",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "he"
+  ],
+  "major": "Miriam",
+  "minor": "Miriam",
+  "textSample": "זה נכתב בגופן מרים",
+  "type": "sans-serif",
+  "description": "Miriam is a sans serif OPF font scheme for complex script presentations, using Miriam for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/miriam",
+    "heading": "Miriam",
+    "body": "Miriam",
+    "style": "Miriam",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "זה נכתב בגופן מרים",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Miriam\", sans-serif",
+    "bodyStack": "\"Miriam\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Hebrew typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

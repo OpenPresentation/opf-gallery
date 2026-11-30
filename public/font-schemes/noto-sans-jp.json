@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-jp",
+  "name": "Noto Sans JP",
+  "app": "google-slides",
+  "scriptGroup": "eastAsian",
+  "languages": [
+    "ja"
+  ],
+  "major": "Noto Sans JP",
+  "minor": "Noto Sans JP",
+  "textSample": "これは美しいです",
+  "type": "sans-serif",
+  "description": "Noto Sans JP is a sans serif OPF font scheme for East Asian presentations, using Noto Sans JP for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-jp",
+    "heading": "Noto Sans JP",
+    "body": "Noto Sans JP",
+    "style": "Noto Sans JP",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "East Asian",
+    "sampleText": "これは美しいです",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans JP\", sans-serif",
+    "bodyStack": "\"Noto Sans JP\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans JP",
+      "Noto Sans JP"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource-variable/noto-sans-jp@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Decks that need reliable Japanese rendering in PowerPoint.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

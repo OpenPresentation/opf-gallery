@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-language/v1",
+  "id": "punjabi-gurmukhi",
+  "name": "Punjabi (Gurmukhi)",
+  "code": "PAN",
+  "bcp47": "pa-Guru",
+  "ooxmlLang": "pa-IN",
+  "script": "Guru",
+  "direction": "ltr",
+  "fontScheme": "nirmala-ui",
+  "googleFontScheme": "noto-sans-gurmukhi",
+  "x-gallery": {
+    "page": "https://opf.gallery/languages/punjabi-gurmukhi"
+  }
+}

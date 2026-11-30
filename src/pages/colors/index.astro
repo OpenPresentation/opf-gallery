@@ -1,0 +1,113 @@
+---
+// Ported from the Next.js page app/colors/page.tsx (D-59).
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import { ChartSeriesColors } from "@/components/chart-series-colors";
+import { ColorSchemesBrowser } from "@/components/color-schemes-browser";
+import { Header } from "@/components/header";
+import Footer from "@/src/components/Footer.astro";
+import {
+  colorBestPractices,
+  colorPalettes,
+  getColorAccentSwatches,
+  getColorRouteSlug,
+} from "@/lib/reference-data";
+
+const metadata: PageMetadata = {
+  alternates: { canonical: "/colors" },
+  title: "Color Schemes | OPF Presentation Design Reference",
+  description:
+    "Browse OPF color schemes for professional presentations. Compare palettes by mood, industry fit, and accessibility guidance.",
+  keywords: [
+    "presentation colors",
+    "PowerPoint color schemes",
+    "slide design colors",
+    "corporate colors",
+    "presentation color schemes",
+  ],
+};
+
+---
+
+<Base metadata={metadata}>
+
+      <Header client:load />
+      <main class="py-8">
+        <section>
+          <div class="wrap">
+            <div class="mb-12 max-w-3xl">
+              <p class="text-sm uppercase tracking-widest text-accent mb-2">
+                Color Schemes
+              </p>
+              <h1 class="font-serif text-4xl md:text-5xl text-foreground mb-6 text-balance">
+                Set the Emotional Tone
+              </h1>
+              <p class="text-lg text-muted-foreground leading-relaxed">
+                Browse {colorPalettes.length} OPF color schemes that align with
+                your message, audience, and presentation context. Each scheme has
+                stable tokens for humans and AI agents to reference.
+              </p>
+            </div>
+
+            <ColorSchemesBrowser client:load
+              palettes={colorPalettes}
+            />
+
+            {/* Color Psychology Section */}
+            <div class="border-t border-border pt-16 mb-16">
+              <h2 class="font-serif text-3xl text-foreground mb-8">
+                Color Psychology
+              </h2>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                {colorPalettes.map((palette) => (
+                  <article  class="flex gap-4">
+                    <div class="flex-shrink-0">
+                      <div
+                        class="w-12 h-12 rounded-full"
+                        style={{ backgroundColor: getColorAccentSwatches(palette)[1]?.hex ?? palette.accent1 }}
+                      />
+                    </div>
+                    <div>
+                      <h3 class="font-medium text-foreground mb-1">
+                        {palette.name}
+                      </h3>
+                      <p class="text-sm text-muted-foreground leading-relaxed">
+                        {palette.psychology}
+                      </p>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </div>
+
+            <ChartSeriesColors heading="Chart series colors" className="mb-16" />
+
+            {/* Color Tips */}
+            <div class="bg-muted/30 rounded-lg p-8">
+              <h2 class="font-serif text-2xl text-foreground mb-6">
+                Color Best Practices
+              </h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                {colorBestPractices.map((tip, index) => (
+                  <div  class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-accent/10 text-accent text-xs flex items-center justify-center flex-shrink-0 mt-0.5">
+                      {index + 1}
+                    </span>
+                    <div>
+                      <h3 class="font-medium text-foreground mb-1">
+                        {tip.title}
+                      </h3>
+                      <p class="text-sm text-muted-foreground">
+                        {tip.description}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    
+</Base>

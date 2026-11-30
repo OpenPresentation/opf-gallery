@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "noto-sans-hebrew",
+  "name": "Noto Sans Hebrew",
+  "app": "google-slides",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "he"
+  ],
+  "major": "Noto Sans Hebrew",
+  "minor": "Noto Sans Hebrew",
+  "textSample": "זה ספר יפהפה",
+  "type": "sans-serif",
+  "description": "Noto Sans Hebrew is a sans serif OPF font scheme for complex script presentations, using Noto Sans Hebrew for both headings and body text.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/noto-sans-hebrew",
+    "heading": "Noto Sans Hebrew",
+    "body": "Noto Sans Hebrew",
+    "style": "Noto Sans Hebrew",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "זה ספר יפהפה",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Noto Sans Hebrew\", sans-serif",
+    "bodyStack": "\"Noto Sans Hebrew\", sans-serif",
+    "license": "Open Font License via Google Fonts; system fallback supported in PowerPoint.",
+    "webFontFamilies": [
+      "Noto Sans Hebrew",
+      "Noto Sans Hebrew"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource-variable/noto-sans-hebrew@5.3.0"
+    ],
+    "readabilityScore": 9,
+    "scope": "system",
+    "sourceApp": "google-slides",
+    "whenToUse": "Multilingual decks that need reliable Hebrew typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}

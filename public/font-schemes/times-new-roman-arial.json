@@ -1,0 +1,41 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "times-new-roman-arial",
+  "name": "Times New Roman and Arial",
+  "app": "powerpoint",
+  "scriptGroup": "complexScript",
+  "languages": [
+    "ar",
+    "fa",
+    "ur",
+    "ps",
+    "pa-Arab"
+  ],
+  "major": "Times New Roman",
+  "minor": "Arial",
+  "textSample": "نص واضح بحجم النص اللاتيني",
+  "type": "sans-serif",
+  "description": "Times New Roman and Arial is the default OPF font scheme for Arabic, Persian, Urdu, Pashto and Punjabi (Shahmukhi) presentations, using Times New Roman for headings with Arial for body text, as PowerPoint's Office theme does for the Arabic script. Both ship with Windows and Office and draw Arabic at about the size of the Latin text beside it.",
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/times-new-roman-arial",
+    "heading": "Times New Roman",
+    "body": "Arial",
+    "style": "Times New Roman and Arial",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Complex script",
+    "sampleText": "نص واضح بحجم النص اللاتيني",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Times New Roman\", \"Noto Naskh Arabic\", serif",
+    "bodyStack": "\"Arial\", \"Noto Naskh Arabic\", sans-serif",
+    "license": "System font; availability and use follow the installed operating system or Microsoft Office font license.",
+    "webFontFamilies": [],
+    "webFontUrl": null,
+    "webFontPackages": [],
+    "readabilityScore": 8,
+    "scope": "system",
+    "sourceApp": "powerpoint",
+    "whenToUse": "Multilingual decks that need reliable Arabic, Persian, Urdu, Pashto, Punjabi (Shahmukhi) typography.",
+    "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+  }
+}
