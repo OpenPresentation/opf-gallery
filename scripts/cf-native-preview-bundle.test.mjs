@@ -40,22 +40,23 @@ function stages(layout, mode) {
 	writeRealSource(source, layout);
 	const plan = path.join(root, "plan.json");
 	fs.writeFileSync(plan, JSON.stringify(previewPlan(site, head)));
-	const cli = (...args) => run(source, SCRIPT, args, { CF_FAKE_GITHUB_REPO: source });
+	const cli = (...args) => run(root, SCRIPT, args, { CF_FAKE_GITHUB_REPO: source });
 	const production = mode === "production";
 	const buildConfig = production ? ".cf-production-build.json" : ".cf-preview-build.json";
-	const artifact = path.join(root, production ? "production-artifact" : "preview-artifact");
+	const artifactDir = production ? "production-artifact" : "preview-artifact";
+	const artifact = path.join(root, artifactDir);
 	const upload = path.join(root, "upload.json");
 	try {
-		assert.equal(cli("layout", ".").trim(), layout);
-		cli(production ? "production-build-config" : "build-config", ".", buildConfig);
+		assert.equal(cli("layout", "source").trim(), layout);
+		cli(production ? "production-build-config" : "build-config", "source", path.join("source", buildConfig));
 		const bundled = run(source, WRANGLER, ["deploy", "--dry-run", "--config", buildConfig, "--outdir", ".cf-preview-bundle"]);
 		assert.match(bundled, /--dry-run: exiting now/);
 		const bundle = fs.readdirSync(path.join(source, ".cf-preview-bundle")).sort();
-		cli(production ? "seal-production" : "seal", ".", artifact, plan);
+		cli(production ? "seal-production" : "seal", "source", artifactDir, "plan.json");
 		const manifest = JSON.parse(fs.readFileSync(path.join(artifact, "manifest.json"), "utf8"));
-		cli("verify", artifact, head, ...(production ? ["production"] : []));
-		if (production) cli("production-config", artifact, upload, head);
-		else cli("upload-config", artifact, head, upload);
+		cli("verify", artifactDir, head, ...(production ? ["production"] : []));
+		if (production) cli("production-config", artifactDir, "upload.json", head);
+		else cli("upload-config", artifactDir, head, "upload.json");
 		const config = JSON.parse(fs.readFileSync(upload, "utf8"));
 		// The uploader's exact arguments, as a dry run (production: `wrangler deploy --no-bundle`; Preview: `wrangler
 		// preview`, whose upload configuration is the same no-bundle one, checked here with `wrangler deploy --dry-run`).
