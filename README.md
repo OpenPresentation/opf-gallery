@@ -26,7 +26,7 @@ Open http://localhost:4322 to preview the built Worker. The public origin contro
 
 - **Browse the defaults.** Themes, layouts, color schemes and font schemes come from the pinned `@openpresentation/gallery` release. Their published JSON and SVG previews are checked into this repository.
 - **Extend the defaults.** Edit [collection/catalog.json](collection/catalog.json) to add organization design records. Reference their IDs from a deck in [collection/decks](collection/decks). The build validates the decks, embeds the records they use, and publishes previews and OPF downloads at `/collection`.
-- **Host it yourself.** Publish a dedicated build on your own Cloudflare account and domain. The [hosting guide](docs/cloudflare.md) covers Worker configuration, dry runs and deployment.
+- **Host it yourself.** Publish a dedicated build on your own Cloudflare account and domain. The [hosting guide](docs/cloudflare.md#self-hosting-a-dedicated-instance) covers Worker configuration, dry runs, the first deployment and domain setup.
 - **Have a gallery hosted for you.** Dedicated managed installations use the same code and file format. The [hosting options](docs/hosting.md) explain how to request an installation, who controls content and infrastructure, and which publishing features are planned.
 
 ## Public interfaces
