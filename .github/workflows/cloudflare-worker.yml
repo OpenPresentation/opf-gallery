@@ -18,6 +18,7 @@ on:
       - "wrangler.jsonc"
       - "astro.config.mjs"
       - "cloudflare/**"
+      - "collection/**"
       - "scripts/cf-*.mjs"
       - "src/**"
       - "lib/**"

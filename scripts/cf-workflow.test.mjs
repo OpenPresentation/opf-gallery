@@ -286,6 +286,16 @@ test("separate two-OS controls are narrowly scoped, read-only and can wake nativ
  assert.ok(native.on.workflow_run.workflows.includes(controls.name));assert.ok(!native.on.workflow_run.workflows.includes(native.name));
 });
 
+test("collection-only changes select the Worker PR build and the production validation workflow", () => {
+	const worker = workflow("cloudflare-worker.yml");
+	for (const file of ["collection/catalog.json", "collection/decks/new-example.opf.json"]) {
+		assert.ok(worker.on.pull_request.paths.some((pattern) => path.posix.matchesGlob(file, pattern)), file);
+		assert.ok(validate.on.push.paths.some((pattern) => path.posix.matchesGlob(file, pattern)), file);
+	}
+	assert.deepEqual(validate.on.push.branches, ["main"]);
+	assert.ok(production.on.workflow_run.workflows.includes(validate.name));
+});
+
 // A change to the trusted pipeline must reach production through its own merge: Validate runs on the push to main and
 // wakes the production deploy, which then runs the changed scripts on unchanged content.
 const PIPELINE_PATHS = [
