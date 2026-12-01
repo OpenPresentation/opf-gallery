@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import { SITE_URL as galleryOrigin } from "../../lib/gallery-site.mjs";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import fontSchemes from "../../data/font-schemes.json";
 import themes from "../../data/themes.json";
@@ -97,4 +99,37 @@ test("language samples apply their actual scheme roles and preserve writing dire
     await page.setViewportSize({ width: 390, height: 844 });
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   }
+});
+
+test("an organization collection deck keeps its palette through download and editor handoff", async ({ page, request }) => {
+  await page.goto("/collection");
+  const card = page.getByRole("article").filter({ has: page.getByRole("heading", { name: "Field notes", exact: true }) });
+  const preview = card.getByRole("img", { name: "First slide of Field notes" });
+  await expect(preview).toBeVisible();
+  await expect.poll(() => preview.evaluate(image => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+
+  const catalogLink = page.getByRole("link", { name: "download the design records" });
+  await expect(catalogLink).toHaveAttribute("href", "/collection/catalog.json");
+  const catalogResponse = await request.get("/collection/catalog.json");
+  expect(catalogResponse.ok()).toBe(true);
+  const catalog = await catalogResponse.json();
+  expect(catalog.source).toBe(new URL("/collection/catalog.json", galleryOrigin).href);
+  expect(catalog.colorSchemes.estuary).toBeDefined();
+
+  const downloadLink = card.getByRole("link", { name: "Download OPF" });
+  const downloading = page.waitForEvent("download");
+  await downloadLink.click();
+  const download = await downloading;
+  expect(download.suggestedFilename()).toBe("field-notes.opf.json");
+  const deck = JSON.parse(await readFile((await download.path())!, "utf8"));
+  expect(deck.design.colorScheme).toBe("organization:estuary");
+  expect(deck.catalogs.organization.source).toBe(catalog.source);
+  expect(deck.catalogs.organization.colorSchemes.estuary).toEqual(catalog.colorSchemes.estuary);
+
+  await card.getByRole("link", { name: "Open in editor" }).click();
+  await expect(page).toHaveURL(/\/editor#opf=/);
+  const editor = page.frameLocator('iframe[title="OPF visual presentation editor"]');
+  await expect(editor.locator("#document-name")).toHaveValue(deck.name, { timeout: 30_000 });
+  await expect(editor.locator("#preview svg")).toBeVisible();
+  expect(JSON.parse(await editor.locator("#json").inputValue())).toEqual(deck);
 });
