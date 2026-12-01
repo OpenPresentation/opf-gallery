@@ -546,7 +546,7 @@ export async function resolvePlan(site, explicitRequest, metadata = github, env 
 }
 export function prepareBuildConfiguration(site, root) {
 	const c = configuration(site, root);
-	const dir = path.join(root, ".cf-preview-entry");
+	const dir = path.resolve(root, ".cf-preview-entry");
 	fs.mkdirSync(dir, { recursive: true });
 	const original = JSON.stringify("../" + site.entry);
 	fs.writeFileSync(path.join(dir, "worker.mjs"), `export { default } from ${original};\nexport * from ${original};\n`);
