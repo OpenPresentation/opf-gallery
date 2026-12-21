@@ -6,15 +6,15 @@ export function AgentsSection() {
       <div className="wrap">
         <div>
           <h2>For developers and agents</h2>
-          <p>Fetch the same catalog as JSON. Use the IDs in an Open Presentation Format file and export it with the OPF CLI.</p>
+          <p>Fetch the same timeline as JSON. Add your milestones and export to PowerPoint.</p>
           <a href="/docs/api">API reference</a>
-          <a href="/llms.txt">Discovery index</a>
+          <a href="/llms.txt">Agent index</a>
+          <a href="https://github.com/OpenPresentation/opf/blob/main/packages/cli/README.md#drawing-and-powerpoint">CLI setup</a>
         </div>
-        <pre className="codeblock" tabIndex={0} aria-label="Example commands"><code>{`curl ${site.origin}/api/themes.json
-curl ${site.origin}/api/color-schemes.json
-curl ${site.origin}/api/narratives.json
+        <pre className="codeblock" tabIndex={0} aria-label="Download and export a timeline"><code>{`# Requires curl, jq and OPF with PPTX support
+curl -fsS ${site.origin}/registry/layouts/timeline.json \\
+  | jq -r '.opf[0].source' > deck.opf.json
 
-# Export your local presentation
 opf convert deck.opf.json deck.pptx`}</code></pre>
       </div>
     </section>

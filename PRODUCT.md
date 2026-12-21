@@ -1,6 +1,8 @@
 # OPF Gallery
 
-The public gallery gives people a way to learn from a finished presentation and reuse its design. A visitor can inspect the layout, colors and typography, open the example in a browser editor, and carry the OPF file into another tool. Stable JSON endpoints give agents and software access to the same material.
+Find a slide. Make it yours. Pick a layout, add your content and save an editable deck. Developers and AI agents can fetch the same layout as JSON.
+
+[Positioning, ideal customer profiles and StoryBrand messaging](docs/positioning.md)
 
 ## The default collection
 

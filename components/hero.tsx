@@ -1,3 +1,4 @@
+import { buildEditorUrl } from "@/lib/opf-links";
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 
@@ -48,11 +49,11 @@ export function Hero({ palettes }: { palettes: CoverPalette[] }) {
   return (
     <section className="hero wrap">
       <div className="intro">
-        <h1>One slide,<br />many ways.</h1>
-        <p>Explore presentation designs for Open Presentation Format. Change one choice at a time.</p>
+        <h1>Find a slide.<br />Make it yours.</h1>
+        <p>Pick a layout. Add your content. Save a deck you can reuse.</p>
         <div className="hero-cta">
-          <a className="primary-link" href="#themes">Browse themes</a>
-          <a href="#agents">For developers</a>
+          <a className="primary-link" href="/layouts">Browse layouts</a>
+          <a href={buildEditorUrl("layouts", "timeline")}>Edit a timeline</a>
         </div>
       </div>
       <div className="studio">

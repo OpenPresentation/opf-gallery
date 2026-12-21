@@ -55,3 +55,20 @@ test("All layout samples switch between the generated preview and the matching r
   await toggle.uncheck();
   await expect(page.locator("#layouts .diagram img:visible")).toHaveCount(12);
 });
+
+test("the homepage opens the timeline offered to developers as an editable slide", async ({ page, request }) => {
+  await page.goto("/");
+  await expect(page.getByRole("link", { name: "Browse layouts" })).toHaveAttribute("href", "/layouts");
+  const path = "/registry/layouts/timeline.json";
+  await expect(page.locator("#agents .codeblock")).toContainText(path);
+  const record = await (await request.get(path)).json();
+  const slide = JSON.parse(record.opf[0].source).slides[0];
+  expect(slide.layout).toBe("timeline");
+  await page.getByRole("link", { name: "Edit a timeline" }).click();
+  const frame = page.frameLocator('iframe[title="OPF visual presentation editor"]');
+  const title = frame.locator('#preview [data-canvas-target][data-opf-path="slides.0.title"]');
+  await expect(title).toContainText(slide.title, { timeout: 20_000 });
+  await title.click();
+  await page.keyboard.type("Roadmap");
+  await expect(frame.locator("#preview")).toContainText("Roadmap");
+});

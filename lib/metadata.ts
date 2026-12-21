@@ -40,9 +40,9 @@ export interface PageMetadata {
   };
 }
 
-const SITE_TITLE = `${site.name} — The reference catalog for presentation design choices`;
+const SITE_TITLE = `${site.name} — Editable slide layouts and themes`;
 const SITE_DESCRIPTION =
-  "The public reference catalog for OPF design choices. Browse layouts, color schemes, font schemes, narratives, charts, and more. Free and open, built for humans and AI agents.";
+  "Find a slide you can reuse. Edit a layout in your browser, save an OPF deck or fetch the same example as JSON for your AI agent.";
 
 /** The root layout's metadata of the Next.js site (app/layout.tsx). */
 export const siteMetadata: PageMetadata = {
@@ -60,7 +60,7 @@ export const siteMetadata: PageMetadata = {
   twitter: {
     card: "summary_large_image",
     title: SITE_TITLE,
-    description: "The free reference catalog for OPF design choices, built for humans and AI agents.",
+    description: SITE_DESCRIPTION,
   },
 };
 

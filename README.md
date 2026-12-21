@@ -1,6 +1,8 @@
 # OPF Gallery
 
-OPF Gallery is an open-source website for browsing presentation designs and sharing editable Open Presentation Format decks. Browse a theme, inspect its color and font schemes, open a deck in the editor, or download its OPF. People and software can use the same collection through the website and its JSON endpoints.
+Find a slide, edit it in your browser and save it in Open Presentation Format (OPF). Developers can fetch the same examples as JSON. Teams can publish their own collection.
+
+[Who the gallery serves](docs/positioning.md)
 
 ## Run a gallery
 

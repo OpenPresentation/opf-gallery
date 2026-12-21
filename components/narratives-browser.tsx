@@ -9,7 +9,7 @@ export function NarrativesBrowser() {
       <div className="wrap">
         <h1 className="catalog-title">Narratives</h1>
         <p className="max-w-2xl text-lg text-muted-foreground leading-relaxed">
-          Compare {narrativeItems.length} ways to structure a presentation. Open a story to see its steps and suggested slide layouts.
+          Choose from {narrativeItems.length} story outlines. Open one to see what goes on each slide.
         </p>
         <div className="mt-10 border-t border-border">
           {narrativeItems.map((story, index) => (

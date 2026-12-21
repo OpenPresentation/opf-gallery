@@ -1,38 +1,34 @@
-// Helpers of index.astro, moved from the Next.js page (static React; no client code).
-import { OPF_CORE_VERSION } from "@/lib/opf-core-version";
 import {
-  audienceItems,
-  backgroundItems,
-  chartItems,
-  colorPalettes,
-  fontSchemes,
-  headerFooterItems,
-  legacyFontSchemes,
-  themeItems,
-  contentBlockItems,
-  imageTreatmentItems,
-  languageItems,
-  layouts,
-  narrativeItems,
-  purposeItems,
-  socialPlatformItems,
-  toneItems,
+  audienceItems, backgroundItems, chartItems, colorPalettes,
+  contentBlockItems, diagramItems, fontSchemes, headerFooterItems, imageTreatmentItems, languageItems,
+  layouts, narrativeItems, purposeItems, socialPlatformItems, themeItems, toneItems,
 } from "@/lib/reference-data";
+import { iconSets, totalIconCount, shapeReferenceItems } from "@/lib/browser-reference-data";
 
-export const dimensions = [
-  { name: "Layouts", href: "/layouts", note: `${layouts.length} patterns by category` },
-  { name: "Color Schemes", href: "/colors", note: `${colorPalettes.length} schemes by mood and industry` },
-  { name: "Font Schemes", href: "/font-schemes", note: `${fontSchemes.length} schemes plus ${legacyFontSchemes.length} legacy slugs` },
-  { name: "Backgrounds", href: "/backgrounds", note: `${backgroundItems.length} styles with guidance` },
-  { name: "Narratives", href: "/narratives", note: `${narrativeItems.length} frameworks with beats` },
-  { name: "Charts", href: "/charts", note: `${chartItems.length} chart choices` },
-  { name: "Themes", href: "/themes", note: `${themeItems.length} composed references` },
-  { name: "Audiences", href: "/audiences", note: `${audienceItems.length} profiles with generation hints` },
-  { name: "Tones", href: "/tones", note: `${toneItems.length} voice profiles with cues` },
-  { name: "Purposes", href: "/purposes", note: `${purposeItems.length} records with outcomes` },
-  { name: "Languages", href: "/languages", note: `${languageItems.length} records with BCP-47 tags` },
-  { name: "Socials", href: "/socials", note: `${socialPlatformItems.length} platforms with URL patterns` },
-  { name: "Headers & Footers", href: "/headers-footers", note: `${headerFooterItems.length} slide number, date and legal patterns` },
-  { name: "Content Blocks", href: "/blocks", note: `${contentBlockItems.length} copyable section snippets` },
-  { name: "Image Treatments", href: "/image-treatments", note: `${imageTreatmentItems.length} crop, overlay and mask treatments` },
+type Cell = {
+  count: string;
+  title: string;
+  desc: string;
+  href: string;
+};
+
+export const catalogLinks: Cell[] = [
+  { count: `${layouts.length} layouts`, title: "Layouts", desc: "Arrange text, images and data.", href: "/layouts" },
+  { count: `${colorPalettes.length} schemes`, title: "Color schemes", desc: "Choose a palette and check contrast.", href: "/colors" },
+  { count: `${fontSchemes.length} schemes`, title: "Font schemes", desc: "Pair headings with readable body text.", href: "/font-schemes" },
+  { count: `${themeItems.length} themes`, title: "Themes", desc: "Keep the whole deck consistent.", href: "/themes" },
+  { count: `${narrativeItems.length} arcs`, title: "Narratives", desc: "Turn a pitch or update into an outline.", href: "/narratives" },
+  { count: `${chartItems.length} presets`, title: "Charts", desc: "Show a trend, a comparison or a breakdown.", href: "/charts" },
+  { count: `${audienceItems.length} profiles`, title: "Audiences", desc: "Match the detail to the people in the room.", href: "/audiences" },
+  { count: `${toneItems.length} tones`, title: "Tones", desc: "Compare different ways to make a point.", href: "/tones" },
+  { count: `${purposeItems.length} purposes`, title: "Purposes", desc: "Decide what you want people to do next.", href: "/purposes" },
+  { count: `${contentBlockItems.length} blocks`, title: "Content blocks", desc: "Reuse a timeline, quote or group of metrics.", href: "/blocks" },
+  { count: `${imageTreatmentItems.length} treatments`, title: "Image treatments", desc: "Crop a photo or add a caption.", href: "/image-treatments" },
+  { count: `${backgroundItems.length} patterns`, title: "Backgrounds", desc: "Set the scene behind your content.", href: "/backgrounds" },
+  { count: `${headerFooterItems.length} patterns`, title: "Headers & footers", desc: "Add dates, logos or slide numbers.", href: "/headers-footers" },
+  { count: `${languageItems.length} records`, title: "Languages", desc: "Find a language tag and suggested fonts.", href: "/languages" },
+  { count: `${socialPlatformItems.length} platforms`, title: "Social platforms", desc: "Add a speaker’s profile links.", href: "/socials" },
+  { count: `${diagramItems.length} families`, title: "Diagrams", desc: "Draw a process in your deck’s colors.", href: "/diagrams" },
+  { count: `${totalIconCount.toLocaleString("en-US")} icons · ${iconSets.length} sets`, title: "Icons", desc: "Find an icon and copy its name.", href: "/icons" },
+  { count: `${shapeReferenceItems.length} presets`, title: "Shapes", desc: "Choose an editable PowerPoint shape.", href: "/shapes" },
 ];

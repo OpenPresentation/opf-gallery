@@ -14,7 +14,7 @@ export function TypeSection() {
   return (
     <section className="band" id="type">
       <div className="wrap">
-        <SectionHead title="Font schemes" meta="Compare heading and body styles. When a typeface is unavailable, the sample uses its bundled replacement."
+        <SectionHead title="Font schemes" meta="Compare headings and body text. Previews may use substitute fonts."
           href="/font-schemes" action={`All ${fontSchemes.length} font schemes`} />
         <div className="type-grid">
           {specimens.map(({ id, scheme, roles }) => (

@@ -18,9 +18,9 @@ import { getLayoutExamples } from "@/lib/layout-examples";
 import { FEATURED_LAYOUT_SLUGS, featuredLayouts, FeaturedLayoutLink } from "@/src/page-parts/layouts";
 
 const metadata: PageMetadata = {
-  title: "OPF Slide Layouts | PowerPoint Layout Reference",
+  title: `Editable slide layouts | ${site.name}`,
   description:
-    "Explore OPF slide layout patterns and canonical OPF variants for PowerPoint decks, with content zones, copyable configuration, and crawlable layout references.",
+    "Choose a layout for your slide. Edit an example in your browser or copy its OPF.",
   keywords: [
     "OPF slide layouts",
     "slide layouts",
@@ -39,7 +39,7 @@ const metadata: PageMetadata = {
   openGraph: {
     title: `OPF Slide Layouts | ${site.name}`,
     description:
-      "Browse canonical OPF layout slugs for presentation decks, including two-column, data visualization, quote, title, chart, and image-heavy slide structures.",
+      "Start with a timeline, chart or comparison. Add your content in the browser.",
     url: `${site.origin}/layouts`,
     type: "website",
   },
@@ -57,18 +57,17 @@ const previews = Object.fromEntries(getLayoutExamples().map(({id, preview}) => [
             <div class="mb-12 max-w-3xl">
               <h1 class="catalog-title">Slide layouts</h1>
               <p class="text-lg text-muted-foreground leading-relaxed">
-                Choose how to arrange the words, images and data on a slide. Open a layout to inspect its regions and copy the OPF example.
+                Find a layout that fits your message. Choose Editor to add your content.
               </p>
             </div>
 
             <section class="mb-10 border-y border-border py-6" aria-labelledby="layout-paths">
               <div class="mb-5 max-w-3xl">
                 <h2 id="layout-paths" class="font-serif text-2xl text-foreground">
-                  Core layout paths
+                  Common layouts
                 </h2>
                 <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Start with the most common presentation structures before filtering the full OPF
-                  catalog.
+                  Compare two ideas, show a trend or highlight a quote.
                 </p>
               </div>
               <div class="grid gap-4 md:grid-cols-3">

@@ -15,7 +15,7 @@ export function LayoutsSection() {
   return (
     <section className="band" id="layouts">
       <div className="wrap">
-        <SectionHead title="Layouts" meta="Choose a structure for the information on your slide."
+        <SectionHead title="Layouts" meta="Skip the blank slide. Find a place for your numbers, images or ideas."
           href="/layouts" action={`All ${layouts.items.length} layouts`} />
 
         <label className="layout-switch">

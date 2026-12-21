@@ -13,7 +13,7 @@ export function ColorSchemesSection() {
   return (
     <section className="band" id="colors">
       <div className="wrap">
-        <SectionHead title="Color schemes" meta="Compare six accent colors on the same chart."
+        <SectionHead title="Color schemes" meta="Which bar catches your eye? Compare six palettes."
           href="/colors" action={`All ${schemes.items.length} palettes`} />
         <div className="palette-grid">
           {palettes.map(({id, name, paper, ink, colors}) => (

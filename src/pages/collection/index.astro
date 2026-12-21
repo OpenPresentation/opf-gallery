@@ -17,11 +17,11 @@ const decks = collectionDecks.map(({ id, document, title }) => {
   };
 });
 ---
-<Base metadata={{ title: `Collection | ${SITE_NAME}`, description: "Browse this gallery’s published OPF presentations and reusable design records.", alternates: { canonical: "/collection" } }}>
+<Base metadata={{ title: `Collection | ${SITE_NAME}`, description: "Open a deck in your browser or download an editable OPF file.", alternates: { canonical: "/collection" } }}>
   <Header client:load />
   <main class="mx-auto max-w-5xl px-6 py-16">
     <h1 class="text-4xl font-semibold">Collection</h1>
-    <p class="my-4">Explore presentations and <a class="underline" href="/collection/catalog.json">download the design records</a> used in this collection.</p>
+    <p class="my-4">Open a deck or <a class="underline" href="/collection/catalog.json">download the design records</a> for your next presentation.</p>
     {decks.length === 0 && <p class="my-6">No presentations have been published yet.</p>}
     <div class="grid gap-8 sm:grid-cols-2">
       {decks.map(({ id, title, preview, editor }) => <article>

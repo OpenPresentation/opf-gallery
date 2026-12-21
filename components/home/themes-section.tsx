@@ -7,7 +7,7 @@ export function ThemesSection() {
   return (
     <section className="band" id="themes">
       <div className="wrap">
-        <SectionHead title="Themes" meta="Compare a cover, a chart and a closing slide with the same sample content."
+        <SectionHead title="Themes" meta="See how each theme carries from the first slide to the last."
           href="/themes" action="All themes" />
         <div className="themes-stack">
           {themeItems.map(theme => {
