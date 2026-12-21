@@ -1,28 +1,38 @@
 import { expect, test } from "@playwright/test";
 
-test.beforeEach(async ({ page }) => {
-  await page.route("**/*", route => new URL(route.request().url()).hostname === "127.0.0.1" ? route.continue() : route.abort());
-});
+for (const javaScriptEnabled of [true, false]) {
+  test.describe(`Narrative disclosures with JavaScript ${javaScriptEnabled ? "enabled" : "disabled"}`, () => {
+    test.use({ javaScriptEnabled });
 
-test("collapsed narrative details do not receive keyboard focus and expanded actions remain usable", async ({ page }) => {
+    test("only the open story exposes its actions and outline to keyboard users", async ({ page }) => {
+      await page.goto("/narratives");
+      const stories = page.locator('details[name="narrative"]');
+      const second = stories.nth(1).locator("summary");
+      const third = stories.nth(2).locator("summary");
+      const detail = stories.nth(1).getByRole("link", { name: "View full detail page" });
+      await expect(stories.first()).toHaveAttribute("open", "");
+      await expect(detail).toBeHidden();
+      await second.focus();
+      await page.keyboard.press("Tab");
+      await expect(third).toBeFocused();
+      await second.press("Enter");
+      await expect(stories.first()).not.toHaveAttribute("open", "");
+      await expect(detail).toBeVisible();
+      await expect(stories.nth(1).getByRole("list")).toBeVisible();
+      await page.keyboard.press("Tab");
+      await expect(detail).toBeFocused();
+      await second.press("Enter");
+      await expect(detail).toBeHidden();
+      await page.keyboard.press("Tab");
+      await expect(third).toBeFocused();
+    });
+  });
+}
+
+test("long narrative summaries wrap at double text size on narrow screens", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 720 });
   await page.goto("/narratives");
-  const buttons = page.locator('button[aria-controls^="narrative-panel-"]');
-  const second = buttons.nth(1), third = buttons.nth(2);
-  await expect(second).toHaveAttribute("aria-expanded", "false");
-  await second.focus();
-  await page.keyboard.press("Tab");
-  await expect(third).toBeFocused();
-  await second.focus();
-  await page.keyboard.press("Enter");
-  await expect(second).toHaveAttribute("aria-expanded", "true");
-  const panel = page.locator("#narrative-panel-1");
-  const detail = panel.getByRole("link", { name: "View full detail page" });
-  await expect(detail).toBeVisible();
-  await page.keyboard.press("Tab");
-  await expect(detail).toBeFocused();
-  await second.focus();
-  await page.keyboard.press("Enter");
-  await expect(second).toHaveAttribute("aria-expanded", "false");
-  await page.keyboard.press("Tab");
-  await expect(third).toBeFocused();
+  await page.addStyleTag({ content: "html { font-size: 32px !important }" });
+  await page.evaluate(() => document.fonts.ready);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
 });

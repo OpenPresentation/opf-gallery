@@ -47,18 +47,9 @@ const metadata: PageMetadata = {
         <div class="wrap">
           <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-end">
             <div class="max-w-3xl">
-              <p class="mb-2 text-sm uppercase tracking-widest text-accent">
-                Content Blocks
-              </p>
-              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
-                Copy Whole OPF Slide Sections
-              </h1>
+              <h1 class="catalog-title">Content blocks</h1>
               <p class="text-pretty text-lg leading-relaxed text-muted-foreground">
-                Content Blocks are pre-composed slide sections: pitch intros,
-                KPI dashboards, comparison tables, timelines, team grids, quote
-                slides, and closings. Each one connects the layout, color
-                scheme, font scheme, background, and narrative references an
-                OPF document needs.
+                Drop a team grid or comparison table into your deck. Open an example to copy its OPF.
               </p>
             </div>
 
@@ -86,7 +77,7 @@ const metadata: PageMetadata = {
           <section class="mb-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {categoryCounts.map((category) => (
               <article  class="rounded-lg border border-border bg-card p-5">
-                <p class="mb-2 text-xs uppercase tracking-widest text-accent">
+                <p class="mb-2 text-sm font-medium text-accent">
                   {category.name}
                 </p>
                 <p class="mb-3 text-pretty text-sm leading-relaxed text-muted-foreground">

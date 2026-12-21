@@ -1,78 +1,80 @@
+import { useEffect, useRef, useState } from "react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import { Wordmark } from "@/components/wordmark";
-import { useState } from "react";
-import { Menu, X } from "lucide-react";
 import { SearchCommand } from "@/components/search-command";
 
-const navigation = [
-  { name: "OPF Spec", href: "/spec" },
-  { name: "Editor", href: "/editor" },
-  { name: "Themes", href: "/themes" },
-  { name: "Color Schemes", href: "/colors" },
-  { name: "Font Schemes", href: "/font-schemes" },
-  { name: "Layouts", href: "/layouts" },
-  { name: "Narratives", href: "/narratives" },
-  { name: "Charts", href: "/charts" },
-  { name: "Diagrams", href: "/diagrams" },
-  { name: "Icons", href: "/icons" },
-  { name: "Shapes", href: "/shapes" },
-  { name: "Docs", href: "/docs" },
-];
+const groups = {
+  Design: [
+    ["Themes", "/themes"], ["Color schemes", "/colors"],
+    ["Font schemes", "/font-schemes"], ["Layouts", "/layouts"],
+  ],
+  Content: [
+    ["Narratives", "/narratives"], ["Charts", "/charts"], ["Diagrams", "/diagrams"],
+    ["Icons", "/icons"], ["Shapes", "/shapes"],
+  ],
+  Tools: [
+    ["Editor", "/editor"], ["OPF Spec", "/spec"], ["Docs", "/docs"],
+  ],
+};
 
 export function Header() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [open, setOpen] = useState(false);
+  const header = useRef<HTMLElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const outside = (event: Event) => {
+      if (!header.current?.contains(event.target as Node)) setOpen(false);
+    };
+    const escape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setOpen(false);
+        toggle.current?.focus();
+      }
+    };
+    document.addEventListener("pointerdown", outside);
+    document.addEventListener("focusin", outside);
+    document.addEventListener("keydown", escape);
+    return () => {
+      document.removeEventListener("pointerdown", outside);
+      document.removeEventListener("focusin", outside);
+      document.removeEventListener("keydown", escape);
+    };
+  }, [open]);
 
   return (
-    <header className="header">
+    <header ref={header} className="header">
       <div className="wrap">
         <Wordmark />
-
         <nav className="nav" aria-label="Main navigation">
-          {navigation.map((item) => (
-            <a key={item.name} href={item.href}>
-              {item.name}
-            </a>
-          ))}
-        </nav>
-
-        <div className="header-right">
-          <SearchCommand />
-
-          <button
-            type="button"
-            className="-mr-3 inline-flex h-11 w-11 items-center justify-center text-[var(--ink-600)] hover:text-[var(--ink-900)] xl:hidden"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            aria-label="Toggle menu"
-            aria-controls="site-navigation-menu"
-            aria-expanded={mobileMenuOpen}
-          >
-            {mobileMenuOpen ? (
-              <X className="h-5 w-5" />
-            ) : (
-              <Menu className="h-5 w-5" />
-            )}
+          <button className="browse-toggle" type="button" ref={toggle}
+            aria-label="Browse catalog" aria-controls="site-navigation-menu"
+            aria-expanded={open} onClick={() => setOpen(!open)}>
+            <span>Browse <ChevronDown size={16} aria-hidden /></span>
+            {open ? <X size={20} aria-hidden /> : <Menu size={20} aria-hidden />}
           </button>
+          <div id="site-navigation-menu" hidden={!open} className="browse-menu">
+            <div className="wrap">
+              <a className="compact-collection" href="/collection">Collection</a>
+              {Object.entries(groups).map(([label, links]) => (
+                <div key={label}>
+                  <strong>{label}</strong>
+                  {links.map(([name, href]) => (
+                    <a key={href} href={href} onClick={() => setOpen(false)}>{name}</a>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </div>
+          <a href="/collection">Collection</a>
+          <a href="/editor">Editor</a>
+          <a href="/docs">Docs</a>
+        </nav>
+        <div className="header-right" onClick={() => setOpen(false)}>
+          <SearchCommand />
         </div>
       </div>
-
-      <nav
-        id="site-navigation-menu"
-        aria-label="Menu navigation"
-        hidden={!mobileMenuOpen}
-        className="xl:hidden max-h-[calc(100dvh-65px)] overflow-y-auto border-t border-border bg-[var(--bg)]"
-      >
-        <div className="wrap flex flex-col py-3">
-          {navigation.map((item) => (
-            <a
-              key={item.name}
-              href={item.href}
-              className="flex min-h-11 items-center text-sm text-[var(--ink-600)] hover:text-[var(--ink-900)] transition-colors"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              {item.name}
-            </a>
-          ))}
-        </div>
-      </nav>
     </header>
   );
 }

@@ -7,6 +7,7 @@ test.beforeEach(async ({ page }) => {
 test("search contains keyboard focus and Escape from Close restores its opener", async ({ page }) => {
   await page.goto("/layouts");
   const opener = page.getByRole("button", { name: "Search the catalog", exact: true });
+  await expect(opener).toHaveAttribute("data-shortcut-ready", "true");
   await opener.click();
   const dialog = page.getByRole("dialog", { name: "Search the catalog" });
   const input = dialog.getByRole("combobox", { name: "Search query" });

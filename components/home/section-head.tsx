@@ -1,35 +1,16 @@
-import type { ReactNode } from "react";
-
-export function SectionHead({
-  num,
-  label,
-  title,
-  meta,
-  labelOnDark = false,
-}: {
-  num: string;
-  label: string;
-  title: ReactNode;
-  meta: ReactNode;
-  labelOnDark?: boolean;
+export function SectionHead({ title, meta, href, action }: {
+  title: string;
+  meta: string;
+  href?: string;
+  action?: string;
 }) {
   return (
     <div className="section-head">
       <div>
-        <div
-          className="label"
-          style={labelOnDark ? { color: "var(--ink-400)" } : undefined}
-        >
-          <span className="num">{num}</span>
-          <span
-            className="bar"
-            style={labelOnDark ? { background: "var(--ink-700)" } : undefined}
-          />
-          {label}
-        </div>
         <h2>{title}</h2>
+        <p>{meta}</p>
       </div>
-      <p className="meta">{meta}</p>
+      {href && <a href={href}>{action}</a>}
     </div>
   );
 }

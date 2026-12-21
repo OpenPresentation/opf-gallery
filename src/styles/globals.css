@@ -72,19 +72,19 @@
 
 :root {
   /* Tailwind semantic tokens (consumed via hsl(var(--token))) */
-  --background: 240 100% 99%;
+  --background: 0 0% 100%;
   --foreground: 240 38% 12%;
   --card: 0 0% 100%;
   --card-foreground: 240 38% 12%;
   --muted: 240 24% 96%;
-  --muted-foreground: 240 16% 50%;
-  --accent: 251 100% 65%;
+  --muted-foreground: 240 16% 42%;
+  --accent: 251.4 83.6% 56.9%;
   --accent-foreground: 0 0% 100%;
   --border: 240 24% 92%;
-  --radius: 0.875rem;
+  --radius: 0.5rem;
 
   /* Raw design palette (hex) */
-  --bg: #FAFAFE;
+  --bg: #FFFFFF;
   --surface: #FFFFFF;
   --surface-muted: #F3F3F9;
   --border-strong: #D6D6E5;

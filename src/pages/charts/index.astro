@@ -41,16 +41,9 @@ const metadata: PageMetadata = {
         <div class="wrap">
           <section class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-end">
             <div class="max-w-3xl">
-              <p class="mb-2 text-sm uppercase tracking-widest text-accent">
-                Charts
-              </p>
-              <h1 class="mb-6 text-balance font-serif text-4xl text-foreground md:text-5xl">
-                Choose the Chart That Matches the Question
-              </h1>
+              <h1 class="catalog-title">Charts</h1>
               <p class="text-lg leading-relaxed text-muted-foreground">
-                Charts turn data into an argument. Use this OPF reference to
-                select a chart by analytical purpose, understand the data shape
-                it expects, and copy a chart.type snippet with sample data.
+                Choose what to show. Open a chart to see the data it needs and copy an example.
               </p>
             </div>
 
@@ -78,7 +71,7 @@ const metadata: PageMetadata = {
           <section class="mb-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {chartCategories.slice(0, 4).map((category) => (
               <article  class="rounded-lg border border-border bg-card p-5">
-                <p class="mb-2 text-xs uppercase tracking-widest text-accent">
+                <p class="mb-2 text-sm font-medium text-accent">
                   {category.name}
                 </p>
                 <p class="text-sm leading-relaxed text-muted-foreground">

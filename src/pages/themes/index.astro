@@ -17,14 +17,14 @@ import {
 import { ThemePreview } from "@/src/page-parts/themes";
 
 const metadata: PageMetadata = {
-  title: "Themes | OPF Design Reference",
+  title: `Themes | ${site.name}`,
   description:
-    "Browse OPF themes for presentations. Each theme composes a color scheme, font scheme, background, and default layout into a complete visual system.",
+    "Find a theme that keeps colors, fonts and layouts consistent across your slides.",
   alternates: { canonical: "/themes" },
   openGraph: {
     title: `Themes | ${site.name}`,
     description:
-      "Complete OPF design themes with composed color, font, background, and layout references.",
+      "Compare themes and edit an example in your browser.",
     url: `${site.origin}/themes`,
     type: "website",
   },
@@ -39,22 +39,12 @@ const metadata: PageMetadata = {
         <section>
           <div class="wrap">
             <div class="mb-12 max-w-3xl">
-              <p class="mb-2 text-sm uppercase tracking-widest text-accent">
-                Themes
-              </p>
-              <h1 class="mb-6 font-serif text-4xl text-foreground text-balance md:text-5xl">
-                Complete Visual Systems
-              </h1>
+              <h1 class="catalog-title">Themes</h1>
               <p class="text-lg leading-relaxed text-muted-foreground">
-                Themes bundle OPF design decisions into one named reference. Each
-                theme connects a color scheme, font scheme, background, and default
-                layout so humans and AI agents can start from a coherent system.
+                Pick a look for the whole deck. Each theme pairs colors and fonts with a background and layout.
               </p>
               <p class="mt-4 text-sm leading-relaxed text-muted-foreground">
-                A theme can also list <strong class="font-medium text-foreground">variants</strong>: light, dark and
-                accent-order alternatives that are maps over its one color scheme (from core 0.23.0), applied with{" "}
-                <code class="font-mono text-foreground">design.variant</code> for a deck or a single slide. A variant is
-                never a second scheme, so a dark variant needs no separate theme.
+                Use <code>design.variant</code> to switch between light and dark or reorder accents on one slide or the whole deck.
               </p>
             </div>
 

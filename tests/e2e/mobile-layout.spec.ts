@@ -123,16 +123,14 @@ test.describe("touch targets and text fields at 390px", () => {
     });
   }
 
-  test("the hero eyebrow and call-to-action pill stay in one piece", async ({ page }) => {
+  test("the cover and controls fit above the fold at 390px", async ({ page }) => {
     await page.goto("/");
-    const lines = await page.evaluate(() => {
-      const count = (el: Element) => Math.round(el.getBoundingClientRect().height / parseFloat(getComputedStyle(el).lineHeight || "16"));
-      const eyebrowText = document.querySelector(".eyebrow .eyebrow-text");
-      const cta = document.querySelector(".hero-cta .btn-pill");
-      return { eyebrow: eyebrowText ? count(eyebrowText) : 0, cta: cta ? Math.round(cta.getBoundingClientRect().height) : 0 };
-    });
-    expect(lines.eyebrow, "eyebrow lines").toBe(1);
-    expect(lines.cta, "primary call to action height").toBeGreaterThanOrEqual(44);
+    await expect(page.locator(".cover")).toBeInViewport({ ratio: 1 });
+    await expect(page.locator(".studio select")).toHaveCount(4);
+    await expect(page.locator(".studio select").last()).toBeInViewport({ ratio: 1 });
+    for (const control of await page.locator(".hero-cta a, .studio select").all()) {
+      expect((await control.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    }
   });
 
   test("a wide article table scrolls inside the article", async ({ page }) => {
@@ -148,7 +146,7 @@ test.describe("touch targets and text fields at 390px", () => {
 // Copy-trimming pass: labels are short enough to sit on one line at 320 px without nowrap, ellipsis or a shorter
 // label at a breakpoint. Each entry is a route and the selector of the labels that must not wrap or be clipped.
 const oneLineLabels: { route: string; selector: string; what: string }[] = [
-  { route: "/", selector: ".eyebrow", what: "hero eyebrow" },
+  { route: "/", selector: ".hero-cta a", what: "hero actions" },
   { route: "/", selector: "header .wordmark", what: "wordmark" },
   { route: "/", selector: ".foot ul a", what: "footer links" },
   { route: "/", selector: ".foot .bottom .credits > span:not(.sep)", what: "footer credits" },

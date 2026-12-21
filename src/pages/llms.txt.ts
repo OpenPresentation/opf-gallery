@@ -121,7 +121,7 @@ export function GET() {
     `- [Composition rules and complete examples](${site.origin}/api/composition.json): auto, grid, row, column, weights, and overflow diagnostics. Layout detail pages include an interactive text preview.`,
     `- [Pagination rules and a complete before/after example](${site.origin}/api/pagination.json): preserve text and groups while producing ordinary OPF slides.`,
     "",
-    "> Public reference catalog for OPF design choices, built for AI agents, developers, designers, and presenters.",
+    "> Find editable OPF slides. Fetch a layout by ID or start with a complete example from the registry.",
     "",
     "## Sections",
     "",

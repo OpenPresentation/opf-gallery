@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 test("purposes index lists every purpose card with editor links", async ({ page }) => {
   const response = await page.goto("/purposes");
   expect(response?.status()).toBe(200);
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Decide What the Deck Is For");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Purposes");
   await expect(page.locator('a[href^="/purposes/"]')).toHaveCount(9);
   await expect(page.locator('a[href="/editor?config=purposes%3Adecide"]')).toHaveCount(1);
 });
