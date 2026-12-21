@@ -41,7 +41,7 @@ for (const width of widths) {
   test(`editor bar aligns with the shared container at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     expect((await page.goto("/editor"))?.status()).toBe(200);
-    const logo = await page.locator("nav a", { hasText: "OPF.gallery" }).first().boundingBox();
+    const logo = await page.getByRole("link", { name: "OPF.gallery", exact: true }).boundingBox();
     const gutter = width <= 720 ? 20 : 32;
     const expected = Math.max(0, (width - 1280) / 2) + gutter;
     expect(Math.abs(logo!.x - expected)).toBeLessThanOrEqual(1);

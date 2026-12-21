@@ -11,7 +11,12 @@ if (!IS_DEFAULT_SITE) {
   // A different checkout or earlier customer build may have a different set of records or font faces.
   await rm(galleryPublicDir, { recursive: true, force: true });
   await mkdir(galleryPublicDir, { recursive: true });
-  await cp(sourcePublicDir, galleryPublicDir, { recursive: true });
+  // Some browsers request root icons even without a link in the page head.
+  const officialAssets = new Set(['brand', 'favicon.ico', 'favicon.svg', 'apple-touch-icon.png', 'site.webmanifest']);
+  await cp(sourcePublicDir, galleryPublicDir, {
+    recursive: true,
+    filter: (source) => !officialAssets.has(path.relative(sourcePublicDir, source)),
+  });
   for (const {kind} of OPF_CATALOG_KINDS) {
     const dir = path.join(galleryPublicDir, kind);
     for (const file of await readdir(dir)) {

@@ -2,6 +2,7 @@
 // The site shell (was app/layout.tsx): document head from the page's metadata (lib/metadata.ts resolves it as Next.js
 // did), the self-hosted site fonts with their preloads, and the optional Cloudflare Web Analytics beacon.
 import "../styles/globals.css";
+import { IS_DEFAULT_SITE } from "@/lib/gallery-site.mjs";
 import frauncesItalic from "../fonts/fraunces-latin-wght-italic.woff2?url";
 import frauncesNormal from "../fonts/fraunces-latin-wght-normal.woff2?url";
 import inter from "../fonts/inter-latin-wght-normal.woff2?url";
@@ -28,6 +29,19 @@ const fontPreloads = [frauncesItalic, frauncesNormal, inter, interTight, jetbrai
     {Astro.props.noindex ? <meta name="robots" content="noindex" /> : null}
     {fontPreloads.map((href) => <link rel="preload" href={href} as="font" crossorigin="" type="font/woff2" />)}
     <meta name="theme-color" content={THEME_COLOR} />
+    {IS_DEFAULT_SITE && (
+      <>
+        <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+        <link rel="icon" type="image/png" sizes="96x96" href="/brand/favicon-96.png" />
+        <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg" />
+        <link rel="mask-icon" href="/brand/safari-pinned-tab.svg" color="#5835ED" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+        <link rel="apple-touch-icon" sizes="167x167" href="/brand/apple-touch-icon-167.png" />
+        <link rel="apple-touch-icon" sizes="152x152" href="/brand/apple-touch-icon-152.png" />
+        <link rel="apple-touch-icon" sizes="120x120" href="/brand/apple-touch-icon-120.png" />
+        <link rel="manifest" href="/site.webmanifest" />
+      </>
+    )}
     {
       tags.map((tag) =>
         tag.tag === "title" ? (

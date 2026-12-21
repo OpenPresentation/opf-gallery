@@ -1,5 +1,6 @@
 ---
-import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+import { Wordmark } from "@/components/wordmark";
+import { IS_DEFAULT_SITE, galleryBrand as site } from "@/lib/gallery-site.mjs";
 // Ported from the Next.js page app/editor/page.tsx (D-59). Rendered by the Worker on each request, as before: the
 // `?config=<dimension>:<slug>` (or `?dimension=&slug=`) query selects the catalog item whose OPF document the editor
 // opens, and that document is built from the catalog on the server. The editor itself is the vendored bundle under
@@ -31,7 +32,7 @@ const snippet = parsed ? buildCatalogItemOpfSnippet(parsed.dimension, parsed.slu
   <main class="flex h-dvh flex-col">
     <nav class="border-b border-border text-sm">
       <div class="wrap flex items-center justify-between gap-4">
-        <a href="/" class="inline-flex min-h-11 items-center font-serif">{site.name}</a>
+        {IS_DEFAULT_SITE ? <Wordmark /> : <a href="/" class="inline-flex min-h-11 items-center font-serif">{site.name}</a>}
         <a href="/spec" class="inline-flex min-h-11 items-center text-accent">OPF specification</a>
       </div>
     </nav>
