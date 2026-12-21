@@ -1,4 +1,5 @@
-import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+import logo from "@/public/brand/logo.svg?raw";
+import { IS_DEFAULT_SITE, galleryBrand as site } from "@/lib/gallery-site.mjs";
 // Ported from app/api/og/route.tsx (D-59): the 1200x630 social card of a page, drawn per query string
 // (`title`, `eyebrow`, `description`), so it is rendered by the Worker on request. next/og drew it with satori, resvg
 // and its bundled Geist Regular. This is the same pipeline at the versions next/og 16 bundled (satori 0.29.0 through
@@ -24,7 +25,7 @@ function clamp(value: string | null, max: number): string {
 type Style = Record<string, string | number>;
 interface Node {
   type: string;
-  props: { style?: Style; children?: (Node | string)[] | Node | string };
+  props: { src?: string; style?: Style; children?: (Node | string)[] | Node | string };
 }
 // The element shape React.createElement gives satori: one child as itself, several as an array.
 const el = (type: string, style: Style, ...children: (Node | string | null)[]): Node => {
@@ -58,18 +59,9 @@ export function card(title: string, eyebrow: string, description: string): Node 
       color: "#16161d",
       fontFamily: "sans-serif",
     },
-    el(
-      "div",
-      { display: "flex", alignItems: "center", gap: 14 },
-      el("div", { width: 18, height: 18, borderRadius: 9999, backgroundColor: "#7c5dfa" }),
-      el(
-        "div",
-        { display: "flex", fontSize: 32, fontWeight: 700, letterSpacing: -0.5 },
-        el("span", {}, "OPF"),
-        el("span", { color: "#9b94b8" }, "."),
-        el("span", {}, "gallery"),
-      ),
-    ),
+    IS_DEFAULT_SITE
+      ? { type: "img", props: { src: "data:image/svg+xml;base64," + btoa(logo), style: { width: 219, height: 48 } } }
+      : el("div", { fontSize: 32, fontWeight: 700, letterSpacing: -0.5 }, site.name),
     el(
       "div",
       { display: "flex", flexDirection: "column", gap: 24, maxWidth: 980 },

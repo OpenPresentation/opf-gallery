@@ -1,4 +1,5 @@
 ---
+import { Wordmark } from "@/components/wordmark";
 import { IS_DEFAULT_SITE, SITE_NAME } from "@/lib/gallery-site.mjs";
 import { relatedSites } from "@/lib/site-family";
 
@@ -37,7 +38,7 @@ const learn = [
   <div class="wrap">
     <div class="top">
       <div>
-        <a class="wordmark" href="/"><span class="dot" aria-hidden="true"></span><span>{IS_DEFAULT_SITE ? <>OPF<span style="color:var(--ink-400)">.</span>gallery</> : SITE_NAME}</span></a>
+        <Wordmark />
         <p class="blurb" style="margin-top:14px">
           Browse OPF design choices and open editable presentations. {IS_DEFAULT_SITE && <>Stewarded by <a
             href="https://buildadataadvantage.com"

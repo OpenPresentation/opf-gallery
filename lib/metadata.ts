@@ -1,4 +1,4 @@
-import { galleryBrand as site } from "./gallery-site.mjs";
+import { IS_DEFAULT_SITE, galleryBrand as site } from "./gallery-site.mjs";
 // Page metadata for the Astro pages (src/layouts/Base.astro). The pages describe their metadata in the same shape the
 // Next.js site used (`export const metadata` / `generateMetadata`), and this module resolves it the way Next.js 16 did,
 // so every page keeps the same <title>, description, canonical, Open Graph and Twitter tags:
@@ -54,6 +54,7 @@ export const siteMetadata: PageMetadata = {
     description: SITE_DESCRIPTION,
     url: SITE_URL,
     siteName: site.name,
+    images: IS_DEFAULT_SITE ? [{ url: "/brand/social.png", width: 1200, height: 630, alt: site.name }] : undefined,
     type: "website",
   },
   twitter: {

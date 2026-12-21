@@ -1,4 +1,4 @@
-import { IS_DEFAULT_SITE, SITE_NAME } from "@/lib/gallery-site.mjs";
+import { Wordmark } from "@/components/wordmark";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { SearchCommand } from "@/components/search-command";
@@ -17,17 +17,6 @@ const navigation = [
   { name: "Shapes", href: "/shapes" },
   { name: "Docs", href: "/docs" },
 ];
-
-function Wordmark() {
-  return (
-    <a className="wordmark" href="/">
-      <span className="dot" aria-hidden="true" />
-      <span>
-        {IS_DEFAULT_SITE ? <>OPF<span style={{ color: "var(--ink-400)" }}>.</span>gallery</> : SITE_NAME}
-      </span>
-    </a>
-  );
-}
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
