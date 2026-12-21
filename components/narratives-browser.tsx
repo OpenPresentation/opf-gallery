@@ -18,16 +18,9 @@ export function NarrativesBrowser() {
         <section>
           <div className="wrap">
             <div className="mb-12 max-w-3xl">
-              <p className="text-sm uppercase tracking-widest text-accent mb-2">
-                Narratives
-              </p>
-              <h1 className="font-serif text-4xl md:text-5xl text-foreground mb-6 text-balance">
-                Storytelling Frameworks That Persuade
-              </h1>
+              <h1 className="catalog-title">Narratives</h1>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Great presentations tell stories. Choose a narrative framework
-                that guides your audience from beginning to end with purpose,
-                clarity, and emotional resonance.
+                Compare the steps in each story and see which slide layouts fit each one.
               </p>
             </div>
 
@@ -83,7 +76,7 @@ export function NarrativesBrowser() {
                             <div className="flex flex-wrap items-center gap-2">
                               {narrative.beats.map((beat, i) => (
                                 <div key={beat.id} className="flex items-center gap-2">
-                                  <span className="px-3 py-1 text-xs rounded-full bg-muted text-muted-foreground">
+                                  <span className="text-sm text-muted-foreground">
                                     {beat.name}
                                   </span>
                                   {i < narrative.beats.length - 1 && (
@@ -101,7 +94,7 @@ export function NarrativesBrowser() {
 
                             <div className="grid gap-3 sm:grid-cols-2">
                               <p className="rounded-lg border border-border bg-card/60 p-3 text-sm">
-                                <span className="block text-xs uppercase tracking-wide text-muted-foreground">
+                                <span className="block text-sm font-medium text-muted-foreground">
                                   Duration
                                 </span>
                                 <span className="text-foreground">
@@ -109,7 +102,7 @@ export function NarrativesBrowser() {
                                 </span>
                               </p>
                               <p className="rounded-lg border border-border bg-card/60 p-3 text-sm">
-                                <span className="block text-xs uppercase tracking-wide text-muted-foreground">
+                                <span className="block text-sm font-medium text-muted-foreground">
                                   {narrative.rhetoricalTone ? "Tone" : "Beats"}
                                 </span>
                                 <span className="text-foreground">
@@ -126,7 +119,7 @@ export function NarrativesBrowser() {
                                 {narrative.audienceFit.map((audience) => (
                                   <span
                                     key={audience}
-                                    className="rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground"
+                                    className="rounded-md bg-muted px-2 py-1 text-sm text-muted-foreground"
                                   >
                                     {audience}
                                   </span>

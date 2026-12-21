@@ -49,8 +49,7 @@ describe("current Gallery presentation contracts", () => {
     expect(theme.background).toBe("dark2");
     expect(palette.background).toBe("#011842");
     const markup = await renderAstro(HomePage);
-    expect(markup).toContain(`--minimal-background:${palette.background}`);
-    expect(markup).toContain(`--minimal-text:${palette.text}`);
+    expect(markup).toContain(`--paper:${palette.background};--ink:${palette.text}`);
     expect(markup).not.toContain("Light surface");
   });
   it("links current design fields to actual schema properties", () => {

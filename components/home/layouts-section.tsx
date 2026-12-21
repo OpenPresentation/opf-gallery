@@ -11,54 +11,31 @@ const featured = [
 ];
 
 export function LayoutsSection() {
-  const previews = Object.fromEntries(getLayoutExamples().map(({id, preview}) => [id, preview]));
+  const previews = Object.fromEntries(getLayoutExamples().map(item => [item.id, item]));
   return (
-    <section className="band" id="layouts" style={{ background: "#F8F8FC" }}>
+    <section className="band" id="layouts">
       <div className="wrap">
-        <SectionHead
-          num="05"
-          label="Layouts"
-          title={
-            <>
-              {layouts.items.length} named layouts. The <em>structural grammar</em> of a deck.
-            </>
-          }
-          meta={
-            <>
-              Spatial templates with named regions, content flow, and alignment
-              rules. Every layout is OPF-addressable by slug so agents can
-              reference{" "}
-              <code
-                style={{
-                  fontFamily: "var(--font-mono)",
-                  fontSize: "0.92em",
-                  background: "var(--surface)",
-                  padding: "1px 6px",
-                  borderRadius: 4,
-                  border: "1px solid hsl(var(--border))",
-                }}
-              >
-                "layout": "pillars"
-              </code>{" "}
-              and mean the same thing across tools. Filter by category, content
-              type, or zone count.
-            </>
-          }
-        />
+        <SectionHead title="Layouts" meta="Choose a structure for the information on your slide."
+          href="/layouts" action={`All ${layouts.items.length} layouts`} />
 
+        <label className="layout-switch">
+          <input type="checkbox" /> Show wireframes
+        </label>
         <div className="layouts-grid">
           {featured.map(([slug, name, category]) => (
             <a key={slug} className="layout-card" href={`/layouts/${slug}`}>
-              <div className="diagram"><LayoutPreview slug={slug} preview={previews[slug]} /></div>
+              <div className="diagram">
+                <LayoutPreview slug={slug} preview={previews[slug]?.preview} />
+                {previews[slug]?.regions?.map(region => (
+                  <span key={region.name} aria-hidden="true" className="region" style={{
+                    left: `${region.x}%`, top: `${region.y}%`,
+                    width: `${region.width}%`, height: `${region.height}%`,
+                  }} />
+                ))}
+              </div>
               <div className="meta"><span className="name">{name}</span><span className="category">{category}</span></div>
             </a>
           ))}
-        </div>
-
-        <div style={{ display: "flex", justifyContent: "center", marginTop: 36 }}>
-          <a className="pill" href="/layouts" style={{ padding: "8px 16px" }}>
-            Browse all {layouts.items.length} layouts →
-          </a>
         </div>
       </div>
     </section>

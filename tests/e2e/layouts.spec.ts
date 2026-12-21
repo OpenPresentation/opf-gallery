@@ -38,6 +38,6 @@ for(const width of [1440,390])test(`layout previews and copyable contracts agree
     if(field)expect((document.slides[0].blocks??[document.slides[0]]).filter((block:Record<string,unknown>)=>field in block),id).toHaveLength(count);
   }
   await page.goto('/');
-  await expect(page.getByRole('link',{name:`Browse all ${layoutCount} layouts →`,exact:true})).toBeVisible();
+  await expect(page.getByRole('link',{name:`All ${layoutCount} layouts`,exact:true})).toBeVisible();
   await expect(page.locator('#layouts a[href="/layouts/metrics"]')).toBeVisible();
 });

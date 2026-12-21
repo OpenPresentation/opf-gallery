@@ -1,0 +1,57 @@
+import { expect, test } from "@playwright/test";
+
+for (const width of [320, 1280]) {
+  test(`Slide design choices update independently at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/");
+    await expect(page.locator("astro-island").filter({ has: page.locator(".studio") })).not.toHaveAttribute("ssr", "");
+    const cover = page.locator(".cover");
+    const title = cover.locator("strong");
+    const selection = page.getByRole("group", { name: "Slide design" });
+    const initial = await cover.boundingBox();
+    await expect(cover).toBeInViewport({ ratio: 1 });
+    await expect(cover).toHaveCSS("background-color", "rgb(239, 239, 239)");
+    await selection.getByLabel("Theme").selectOption("Dark");
+    await expect(cover).toHaveCSS("background-color", "rgb(44, 44, 44)");
+    await selection.getByLabel("Palette").selectOption("Cool Horizon");
+    await expect(cover).toHaveCSS("background-color", "rgb(1, 24, 66)");
+    const font = await title.evaluate(el => getComputedStyle(el).fontFamily);
+    await selection.getByLabel("Type").selectOption("Sans");
+    await expect(title).not.toHaveCSS("font-family", font);
+    await selection.getByLabel("Type").press("Tab");
+    await expect(selection.getByLabel("Layout")).toBeFocused();
+    await selection.getByLabel("Layout").selectOption("Stacked");
+    await expect(selection.getByLabel("Layout")).toBeFocused();
+    await expect(cover).toHaveAttribute("data-layout", "Stacked");
+    await expect(title).toHaveText("Form in motion");
+    await expect(page.locator(".cover-caption")).toHaveText("Form in motion · Dark · Cool Horizon · Sans · Stacked");
+    expect(await cover.boundingBox()).toEqual(initial);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  });
+
+  test(`Browse menu groups the destinations and restores keyboard focus at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 850 });
+    await page.goto("/");
+    const opener = page.getByRole("button", { name: "Browse catalog" });
+    const menu = page.locator("#site-navigation-menu");
+    await expect(page.locator("button.search")).toHaveAttribute("data-shortcut-ready", "true");
+    await opener.press("Enter");
+    await expect(opener).toHaveAttribute("aria-expanded", "true");
+    await expect(menu.getByRole("link")).toHaveCount(width === 320 ? 13 : 12);
+    await page.keyboard.press("Tab");
+    await expect(menu.getByRole("link", { name: width === 320 ? "Collection" : "Themes" })).toBeFocused();
+    await page.keyboard.press("Escape");
+    await expect(menu).toBeHidden();
+    await expect(opener).toBeFocused();
+  });
+}
+
+test("All layout samples switch between the generated preview and the matching regions", async ({ page }) => {
+  await page.goto("/");
+  const toggle = page.getByRole("checkbox", { name: "Show wireframes" });
+  await toggle.check();
+  await expect(page.locator("#layouts .diagram:has(.region:visible)")).toHaveCount(12);
+  await expect(page.locator("#layouts .diagram img:visible")).toHaveCount(0);
+  await toggle.uncheck();
+  await expect(page.locator("#layouts .diagram img:visible")).toHaveCount(12);
+});

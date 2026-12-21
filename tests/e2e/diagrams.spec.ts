@@ -10,7 +10,7 @@ const diagrams = (JSON.parse(fs.readFileSync('data/diagrams.json','utf8')) as {i
 
 test('the /diagrams index lists every diagram with its rendered preview', async ({page}) => {
   expect((await page.goto('/diagrams'))?.status()).toBe(200);
-  await expect(page.getByRole('heading', {level: 1})).toContainText('Write the Diagram');
+  await expect(page.getByRole('heading', {level: 1})).toHaveText('Diagrams');
   const images = page.locator('img[data-diagram-preview]');
   await expect(images).toHaveCount(diagrams.length);
   for (const {id, name} of diagrams) {
