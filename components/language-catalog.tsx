@@ -137,7 +137,7 @@ export function LanguageCatalog({ languages }: LanguageCatalogProps) {
             className="mx-auto mb-4 size-8 text-accent"
             aria-hidden="true"
           />
-          <h2 className="font-serif text-2xl text-foreground">
+          <h2 className="font-display text-2xl text-foreground">
             No languages match this search
           </h2>
           <p className="mx-auto mt-3 max-w-md text-pretty text-sm leading-relaxed text-muted-foreground">
@@ -159,7 +159,7 @@ export function LanguageCatalog({ languages }: LanguageCatalogProps) {
               <div className="mb-4 flex items-baseline justify-between gap-4 border-b border-border pb-3">
                 <h2
                   id={`languages-${group.id}`}
-                  className="font-serif text-2xl text-foreground"
+                  className="font-display text-2xl text-foreground"
                 >
                   {group.label}
                 </h2>
@@ -197,7 +197,7 @@ function LanguageGrid({
           <div className="mb-3 flex items-start justify-between gap-3">
             <div className="min-w-0">
               <p
-                className="truncate font-serif text-xl text-foreground transition-colors duration-150 group-hover:text-accent"
+                className="truncate font-display font-semibold text-xl text-foreground transition-colors duration-150 group-hover:text-accent"
                 lang={language.bcp47}
                 dir={meta.direction}
               >

@@ -31,26 +31,26 @@
       "declaredWeights": "400-700"
     },
     {
-      "family": "Inter Tight",
-      "cssVariable": "--font-inter-tight",
-      "package": "@fontsource-variable/inter-tight@5.3.0",
-      "upstream": "https://github.com/rsms/inter-tight",
+      "family": "Figtree",
+      "cssVariable": "--font-figtree",
+      "package": "@fontsource-variable/figtree@5.3.0",
+      "upstream": "https://github.com/erikdkennedy/figtree",
       "license": "OFL-1.1",
       "reservedFontNames": [],
-      "licenseSource": "https://raw.githubusercontent.com/google/fonts/23e54b51ddffbc7713c583748e3bd86f62b1fa4a/ofl/intertight/OFL.txt",
-      "licenseFile": "src/fonts/inter-tight.OFL.txt",
-      "licenseSha256": "50240ab035cf1b6b3307940235481d515c4b6de3ab1fa843dbe59e7892cb9d58",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/23e54b51ddffbc7713c583748e3bd86f62b1fa4a/ofl/figtree/OFL.txt",
+      "licenseFile": "src/fonts/figtree.OFL.txt",
+      "licenseSha256": "140d37233e7f3ce7313798befa9600893bcceaf41a55fa0fa5ad52f7f657a268",
       "faces": [
         {
           "style": "normal",
-          "file": "src/fonts/inter-tight-latin-wght-normal.woff2",
-          "source": "https://registry.npmjs.org/@fontsource-variable/inter-tight/-/inter-tight-5.3.0.tgz (package/files/inter-tight-latin-wght-normal.woff2)",
-          "sha256": "77fefe8ca19b9f69b5284832c519e0493127c1f091f0a8936884be7721c4e618"
+          "file": "src/fonts/figtree-latin-wght-normal.woff2",
+          "source": "https://registry.npmjs.org/@fontsource-variable/figtree/-/figtree-5.3.0.tgz (package/files/figtree-latin-wght-normal.woff2)",
+          "sha256": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd"
         }
       ],
       "subset": "latin",
       "axes": "wght",
-      "declaredWeights": "400-800"
+      "declaredWeights": "300-900"
     },
     {
       "family": "Fraunces",

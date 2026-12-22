@@ -125,12 +125,12 @@ const jsonLd = JSON.stringify({
 
             <header class="space-y-4">
               <p class="text-xs uppercase tracking-widest text-accent">Story Framework</p>
-              <h1 class="font-serif text-4xl md:text-5xl text-foreground">{narrative.name}</h1>
+              <h1 class="font-display text-4xl md:text-5xl text-foreground">{narrative.name}</h1>
               <p class="text-lg text-muted-foreground leading-relaxed">{narrative.description}</p>
             </header>
 
             <section>
-              <h2 class="font-serif text-2xl text-foreground mb-4">Beat Diagram</h2>
+              <h2 class="font-display text-2xl text-foreground mb-4">Beat Diagram</h2>
               <ol class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {narrative.beats.map((beat, index) => (
                   <li  class="rounded-lg border border-border bg-card p-4">
@@ -233,7 +233,7 @@ const jsonLd = JSON.stringify({
             )}
 
             <section class="border-t border-border pt-8">
-              <h2 class="font-serif text-2xl text-foreground mb-6">Beat-by-Beat Guide</h2>
+              <h2 class="font-display text-2xl text-foreground mb-6">Beat-by-Beat Guide</h2>
               <div class="space-y-4">
                 {narrative.beats.map((beat, index) => (
                   <div  class="flex gap-4">
@@ -256,7 +256,7 @@ const jsonLd = JSON.stringify({
 
             {(relatedLayouts.length > 0 || relatedColorSchemes.length > 0) && (
             <section class="border-t border-border pt-8">
-              <h2 class="font-serif text-2xl text-foreground mb-6">Recommended Pairings</h2>
+              <h2 class="font-display text-2xl text-foreground mb-6">Recommended Pairings</h2>
               <div class="grid gap-6 md:grid-cols-2">
                 {relatedLayouts.length > 0 && (
                 <div class="rounded-lg border border-border bg-card p-6">

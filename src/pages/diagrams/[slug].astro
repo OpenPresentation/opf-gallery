@@ -62,7 +62,7 @@ const diagramLayouts = getDiagramLayouts();
             <header class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_520px] lg:items-start">
               <div class="space-y-4">
                 <p class="text-xs uppercase tracking-widest text-accent">Diagram</p>
-                <h1 class="font-serif text-4xl text-foreground md:text-5xl">{diagram.name}</h1>
+                <h1 class="font-display text-4xl text-foreground md:text-5xl">{diagram.name}</h1>
                 <p class="text-lg leading-relaxed text-muted-foreground">{diagram.description}</p>
                 <div class="flex flex-wrap gap-2">
                   <span class="max-w-full [overflow-wrap:anywhere] rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">
@@ -92,7 +92,7 @@ const diagramLayouts = getDiagramLayouts();
 
             <section class="border-t border-border pt-8" aria-labelledby="diagram-markdown-heading">
               <div class="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                <h2 id="diagram-markdown-heading" class="font-serif text-2xl text-foreground">
+                <h2 id="diagram-markdown-heading" class="font-display text-2xl text-foreground">
                   Markdown
                 </h2>
                 <span class="text-xs text-muted-foreground">{diagramFenceHint(diagram.syntax)}</span>
@@ -107,7 +107,7 @@ const diagramLayouts = getDiagramLayouts();
             </section>
 
             <section class="border-t border-border pt-8" aria-labelledby="diagram-layouts-heading">
-              <h2 id="diagram-layouts-heading" class="mb-4 font-serif text-2xl text-foreground">
+              <h2 id="diagram-layouts-heading" class="mb-4 font-display text-2xl text-foreground">
                 Layouts That Take It
               </h2>
               <p class="mb-4 text-sm leading-relaxed text-muted-foreground">
@@ -128,7 +128,7 @@ const diagramLayouts = getDiagramLayouts();
             <OpfSnippet dimension="diagrams" slug={diagram.id} snippet={buildDiagramOpfSnippet(diagram)} />
 
             <section class="border-t border-border pt-8" aria-labelledby="diagram-others-heading">
-              <h2 id="diagram-others-heading" class="mb-4 font-serif text-2xl text-foreground">
+              <h2 id="diagram-others-heading" class="mb-4 font-display text-2xl text-foreground">
                 Other Diagrams
               </h2>
               <div class="flex flex-wrap gap-2">

@@ -175,7 +175,7 @@ export function FontReplacementPanel({ scheme }: { scheme: { heading: string; bo
       aria-labelledby="font-replacements-heading"
       className="rounded-lg border border-border bg-card p-6 lg:p-8"
     >
-      <h2 id="font-replacements-heading" className="font-serif text-2xl text-foreground">
+      <h2 id="font-replacements-heading" className="font-display text-2xl text-foreground">
         Open replacement and PowerPoint fonts
       </h2>
       <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
@@ -224,7 +224,7 @@ export function FontReplacementOverview() {
       aria-labelledby="font-replacements-heading"
       className="mb-12 rounded-lg border border-border bg-muted/20 p-5 sm:p-6"
     >
-      <h2 id="font-replacements-heading" className="font-serif text-2xl text-foreground">
+      <h2 id="font-replacements-heading" className="font-display text-2xl text-foreground">
         Open replacement fonts
       </h2>
       <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">

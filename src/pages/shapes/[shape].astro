@@ -65,7 +65,7 @@ const jsonLd = {
           <header class="mb-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_420px] lg:items-start">
             <div class="max-w-3xl">
               <p class="mb-2 text-sm uppercase tracking-widest text-accent">{shape.categoryTitle}</p>
-              <h1 class="mb-4 text-balance font-serif text-4xl text-foreground md:text-5xl">{label}</h1>
+              <h1 class="mb-4 text-balance font-display text-4xl text-foreground md:text-5xl">{label}</h1>
               <p class="mb-4 text-lg leading-relaxed text-muted-foreground">
                 <code class="font-mono">{`"shape": "${shape.name}"`}</code> draws PowerPoint&apos;s{" "}
                 <code class="font-mono">{shape.name}</code> preset. The PPTX export writes it as a native shape with its adjust
@@ -82,7 +82,7 @@ const jsonLd = {
 
           <section class="mb-12 grid gap-8 md:grid-cols-2">
             <div>
-              <h2 class="mb-4 font-serif text-2xl text-foreground">Frame</h2>
+              <h2 class="mb-4 font-display text-2xl text-foreground">Frame</h2>
               <p class="text-sm leading-relaxed text-muted-foreground">
                 A shape block takes the largest frame of {ratio(shape.aspect)} (width to height) that fits its cell, centered; set{" "}
                 <code class="font-mono">aspectRatio</code> for another. Text inside is fitted to the preset&apos;s text
@@ -90,7 +90,7 @@ const jsonLd = {
               </p>
             </div>
             <div>
-              <h2 class="mb-4 font-serif text-2xl text-foreground">Adjust Values</h2>
+              <h2 class="mb-4 font-display text-2xl text-foreground">Adjust Values</h2>
               {first ? (
                 <>
                   <table class="w-full text-sm" data-shape-adjust>
@@ -126,7 +126,7 @@ const jsonLd = {
 
           <section class="mb-12 border-t border-border pt-8" aria-labelledby="shape-opf-heading">
             <div class="mb-4 flex flex-wrap items-baseline justify-between gap-4">
-              <h2 id="shape-opf-heading" class="font-serif text-2xl text-foreground">
+              <h2 id="shape-opf-heading" class="font-display text-2xl text-foreground">
                 OPF Config
               </h2>
               <CopySnippetButton client:load snippet={snippet} dimension="shapes" slug={shape.name} />
@@ -135,7 +135,7 @@ const jsonLd = {
           </section>
 
           <section class="border-t border-border pt-8" aria-labelledby="shape-siblings-heading">
-            <h2 id="shape-siblings-heading" class="mb-4 font-serif text-2xl text-foreground">
+            <h2 id="shape-siblings-heading" class="mb-4 font-display text-2xl text-foreground">
               More {shape.categoryTitle}
             </h2>
             <ul class="flex flex-wrap gap-2">

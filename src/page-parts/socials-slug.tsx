@@ -135,7 +135,7 @@ export function CompanionLink({
       href={href}
       className="rounded-lg border border-border bg-card p-6 transition-colors hover:border-accent/30"
     >
-      <h3 className="font-serif text-xl text-foreground">{title}</h3>
+      <h3 className="font-display text-xl text-foreground">{title}</h3>
       <p className="mt-2 text-pretty text-sm leading-relaxed text-muted-foreground">
         {body}
       </p>

@@ -11,7 +11,7 @@ export function PurposePreview({ purpose }: { purpose: PurposeItem }) {
           <p className="mb-1.5 text-xs font-medium uppercase tracking-widest text-accent">
             Purpose
           </p>
-          <h3 className="line-clamp-2 font-serif text-2xl leading-tight text-foreground">
+          <h3 className="line-clamp-2 font-display text-2xl leading-tight text-foreground">
             {purpose.name}
           </h3>
         </div>

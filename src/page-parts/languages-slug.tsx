@@ -69,7 +69,7 @@ export function FontSchemePanel({
   const content = (
     <>
       <p className="text-xs uppercase text-muted-foreground">{label}</p>
-      <h3 className="mt-2 font-serif text-xl text-foreground">
+      <h3 className="mt-2 font-display text-xl text-foreground">
         {scheme?.name ?? id}
       </h3>
       <p className="mt-2 text-xs text-muted-foreground">

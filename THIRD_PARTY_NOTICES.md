@@ -12,8 +12,8 @@ The build materializes the editor's HarfBuzz WebAssembly binaries from the versi
 
 ## Fonts
 
-- The OPF.gallery wordmark uses outlined Figtree lettering from @fontsource-variable/figtree 5.3.0, with custom spacing and a coral dot. [Figtree license and copyright](public/preview-fonts/LICENSES.txt)
-- The site's interface uses Fraunces, Inter, Inter Tight and JetBrains Mono under the SIL Open Font License. [Fraunces](public/licenses/fraunces.OFL.txt) · [Inter](public/licenses/inter.OFL.txt) · [Inter Tight](public/licenses/inter-tight.OFL.txt) · [JetBrains Mono](public/licenses/jetbrains-mono.OFL.txt)
+- The OPF.gallery wordmark uses outlined Figtree lettering from @fontsource-variable/figtree 5.3.0, with custom spacing and a coral dot. [Figtree license and copyright](public/licenses/figtree.OFL.txt)
+- The site's interface uses Figtree for headings, Inter for body text, Fraunces for editorial samples and JetBrains Mono for code under the SIL Open Font License. [Fraunces](public/licenses/fraunces.OFL.txt) · [Inter](public/licenses/inter.OFL.txt) · [Figtree](public/licenses/figtree.OFL.txt) · [JetBrains Mono](public/licenses/jetbrains-mono.OFL.txt)
 - Gallery preview fonts have a combined notice listing upstream releases, copyright holders and license text by family. The checked-in upstream fonts also include their original notices beside each family. The chart PNG renderer uses Intos from the pinned OPF renderer. [Preview font notices](public/preview-fonts/LICENSES.txt) · [Upstream fonts](fonts/upstream) · [Intos attribution](public/licenses/intos-notice.md) · [Intos license](public/licenses/intos-ofl.txt)
 - The editor records copyright and license text for its embedded and base fonts. Its lazy and script font manifests specify the upstream packages and hashes used by the build. The build distributes their licenses in `/opf-editor/fonts/LICENSES.txt` and `/opf-editor/script-fonts/LICENSES.txt`. [Base fonts](public/opf-editor/base-fonts.json) · [Embedded fonts](public/opf-editor/fonts.json) · [Lazy font manifest](public/opf-editor/lazy-fonts.json) · [Script font manifest](public/opf-editor/script-fonts.json)
 

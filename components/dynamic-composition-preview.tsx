@@ -48,7 +48,7 @@ export function DynamicCompositionPreview() {
 
   return (
     <section aria-labelledby={`${id}-heading`} className="mt-10 border-t border-border pt-8">
-      <h2 id={`${id}-heading`} className="font-serif text-2xl">Try dynamic composition</h2>
+      <h2 id={`${id}-heading`} className="font-display text-2xl">Try dynamic composition</h2>
       <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
         Explore how a text slide reflows as you change its content and shape. These examples use OPF’s shared composition rules; the copied document includes your choices.
       </p>

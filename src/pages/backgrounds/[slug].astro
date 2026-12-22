@@ -58,7 +58,7 @@ if (!background) return new Response(null, { status: 404 });
           <article class="space-y-8">
             <header class="space-y-4">
               <p class="text-xs uppercase tracking-widest text-accent">Background Style</p>
-              <h1 class="font-serif text-4xl md:text-5xl text-foreground">{background.name}</h1>
+              <h1 class="font-display text-4xl md:text-5xl text-foreground">{background.name}</h1>
               <p class="text-lg text-muted-foreground leading-relaxed">
                 {background.description}
               </p>
@@ -74,7 +74,7 @@ if (!background) return new Response(null, { status: 404 });
             </section>
 
             <section class="border-t border-border pt-8">
-              <h2 class="font-serif text-2xl text-foreground mb-4">Specific Tips</h2>
+              <h2 class="font-display text-2xl text-foreground mb-4">Specific Tips</h2>
               <ul class="space-y-2">
                 {background.tips.map((tip) => (
                   <li  class="flex items-start gap-2 text-sm text-muted-foreground">
@@ -92,7 +92,7 @@ if (!background) return new Response(null, { status: 404 });
             />
 
             <section class="border-t border-border pt-8">
-              <h2 class="font-serif text-2xl text-foreground mb-6">General Best Practices</h2>
+              <h2 class="font-display text-2xl text-foreground mb-6">General Best Practices</h2>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {backgroundBestPractices.map((tip, index) => (
                   <div  class="flex items-start gap-3">

@@ -74,7 +74,7 @@ export function FontSchemeCard({ scheme, fontRoles }: { scheme: FontScheme; font
         </div>
         <div className="mt-auto space-y-3">
           <div>
-            <h3 className="font-serif text-xl text-foreground">{scheme.name}</h3>
+            <h3 className="font-display text-xl text-foreground">{scheme.name}</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               {scheme.description}
             </p>
