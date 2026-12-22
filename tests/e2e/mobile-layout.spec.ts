@@ -154,7 +154,7 @@ const oneLineLabels: { route: string; selector: string; what: string }[] = [
   { route: "/layouts/dashboard", selector: "[aria-label='OPF representation'] button", what: "OPF view toggles" },
   { route: "/colors/black-and-white", selector: "[title='Open Presentation Format']", what: "OPF snippet label" },
   { route: "/docs", selector: "main table th", what: "dimension table headers" },
-  { route: "/socials", selector: "a[href^='/socials/'] .font-serif", what: "platform names" },
+  { route: "/socials", selector: "a[href^='/socials/'] .font-display", what: "platform names" },
   { route: "/themes", selector: "[title='Color scheme'], [title='Font scheme'], [title='Background']", what: "theme card facts" },
   { route: "/font-schemes/arial", selector: "#font-replacements dt", what: "font role labels" },
   { route: "/font-schemes", selector: ".bg-muted\\/30 table th", what: "size guide headers" },

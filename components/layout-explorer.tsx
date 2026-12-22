@@ -167,7 +167,7 @@ export function LayoutExplorer({
         </p>
         <h2
           id="layout-explorer-heading"
-          className="mt-2 scroll-mt-24 font-serif text-2xl text-foreground"
+          className="mt-2 scroll-mt-24 font-display text-2xl text-foreground"
         >
           Explore this layout
         </h2>

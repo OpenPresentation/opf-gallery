@@ -13,7 +13,7 @@ export function TonePreview({ tone }: { tone: ToneItem }) {
           <p className="mb-1.5 text-xs font-medium uppercase tracking-widest text-accent">
             Tone
           </p>
-          <h3 className="line-clamp-2 font-serif text-2xl leading-tight text-foreground">
+          <h3 className="line-clamp-2 font-display text-2xl leading-tight text-foreground">
             {tone.name}
           </h3>
         </div>

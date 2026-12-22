@@ -8,7 +8,7 @@ export function ColorsSection() {
           <p className="text-sm uppercase tracking-widest text-accent mb-2">
             02
           </p>
-          <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+          <h2 className="font-display text-3xl md:text-4xl text-foreground mb-4">
             Color Schemes
           </h2>
           <p className="text-muted-foreground max-w-2xl">

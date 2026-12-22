@@ -52,7 +52,7 @@ export function BackgroundsSection() {
           <p className="text-sm uppercase tracking-widest text-accent mb-2">
             04
           </p>
-          <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+          <h2 className="font-display text-3xl md:text-4xl text-foreground mb-4">
             Backgrounds
           </h2>
           <p className="text-muted-foreground max-w-2xl">
@@ -83,7 +83,7 @@ export function BackgroundsSection() {
 
         {/* Tips */}
         <div className="bg-card rounded-lg border border-border p-8">
-          <h3 className="font-serif text-xl text-foreground mb-6">
+          <h3 className="font-display text-xl text-foreground mb-6">
             Background Best Practices
           </h3>
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">

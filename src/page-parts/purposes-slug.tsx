@@ -25,7 +25,7 @@ export function InfoPanel({ title, body }: { title: string; body: string }) {
 export function ListPanel({ title, items }: { title: string; items: string[] }) {
   return (
     <section className="rounded-lg border border-border bg-card p-6">
-      <h2 className="mb-4 font-serif text-2xl text-foreground">{title}</h2>
+      <h2 className="mb-4 font-display text-2xl text-foreground">{title}</h2>
       <ol className="space-y-3">
         {items.map((item, index) => (
           <li key={item} className="flex gap-3">

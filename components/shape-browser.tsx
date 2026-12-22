@@ -70,7 +70,7 @@ export function ShapeBrowser({ categories }: { categories: { id: string; title: 
       ) : (
         categories.map((category) => (
           <section key={category.id} className="mb-10" aria-labelledby={`shapes-${category.id}`}>
-            <h2 id={`shapes-${category.id}`} className="mb-4 font-serif text-xl text-foreground">
+            <h2 id={`shapes-${category.id}`} className="mb-4 font-display text-xl text-foreground">
               {category.title} <span className="text-sm text-muted-foreground">({category.shapes.length})</span>
             </h2>
             {grid(category.shapes)}

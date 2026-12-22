@@ -1,7 +1,4 @@
-/* The site fonts: pinned, vendored files (src/fonts, recorded with source, license and sha256 in data/site-fonts.json and
-   verified by tests/site-fonts.test.ts). No font CDN. These rules are the ones next/font/local generated for the Next.js
-   site, kept byte for byte in meaning: the same family names, weight ranges and display, and the same metric-adjusted
-   local fallbacks, so text lays out identically before and after the files load. */
+/* Self-hosted variable fonts. tests/site-fonts.test.ts verifies the pins, hashes and licenses in data/site-fonts.json. */
 @font-face {
   font-family: inter;
   src: url(../fonts/inter-latin-wght-normal.woff2) format("woff2");
@@ -18,19 +15,19 @@
   size-adjust: 107.89%;
 }
 @font-face {
-  font-family: interTight;
-  src: url(../fonts/inter-tight-latin-wght-normal.woff2) format("woff2");
+  font-family: Figtree;
+  src: url(../fonts/figtree-latin-wght-normal.woff2) format("woff2");
   font-display: swap;
-  font-weight: 400 800;
+  font-weight: 300 900;
   font-style: normal;
 }
 @font-face {
-  font-family: "interTight Fallback";
+  font-family: "Figtree Fallback";
   src: local(Arial);
-  ascent-override: 99.65%;
-  descent-override: 24.81%;
+  ascent-override: 94.23%;
+  descent-override: 24.80%;
   line-gap-override: 0%;
-  size-adjust: 97.21%;
+  size-adjust: 100.82%;
 }
 @font-face {
   font-family: fraunces;
@@ -73,7 +70,7 @@
 /* The CSS variables the design tokens read (src/styles/globals.css :root). */
 :root {
   --font-inter: "inter", "inter Fallback";
-  --font-inter-tight: "interTight", "interTight Fallback";
+  --font-figtree: "Figtree", "Figtree Fallback";
   --font-fraunces: "fraunces", "fraunces Fallback";
   --font-jetbrains: "jetbrainsMono", "jetbrainsMono Fallback";
 }

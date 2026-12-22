@@ -15,7 +15,7 @@ export function FurnitureZoneGeometry({ className = "" }: FurnitureZoneGeometryP
     >
       <h2
         id="furniture-zone-geometry-heading"
-        className="mb-3 font-serif text-2xl text-foreground"
+        className="mb-3 font-display text-2xl text-foreground"
       >
         Zone width and inset
       </h2>

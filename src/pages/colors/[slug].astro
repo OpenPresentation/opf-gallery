@@ -91,7 +91,7 @@ const jsonLd = {
             />
             <header class="space-y-4">
               <p class="text-xs uppercase tracking-widest text-accent">Color Scheme</p>
-              <h1 class="font-serif text-4xl md:text-5xl text-foreground">{palette.name}</h1>
+              <h1 class="font-display text-4xl md:text-5xl text-foreground">{palette.name}</h1>
               <p class="text-lg text-muted-foreground leading-relaxed">{palette.description}</p>
               {slug !== canonicalSlug ? (
                 <p class="text-sm text-muted-foreground">
@@ -212,7 +212,7 @@ const jsonLd = {
             </section>
 
             <section class="border-t border-border pt-8">
-              <h2 class="font-serif text-2xl text-foreground mb-6">General Color Tips</h2>
+              <h2 class="font-display text-2xl text-foreground mb-6">General Color Tips</h2>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {colorBestPractices.map((tip, index) => (
                   <div  class="flex items-start gap-3">

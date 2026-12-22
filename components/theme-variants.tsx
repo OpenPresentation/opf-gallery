@@ -9,7 +9,7 @@ export function ThemeVariants({ themeName, variants, scheme }: { themeName: stri
   if (!variants?.length) return null;
   return (
     <section aria-labelledby="theme-variants-heading" className="border-t border-border pt-8">
-      <h2 id="theme-variants-heading" className="font-serif text-2xl text-foreground">
+      <h2 id="theme-variants-heading" className="font-display text-2xl text-foreground">
         Variants
       </h2>
       <div className="mt-2 max-w-3xl space-y-2 text-sm leading-relaxed text-muted-foreground">

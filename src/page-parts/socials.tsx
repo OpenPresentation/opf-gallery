@@ -49,7 +49,7 @@ export function SocialCard({ social }: { social: SocialPlatformItem }) {
         />
       </span>
       <span className="min-w-0 flex-1">
-        <span className="block font-serif text-xl text-foreground transition-colors group-hover:text-accent">
+        <span className="block font-display font-semibold text-xl text-foreground transition-colors group-hover:text-accent">
           {social.name}
         </span>
         <span className="mt-0.5 block text-pretty text-xs text-muted-foreground">

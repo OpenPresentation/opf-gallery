@@ -6,7 +6,7 @@ import { IS_DEFAULT_SITE } from "@/lib/gallery-site.mjs";
 import frauncesItalic from "../fonts/fraunces-latin-wght-italic.woff2?url";
 import frauncesNormal from "../fonts/fraunces-latin-wght-normal.woff2?url";
 import inter from "../fonts/inter-latin-wght-normal.woff2?url";
-import interTight from "../fonts/inter-tight-latin-wght-normal.woff2?url";
+import figtree from "../fonts/figtree-latin-wght-normal.woff2?url";
 import jetbrainsMono from "../fonts/jetbrains-mono-latin-wght-normal.woff2?url";
 import { cfBeaconToken } from "@/lib/analytics";
 import { resolveMetadata, THEME_COLOR, type PageMetadata } from "@/lib/metadata";
@@ -18,7 +18,7 @@ interface Props {
 }
 
 const tags = resolveMetadata(Astro.props.metadata ?? {});
-const fontPreloads = [frauncesItalic, frauncesNormal, inter, interTight, jetbrainsMono];
+const fontPreloads = [figtree, inter, frauncesNormal, frauncesItalic, jetbrainsMono];
 ---
 
 <!doctype html>

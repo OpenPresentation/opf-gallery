@@ -266,7 +266,7 @@ export function LayoutRegions({ tree }: { tree: RegionTree }) {
       <div className="mb-6 max-w-3xl">
         <h3
           id="layout-regions-heading"
-          className="scroll-mt-24 font-serif text-xl text-foreground"
+          className="scroll-mt-24 font-display text-xl text-foreground"
         >
           Regions, in reading order
         </h3>

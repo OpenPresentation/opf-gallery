@@ -31,7 +31,7 @@ export function ChartSeriesColors({
     >
       <h2
         id="chart-series-colors-heading"
-        className="mb-3 font-serif text-2xl text-foreground"
+        className="mb-3 font-display text-2xl text-foreground"
       >
         {heading}
       </h2>

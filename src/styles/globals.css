@@ -35,7 +35,7 @@
 @theme {
   --font-sans: var(--font-body);
   --font-serif: var(--font-editorial);
-  --font-display: var(--font-inter-tight), system-ui, sans-serif;
+  --font-display: var(--font-figtree), system-ui, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
 
   --color-background: hsl(var(--background));
@@ -105,7 +105,7 @@
   --accent-50: #F4F2FF;
   --accent-100: #E6E1FF;
 
-  --font-display: var(--font-inter-tight), system-ui, sans-serif;
+  --font-display: var(--font-figtree), system-ui, sans-serif;
   --font-body: var(--font-inter), system-ui, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
   --font-editorial: var(--font-fraunces), Georgia, serif;
@@ -137,6 +137,7 @@
   }
   /* Mobile layout pass: headings balance their lines, prose avoids a one-word last line, and an unbreakable word wraps
      instead of widening its box. */
+  h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 600; }
   h1, h2, h3, h4 { text-wrap: balance; overflow-wrap: break-word; }
   p, li, dd, blockquote, figcaption { text-wrap: pretty; overflow-wrap: break-word; }
   /* A grid track sized by content (the implicit single column of a plain `grid`) must be able to shrink below the
