@@ -30,7 +30,7 @@ describe("diagram catalog", () => {
   it("lists the package layouts whose regions accept a diagram", () => {
     const layouts = getDiagramLayouts();
     expect(layouts.map((layout) => layout.slug).sort()).toEqual(
-      ["chart", "chart-beside", "comparison", "hero", "image", "image-beside", "process", "three-column", "timeline", "two-column"],
+      ["chart", "chart-beside", "chart-under-title", "comparison", "hero", "image", "image-beside", "process", "three-column", "timeline", "two-column"],
     );
   });
 });

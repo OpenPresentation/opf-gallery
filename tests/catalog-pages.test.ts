@@ -7,7 +7,7 @@ import { GET as getLlmsTxt } from "@/src/pages/llms.txt";
 import { buildSearchIndex } from "@/lib/search-index";
 import { buildCatalogItemOpfSnippet } from "@/lib/opf-item-snippets";
 import { buildOpfSnippet } from "@/lib/opf-snippets";
-import { audienceItems, narrativeItems, purposeItems, themeItems } from "@/lib/reference-data";
+import { audienceItems, colorPalettes, narrativeItems, purposeItems, themeItems } from "@/lib/reference-data";
 import {gallery} from "@openpresentation/gallery";
 const narrativeRecords = {items: Object.entries(gallery.narratives).map(([id,record])=>({id,...record}))};
 const audienceRecords = {items: Object.entries(gallery.audiences).map(([id,record])=>({id,...record}))};
@@ -174,11 +174,15 @@ describe("renamed font schemes", () => {
   });
 });
 
-// Gallery 4.0.0 removed the `dark` theme: dark is a design.variant of every theme (OPF core 0.23.0).
-describe("retired themes", () => {
-  it("has no dark theme record or page, and the catalog keeps the other three", () => {
-    expect(Object.keys(defaultCatalog.themes).sort()).toEqual(["bold", "classic", "minimal"]);
-    expect(themeItems.map((item) => item.id).sort()).toEqual(["bold", "classic", "minimal"]);
+// The retired dark slug still redirects. Night is a separate catalog record.
+describe("theme pages", () => {
+  it("lists the six current themes and omits the retired dark slug", () => {
+    expect(Object.keys(defaultCatalog.themes).sort()).toEqual(["bold", "classic", "gazette", "minimal", "night", "studio"]);
+    expect(themeItems.map((item) => item.id).sort()).toEqual(["bold", "classic", "gazette", "minimal", "night", "studio"]);
+    for (const { id } of themeItems) {
+      expect(sitemapUrls.has(page(`/themes/${id}`)), id).toBe(true);
+      expect(searchHrefs.has(`/themes/${id}`), id).toBe(true);
+    }
     expect(sitemapUrls.has(page("/themes/dark"))).toBe(false);
     expect(searchHrefs.has("/themes/dark")).toBe(false);
   });
@@ -192,9 +196,29 @@ describe("retired themes", () => {
     expect(sitemapUrls.has(page("/themes"))).toBe(true);
   });
 
-  it("gives every remaining theme the four variants a document can write to design.variant", () => {
+  it("shows each theme's named variants and preserves their exact OPF values", () => {
+    const standard = ["light", "light-alt", "dark", "dark-alt"];
+    const variantIds: Record<string, string[]> = {
+      bold: standard,
+      classic: standard,
+      minimal: standard,
+      gazette: ["light", "cream", "accent", "moss"],
+      night: ["dark", "panel", "light-break", "light"],
+      studio: ["light", "sand", "accent", "ink"],
+    };
     for (const theme of themeItems) {
-      expect((theme.variants ?? []).map((variant) => variant.id), theme.id).toEqual(["light", "light-alt", "dark", "dark-alt"]);
+      expect(theme.variants?.map((variant) => variant.id), theme.id).toEqual(variantIds[theme.id]);
+      expect(theme.variants, theme.id).toEqual(defaultCatalog.themes[theme.id as keyof typeof defaultCatalog.themes].variants);
     }
+  });
+
+  it("lists the 16 published color schemes and omits the retired monochrome palette", () => {
+    const ids = Object.keys(defaultCatalog.colorSchemes).sort();
+    expect(ids).toHaveLength(16);
+    expect(ids).toEqual(expect.arrayContaining(["studio", "night", "gazette"]));
+    expect(ids).not.toContain("black-and-white");
+    expect(colorPalettes.map(({ id }) => id).sort()).toEqual(ids);
+    expect(sitemapUrls.has(page("/colors/black-and-white"))).toBe(false);
+    expect(searchHrefs.has("/colors/black-and-white")).toBe(false);
   });
 });

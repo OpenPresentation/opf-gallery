@@ -4,10 +4,10 @@
   "contract": "opf-gallery-font-replacements/v1",
   "source": {
     "repository": "https://github.com/OpenPresentation/opf",
-    "commit": "9c9fadf142756092c47a2eba3bfda13dcf406419",
+    "commit": "2c7d61f936542c68e73139414406d89ee63b3e21",
     "policy": {
       "path": "spec/reference/font-policy.json",
-      "sha256": "cd06355c8c12b4cc0058bf9ea963926b65b1693130ca00e06f572630ba086704",
+      "sha256": "68d0f35f4897639d96fa42a1011449c855232351400057b3be2edfce86b739b6",
       "schema": "spec/reference/font-policy.schema.json",
       "version": 1
     },
@@ -52,8 +52,8 @@
     }
   },
   "counts": {
-    "families": 105,
-    "open": 34,
+    "families": 114,
+    "open": 43,
     "metric-compatible": 7,
     "visual look-alike": 64,
     "no open replacement": 0
@@ -91,6 +91,24 @@
         "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
         "https://learn.microsoft.com/en-us/typography/font-list/angsana-new",
         "https://support.apple.com/en-us/122869"
+      ],
+      "schemeCount": 1
+    },
+    {
+      "family": "Anton",
+      "licenseClass": "open",
+      "licenseDetail": "OFL-1.1",
+      "status": "open",
+      "replacement": null,
+      "usedDirectly": true,
+      "sourceUrl": "https://github.com/google/fonts/blob/main/ofl/anton/METADATA.pb",
+      "googleFontsUrl": "https://fonts.google.com/specimen/Anton",
+      "alternates": [],
+      "availability": [],
+      "embeddableByOpf": true,
+      "policySources": [
+        "https://github.com/google/fonts/blob/main/ofl/anton/METADATA.pb",
+        "https://www.npmjs.com/package/@expo-google-fonts/anton"
       ],
       "schemeCount": 1
     },
@@ -381,6 +399,24 @@
       "policySources": [
         "https://github.com/google/fonts/blob/main/ofl/bebasneue/METADATA.pb",
         "https://support.apple.com/en-us/122869"
+      ],
+      "schemeCount": 2
+    },
+    {
+      "family": "Bitter",
+      "licenseClass": "open",
+      "licenseDetail": "OFL-1.1",
+      "status": "open",
+      "replacement": null,
+      "usedDirectly": true,
+      "sourceUrl": "https://github.com/google/fonts/blob/main/ofl/bitter/METADATA.pb",
+      "googleFontsUrl": "https://fonts.google.com/specimen/Bitter",
+      "alternates": [],
+      "availability": [],
+      "embeddableByOpf": true,
+      "policySources": [
+        "https://github.com/google/fonts/blob/main/ofl/bitter/METADATA.pb",
+        "https://www.npmjs.com/package/@expo-google-fonts/bitter"
       ],
       "schemeCount": 1
     },
@@ -693,6 +729,24 @@
       "schemeCount": 1
     },
     {
+      "family": "EB Garamond",
+      "licenseClass": "open",
+      "licenseDetail": "OFL-1.1",
+      "status": "open",
+      "replacement": null,
+      "usedDirectly": true,
+      "sourceUrl": "https://github.com/google/fonts/blob/main/ofl/ebgaramond/METADATA.pb",
+      "googleFontsUrl": "https://fonts.google.com/specimen/EB+Garamond",
+      "alternates": [],
+      "availability": [],
+      "embeddableByOpf": true,
+      "policySources": [
+        "https://github.com/google/fonts/blob/main/ofl/ebgaramond/METADATA.pb",
+        "https://www.npmjs.com/package/@expo-google-fonts/eb-garamond"
+      ],
+      "schemeCount": 1
+    },
+    {
       "family": "Ebrima",
       "licenseClass": "proprietary",
       "licenseDetail": "proprietary (Microsoft)",
@@ -757,6 +811,24 @@
         "https://support.apple.com/en-us/122869"
       ],
       "schemeCount": 1
+    },
+    {
+      "family": "Figtree",
+      "licenseClass": "open",
+      "licenseDetail": "OFL-1.1",
+      "status": "open",
+      "replacement": null,
+      "usedDirectly": true,
+      "sourceUrl": "https://github.com/google/fonts/blob/main/ofl/figtree/METADATA.pb",
+      "googleFontsUrl": "https://fonts.google.com/specimen/Figtree",
+      "alternates": [],
+      "availability": [],
+      "embeddableByOpf": true,
+      "policySources": [
+        "https://github.com/google/fonts/blob/main/ofl/figtree/METADATA.pb",
+        "https://www.npmjs.com/package/@expo-google-fonts/figtree"
+      ],
+      "schemeCount": 3
     },
     {
       "family": "Garamond",
@@ -1194,6 +1266,24 @@
       "schemeCount": 1
     },
     {
+      "family": "Libre Caslon Text",
+      "licenseClass": "open",
+      "licenseDetail": "OFL-1.1",
+      "status": "open",
+      "replacement": null,
+      "usedDirectly": true,
+      "sourceUrl": "https://github.com/google/fonts/blob/main/ofl/librecaslontext/METADATA.pb",
+      "googleFontsUrl": "https://fonts.google.com/specimen/Libre+Caslon+Text",
+      "alternates": [],
+      "availability": [],
+      "embeddableByOpf": true,
+      "policySources": [
+        "https://github.com/google/fonts/blob/main/ofl/librecaslontext/METADATA.pb",
+        "https://www.npmjs.com/package/@expo-google-fonts/libre-caslon-text"
+      ],
+      "schemeCount": 1
+    },
+    {
       "family": "Lora",
       "licenseClass": "open",
       "licenseDetail": "OFL-1.1",
@@ -1209,7 +1299,7 @@
         "https://github.com/google/fonts/blob/main/ofl/lora/METADATA.pb",
         "https://support.apple.com/en-us/122869"
       ],
-      "schemeCount": 1
+      "schemeCount": 2
     },
     {
       "family": "Lucida Sans",
@@ -1501,7 +1591,7 @@
         "https://github.com/google/fonts/blob/main/ofl/montserrat/METADATA.pb",
         "https://support.apple.com/en-us/122869"
       ],
-      "schemeCount": 2
+      "schemeCount": 3
     },
     {
       "family": "MS Mincho",
@@ -2037,7 +2127,7 @@
         "https://github.com/google/fonts/blob/main/ofl/opensans/METADATA.pb",
         "https://support.apple.com/en-us/122869"
       ],
-      "schemeCount": 2
+      "schemeCount": 3
     },
     {
       "family": "Playfair Display",
@@ -2055,7 +2145,7 @@
         "https://github.com/google/fonts/blob/main/ofl/playfairdisplay/METADATA.pb",
         "https://support.apple.com/en-us/122869"
       ],
-      "schemeCount": 1
+      "schemeCount": 2
     },
     {
       "family": "PMingLiU",
@@ -2102,7 +2192,7 @@
         "https://github.com/google/fonts/blob/main/ofl/poppins/METADATA.pb",
         "https://support.apple.com/en-us/122869"
       ],
-      "schemeCount": 1
+      "schemeCount": 2
     },
     {
       "family": "PT Serif",
@@ -2170,6 +2260,42 @@
         "https://github.com/google/fonts/blob/main/ofl/raleway/METADATA.pb",
         "https://support.apple.com/en-us/122869"
       ],
+      "schemeCount": 2
+    },
+    {
+      "family": "Red Hat Display",
+      "licenseClass": "open",
+      "licenseDetail": "OFL-1.1",
+      "status": "open",
+      "replacement": null,
+      "usedDirectly": true,
+      "sourceUrl": "https://github.com/google/fonts/blob/main/ofl/redhatdisplay/METADATA.pb",
+      "googleFontsUrl": "https://fonts.google.com/specimen/Red+Hat+Display",
+      "alternates": [],
+      "availability": [],
+      "embeddableByOpf": true,
+      "policySources": [
+        "https://github.com/google/fonts/blob/main/ofl/redhatdisplay/METADATA.pb",
+        "https://www.npmjs.com/package/@expo-google-fonts/red-hat-display"
+      ],
+      "schemeCount": 1
+    },
+    {
+      "family": "Red Hat Text",
+      "licenseClass": "open",
+      "licenseDetail": "OFL-1.1",
+      "status": "open",
+      "replacement": null,
+      "usedDirectly": true,
+      "sourceUrl": "https://github.com/google/fonts/blob/main/ofl/redhattext/METADATA.pb",
+      "googleFontsUrl": "https://fonts.google.com/specimen/Red+Hat+Text",
+      "alternates": [],
+      "availability": [],
+      "embeddableByOpf": true,
+      "policySources": [
+        "https://github.com/google/fonts/blob/main/ofl/redhattext/METADATA.pb",
+        "https://www.npmjs.com/package/@expo-google-fonts/red-hat-text"
+      ],
       "schemeCount": 1
     },
     {
@@ -2189,7 +2315,7 @@
         "https://github.com/google/fonts/blob/main/ofl/roboto/METADATA.pb",
         "https://support.apple.com/en-us/122869"
       ],
-      "schemeCount": 2
+      "schemeCount": 3
     },
     {
       "family": "Rockwell",
@@ -2640,6 +2766,28 @@
       "schemeCount": 1
     },
     {
+      "family": "Source Sans 3",
+      "licenseClass": "open",
+      "licenseDetail": "OFL-1.1",
+      "status": "open",
+      "replacement": null,
+      "usedDirectly": true,
+      "sourceUrl": "https://github.com/google/fonts/blob/main/ofl/sourcesans3/METADATA.pb",
+      "googleFontsUrl": "https://fonts.google.com/specimen/Source+Sans+3",
+      "alternates": [],
+      "availability": [
+        "office-cloud"
+      ],
+      "embeddableByOpf": true,
+      "note": "The Office cloud list carries the predecessor family under the name \"Source Sans Pro\" (12 styles), not \"Source Sans 3\". Google Fonts has only Source Sans 3; @expo-google-fonts/source-sans-pro is deprecated.",
+      "policySources": [
+        "https://github.com/google/fonts/blob/main/ofl/sourcesans3/METADATA.pb",
+        "https://support.apple.com/en-us/122869",
+        "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb"
+      ],
+      "schemeCount": 5
+    },
+    {
       "family": "Source Sans Pro",
       "licenseClass": "open",
       "licenseDetail": "OFL-1.1",
@@ -3024,6 +3172,24 @@
         "https://support.apple.com/en-us/122869"
       ],
       "schemeCount": 1
+    },
+    {
+      "family": "Work Sans",
+      "licenseClass": "open",
+      "licenseDetail": "OFL-1.1",
+      "status": "open",
+      "replacement": null,
+      "usedDirectly": true,
+      "sourceUrl": "https://github.com/google/fonts/blob/main/ofl/worksans/METADATA.pb",
+      "googleFontsUrl": "https://fonts.google.com/specimen/Work+Sans",
+      "alternates": [],
+      "availability": [],
+      "embeddableByOpf": true,
+      "policySources": [
+        "https://github.com/google/fonts/blob/main/ofl/worksans/METADATA.pb",
+        "https://www.npmjs.com/package/@expo-google-fonts/work-sans"
+      ],
+      "schemeCount": 2
     },
     {
       "family": "Yu Gothic",
@@ -3462,6 +3628,58 @@
     "segoe-ui-regular": {
       "heading": "Segoe UI",
       "body": "Segoe UI"
+    },
+    "playfair-source": {
+      "heading": "Playfair Display",
+      "body": "Source Sans 3"
+    },
+    "lora-figtree": {
+      "heading": "Lora",
+      "body": "Figtree"
+    },
+    "garamond-figtree": {
+      "heading": "EB Garamond",
+      "body": "Figtree"
+    },
+    "bitter-roboto": {
+      "heading": "Bitter",
+      "body": "Roboto"
+    },
+    "caslon-work": {
+      "heading": "Libre Caslon Text",
+      "body": "Work Sans"
+    },
+    "montserrat-source": {
+      "heading": "Montserrat",
+      "body": "Source Sans 3"
+    },
+    "bebas-source": {
+      "heading": "Bebas Neue",
+      "body": "Source Sans 3"
+    },
+    "anton-work": {
+      "heading": "Anton",
+      "body": "Work Sans"
+    },
+    "redhat": {
+      "heading": "Red Hat Display",
+      "body": "Red Hat Text"
+    },
+    "raleway-source": {
+      "heading": "Raleway",
+      "body": "Source Sans 3"
+    },
+    "poppins-opensans": {
+      "heading": "Poppins",
+      "body": "Open Sans"
+    },
+    "figtree": {
+      "heading": "Figtree",
+      "body": "Figtree"
+    },
+    "source-sans": {
+      "heading": "Source Sans 3",
+      "body": "Source Sans 3"
     },
     "classic-editorial": {
       "heading": "Playfair Display",

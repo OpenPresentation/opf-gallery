@@ -9,6 +9,7 @@ import { ImageTreatmentPreview } from "@/components/image-treatment-preview";
 import { buildImageTreatmentOpfObject } from "@/lib/image-treatment-snippets";
 import { catalogDimensions, getFontSchemeBySlug, getThemePreview, getThemeBySlug, imageTreatmentItems } from "@/lib/reference-data";
 import { previewFontStack } from "@/lib/preview-fonts";
+import { gallery } from "@openpresentation/gallery";
 import { schemaEntries } from "@openpresentation/opf/schemas";
 import charts from "@/data/charts.json";
 
@@ -27,7 +28,7 @@ describe("current Gallery presentation contracts", () => {
     const preview = html(createElement(ImageTreatmentPreview, { treatment }));
     expect(preview).not.toMatch(/class="[^"]*\bblur-|filter:\s*blur/);
     const document = buildImageTreatmentOpfObject(treatment) as { slides: { design: unknown }[] };
-    expect(document.slides[0].design).toMatchObject({ contentBox: true, background: { type: "image", overlay: { color: "light1", opacity: 0.4 } } });
+    expect(document.slides[0].design).toMatchObject({ surface: "card", background: { type: "image", overlay: { color: "light1", opacity: 0.4 } } });
   });
   it("uses each of the six named schemes' actual heading/body stacks and weights", () => {
     const markup = html(createElement(TypeSection));
@@ -47,7 +48,8 @@ describe("current Gallery presentation contracts", () => {
     const theme = getThemeBySlug("minimal")!;
     const palette = getThemePreview(theme);
     expect(theme.background).toBe("dark2");
-    expect(palette.background).toBe("#011842");
+    expect(palette.background).toBe(gallery.colorSchemes["cool-horizon"].dark2);
+    expect(palette.text).toBe(gallery.colorSchemes["cool-horizon"].light1);
     const markup = await renderAstro(HomePage);
     expect(markup).toContain(`--paper:${palette.background};--ink:${palette.text}`);
     expect(markup).not.toContain("Light surface");

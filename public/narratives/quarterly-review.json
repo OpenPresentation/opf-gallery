@@ -102,6 +102,24 @@
     }
   ],
   "x-gallery": {
-    "page": "https://opf.gallery/narratives/quarterly-review"
+    "page": "https://opf.gallery/narratives/quarterly-review",
+    "bestFor": "Quarterly team updates",
+    "slideCountRange": "10 slides",
+    "rhetoricalTone": "Evidence-led and action-oriented",
+    "exampleDeckTypes": [
+      "Quarterly team updates"
+    ],
+    "recommendedLayouts": [
+      "cover",
+      "text",
+      "metrics",
+      "list",
+      "closing"
+    ],
+    "recommendedColorSchemes": [
+      "studio",
+      "gazette"
+    ],
+    "example": "Review the goals, compare results with the plan, and assign the next quarter’s priorities."
   }
 }

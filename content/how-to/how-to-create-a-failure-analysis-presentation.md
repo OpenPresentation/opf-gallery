@@ -32,7 +32,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
       "title": "Service Outage Post-Mortem",
       "subtitle": "March 15, 2026 — 14:30 to 17:45 UTC",
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     },
     {
@@ -59,8 +59,8 @@ When something goes wrong, a clear failure analysis presentation turns a setback
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -89,7 +89,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
         }
       ],
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     },
     {
@@ -122,8 +122,8 @@ When something goes wrong, a clear failure analysis presentation turns a setback
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -156,8 +156,8 @@ When something goes wrong, a clear failure analysis presentation turns a setback
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -172,15 +172,14 @@ When something goes wrong, a clear failure analysis presentation turns a setback
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",
@@ -205,7 +204,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
             "Numbers"
           ],
           "design": {
-            "contentAlignment": "center"
+            "align": "center"
           },
           "direction": "column",
           "regions": [
@@ -219,7 +218,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
                 "group"
               ],
               "flow": "grid",
-              "anchor": "middle"
+              "anchor": { "y": "middle" }
             },
             {
               "name": "aside",

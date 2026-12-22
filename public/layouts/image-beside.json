@@ -23,7 +23,9 @@
           ],
           "role": "media",
           "max": 1,
-          "anchor": "middle"
+          "anchor": {
+            "y": "middle"
+          }
         },
         {
           "name": "body",
@@ -35,7 +37,9 @@
             "group"
           ],
           "flow": "auto",
-          "anchor": "middle"
+          "anchor": {
+            "y": "middle"
+          }
         }
       ]
     }
@@ -45,7 +49,9 @@
     "vectorSrc": "https://www.pptx.gallery/layout-previews/image-beside.svg"
   },
   "design": {
-    "imageFit": "contain"
+    "image": {
+      "fit": "contain"
+    }
   },
   "x-gallery": {
     "page": "https://opf.gallery/layouts/image-beside",

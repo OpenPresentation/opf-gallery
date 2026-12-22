@@ -52,8 +52,8 @@ Use the OPF `world` chart type to describe geographic categories and their value
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -141,8 +141,8 @@ Use the OPF `world` chart type to describe geographic categories and their value
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -226,8 +226,8 @@ Use the OPF `world` chart type to describe geographic categories and their value
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],

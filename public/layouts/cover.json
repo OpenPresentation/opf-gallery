@@ -7,15 +7,19 @@
     "Openers and closers"
   ],
   "design": {
-    "titleAlignment": "start",
-    "contentAlignment": "start"
+    "title": {
+      "rule": "above"
+    },
+    "align": "start",
+    "variant": "brand"
   },
   "direction": "row",
   "regions": [
     {
       "name": "title",
-      "anchor": "bottom",
-      "rule": true
+      "anchor": {
+        "y": "bottom"
+      }
     },
     {
       "name": "media",
@@ -32,6 +36,7 @@
   "preview": {
     "vectorSrc": "https://www.pptx.gallery/layout-previews/cover.svg"
   },
+  "type": "title",
   "x-gallery": {
     "page": "https://opf.gallery/layouts/cover",
     "label": "Cover",

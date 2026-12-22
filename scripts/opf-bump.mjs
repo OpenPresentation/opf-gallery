@@ -7,10 +7,10 @@
 //    to the version the renderer of that release names (packages/render/package.json of the checkout), which the script-font manifest checks.
 // 2. pnpm-lock.yaml: refreshed by pnpm itself from the registry (no scripts run).
 // 3. Everything generated from the packages, in the order the checks read it:
+//      build:opf-catalog   data/*.json and public/<kind>/ from the installed Gallery package
 //      import:font-replacements  data/font-replacements.json (the open replacement of every font family a font scheme names), same policy source
 //      sync:preview-fonts  data/preview-font-replacements.json, data/preview-fonts.json, styles/preview-fonts, the licenses; the font policy
 //                          is read from the checkout at the release commit of the tag (--core-ref), never from a sibling checkout's origin/main
-//      build:opf-catalog   data/*.json and public/<kind>/ from the installed Gallery package
 //      build:layout-previews  public/layout-previews from the Gallery package (scripts/sync-package-previews.mjs)
 //      build:chart-previews   public/chart-previews and public/media/chart-previews rendered by the pinned renderer; refresh the catalog cache
 //      build:diagram-previews public/diagram-previews rendered by the pinned renderer
@@ -80,9 +80,9 @@ export function pinFontPackages(text, rendererManifest) {
 
 /** The pnpm scripts that regenerate the committed files, in order; `{core}` and `{ref}` are the checkout and the release commit. */
 export const GENERATORS = [
+  ['node', ['scripts/sync-package-catalog.mjs']],
   ['node', ['scripts/import-font-replacements.mjs', '--core-repo={core}', '--core-ref={ref}']],
   ['node', ['scripts/sync-preview-fonts.mjs', '--core-repo={core}', '--core-ref={ref}']],
-  ['node', ['scripts/sync-package-catalog.mjs']],
   ['node', ['scripts/sync-package-previews.mjs']],
   ['node', ['scripts/sync-layout-examples.mjs', '--gallery', '{core}/packages/gallery', '--core-ref', '{ref}']],
   ['pnpm', ['build:chart-previews']],

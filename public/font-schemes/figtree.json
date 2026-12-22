@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "figtree",
+  "name": "Figtree",
+  "scriptGroup": "latin",
+  "languages": [],
+  "major": "Figtree",
+  "minor": "Figtree",
+  "textSample": "One family, clear hierarchy",
+  "type": "sans-serif",
+  "summary": "Figtree for both headings and body text.",
+  "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
+  "tags": [
+    "latin",
+    "one-family",
+    "sans-heading",
+    "sans-body",
+    "geometric"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/figtree",
+    "heading": "Figtree",
+    "body": "Figtree",
+    "style": "Figtree",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Latin",
+    "sampleText": "One family, clear hierarchy",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Figtree\", sans-serif",
+    "bodyStack": "\"Figtree\", sans-serif",
+    "license": "SIL Open Font License 1.1",
+    "webFontFamilies": [
+      "Figtree",
+      "Figtree"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource-variable/figtree@5.3.0"
+    ],
+    "scope": "system",
+    "whenToUse": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
+    "avoid": "Check that the typefaces support every script used in your presentation."
+  }
+}

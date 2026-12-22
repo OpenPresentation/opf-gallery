@@ -1,4 +1,9 @@
-import { getThemePreview, type ThemeItem } from "@/lib/reference-data";
+import { getFontSchemeBySlug, getThemePreview, type ThemeItem, type ThemeVariant } from "@/lib/reference-data";
+import { previewFontStack } from "@/lib/preview-fonts";
+import "@/styles/home-preview-fonts.css";
+import "@/styles/preview-fonts/lora.css";
+import "@/styles/preview-fonts/red-hat-display.css";
+import "@/styles/preview-fonts/red-hat-text.css";
 
 const CHART_BARS = [0.45, 0.7, 0.55, 0.9, 0.65];
 
@@ -9,41 +14,54 @@ const CHART_BARS = [0.45, 0.7, 0.55, 0.9, 0.65];
  */
 export function ThemeSlideMock({
   theme,
+  variant,
   size = "card",
 }: {
   theme: ThemeItem;
-  size?: "card" | "hero";
+  variant?: ThemeVariant;
+  size?: "card" | "hero" | "mini";
 }) {
-  const preview = getThemePreview(theme);
+  const preview = getThemePreview(theme, variant?.variant);
+  const fontScheme = getFontSchemeBySlug(theme.fontScheme);
   const isHero = size === "hero";
 
   return (
     <div
       className={`flex h-full w-full flex-col justify-between ${
-        isHero ? "p-6 md:p-10" : "p-5"
+        isHero ? "p-6 md:p-10" : size === "mini" ? "p-[8%]" : "p-5"
       }`}
-      style={{ backgroundColor: preview.background }}
+      style={{
+        backgroundColor: preview.background,
+        color: preview.text,
+        fontFamily: fontScheme && previewFontStack(fontScheme.bodyStack),
+        fontWeight: fontScheme?.bodyWeight,
+      }}
+      data-theme-variant={variant?.id}
     >
       <div>
         <p
           className={`font-medium uppercase tracking-widest ${
             isHero ? "mb-3 text-xs" : "mb-1.5 text-[0.6rem]"
           }`}
-          style={{ color: preview.accent }}
+          style={{ color: preview.text }}
         >
-          {theme.mood}
+          {variant?.name ?? theme.mood}
         </p>
         <h3
           className={`font-serif leading-tight ${
-            isHero ? "max-w-2xl text-4xl md:text-6xl md:leading-none" : "text-2xl"
+            isHero ? "max-w-2xl text-4xl md:text-6xl md:leading-none" : size === "mini" ? "text-lg" : "text-2xl"
           }`}
-          style={{ color: preview.text }}
+          style={{
+            color: preview.text,
+            fontFamily: fontScheme && previewFontStack(fontScheme.headingStack),
+            fontWeight: fontScheme?.headingWeight,
+          }}
         >
           {theme.name} Theme
         </h3>
         <div
           className={`rounded-full ${isHero ? "mt-4 h-1 w-16" : "mt-2.5 h-0.5 w-10"}`}
-          style={{ backgroundColor: preview.accent }}
+          style={{ backgroundColor: preview.primary }}
           aria-hidden="true"
         />
         <div className={`space-y-1.5 ${isHero ? "mt-5" : "mt-3"}`} aria-hidden="true">
@@ -67,9 +85,9 @@ export function ThemeSlideMock({
               key={index}
               className="flex-1 rounded-t-sm"
               style={{
-                height: `${height * (isHero ? 72 : 44)}px`,
+                height: `${height * (isHero ? 72 : size === "mini" ? 24 : 44)}px`,
                 backgroundColor:
-                  index === CHART_BARS.length - 2 ? preview.accent : preview.primary,
+                  index === CHART_BARS.length - 2 ? preview.primary : preview.secondary,
                 opacity: index === CHART_BARS.length - 2 ? 1 : 0.4 + height * 0.5,
               }}
             />

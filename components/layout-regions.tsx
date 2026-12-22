@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import type {
+  RegionAnchor,
   RegionDirection,
   RegionLeaf,
   RegionNode,
@@ -19,16 +20,21 @@ const ANCHOR_SOURCE_LABEL = {
   default: "default",
 } as const;
 
+function anchorText(anchor: RegionAnchor) {
+  return [anchor.x && `x ${anchor.x}`, anchor.y && `y ${anchor.y}`].filter(Boolean).join(", ");
+}
+
 /** `67%` for a share of the parent's length; whole numbers read better than `66.7%`. */
 function percent(share: number) {
   return `${Math.round(share * 100)}%`;
 }
 
 function sizeText(node: RegionNode, direction: RegionDirection) {
-  if (node.size === "auto") return "auto, the height the content needs";
+  const source = node.sizeWritten ? "size" : "default size";
+  if (node.size === "auto") return `${source} auto: the height the content needs within the space available`;
   const length = direction === "row" ? "width" : "height";
-  const of = node.afterAuto ? "of what the auto entries leave" : `of the ${length}`;
-  return `size ${node.size}: ${node.share === null ? "" : percent(node.share)} ${of}`;
+  const of = node.afterAuto ? "of the space left after gaps and auto entries" : `of the ${length} after gaps`;
+  return `${source} ${node.size}: ${node.share === null ? "" : percent(node.share)} ${of}`;
 }
 
 function sizeBadge(node: RegionNode) {
@@ -105,7 +111,7 @@ function RegionRules({ region }: { region: RegionLeaf }) {
       <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
         Heading region: holds the slide&rsquo;s{" "}
         {region.name === "title" ? "title, with its tag and subtitle" : "subtitle"}
-        . It takes a size and no content rules.
+        .{region.anchor?.y && ` Vertical anchor: ${region.anchor.y}.`}
       </p>
     );
   const extras = [
@@ -135,14 +141,17 @@ function RegionRules({ region }: { region: RegionLeaf }) {
       <dd className="text-foreground">
         {rules.flow}, up to {rules.max} {rules.max === 1 ? "block" : "blocks"}
       </dd>
-      <Term>Anchor</Term>
-      <dd className="text-foreground">
-        {rules.anchor}
-        <span className="text-muted-foreground">
-          {" "}
-          ({ANCHOR_SOURCE_LABEL[region.anchorSource ?? "default"]})
-        </span>
-      </dd>
+      {(["x", "y"] as const).map((axis) => (
+        <Fragment key={axis}>
+          <Term>Anchor {axis}</Term>
+          <dd className="text-foreground">
+            {region.anchor?.[axis] ?? "automatic"}{" "}
+            <span className="text-muted-foreground">
+              ({ANCHOR_SOURCE_LABEL[region.anchorSource?.[axis] ?? "default"]})
+            </span>
+          </dd>
+        </Fragment>
+      ))}
       {extras.length > 0 && (
         <>
           <Term>Also</Term>
@@ -239,8 +248,7 @@ function SplitItem({
       <p className="sr-only">{sizeText(split, parent)}</p>
       {split.anchor && (
         <p className="mt-1 text-xs text-muted-foreground">
-          Anchor {split.anchor}: inherited by the body regions under this split
-          that do not set their own.
+          Anchor {anchorText(split.anchor)}. Body regions inherit each axis they leave unset.
         </p>
       )}
       <div className="mt-3">
@@ -277,8 +285,8 @@ export function LayoutRegions({ tree }: { tree: RegionTree }) {
           <span className="text-foreground">
             {tree.direction === "row" ? "row" : "column"}
           </span>
-          ; a split nests a list that runs the other way. Each size is a share
-          of its parent&rsquo;s width (row) or height (column).
+          . A split can nest another row or column. Numeric sizes share the
+          width or height left after gaps and content-sized entries.
         </p>
       </div>
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
@@ -295,8 +303,8 @@ export function LayoutRegions({ tree }: { tree: RegionTree }) {
             />
           </div>
           <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
-            Schematic of the list: each box is drawn in proportion to its size;
-            an auto entry gets a fixed band. Dashed boxes are heading regions.
+            The schematic shows the numeric sizes in proportion. Each auto
+            entry gets an illustrative band. Dashed boxes are heading regions.
           </p>
         </div>
         <div className="min-w-0">
@@ -305,8 +313,8 @@ export function LayoutRegions({ tree }: { tree: RegionTree }) {
               {DIRECTION_LABEL[tree.direction]}.
             </span>{" "}
             {tree.anchor
-              ? `Anchor ${tree.anchor} is written once on the layout and applies to every body region that does not set its own.`
-              : "No anchor is written on the layout: body regions start at the top unless they set their own."}
+              ? `Anchor ${anchorText(tree.anchor)} is written once on the layout. Body regions inherit each axis from the nearest split or the layout.`
+              : "Each axis uses automatic placement unless the layout, a split, or the region sets it."}
             {!tree.hasTitle &&
               " There is no title region, so a slide with headings gets an implicit auto row on top."}
           </p>

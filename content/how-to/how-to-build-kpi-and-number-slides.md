@@ -35,7 +35,7 @@ OPF uses the `metric` content kind. Repeated metrics live in separate `blocks` e
         "label": "Active users in February"
       },
       "design": {
-        "contentAlignment": "center"
+        "align": "center"
       }
     }
   ],
@@ -50,7 +50,7 @@ OPF uses the `metric` content kind. Repeated metrics live in separate `blocks` e
             "Numbers"
           ],
           "design": {
-            "contentAlignment": "center"
+            "align": "center"
           },
           "direction": "column",
           "regions": [
@@ -64,7 +64,7 @@ OPF uses the `metric` content kind. Repeated metrics live in separate `blocks` e
                 "group"
               ],
               "flow": "grid",
-              "anchor": "middle"
+              "anchor": { "y": "middle" }
             },
             {
               "name": "aside",
@@ -126,8 +126,8 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -142,7 +142,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "Numbers"
           ],
           "design": {
-            "contentAlignment": "center"
+            "align": "center"
           },
           "direction": "column",
           "regions": [
@@ -156,7 +156,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
                 "group"
               ],
               "flow": "grid",
-              "anchor": "middle"
+              "anchor": { "y": "middle" }
             },
             {
               "name": "aside",
@@ -271,7 +271,7 @@ For executive dashboards, the `metrics` layout arranges six KPIs in a clean grid
         }
       ],
       "design": {
-        "contentAlignment": "center"
+        "align": "center"
       }
     }
   ],
@@ -286,7 +286,7 @@ For executive dashboards, the `metrics` layout arranges six KPIs in a clean grid
             "Numbers"
           ],
           "design": {
-            "contentAlignment": "center"
+            "align": "center"
           },
           "direction": "column",
           "regions": [
@@ -300,7 +300,7 @@ For executive dashboards, the `metrics` layout arranges six KPIs in a clean grid
                 "group"
               ],
               "flow": "grid",
-              "anchor": "middle"
+              "anchor": { "y": "middle" }
             },
             {
               "name": "aside",

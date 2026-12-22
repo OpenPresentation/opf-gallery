@@ -40,7 +40,7 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
       "title": "Monthly Report",
       "subtitle": "March 2026",
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     },
     {
@@ -67,8 +67,8 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -83,15 +83,14 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",
@@ -116,7 +115,7 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
             "Numbers"
           ],
           "design": {
-            "contentAlignment": "center"
+            "align": "center"
           },
           "direction": "column",
           "regions": [
@@ -130,7 +129,7 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
                 "group"
               ],
               "flow": "grid",
-              "anchor": "middle"
+              "anchor": { "y": "middle" }
             },
             {
               "name": "aside",

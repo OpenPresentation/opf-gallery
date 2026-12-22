@@ -11,15 +11,24 @@ describe('self-contained layout snippets',()=>{
    const context=resolveSlideContext(doc,0);
    expect(context.diagnostics,id).toEqual([]);
    expect(composeSlide(doc.slides[0],{...context.options,width:1280,height:720}).items.length,id).toBeGreaterThan(0);
-   expect(doc.slides[0].design?.contentBox,id).toBeUndefined();
+   expect(doc.slides[0].design?.surface,id).toBeUndefined();
   }
  });
- it('honours deck design over embedded layout defaults',()=>{
+ it('resolves surface from the slide, layout, and deck in that order',()=>{
   const doc=JSON.parse(buildOpfSnippet('layouts','pillars'));
-  doc.catalogs.default.layouts.pillars.design={contentBox:true};
   const compose=(deck:any)=>{const context=resolveSlideContext(deck,0);return composeSlide(deck.slides[0],{...context.options,width:1280,height:720});};
-  const inherited=compose(doc);expect(inherited.design.contentBox).toBe(true);expect(inherited.design.sources.contentBox).toBe('layout');
-  const override=compose({...doc,design:{...doc.design,contentBox:false}});
-  expect(override.design.contentBox).toBe(false);expect(override.design.sources.contentBox).toBe('deck');
+  doc.design={...doc.design,surface:'none'};
+  const inherited=compose(doc);
+  expect(inherited.design.surface).toBe('card');
+  expect(inherited.design.sources.surface).toBe('layout');
+  doc.slides[0].design={surface:'none'};
+  const override=compose(doc);
+  expect(override.design.surface).toBe('none');
+  expect(override.design.sources.surface).toBe('slide');
+  delete doc.slides[0].design;
+  delete doc.catalogs.default.layouts.pillars.design.surface;
+  const deckDefault=compose(doc);
+  expect(deckDefault.design.surface).toBe('none');
+  expect(deckDefault.design.sources.surface).toBe('deck');
  });
 });

@@ -34,7 +34,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
       "title": "2026 Marketing Strategy",
       "subtitle": "H1 Go-to-Market Plan",
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     },
     {
@@ -67,8 +67,8 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -98,8 +98,8 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -132,8 +132,8 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -163,8 +163,8 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -179,15 +179,14 @@ Use the `marketing-strategy` narrative to guide these authored sections:
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",
@@ -273,7 +272,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
             "Numbers"
           ],
           "design": {
-            "contentAlignment": "center"
+            "align": "center"
           },
           "direction": "column",
           "regions": [
@@ -287,7 +286,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
                 "group"
               ],
               "flow": "grid",
-              "anchor": "middle"
+              "anchor": { "y": "middle" }
             },
             {
               "name": "aside",

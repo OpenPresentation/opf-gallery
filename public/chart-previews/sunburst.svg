@@ -1,0 +1,19 @@
+<svg aria-label="Sunburst" aria-roledescription="slide" height="720" role="group" viewBox="33.6 87.308 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#F8F5EF" height="682.2" opacity="1" width="1212.8" x="33.6" y="87.308"/>
+<g><path d="M 640 302.972 A 125.436 125.436 0 1 1 622.308 552.59 L 636.209 455.018 A 26.879 26.879 0 1 0 640 401.529 Z" fill="#097D65" fill-rule="evenodd" stroke="#F8F5EF" stroke-width="1.333"/>
+<g><text fill="#F8F5EF" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="715.967" xml:space="preserve" y="441.592">Online</text></g>
+<path d="M 640 204.416 A 223.992 223.992 0 0 1 863.571 414.681 L 765.2 420.721 A 125.436 125.436 0 0 0 640 302.972 Z" fill="#4C9F8C" fill-rule="evenodd" stroke="#F8F5EF" stroke-width="1.333"/>
+<g><text fill="#000000" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="759.696" xml:space="preserve" y="308.937">Books</text></g>
+<path d="M 863.571 414.681 A 223.992 223.992 0 0 1 803.889 581.093 L 731.778 513.912 A 125.436 125.436 0 0 0 765.2 420.721 Z" fill="#4C9F8C" fill-rule="evenodd" stroke="#F8F5EF" stroke-width="1.333"/>
+<g><text fill="#000000" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="804.457" xml:space="preserve" y="495.189">Toys</text></g>
+<path d="M 803.889 581.093 A 223.992 223.992 0 0 1 608.408 650.161 L 622.308 552.59 A 125.436 125.436 0 0 0 731.778 513.912 Z" fill="#4C9F8C" fill-rule="evenodd" stroke="#F8F5EF" stroke-width="1.333"/>
+<g><text fill="#000000" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="698.204" xml:space="preserve" y="600.942">Games</text></g>
+<path d="M 622.308 552.59 A 125.436 125.436 0 0 1 640 302.972 L 640 401.529 A 26.879 26.879 0 0 0 636.209 455.018 Z" fill="#599B72" fill-rule="evenodd" stroke="#F8F5EF" stroke-width="1.333"/>
+<g><text fill="#000000" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="564.033" xml:space="preserve" y="430.824">Store</text></g>
+<path d="M 608.408 650.161 A 223.992 223.992 0 0 1 421.49 477.662 L 517.635 455.99 A 125.436 125.436 0 0 0 622.308 552.59 Z" fill="#86B495" fill-rule="evenodd" stroke="#F8F5EF" stroke-width="1.333"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="521.51" xml:space="preserve" y="564.602">Books</text></g>
+<path d="M 421.49 477.662 A 223.992 223.992 0 0 1 489.65 262.374 L 555.804 335.429 A 125.436 125.436 0 0 0 517.635 455.99 Z" fill="#86B495" fill-rule="evenodd" stroke="#F8F5EF" stroke-width="1.333"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="473.435" xml:space="preserve" y="383.474">Toys</text></g>
+<path d="M 489.65 262.374 A 223.992 223.992 0 0 1 640 204.416 L 640 302.972 A 125.436 125.436 0 0 0 555.804 335.429 Z" fill="#86B495" fill-rule="evenodd" stroke="#F8F5EF" stroke-width="1.333"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="577.157" xml:space="preserve" y="273.187">Games</text></g></g>
+</svg>

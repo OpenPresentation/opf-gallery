@@ -7,8 +7,9 @@
     "Groups of items"
   ],
   "design": {
-    "contentBox": false,
-    "listBullet": "none"
+    "list": {
+      "bullet": "none"
+    }
   },
   "direction": "column",
   "regions": [

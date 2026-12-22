@@ -82,7 +82,7 @@ describe("OPF snippets", () => {
   });
 
   describe("headers & footers", () => {
-    type Zone = Record<string, unknown>;
+    type Zone = Record<string, unknown> & { date?: { value: string; format: string } };
     type Doc = { design?: Record<string, Record<string, Zone>>; slides: { design?: Record<string, unknown>; section?: string }[]; assets?: Record<string, unknown> };
     const items = headerFooterItems;
     const documents = items.map((item) => JSON.parse(buildHeaderFooterOpfSnippet(item)) as Doc);
@@ -97,15 +97,15 @@ describe("OPF snippets", () => {
       for (const [index, item] of items.entries()) {
         const doc = documents[index]!, config = item.config, all = zones(doc).map((entry) => entry.value);
         const title = doc.slides[0]!.design ?? {};
-        for (const kind of Object.keys(doc.design ?? {})) expect(title[kind] === false, `${item.slug} ${kind}`).toBe(config.hideOnTitleSlide);
+        for (const kind of Object.keys(doc.design ?? {})) expect(title[kind] === "none", `${item.slug} ${kind}`).toBe(config.hideOnTitleSlide);
         const numbers = all.filter((zone) => typeof zone.text === "string" && zone.text.includes("{{slide.number}}"));
         expect(numbers.length, item.slug).toBe(config.slideNumbers ? 1 : 0);
         if (config.slideNumbers) expect(numbers[0]?.text, item.slug).toBe(config.slideNumberText);
         // FA-31: the zone flags and the {current}/{total} syntax are gone; values are {{ }} variables in `text`.
         for (const zone of all) for (const removed of ["organization", "speaker", "section", "slideNumber", "slideNumberFormat"]) expect(zone, `${item.slug} has no ${removed} flag`).not.toHaveProperty(removed);
         const dates = all.filter((zone) => zone.date !== undefined);
-        expect(dates.map((zone) => zone.dateFormat), item.slug).toEqual(config.dateFormat ? [config.dateFormat] : []);
-        for (const zone of dates) expect(zone.date, item.slug).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+        expect(dates.map((zone) => zone.date?.format), item.slug).toEqual(config.dateFormat ? [config.dateFormat] : []);
+        for (const zone of dates) expect(zone.date?.value, item.slug).toMatch(/^\d{4}-\d{2}-\d{2}$/);
         for (const zone of all) expect(zone.date !== undefined && numbers.includes(zone), `${item.slug} keeps date and number apart`).toBe(false);
         const text = JSON.stringify(doc);
         for (const line of [config.legalLine, config.classificationLine]) if (line) expect(text, item.slug).toContain(line);
@@ -122,9 +122,9 @@ describe("OPF snippets", () => {
 
     it("places fields in the zones each preview shows", () => {
       const slot = (slug: string, name: string) => zones(documents[items.findIndex((item) => item.slug === slug)]!).find((entry) => entry.slot === name)?.value;
-      expect(slot("dated-footer", "footer.start")).toEqual({ date: "2026-04-23", dateFormat: "MMM d, yyyy" });
+      expect(slot("dated-footer", "footer.start")).toEqual({ date: { value: "2026-04-23", format: "MMM d, yyyy" } });
       expect(slot("client-delivery-footer", "footer.start")).toEqual({ text: "Prepared for Northstar Health" });
-      expect(slot("client-delivery-footer", "footer.center")).toEqual({ date: "2026-04-23", dateFormat: "MMM yyyy" });
+      expect(slot("client-delivery-footer", "footer.center")).toEqual({ date: { value: "2026-04-23", format: "MMM yyyy" } });
       expect(slot("classification-banner", "header.center")).toEqual({ text: "Internal Use Only" });
       expect(slot("classification-banner", "footer.start")).toEqual({ text: "Handle according to company policy" });
       expect(slot("version-control-footer", "footer.start")).toEqual({ text: "v0.8" });

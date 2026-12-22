@@ -16,7 +16,7 @@ Title slides set the tone for your entire presentation. OPF’s `cover` layout p
 | `cover` | Opening title and subtitle, with an optional picture in the media region |
 | `section` | A section heading with an optional subtitle |
 
-Use `design.titleAlignment` to choose `start` (left in a left-to-right deck) or centered headings. A title over a full-slide photo uses an image background rather than a separate layout variant.
+Use `design.title.align` to choose `start` (left in a left-to-right deck) or centered headings. A title over a full-slide photo uses an image background rather than a separate layout variant.
 
 ## Basic Title Slide
 
@@ -39,7 +39,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Company Overview",
       "subtitle": "Annual Strategy Meeting — March 2026",
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     }
   ],
@@ -54,15 +54,14 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",
@@ -144,7 +143,7 @@ Give the slide an image background (`design.background`) to put a photo behind y
           "type": "image",
           "src": "https://example.com/hero-image.jpg"
         },
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     }
   ],
@@ -159,15 +158,14 @@ Give the slide an image background (`design.background`) to put a photo behind y
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",
@@ -208,7 +206,7 @@ A slide’s `design` can override its layout’s heading alignment. This example
       "title": "Quarterly Revenue Report",
       "subtitle": "Q1 2026 Results",
       "design": {
-        "titleAlignment": "start"
+        "title": { "align": "start" }
       }
     }
   ],
@@ -223,15 +221,14 @@ A slide’s `design` can override its layout’s heading alignment. This example
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",

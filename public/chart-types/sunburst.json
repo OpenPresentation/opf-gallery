@@ -1,0 +1,109 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+  "id": "sunburst",
+  "name": "Sunburst",
+  "mappings": {
+    "openxml": {
+      "element": "sunburstChart",
+      "composition": "extension",
+      "notes": "Office extension chart; exact extension markup is renderer-specific."
+    }
+  },
+  "group": "Sunburst",
+  "groupSort": 11,
+  "series": 1,
+  "complexity": "simple",
+  "x-gallery": {
+    "page": "https://opf.gallery/charts/sunburst",
+    "type": "SUNBURST",
+    "categories": 6,
+    "seriesGroups": 1,
+    "useSecondaryCategories": false,
+    "workbookRange": "Sheet1!$A$1:$G$3",
+    "columns": [
+      "Channel",
+      "Category",
+      "Orders"
+    ],
+    "dataColumns": [
+      {
+        "name": "Channel",
+        "role": "categoryLabel",
+        "type": "string",
+        "position": "row0_col0"
+      },
+      {
+        "name": "Category",
+        "role": "series",
+        "type": "string",
+        "position": "row1_col0"
+      },
+      {
+        "name": "Orders",
+        "role": "series",
+        "type": "number",
+        "position": "row2_col0"
+      }
+    ],
+    "sampleData": {
+      "headers": [
+        "Channel",
+        "Online",
+        "Online",
+        "Online",
+        "Store",
+        "Store",
+        "Store"
+      ],
+      "rows": [
+        [
+          "Category",
+          "Books",
+          "Toys",
+          "Games",
+          "Books",
+          "Toys",
+          "Games"
+        ],
+        [
+          "Orders",
+          80,
+          43,
+          51,
+          64,
+          56,
+          39
+        ]
+      ]
+    },
+    "opfChart": {
+      "mapping": {
+        "category": "Channel",
+        "levels": [
+          "Category"
+        ],
+        "series": [
+          "Orders"
+        ]
+      }
+    },
+    "use_case": "Compare orders by channel in the inner ring and by product category in the outer ring.",
+    "data_requirements": "Channel, Category, Orders",
+    "recommended_color_schemes": [
+      "studio",
+      "gazette"
+    ],
+    "when_to_use": "Compare orders by channel in the inner ring and by product category in the outer ring.",
+    "when_to_avoid": "Use a bar chart for exact comparisons across branches.",
+    "best_practices": [
+      "Group siblings together.",
+      "Use a single unit for all leaves.",
+      "Limit the number of levels so labels fit."
+    ],
+    "pagePreview": {
+      "vectorSrc": "https://opf.gallery/media/chart-previews/sunburst.bf4a30d090a3.svg",
+      "src": "https://opf.gallery/media/chart-previews/sunburst.538a33e23493.png"
+    },
+    "pageDescription": "Compare orders by channel in the inner ring and by product category in the outer ring."
+  }
+}

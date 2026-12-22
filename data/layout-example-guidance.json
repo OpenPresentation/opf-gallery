@@ -36,5 +36,15 @@
   "inverted-pyramid": "Show levels that narrow from a broad pool to a selected few, the widest first; write one short entry per level.",
   "hierarchy": "Break one subject into its parts under a single root; keep each entry to a few words.",
   "org-chart": "Show who reports to whom under one leader; name each role briefly.",
-  "venn": "Show how a few sets overlap, one short label per set; say in the title what the overlap means."
+  "venn": "Show how a few sets overlap, one short label per set; say in the title what the overlap means.",
+  "cover-top": "Put the opening message at the top when a picture or a short subtitle completes the introduction.",
+  "cover-middle": "Give a short title and subtitle the center of the opening slide.",
+  "cover-split": "Pair the title with a picture that introduces the subject on the other side.",
+  "section-centered": "Pause between sections with a short title centered on the slide.",
+  "section-picture": "Introduce the next section with a supporting picture and a brief heading.",
+  "agenda-beside": "Number the topics in order and give the accompanying picture its own column.",
+  "list-beside": "State the main point in the heading and use the adjacent list to spell out the steps.",
+  "metrics-beside": "Set two to four measures beside the statement they support.",
+  "numbers": "Compare three or four figures in a row. Keep each label short and include the units.",
+  "chart-under-title": "Place the chart under its title and put the takeaway beside it so readers can check the evidence."
 }

@@ -29,6 +29,10 @@ for (const config of OPF_CATALOG_KINDS) {
 
   const file = path.join(root, 'data', `${config.dataFile}.json`);
   const data = JSON.parse(await fs.readFile(file, 'utf8'));
+  if (config.catalogKey === 'fontSchemes') {
+    data.upstreamCount = index.records.length;
+    data.legacyCount = data.legacyItems.length;
+  }
   const fields = config.kind === 'layouts' ? LAYOUT_DISPLAY_FIELDS : config.galleryFields;
   const items = mergeDisplayRecords(records, overlays[config.catalogKey] ?? {}, fields);
   const byId = Object.fromEntries(items.map(item => [item.id, item]));

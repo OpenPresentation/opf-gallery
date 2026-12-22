@@ -1,5 +1,5 @@
 import { galleryBrand as site, galleryAssetUrl } from "./gallery-site.mjs";
-import { layoutContent } from "@openpresentation/opf/composition";
+import { layoutContent, resolveColorRoles, type ColorVariantInput } from "@openpresentation/opf/composition";
 import type { Layout } from "@openpresentation/opf/types";
 import layoutsData from "@/data/layouts.json";
 import colorSchemesData from "@/data/color-schemes.json";
@@ -133,9 +133,9 @@ export interface FontScheme {
   webFontUrl: null;
   /** FF-31: bundled, pinned sources for webFontFamilies (`@fontsource/roboto@5.3.0`, or `google/fonts/ofl/raleway@<commit>` for unmodified upstream files); the additive replacement for webFontUrl. */
   webFontPackages: string[];
-  readabilityScore: number;
+  readabilityScore?: number;
   scope: string;
-  sourceApp: string;
+  sourceApp?: string;
   textSample?: string;
   whenToUse: string;
   avoid: string;
@@ -271,10 +271,8 @@ export interface ChartItem {
   best_practices: string[];
 }
 
-/** A theme's variant: the value of `design.variant` (OPF core 0.23.0), a map over the theme's one color scheme. */
-export type ThemeVariantValue =
-  | "light1" | "light2" | "dark1" | "dark2"
-  | { background: "light1" | "light2" | "dark1" | "dark2"; accents?: string[] };
+/** A theme variant is a value for `design.variant`. */
+export type ThemeVariantValue = ColorVariantInput;
 
 export interface ThemeVariant {
   id: string;
@@ -938,32 +936,9 @@ export function getColorTokens(palette?: ColorPalette): ColorTokens {
   };
 }
 
-export function getThemePreview(theme: ThemeItem) {
+export function getThemePreview(theme: ThemeItem, variant: ThemeVariantValue = theme.background) {
   const colorScheme = getColorBySlug(theme.colorScheme);
-  const background = colorScheme?.[theme.background] ?? "#ffffff";
-  const isDark = getRelativeLuminance(background) < 0.35;
-
-  return {
-    background,
-    text: isDark ? (colorScheme?.light1 ?? "#ffffff") : (colorScheme?.dark1 ?? "#1a202c"),
-    primary: colorScheme?.accent1 ?? "#1a202c",
-    accent: colorScheme?.accent4 ?? colorScheme?.accent1 ?? "#ed8936",
-    surface: isDark ? (colorScheme?.dark2 ?? "#2d3748") : (colorScheme?.light2 ?? "#f7fafc"),
-  };
-}
-
-function getRelativeLuminance(hex: string) {
-  const channels = hex
-    .replace("#", "")
-    .match(/.{2}/g)
-    ?.map((channel) => {
-      const value = parseInt(channel, 16) / 255;
-      return value <= 0.03928 ? value / 12.92 : Math.pow((value + 0.055) / 1.055, 2.4);
-    });
-
-  if (!channels) return 1;
-
-  return channels[0] * 0.2126 + channels[1] * 0.7152 + channels[2] * 0.0722;
+  return resolveColorRoles({ ...colorScheme }, { variant });
 }
 
 export function getLayoutRouteSlug(layout: LayoutItem) {

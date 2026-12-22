@@ -147,7 +147,7 @@ const languages = scheme.languages.length
                 <DetailRow label="OPF ID" value={routeSlug} />
                 <DetailRow label="Type" value={scheme.typeLabel} />
                 <DetailRow label="Language Coverage" value={languages} />
-                <DetailRow label="Readability" value={`${scheme.readabilityScore}/10`} />
+                {scheme.readabilityScore !== undefined && <DetailRow label="Readability" value={`${scheme.readabilityScore}/10`} />}
                 <DetailRow label="License" value={scheme.license} />
               </dl>
               <p class="mt-4 text-sm text-muted-foreground">

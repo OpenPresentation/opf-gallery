@@ -8,9 +8,9 @@ import {LAYOUT_DISPLAY_FIELDS} from '@/lib/package-catalog.mjs';
 import {buildOpfSnippet} from '@/lib/opf-snippets';
 
 describe('package layout region contracts', () => {
-  it('publishes all 38 templates without any v1 fields', () => {
+  it('publishes all 48 templates without any v1 fields', () => {
     expect(layouts.items.map(item => item.id).sort()).toEqual(Object.keys(gallery.layouts).sort());
-    expect(layouts.items).toHaveLength(38);
+    expect(layouts.items).toHaveLength(48);
     for(const item of layouts.items) {
       // The page cache adds the site's display-only fields to the package record; the record itself must be valid and exact.
       const record=Object.fromEntries(Object.entries(item).filter(([key]) => !(LAYOUT_DISPLAY_FIELDS as readonly string[]).includes(key)));

@@ -62,7 +62,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Our Brand Story",
       "subtitle": "March 2026",
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     }
   ],
@@ -77,15 +77,14 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",

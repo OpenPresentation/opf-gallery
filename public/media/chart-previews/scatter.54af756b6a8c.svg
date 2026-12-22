@@ -1,0 +1,33 @@
+<svg aria-label="Scatter" aria-roledescription="slide" height="720" role="group" viewBox="33.6 87.308 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#F8F5EF" height="682.2" opacity="1" width="1212.8" x="33.6" y="87.308"/>
+<g><line stroke="#CFD8DE" stroke-width="1.333" x1="154.48" x2="1192.4" y1="622.4" y2="622.4"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="147.48" xml:space="preserve" y="630.2">0</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="154.48" x2="1192.4" y1="541.803" y2="541.803"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="147.48" xml:space="preserve" y="549.603">20,000</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="154.48" x2="1192.4" y1="461.206" y2="461.206"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="147.48" xml:space="preserve" y="469.006">40,000</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="154.48" x2="1192.4" y1="380.61" y2="380.61"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="147.48" xml:space="preserve" y="388.41">60,000</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="154.48" x2="1192.4" y1="300.013" y2="300.013"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="147.48" xml:space="preserve" y="307.813">80,000</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="154.48" x2="1192.4" y1="219.416" y2="219.416"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="147.48" xml:space="preserve" y="227.216">100,000</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="154.48" xml:space="preserve" y="645.2">0</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="327.467" xml:space="preserve" y="645.2">20,000</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="500.453" xml:space="preserve" y="645.2">40,000</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="673.44" xml:space="preserve" y="645.2">60,000</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="846.427" xml:space="preserve" y="645.2">80,000</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="1019.413" xml:space="preserve" y="645.2">100,000</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="1192.4" xml:space="preserve" y="645.2">120,000</text></g>
+<line stroke="#B8C5CE" stroke-width="1.333" x1="154.48" x2="154.48" y1="219.416" y2="622.4"/>
+<line stroke="#B8C5CE" stroke-width="1.333" x1="154.48" x2="1192.4" y1="622.4" y2="622.4"/>
+<circle cx="489.728" cy="368.544" fill="#097D65" r="4" stroke="#097D65" stroke-width="1"/>
+<circle cx="550.395" cy="494.928" fill="#097D65" r="4" stroke="#097D65" stroke-width="1"/>
+<circle cx="735.066" cy="335.23" fill="#097D65" r="4" stroke="#097D65" stroke-width="1"/>
+<circle cx="791.538" cy="514.69" fill="#097D65" r="4" stroke="#097D65" stroke-width="1"/>
+<circle cx="273.875" cy="253.428" fill="#097D65" r="4" stroke="#097D65" stroke-width="1"/>
+<circle cx="681.813" cy="299.981" fill="#097D65" r="4" stroke="#097D65" stroke-width="1"/>
+<circle cx="622.037" cy="567.86" fill="#097D65" r="4" stroke="#097D65" stroke-width="1"/>
+<circle cx="999.26" cy="373.981" fill="#097D65" r="4" stroke="#097D65" stroke-width="1"/>
+<circle cx="1010.902" cy="269.467" fill="#097D65" r="4" stroke="#097D65" stroke-width="1"/></g>
+</svg>

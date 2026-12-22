@@ -2,13 +2,14 @@
   "$schema": "https://openpresentation.org/schema/opf-theme/v1",
   "id": "classic",
   "name": "Classic",
+  "summary": "A timeless light theme with balanced contrast and classic typography in Tenorite, for readable, professional presentations.",
+  "description": "A timeless, clean, and versatile theme with balanced color contrasts and classic typography. Ideal for professional, readable presentations.",
+  "colorScheme": "cool-horizon",
+  "fontScheme": "tenorite",
   "background": {
     "type": "theme",
     "slot": "light1"
   },
-  "colorScheme": "cool-horizon",
-  "description": "A timeless, clean, and versatile theme with balanced color contrasts and classic typography. Ideal for professional, readable presentations.",
-  "fontScheme": "tenorite",
   "dimensions": "widescreen",
   "variants": [
     {
@@ -51,6 +52,11 @@
         ]
       }
     }
+  ],
+  "tags": [
+    "classic",
+    "professional",
+    "light"
   ],
   "x-gallery": {
     "page": "https://opf.gallery/themes/classic",

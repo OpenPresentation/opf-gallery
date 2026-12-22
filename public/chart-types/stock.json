@@ -1,0 +1,124 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+  "id": "stock",
+  "name": "Stock: Open-High-Low-Close",
+  "mappings": {
+    "openxml": {
+      "element": "stockChart",
+      "composition": "single"
+    }
+  },
+  "group": "Stock",
+  "groupSort": 10,
+  "series": 4,
+  "complexity": "simple",
+  "x-gallery": {
+    "page": "https://opf.gallery/charts/stock",
+    "type": "STOCK",
+    "categories": 5,
+    "seriesGroups": 1,
+    "useSecondaryCategories": false,
+    "workbookRange": "Sheet1!$A$1:$F$5",
+    "columns": [
+      "Day",
+      "Open",
+      "High",
+      "Low",
+      "Close"
+    ],
+    "dataColumns": [
+      {
+        "name": "Day",
+        "role": "categoryLabel",
+        "type": "string",
+        "position": "row0_col0"
+      },
+      {
+        "name": "Open",
+        "role": "series",
+        "type": "number",
+        "position": "row1_col0"
+      },
+      {
+        "name": "High",
+        "role": "series",
+        "type": "number",
+        "position": "row2_col0"
+      },
+      {
+        "name": "Low",
+        "role": "series",
+        "type": "number",
+        "position": "row3_col0"
+      },
+      {
+        "name": "Close",
+        "role": "series",
+        "type": "number",
+        "position": "row4_col0"
+      }
+    ],
+    "sampleData": {
+      "headers": [
+        "Day",
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "rows": [
+        [
+          "Open",
+          32,
+          36,
+          33,
+          40,
+          39
+        ],
+        [
+          "High",
+          39,
+          37,
+          42,
+          44,
+          47
+        ],
+        [
+          "Low",
+          30,
+          31,
+          32,
+          37,
+          38
+        ],
+        [
+          "Close",
+          36,
+          33,
+          40,
+          39,
+          45
+        ]
+      ]
+    },
+    "use_case": "Compare opening and closing prices with the daily highs and lows.",
+    "data_requirements": "Day, Open, High, Low, Close",
+    "recommended_color_schemes": [
+      "studio",
+      "gazette"
+    ],
+    "when_to_use": "Compare opening and closing prices with the daily highs and lows.",
+    "when_to_avoid": "Use a line chart if only closing prices are available.",
+    "best_practices": [
+      "Keep dates in order.",
+      "Place open and close within the daily range.",
+      "Use one time interval throughout."
+    ],
+    "pagePreview": {
+      "vectorSrc": "https://opf.gallery/media/chart-previews/stock.6f66e16c45ff.svg",
+      "src": "https://opf.gallery/media/chart-previews/stock.b8026df38de3.png"
+    },
+    "pageDescription": "Compare opening and closing prices with the daily highs and lows."
+  }
+}

@@ -9,7 +9,7 @@ import headersFootersData from "@/data/headers-footers.json";
 import diagramsData from "@/data/diagrams.json";
 import { diagramPayload } from "@/lib/diagram-content";
 import galleryLanguages from "@/data/languages.json";
-import type { ChartItem, DiagramItem, LanguageItem, PurposeItem, SocialPlatformItem, ToneItem } from "@/lib/reference-data";
+import { getChartBySlug, type ChartItem, type DiagramItem, type LanguageItem, type PurposeItem, type SocialPlatformItem, type ToneItem } from "@/lib/reference-data";
 
 import type { OpfDimension } from "@/lib/opf-links";
 
@@ -319,23 +319,11 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
       },
       extras: { narrative: slug, tags: [`gallery:narratives/${slug}`] },
     }),
-  charts: (slug) =>
-    galleryOpfDocument({
-      name: `${site.name} — charts/${slug}`,
-      slideLayout: GALLERY_CHART_LAYOUT,
-      slide: {
-        title: "Chart preview",
-        subtitle: `Renders the "${slug}" chart preset with sample data.`,
-        chart: {
-          type: slug,
-          data: {
-            columns: ["Category", "Value"],
-            rows: [["Q1", 12], ["Q2", 19], ["Q3", 27], ["Q4", 33]],
-          },
-        },
-      },
-      extras: { tags: [`gallery:charts/${slug}`] },
-    }),
+  charts: (slug) => {
+    const chart = getChartBySlug(slug);
+    if (!chart) throw new Error("Unknown chart: " + slug);
+    return buildChartOpfObject(chart);
+  },
   themes: (slug) =>
     galleryOpfDocument({
       name: `${site.name} — themes/${slug}`,
@@ -481,26 +469,26 @@ export function buildDiagramMarkdownSnippet(diagram: DiagramItem): string {
   return markdown;
 }
 
-export function buildChartOpfSnippet(chart: ChartItem): string {
-  return JSON.stringify(
-    galleryOpfDocument({
-      name: `${site.name} — charts/${chart.id}`,
-      description: chart.description,
-      slideLayout: GALLERY_CHART_LAYOUT,
-      slide: {
-        title: chart.name,
-        subtitle: chart.use_case,
-        chart: {
-          type: chart.id,
-          data: chartDataFromSample(chart),
-          ...chart.opfChart,
-        },
+function buildChartOpfObject(chart: ChartItem): SnippetShape {
+  return galleryOpfDocument({
+    name: `${site.name} — charts/${chart.id}`,
+    description: chart.description,
+    slideLayout: GALLERY_CHART_LAYOUT,
+    slide: {
+      title: chart.name,
+      subtitle: chart.use_case,
+      chart: {
+        type: chart.id,
+        data: chartDataFromSample(chart),
+        ...chart.opfChart,
       },
-      extras: { tags: [`gallery:charts/${chart.id}`] },
-    }),
-    null,
-    2,
-  );
+    },
+    extras: { tags: [`gallery:charts/${chart.id}`] },
+  });
+}
+
+export function buildChartOpfSnippet(chart: ChartItem): string {
+  return JSON.stringify(buildChartOpfObject(chart), null, 2);
 }
 
 // Gallery chart sample data is a workbook range: headers are [label, category 1, category 2, ...] and each row is
@@ -687,7 +675,7 @@ type FurnitureZones = Partial<Record<"start" | "center" | "end", Record<string, 
  * setting: the pattern's own sample tokens (`{clientName}`, `{legalLine}`...) become
  * literal text, its `{{ }}` variables ({{slide.number}}, {{deck.slideCount}},
  * {{slide.section}}, {{organization.name}}) stay in the zone's `text` for the engines to
- * resolve, dates are fixed ISO dates with `dateFormat`, and `hideOnTitleSlide` becomes a
+ * resolve, dates use `date: { value, format }`, and `hideOnTitleSlide` becomes a
  * title-slide override. A date and the slide number always get their own zones.
  */
 export function buildHeaderFooterOpfObject(item: HeaderFooterSnippetInput): SnippetShape {
@@ -703,7 +691,7 @@ export function buildHeaderFooterOpfObject(item: HeaderFooterSnippetInput): Snip
   const dateZone = () => {
     if (!config.dateFormat) throw new Error(`Header/footer ${item.slug} uses {date} without a dateFormat.`);
     used.add("dateFormat");
-    return { date: HEADER_FOOTER_SAMPLES.date, dateFormat: config.dateFormat };
+    return { date: { value: HEADER_FOOTER_SAMPLES.date, format: config.dateFormat } };
   };
   // A template that is exactly {date} is a date zone. Any other template is the zone's `text`:
   // OPF `{{ }}` variables stay as written, the pattern's single-brace sample tokens become literals.
@@ -763,7 +751,7 @@ export function buildHeaderFooterOpfObject(item: HeaderFooterSnippetInput): Snip
   const design: Record<string, unknown> = {};
   if (Object.keys(header).length > 0) design.header = header;
   if (Object.keys(footer).length > 0) design.footer = footer;
-  const hidden = Object.fromEntries(Object.keys(design).map((kind) => [kind, false]));
+  const hidden = Object.fromEntries(Object.keys(design).map((kind) => [kind, "none"]));
   const section = used.has("section");
 
   return galleryOpfDocument({

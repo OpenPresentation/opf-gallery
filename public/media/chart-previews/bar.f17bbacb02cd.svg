@@ -1,0 +1,23 @@
+<svg aria-label="Bar" aria-roledescription="slide" height="720" role="group" viewBox="33.6 87.308 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#F8F5EF" height="682.2" opacity="1" width="1212.8" x="33.6" y="87.308"/>
+<g><g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="700" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="67.6" xml:space="preserve" y="227.216">Value by category</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="158.16" xml:space="preserve" y="299.965">Q1 2024</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="158.16" xml:space="preserve" y="365.462">Q2 2024</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="158.16" xml:space="preserve" y="430.959">Q3 2024</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="158.16" xml:space="preserve" y="496.457">Q4 2024</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="158.16" xml:space="preserve" y="561.954">Q1 2025</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="158.16" xml:space="preserve" y="627.451">Q2 2025</text></g>
+<rect fill="#097D65" height="26.199" width="360.406" x="163.16" y="279.065"/>
+<rect fill="#097D65" height="26.199" width="488.717" x="163.16" y="344.563"/>
+<rect fill="#097D65" height="26.199" width="372.818" x="163.16" y="410.06"/>
+<rect fill="#097D65" height="26.199" width="395.533" x="163.16" y="475.557"/>
+<rect fill="#097D65" height="26.199" width="762.812" x="163.16" y="541.055"/>
+<rect fill="#035343" height="26.199" width="157.804" x="163.16" y="606.552"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="559.386" xml:space="preserve" y="299.965">30,257</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="687.137" xml:space="preserve" y="365.462">41,029</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="569.718" xml:space="preserve" y="430.959">31,299</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="594.493" xml:space="preserve" y="496.457">33,206</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="964.132" xml:space="preserve" y="561.954">64,040</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="355.734" xml:space="preserve" y="627.451">13,248</text></g>
+<line stroke="#B8C5CE" stroke-width="1.333" x1="163.16" x2="163.16" y1="259.416" y2="652.4"/></g>
+</svg>

@@ -49,8 +49,8 @@ Pie and doughnut charts show how parts relate to a whole. OPF supports both — 
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -134,8 +134,8 @@ Pie and doughnut charts show how parts relate to a whole. OPF supports both — 
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],

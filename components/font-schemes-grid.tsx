@@ -81,7 +81,7 @@ export function FontSchemeCard({ scheme, fontRoles }: { scheme: FontScheme; font
           </div>
           {fontRoles ? <FontPreviewLines roles={fontRoles} /> : null}
           <div className="flex items-center justify-between border-t border-border/60 pt-3 text-xs text-muted-foreground">
-            <span>Readability {scheme.readabilityScore}/10</span>
+            {scheme.readabilityScore !== undefined && <span>Readability {scheme.readabilityScore}/10</span>}
             <span>{scheme.webFontFamilies.length > 0 ? "Web preview" : "System font"}</span>
           </div>
         </div>

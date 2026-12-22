@@ -13,6 +13,9 @@ A theme bundles a color scheme, font scheme, and background style into one prese
 
 | Theme slug | Color scheme | Font | Background | Best for |
 |------------|-------------|------|-----------|----------|
+| `studio` | Studio | Figtree | Warm off-white | Team updates, project proposals |
+| `night` | Night | Red Hat Display and Red Hat Text | Charcoal | Conference talks, large screens |
+| `gazette` | Gazette | Lora and Figtree | Paper cream | Research briefings, long-form reports |
 | `minimal` | Cool Horizon | Aptos | Dark | Clean tech decks, modern SaaS |
 | `classic` | Cool Horizon | Tenorite | Light | Corporate reports, board decks |
 | `bold` | Burnt Orange | Impact | Light | Sales pitches, marketing |
@@ -38,7 +41,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Introducing the project",
       "subtitle": "PowerPoint generation for developers",
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     },
     {
@@ -71,8 +74,8 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -87,15 +90,14 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",
@@ -248,15 +250,15 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
 
 If you set a `theme` and also set `colorScheme` or `fontScheme`, the explicit values override the theme defaults. This lets you start from a theme and customize selectively.
 
-## Choosing the Right Theme
+## Theme Variants
 
-- **Minimal** — Best for SaaS product decks and technical presentations. The dark background and clean Aptos font keep focus on content.
-- **Classic** — Best for corporate settings, investor updates, and board presentations. Light background conveys professionalism.
-- **Bold** — Best for sales and marketing. Impact font and Burnt Orange colors demand attention.
+A theme lists its own `variants`. Studio includes Off-white, Sand, Sea green and Ink. Night includes Charcoal,
+Panel, Light break and Off-white. Gazette includes Paper, Cream, Brick and Moss. Minimal, Classic and Bold
+each include light and dark variants with alternate accent orders.
 
-## Light and Dark Variants
-
-Dark is not a theme of its own: every theme can run on a dark background. A theme record lists its `variants` (Light, Light alt, Dark and Dark alt for Minimal, Classic and Bold), and each one is a value of `design.variant`, a map over the theme's one color scheme, as PowerPoint's color map is. The example above uses Classic with `"variant": "dark1"`. Set `design.variant` on a single slide to flip just that slide, and see [dark vs. light mode](/how-to/dark-vs-light-mode-presentations) for when to choose which.
+Set `design.variant` to the variant's background slot or to an object with a `background` slot and an `accents` order.
+The example above uses Classic with `"variant": "dark1"`. To change the background of an individual slide, set
+`design.variant` on that slide. See [dark vs. light mode](/how-to/dark-vs-light-mode-presentations) to compare the two.
 
 ## Background Styles
 
@@ -265,7 +267,7 @@ Each theme sets a default background:
 - **Light backgrounds** (`light1`) — white or near-white, professional, easy to print
 - **Dark backgrounds** (`dark1`, `dark2`) — dark gray or black, modern, screen-optimized
 
-The background style ensures text colors automatically adjust for readability.
+A variant can also use one of the six accent slots as its background. OPF picks the default text slot based on the background.
 
 ## Next Steps
 

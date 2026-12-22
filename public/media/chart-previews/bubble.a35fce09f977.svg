@@ -1,0 +1,26 @@
+<svg aria-label="Bubble" aria-roledescription="slide" height="720" role="group" viewBox="33.6 87.308 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#F8F5EF" height="682.2" opacity="1" width="1212.8" x="33.6" y="87.308"/>
+<g><line stroke="#CFD8DE" stroke-width="1.333" x1="102.84" x2="1192.4" y1="622.4" y2="622.4"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="95.84" xml:space="preserve" y="630.2">0</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="102.84" x2="1192.4" y1="521.654" y2="521.654"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="95.84" xml:space="preserve" y="529.454">20</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="102.84" x2="1192.4" y1="420.908" y2="420.908"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="95.84" xml:space="preserve" y="428.708">40</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="102.84" x2="1192.4" y1="320.162" y2="320.162"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="95.84" xml:space="preserve" y="327.962">60</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="102.84" x2="1192.4" y1="219.416" y2="219.416"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="95.84" xml:space="preserve" y="227.216">80</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="102.84" xml:space="preserve" y="645.2">0</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="375.23" xml:space="preserve" y="645.2">5</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="647.62" xml:space="preserve" y="645.2">10</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="920.01" xml:space="preserve" y="645.2">15</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="1192.4" xml:space="preserve" y="645.2">20</text></g>
+<line stroke="#B8C5CE" stroke-width="1.333" x1="102.84" x2="102.84" y1="219.416" y2="622.4"/>
+<line stroke="#B8C5CE" stroke-width="1.333" x1="102.84" x2="1192.4" y1="622.4" y2="622.4"/>
+<circle cx="429.708" cy="310.087" fill="#097D65" fill-opacity="0.8" r="27.705"/>
+<circle cx="538.664" cy="395.721" fill="#097D65" fill-opacity="0.8" r="25.827"/>
+<circle cx="266.274" cy="380.61" fill="#097D65" fill-opacity="0.8" r="22.418"/>
+<circle cx="974.488" cy="300.013" fill="#097D65" fill-opacity="0.8" r="21.16"/>
+<circle cx="756.576" cy="259.714" fill="#097D65" fill-opacity="0.8" r="18.634"/>
+<circle cx="211.796" cy="451.132" fill="#097D65" fill-opacity="0.8" r="17.1"/></g>
+</svg>

@@ -34,7 +34,7 @@ A story on the left and the evidence beside it, a third of the width:
   "id": "story-and-evidence",
   "name": "Story and evidence",
   "direction": "row",
-  "anchor": "middle",
+  "anchor": { "y": "middle" },
   "regions": [
     { "name": "main", "size": 2, "accepts": ["text"] },
     { "name": "aside", "size": 1, "accepts": ["metric"] }
@@ -42,7 +42,7 @@ A story on the left and the evidence beside it, a third of the width:
 }
 ```
 
-Read it left to right, because the record's `direction` is `row`: `main` first, then `aside`, and `main` is twice as wide. `anchor: "middle"` is written once and applies to both regions. A block targets a region by name (`"region": "aside"`).
+Read it left to right, because the record's `direction` is `row`: `main` first, then `aside`, and `main` is twice as wide. `anchor: { y: "middle" }` is written once and applies to both regions. A block targets a region by name (`"region": "aside"`).
 
 For two dimensions, an entry of the list can be a split: a nested list that runs the other way. A layout in the shape of `two-column` is a title, then a split of two regions side by side:
 
@@ -172,8 +172,8 @@ Repeated content uses a `blocks` array. Each block supplies its own payload, suc
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -188,7 +188,7 @@ Repeated content uses a `blocks` array. Each block supplies its own payload, suc
             "Numbers"
           ],
           "design": {
-            "contentAlignment": "center"
+            "align": "center"
           },
           "direction": "column",
           "regions": [
@@ -202,7 +202,7 @@ Repeated content uses a `blocks` array. Each block supplies its own payload, suc
                 "group"
               ],
               "flow": "grid",
-              "anchor": "middle"
+              "anchor": { "y": "middle" }
             },
             {
               "name": "aside",
@@ -243,8 +243,8 @@ Image content accepts a URL. The presentation host resolves that image when rend
       "title": "Our New Office",
       "image": "https://example.com/office-photo.jpg",
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -280,7 +280,7 @@ Image content accepts a URL. The presentation host resolves that image when rend
             "vectorSrc": "https://www.pptx.gallery/layout-previews/image.svg"
           },
           "design": {
-            "imageFit": "auto"
+            "image": { "fit": "auto" }
           }
         }
       }

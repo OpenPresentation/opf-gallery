@@ -1,0 +1,46 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "bebas-source",
+  "name": "Bebas Neue and Source Sans 3",
+  "scriptGroup": "latin",
+  "languages": [],
+  "major": "Bebas Neue",
+  "minor": "Source Sans 3",
+  "textSample": "BOLD HEADLINES",
+  "type": "sans-serif",
+  "summary": "A condensed all-caps display heading over a humanist sans body.",
+  "description": "Bebas Neue draws capitals only, so headings read as posters or banners, with Source Sans 3 supplying the sentence-case body text.",
+  "tags": [
+    "latin",
+    "condensed",
+    "display",
+    "all-caps",
+    "sans-body"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/bebas-source",
+    "heading": "Bebas Neue",
+    "body": "Source Sans 3",
+    "style": "Bebas Neue and Source Sans 3",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Latin",
+    "sampleText": "BOLD HEADLINES",
+    "headingWeight": 400,
+    "bodyWeight": 400,
+    "headingStack": "\"Bebas Neue\", sans-serif",
+    "bodyStack": "\"Source Sans 3\", sans-serif",
+    "license": "SIL Open Font License 1.1",
+    "webFontFamilies": [
+      "Bebas Neue",
+      "Source Sans 3"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/bebas-neue@5.3.0",
+      "@fontsource-variable/source-sans-3@5.3.0"
+    ],
+    "scope": "system",
+    "whenToUse": "Bebas Neue draws capitals only, so headings read as posters or banners, with Source Sans 3 supplying the sentence-case body text.",
+    "avoid": "Check that the typefaces support every script used in your presentation."
+  }
+}

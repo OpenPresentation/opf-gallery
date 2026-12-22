@@ -65,8 +65,8 @@
       "Order slices by size or narrative priority"
     ],
     "pagePreview": {
-      "src": "https://opf.gallery/media/chart-previews/pie.98e0c4ff0d81.png",
-      "vectorSrc": "https://opf.gallery/media/chart-previews/pie.ae4b2a5c5fe9.svg"
+      "src": "https://opf.gallery/media/chart-previews/pie.f8fda4142c3a.png",
+      "vectorSrc": "https://opf.gallery/media/chart-previews/pie.49fb7d5060db.svg"
     },
     "pageDescription": "Pie is an OPF pie chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
   }

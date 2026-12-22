@@ -8,14 +8,216 @@
   "items": [
     {
       "$schema": "https://openpresentation.org/schema/opf-theme/v1",
+      "name": "Studio",
+      "summary": "The default: a calm, modern theme on warm off-white with deep ink and one sea-green accent.",
+      "description": "Warm off-white content slides, a deep ink cover and closing, a sea-green section slide and a sand statement slide, set in Figtree. Quiet enough for any subject; the color scheme and the font scheme can be swapped without changing the rhythm.",
+      "colorScheme": "studio",
+      "fontScheme": "figtree",
+      "background": {
+        "type": "theme",
+        "slot": "light1"
+      },
+      "dimensions": "widescreen",
+      "variants": [
+        {
+          "id": "light",
+          "name": "Off-white",
+          "variant": "light1"
+        },
+        {
+          "id": "sand",
+          "name": "Sand",
+          "variant": "light2"
+        },
+        {
+          "id": "accent",
+          "name": "Sea green",
+          "variant": "accent1"
+        },
+        {
+          "id": "ink",
+          "name": "Ink",
+          "variant": {
+            "background": "dark2",
+            "accents": [
+              "accent2",
+              "accent1",
+              "accent6",
+              "accent4",
+              "accent5",
+              "accent3"
+            ]
+          }
+        }
+      ],
+      "tags": [
+        "default",
+        "modern",
+        "calm",
+        "light"
+      ],
+      "id": "studio",
+      "mood": "Calm, clear and understated",
+      "bestFor": [
+        "Team updates",
+        "Project proposals",
+        "Operating reviews"
+      ],
+      "avoid": [
+        "Events that call for a dark stage background"
+      ],
+      "references": {
+        "defaultLayoutSlug": "metrics-beside"
+      }
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-theme/v1",
+      "name": "Night",
+      "summary": "A dark theme: warm charcoal, off-white text and one citron accent used as a line.",
+      "description": "Charcoal slides with off-white text in Red Hat Display and Red Hat Text, a one-step-lighter panel for the cover, quote and closing, and one citron accent for rules, numerals and the highlighted value. One light stone slide can break the run.",
+      "colorScheme": "night",
+      "fontScheme": "redhat",
+      "background": {
+        "type": "theme",
+        "slot": "dark1"
+      },
+      "dimensions": "widescreen",
+      "variants": [
+        {
+          "id": "dark",
+          "name": "Charcoal",
+          "variant": "dark1"
+        },
+        {
+          "id": "panel",
+          "name": "Panel",
+          "variant": "dark2"
+        },
+        {
+          "id": "light-break",
+          "name": "Light break",
+          "variant": {
+            "background": "light2",
+            "accents": [
+              "accent6",
+              "accent4",
+              "accent2",
+              "accent3",
+              "accent5",
+              "accent1"
+            ]
+          }
+        },
+        {
+          "id": "light",
+          "name": "Off-white",
+          "variant": {
+            "background": "light1",
+            "accents": [
+              "accent6",
+              "accent4",
+              "accent2",
+              "accent3",
+              "accent5",
+              "accent1"
+            ]
+          }
+        }
+      ],
+      "tags": [
+        "dark",
+        "technical",
+        "product"
+      ],
+      "id": "night",
+      "mood": "Dark, focused and vivid",
+      "bestFor": [
+        "Conference talks",
+        "Evening events",
+        "Large-screen presentations"
+      ],
+      "avoid": [
+        "Handouts for monochrome printers"
+      ],
+      "references": {
+        "defaultLayoutSlug": "numbers"
+      }
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-theme/v1",
+      "name": "Gazette",
+      "summary": "An editorial theme: paper cream, deep moss, a serif heading and one brick accent.",
+      "description": "Cream slides with brown-black text, Lora headings over Figtree, a deep moss cover and closing, a brick section slide and a muted brick accent used once per slide. For reports, essays and anything that should read like print.",
+      "colorScheme": "gazette",
+      "fontScheme": "lora-figtree",
+      "background": {
+        "type": "theme",
+        "slot": "light1"
+      },
+      "dimensions": "widescreen",
+      "variants": [
+        {
+          "id": "light",
+          "name": "Paper",
+          "variant": "light1"
+        },
+        {
+          "id": "cream",
+          "name": "Cream",
+          "variant": "light2"
+        },
+        {
+          "id": "accent",
+          "name": "Brick",
+          "variant": "accent1"
+        },
+        {
+          "id": "moss",
+          "name": "Moss",
+          "variant": {
+            "background": "dark2",
+            "accents": [
+              "accent2",
+              "accent1",
+              "accent6",
+              "accent4",
+              "accent5",
+              "accent3"
+            ]
+          }
+        }
+      ],
+      "tags": [
+        "editorial",
+        "serif",
+        "warm",
+        "light"
+      ],
+      "id": "gazette",
+      "mood": "Warm, editorial and measured",
+      "bestFor": [
+        "Research briefings",
+        "Long-form reports",
+        "Feature stories"
+      ],
+      "avoid": [
+        "Fast-paced presentations with very little text"
+      ],
+      "references": {
+        "defaultLayoutSlug": "chart-under-title"
+      }
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-theme/v1",
       "name": "Minimal",
+      "summary": "A clean, minimalist theme on a dark ground, set in Aptos, for professional, straightforward presentations.",
+      "description": "A clean, minimalistic theme with a focus on simplicity and readability. Ideal for professional, straightforward presentations.",
+      "colorScheme": "cool-horizon",
+      "fontScheme": "aptos",
       "background": {
         "type": "theme",
         "slot": "dark2"
       },
-      "colorScheme": "cool-horizon",
-      "description": "A clean, minimalistic theme with a focus on simplicity and readability. Ideal for professional, straightforward presentations.",
-      "fontScheme": "aptos",
       "dimensions": "widescreen",
       "variants": [
         {
@@ -59,6 +261,11 @@
           }
         }
       ],
+      "tags": [
+        "minimal",
+        "professional",
+        "dark"
+      ],
       "id": "minimal",
       "mood": "Clean, professional, versatile",
       "bestFor": [
@@ -79,13 +286,14 @@
     {
       "$schema": "https://openpresentation.org/schema/opf-theme/v1",
       "name": "Classic",
+      "summary": "A timeless light theme with balanced contrast and classic typography in Tenorite, for readable, professional presentations.",
+      "description": "A timeless, clean, and versatile theme with balanced color contrasts and classic typography. Ideal for professional, readable presentations.",
+      "colorScheme": "cool-horizon",
+      "fontScheme": "tenorite",
       "background": {
         "type": "theme",
         "slot": "light1"
       },
-      "colorScheme": "cool-horizon",
-      "description": "A timeless, clean, and versatile theme with balanced color contrasts and classic typography. Ideal for professional, readable presentations.",
-      "fontScheme": "tenorite",
       "dimensions": "widescreen",
       "variants": [
         {
@@ -128,6 +336,11 @@
             ]
           }
         }
+      ],
+      "tags": [
+        "classic",
+        "professional",
+        "light"
       ],
       "id": "classic",
       "mood": "Timeless, trustworthy, light",
@@ -149,13 +362,14 @@
     {
       "$schema": "https://openpresentation.org/schema/opf-theme/v1",
       "name": "Bold",
+      "summary": "A vibrant, high-energy theme with bold colors and Impact headings, for presentations that need to stand out.",
+      "description": "A vibrant, high-energy theme with bold colors and a dynamic, attention-grabbing style. Great for presentations that need to stand out.",
+      "colorScheme": "burnt-orange",
+      "fontScheme": "impact",
       "background": {
         "type": "theme",
         "slot": "light1"
       },
-      "colorScheme": "burnt-orange",
-      "description": "A vibrant, high-energy theme with bold colors and a dynamic, attention-grabbing style. Great for presentations that need to stand out.",
-      "fontScheme": "impact",
       "dimensions": "widescreen",
       "variants": [
         {
@@ -198,6 +412,11 @@
             ]
           }
         }
+      ],
+      "tags": [
+        "bold",
+        "high-impact",
+        "light"
       ],
       "id": "bold",
       "mood": "Energetic, warm, attention-grabbing",

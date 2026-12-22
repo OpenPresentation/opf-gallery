@@ -9,14 +9,21 @@ const records = recordFiles.map((file) => JSON.parse(readFileSync(path.join(root
 const data = JSON.parse(readFileSync(path.join(root, "data/font-schemes.json"), "utf8"));
 
 describe("font-scheme vocabulary", () => {
-  it("publishes 93 records whose app is powerpoint or google-slides", () => {
-    expect(records).toHaveLength(93);
-    for (const record of records) expect(["powerpoint", "google-slides"], record.id).toContain(record.app);
+  it("keeps 93 app-specific schemes and 13 portable pairings", () => {
+    expect(records).toHaveLength(106);
+    const portable = records.filter((record) => record.app === undefined);
+    expect(portable.map((item) => item.id).sort()).toEqual([
+      "anton-work", "bebas-source", "bitter-roboto", "caslon-work", "figtree", "garamond-figtree",
+      "lora-figtree", "montserrat-source", "playfair-source", "poppins-opensans", "raleway-source", "redhat", "source-sans",
+    ]);
+    for (const record of records.filter((item) => item.app !== undefined)) {
+      expect(["powerpoint", "google-slides"], record.id).toContain(record.app);
+    }
   });
 
   it("keeps the gallery data in step with the published records", () => {
     for (const item of data.items) {
-      expect(["powerpoint", "google-slides"], item.id).toContain(item.app);
+      expect(item.app, item.id).toBe(records.find((record) => record.id === item.id)?.app);
       expect(item.sourceApp, item.id).toBe(item.app);
     }
   });

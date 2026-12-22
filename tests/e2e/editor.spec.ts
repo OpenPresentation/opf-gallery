@@ -14,7 +14,7 @@ const rawDeck = {
   design:{theme:'classic',fontScheme:'roboto'},
   slides:[{id:'review',title:'A measured decision',composition:{mode:'row',weights:[2,1]},blocks:[
     {text:'Keep the evidence editable.'},
-    {table:{columns:['Decision','Owner'],rows:[[{value:'Shared ownership',colSpan:2,style:{fill:'#E9E3FF',align:'center',padding:{top:6,right:6,bottom:6,left:6}}},null],['Review','Team']]}}
+    {table:{columns:['Decision','Owner'],rows:[[{value:'Shared ownership',colSpan:2,style:{fill:'#E9E3FF',align:'center',padding:{top:6,end:6,bottom:6,start:6}}},null],['Review','Team']]}}
   ]}],
 };
 // Editor 0.10.2: a click on text puts the caret where you click (a double-click also selects the word). Keyboard entry (focus + Enter)

@@ -142,13 +142,13 @@ test('editor handoff: an Aptos deck with Japanese text renders, without "Preview
 });
 
 // FF-43 (renderer 0.11.4): Raleway and Playfair Display are bundled as unmodified upstream statics. The gallery serves every
-// face the lazy manifest lists (94) from its own origin, byte-identical with the manifest hash, at the path the editor requests.
+// face the lazy manifest lists (127) from its own origin, byte-identical with the manifest hash, at the path the editor requests.
 test('every lazy font face, including Raleway and Playfair Display, is served from this origin with its manifest hash',async({request})=>{
   const manifest=JSON.parse(fs.readFileSync('public/opf-editor/lazy-fonts.json','utf8')) as {renderer:{version:string};packages:{name:string;directory:string;faces:{file:string;sha256:string}[]}[]};
   // The editor bundle's lazy faces come from the renderer the gallery pins (verify:published-editor checks the same pin).
   expect(manifest.renderer.version).toBe(JSON.parse(fs.readFileSync('package.json','utf8')).devDependencies['@openpresentation/opf-render']);
   const faces=manifest.packages.flatMap(pkg=>pkg.faces.map(face=>({...face,directory:pkg.directory})));
-  expect(faces).toHaveLength(94);
+  expect(faces).toHaveLength(127);
   for(const family of ['raleway','playfair-display'])expect(manifest.packages.map(pkg=>pkg.name),family).toContain(family);
   for(const face of faces){
     const response=await request.get('/opf-editor/'+face.directory+'/'+face.file);

@@ -20,7 +20,9 @@
       ],
       "role": "media",
       "flow": "grid",
-      "anchor": "middle",
+      "anchor": {
+        "y": "middle"
+      },
       "max": 12
     }
   ],
@@ -29,7 +31,9 @@
     "vectorSrc": "https://www.pptx.gallery/layout-previews/logos.svg"
   },
   "design": {
-    "imageFit": "contain"
+    "image": {
+      "fit": "contain"
+    }
   },
   "x-gallery": {
     "page": "https://opf.gallery/layouts/logos",

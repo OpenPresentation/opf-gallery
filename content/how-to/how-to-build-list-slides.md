@@ -63,8 +63,8 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -145,7 +145,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
 
 ## Example: List with Image Bullets
 
-Set `design.listBullet` to `"image"` and supply `organization.logo.icon` to use the same icon beside each list item. This example uses an owned abstract mark; use separate image blocks for individual portraits.
+Set `design.list.bullet` to `"image"` and supply `organization.logo.icon` to use the same icon beside each list item. This example uses an owned abstract mark; use separate image blocks for individual portraits.
 
 ```json
 {
@@ -193,9 +193,9 @@ Set `design.listBullet` to `"image"` and supply `organization.logo.icon` to use 
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center",
-        "listBullet": "image"
+        "title": { "align": "center" },
+        "align": "center",
+        "list": { "bullet": "image" }
       }
     }
   ],

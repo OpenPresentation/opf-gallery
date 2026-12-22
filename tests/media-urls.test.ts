@@ -18,7 +18,7 @@ describe("media URLs", () => {
 
   it("points every chart preview at its manifest entry on opf.gallery", () => {
     const byKey = new Map(manifest.map((entry) => [entry.key, entry]));
-    expect(charts.items).toHaveLength(28);
+    expect(charts.items).toHaveLength(33);
     for (const chart of charts.items) {
       for (const [field, type] of [["src", "image/png"], ["vectorSrc", "image/svg+xml"]] as const) {
         const url = chart.preview[field];
@@ -34,7 +34,7 @@ describe("media URLs", () => {
         expect(entry?.field).toBe(field);
       }
     }
-    expect(manifest).toHaveLength(56);
+    expect(manifest).toHaveLength(2 * charts.items.length);
   });
 
   it("detects every forbidden suffix and scans large inline payloads within a bounded child", () => {

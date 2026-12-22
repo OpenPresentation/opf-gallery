@@ -10,11 +10,11 @@ for (const width of [320, 1280]) {
     const selection = page.getByRole("group", { name: "Slide design" });
     const initial = await cover.boundingBox();
     await expect(cover).toBeInViewport({ ratio: 1 });
-    await expect(cover).toHaveCSS("background-color", "rgb(239, 239, 239)");
+    await expect(cover).toHaveCSS("background-color", "rgb(238, 232, 223)");
     await selection.getByLabel("Theme").selectOption("Dark");
-    await expect(cover).toHaveCSS("background-color", "rgb(44, 44, 44)");
+    await expect(cover).toHaveCSS("background-color", "rgb(32, 59, 53)");
     await selection.getByLabel("Palette").selectOption("Cool Horizon");
-    await expect(cover).toHaveCSS("background-color", "rgb(1, 24, 66)");
+    await expect(cover).toHaveCSS("background-color", "rgb(35, 54, 87)");
     const font = await title.evaluate(el => getComputedStyle(el).fontFamily);
     await selection.getByLabel("Type").selectOption("Sans");
     await expect(title).not.toHaveCSS("font-family", font);

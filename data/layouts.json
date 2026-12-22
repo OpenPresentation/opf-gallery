@@ -14,15 +14,19 @@
         "Openers and closers"
       ],
       "design": {
-        "titleAlignment": "start",
-        "contentAlignment": "start"
+        "title": {
+          "rule": "above"
+        },
+        "align": "start",
+        "variant": "brand"
       },
       "direction": "row",
       "regions": [
         {
           "name": "title",
-          "anchor": "bottom",
-          "rule": true
+          "anchor": {
+            "y": "bottom"
+          }
         },
         {
           "name": "media",
@@ -39,6 +43,7 @@
       "preview": {
         "vectorSrc": "https://www.pptx.gallery/layout-previews/cover.svg"
       },
+      "type": "title",
       "id": "cover",
       "label": "Cover",
       "category": "Openers and closers",
@@ -60,14 +65,190 @@
     },
     {
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Cover top",
+      "summary": "The opening slide with its title and subtitle at the top, and an optional picture.",
+      "tags": [
+        "Openers and closers"
+      ],
+      "design": {
+        "title": {
+          "rule": "above"
+        },
+        "align": "start",
+        "variant": "brand"
+      },
+      "direction": "row",
+      "regions": [
+        {
+          "name": "title",
+          "anchor": {
+            "y": "top"
+          }
+        },
+        {
+          "name": "media",
+          "accepts": [
+            "image",
+            "video"
+          ],
+          "role": "media",
+          "max": 1,
+          "bleed": true
+        }
+      ],
+      "description": "Open a presentation with its subject set at the top of the slide, leaving the space below open. Add a picture when it helps establish the context; it fills the other side to the slide's edges.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/cover-top.svg"
+      },
+      "type": "title",
+      "id": "cover-top",
+      "label": "Cover top",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "cover-top",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "media: image, video"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "video"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Cover middle",
+      "summary": "The opening slide with its title and subtitle in the middle, and an optional picture.",
+      "tags": [
+        "Openers and closers"
+      ],
+      "design": {
+        "title": {
+          "rule": "above"
+        },
+        "align": "start",
+        "variant": "brand"
+      },
+      "direction": "row",
+      "regions": [
+        {
+          "name": "title",
+          "anchor": {
+            "y": "middle"
+          }
+        },
+        {
+          "name": "media",
+          "accepts": [
+            "image",
+            "video"
+          ],
+          "role": "media",
+          "max": 1,
+          "bleed": true
+        }
+      ],
+      "description": "Open a presentation with its title and subtitle halfway down the slide, at the start edge. Add a picture when it helps establish the context; it fills the other side to the slide's edges. For a wider title beside a picture on the mirrored side, use `cover-split`.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/cover-middle.svg"
+      },
+      "type": "title",
+      "id": "cover-middle",
+      "label": "Cover middle",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "cover-middle",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "media: image, video"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "video"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Cover split",
+      "summary": "An opening slide in two parts: a picture on one side, the title in the middle of the other.",
+      "tags": [
+        "Openers and closers"
+      ],
+      "design": {
+        "title": {
+          "rule": "above"
+        },
+        "align": "start",
+        "mirror": true,
+        "variant": "brand"
+      },
+      "direction": "row",
+      "regions": [
+        {
+          "name": "title",
+          "size": 5,
+          "anchor": {
+            "y": "middle"
+          }
+        },
+        {
+          "name": "media",
+          "size": 4,
+          "accepts": [
+            "image",
+            "video"
+          ],
+          "role": "media",
+          "max": 1,
+          "bleed": true
+        }
+      ],
+      "description": "Open a presentation with a picture that fills one side of the slide to its edges and the title standing in the middle of the solid side. Without a picture the title takes the whole slide.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/cover-split.svg"
+      },
+      "type": "title",
+      "id": "cover-split",
+      "label": "Cover split",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "cover-split",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "media: image, video"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "video"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Section",
       "summary": "A divider between parts: the section title and an optional subtitle.",
       "tags": [
         "Openers and closers"
       ],
       "design": {
-        "titleAlignment": "start",
-        "contentAlignment": "start",
+        "title": {
+          "rule": "above"
+        },
+        "align": "start",
         "variant": "accent1"
       },
       "direction": "column",
@@ -75,14 +256,16 @@
         {
           "name": "title",
           "size": 1,
-          "anchor": "bottom",
-          "rule": true
+          "anchor": {
+            "y": "bottom"
+          }
         }
       ],
       "description": "Introduce the next part of a presentation. Use the subtitle to connect the new section to the overall argument.",
       "preview": {
         "vectorSrc": "https://www.pptx.gallery/layout-previews/section.svg"
       },
+      "type": "section",
       "id": "section",
       "label": "Section",
       "category": "Openers and closers",
@@ -93,6 +276,105 @@
       "zones": [],
       "spatialCategory": "0 regions",
       "contentTypeTags": []
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Section centered",
+      "summary": "A divider between parts: the section title and an optional subtitle, centered in the middle of the slide.",
+      "tags": [
+        "Openers and closers"
+      ],
+      "design": {
+        "title": {
+          "align": "center"
+        },
+        "align": "center",
+        "variant": "accent1"
+      },
+      "direction": "column",
+      "regions": [
+        {
+          "name": "title",
+          "size": 1,
+          "anchor": {
+            "y": "middle"
+          }
+        }
+      ],
+      "description": "Introduce the next part of a presentation with its title standing alone in the middle of the slide, with no rule. Use it for a short section title, when the break itself is the message.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/section-centered.svg"
+      },
+      "type": "section",
+      "id": "section-centered",
+      "label": "Section centered",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "section-centered",
+      "groupDefault": true,
+      "zones": [],
+      "spatialCategory": "0 regions",
+      "contentTypeTags": []
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Section picture",
+      "summary": "A divider between parts with a picture beside the section title.",
+      "tags": [
+        "Openers and closers"
+      ],
+      "design": {
+        "title": {
+          "rule": "above"
+        },
+        "align": "start",
+        "variant": "accent1"
+      },
+      "direction": "row",
+      "regions": [
+        {
+          "name": "title",
+          "size": 3,
+          "anchor": {
+            "y": "bottom"
+          }
+        },
+        {
+          "name": "media",
+          "size": 2,
+          "accepts": [
+            "image",
+            "video"
+          ],
+          "role": "media",
+          "max": 1,
+          "bleed": true
+        }
+      ],
+      "description": "Introduce the next part of a presentation with a picture that sets its subject. The title sits low at the start edge, as on a section slide, and the picture fills the other side to the slide edges.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/section-picture.svg"
+      },
+      "type": "section",
+      "id": "section-picture",
+      "label": "Section picture",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "section-picture",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "media: image, video"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "video"
+      ]
     },
     {
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
@@ -114,7 +396,9 @@
           ],
           "flow": "column",
           "arrangement": "numbered",
-          "anchor": "middle"
+          "anchor": {
+            "y": "middle"
+          }
         }
       ],
       "description": "Set expectations by listing the parts of a talk. Longer agendas flow across columns while preserving their order.",
@@ -142,22 +426,102 @@
     },
     {
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Agenda beside",
+      "summary": "The parts of the talk as a numbered list on a plain side, with a picture on the other.",
+      "tags": [
+        "Openers and closers"
+      ],
+      "design": {
+        "align": "start",
+        "image": {
+          "fit": "cover"
+        }
+      },
+      "direction": "row",
+      "regions": [
+        {
+          "direction": "column",
+          "size": 3,
+          "regions": [
+            {
+              "name": "title"
+            },
+            {
+              "name": "body",
+              "accepts": [
+                "list",
+                "text"
+              ],
+              "flow": "column",
+              "arrangement": "numbered",
+              "anchor": {
+                "y": "middle"
+              }
+            }
+          ]
+        },
+        {
+          "name": "media",
+          "size": 2,
+          "accepts": [
+            "image",
+            "video"
+          ],
+          "role": "media",
+          "max": 1,
+          "bleed": true
+        }
+      ],
+      "description": "List the parts of a talk beside a picture that fills its side of the slide to the edges. Keep the agenda to one short list; a long agenda reads better on the agenda layout, which flows into columns.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/agenda-beside.svg"
+      },
+      "id": "agenda-beside",
+      "label": "Agenda beside",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "agenda-beside",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "body",
+          "placeholder": "body: list, text"
+        },
+        {
+          "role": "media",
+          "placeholder": "media: image, video"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "list",
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Statement",
       "summary": "One message, large and alone.",
       "tags": [
         "Openers and closers"
       ],
       "design": {
-        "titleAlignment": "start",
-        "contentAlignment": "start",
+        "title": {
+          "rule": "above"
+        },
+        "align": "start",
         "variant": "surface"
       },
       "direction": "column",
-      "anchor": "middle",
+      "anchor": {
+        "y": "middle"
+      },
       "regions": [
         {
-          "name": "title",
-          "rule": true
+          "name": "title"
         },
         {
           "name": "body",
@@ -174,6 +538,7 @@
       "preview": {
         "vectorSrc": "https://www.pptx.gallery/layout-previews/statement.svg"
       },
+      "type": "titleOnly",
       "id": "statement",
       "label": "Statement",
       "category": "Openers and closers",
@@ -202,17 +567,22 @@
         "Openers and closers"
       ],
       "design": {
-        "titleAlignment": "start",
-        "contentAlignment": "start",
-        "imageFit": "contain",
+        "title": {
+          "rule": "above"
+        },
+        "align": "start",
+        "image": {
+          "fit": "contain"
+        },
         "variant": "brand"
       },
       "direction": "column",
-      "anchor": "bottom",
+      "anchor": {
+        "y": "bottom"
+      },
       "regions": [
         {
-          "name": "title",
-          "rule": true
+          "name": "title"
         },
         {
           "name": "body",
@@ -230,6 +600,7 @@
       "preview": {
         "vectorSrc": "https://www.pptx.gallery/layout-previews/closing.svg"
       },
+      "type": "title",
       "id": "closing",
       "label": "Closing",
       "category": "Openers and closers",
@@ -346,6 +717,66 @@
     },
     {
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "List beside",
+      "summary": "A heading and one line in a start column, with a list in ruled rows beside it.",
+      "tags": [
+        "Text"
+      ],
+      "design": {
+        "align": "start",
+        "list": {
+          "style": "rows"
+        }
+      },
+      "direction": "row",
+      "regions": [
+        {
+          "name": "title",
+          "size": 3,
+          "anchor": {
+            "y": "middle"
+          }
+        },
+        {
+          "name": "body",
+          "size": 5,
+          "accepts": [
+            "list",
+            "text",
+            "group"
+          ],
+          "flow": "column",
+          "anchor": {
+            "y": "middle"
+          }
+        }
+      ],
+      "description": "Set the heading and its one-line subtitle in the middle of a start column and the points beside it as ruled rows. Use it for a few parallel points, each a short label with a description, when the heading is short.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/list-beside.svg"
+      },
+      "id": "list-beside",
+      "label": "List beside",
+      "category": "Text",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "list-beside",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "body",
+          "placeholder": "body: list, text, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list",
+        "text",
+        "group"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Quote",
       "summary": "One or more quotations with attribution and photo.",
       "tags": [
@@ -355,7 +786,9 @@
         "variant": "surface"
       },
       "direction": "column",
-      "anchor": "middle",
+      "anchor": {
+        "y": "middle"
+      },
       "regions": [
         {
           "name": "title"
@@ -400,11 +833,15 @@
         "Text"
       ],
       "design": {
-        "imageFit": "contain",
-        "contentBox": true
+        "image": {
+          "fit": "contain"
+        },
+        "surface": "card"
       },
       "direction": "column",
-      "anchor": "middle",
+      "anchor": {
+        "y": "middle"
+      },
       "regions": [
         {
           "name": "title"
@@ -498,11 +935,15 @@
         "Text"
       ],
       "design": {
-        "imageFit": "contain",
-        "contentBox": true
+        "image": {
+          "fit": "contain"
+        },
+        "surface": "card"
       },
       "direction": "column",
-      "anchor": "middle",
+      "anchor": {
+        "y": "middle"
+      },
       "regions": [
         {
           "name": "title"
@@ -619,11 +1060,15 @@
         "Groups of items"
       ],
       "design": {
-        "contentBox": true,
-        "listBullet": "none"
+        "surface": "card",
+        "list": {
+          "bullet": "none"
+        }
       },
       "direction": "column",
-      "anchor": "middle",
+      "anchor": {
+        "y": "middle"
+      },
       "regions": [
         {
           "name": "title"
@@ -672,9 +1117,6 @@
       "tags": [
         "Groups of items"
       ],
-      "design": {
-        "contentBox": false
-      },
       "direction": "column",
       "regions": [
         {
@@ -767,9 +1209,6 @@
       "tags": [
         "Groups of items"
       ],
-      "design": {
-        "contentBox": false
-      },
       "direction": "column",
       "regions": [
         {
@@ -898,8 +1337,9 @@
         "Groups of items"
       ],
       "design": {
-        "contentBox": false,
-        "listBullet": "none"
+        "list": {
+          "bullet": "none"
+        }
       },
       "direction": "column",
       "regions": [
@@ -1033,7 +1473,9 @@
         "Groups of items"
       ],
       "design": {
-        "titlePosition": "start"
+        "title": {
+          "position": "start"
+        }
       },
       "direction": "column",
       "regions": [
@@ -1079,7 +1521,9 @@
         "Groups of items"
       ],
       "design": {
-        "titlePosition": "start"
+        "title": {
+          "position": "start"
+        }
       },
       "direction": "column",
       "regions": [
@@ -1168,7 +1612,9 @@
         "Groups of items"
       ],
       "design": {
-        "titlePosition": "start"
+        "title": {
+          "position": "start"
+        }
       },
       "direction": "column",
       "regions": [
@@ -1343,7 +1789,7 @@
         "Numbers"
       ],
       "design": {
-        "contentAlignment": "center"
+        "align": "center"
       },
       "direction": "column",
       "regions": [
@@ -1357,7 +1803,9 @@
             "group"
           ],
           "flow": "grid",
-          "anchor": "middle"
+          "anchor": {
+            "y": "middle"
+          }
         },
         {
           "name": "aside",
@@ -1400,16 +1848,126 @@
     },
     {
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Metrics beside",
+      "summary": "A heading and one line in a start column, with two to four numbers beside it.",
+      "tags": [
+        "Numbers"
+      ],
+      "design": {
+        "align": "start"
+      },
+      "direction": "row",
+      "regions": [
+        {
+          "name": "title",
+          "size": 3,
+          "anchor": {
+            "y": "middle"
+          }
+        },
+        {
+          "name": "body",
+          "size": 5,
+          "accepts": [
+            "metric",
+            "group"
+          ],
+          "flow": "column",
+          "anchor": {
+            "y": "middle"
+          }
+        }
+      ],
+      "description": "Say what the numbers mean in a start column and set the numbers beside it, one under another at the same start edge. Use two to four numbers, each with a label.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/metrics-beside.svg"
+      },
+      "id": "metrics-beside",
+      "label": "Metrics beside",
+      "category": "Numbers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "metrics-beside",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "body",
+          "placeholder": "body: metric, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "metric",
+        "group"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Numbers",
+      "summary": "Three or four bare numbers in one row, in the middle of the space under the heading and its rule.",
+      "tags": [
+        "Numbers"
+      ],
+      "design": {
+        "title": {
+          "rule": "above"
+        },
+        "align": "start"
+      },
+      "direction": "column",
+      "overflowRegion": "body",
+      "regions": [
+        {
+          "name": "title"
+        },
+        {
+          "name": "body",
+          "accepts": [
+            "metric",
+            "group"
+          ],
+          "role": "supporting",
+          "flow": "row",
+          "max": 4
+        }
+      ],
+      "description": "Show a few numbers plainly: a short accent rule, the heading, and one row of numerals with their labels, with no cards. Use three or four numbers that are read together.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/numbers.svg"
+      },
+      "id": "numbers",
+      "label": "Numbers",
+      "category": "Numbers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "numbers",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "supporting",
+          "placeholder": "body: metric, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "metric",
+        "group"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Scorecard",
       "summary": "Headline measures with their targets and status.",
       "tags": [
         "Numbers"
       ],
       "design": {
-        "contentBox": true
+        "surface": "card"
       },
       "direction": "column",
-      "anchor": "middle",
+      "anchor": {
+        "y": "middle"
+      },
       "regions": [
         {
           "name": "title"
@@ -1479,7 +2037,9 @@
         "vectorSrc": "https://www.pptx.gallery/layout-previews/image.svg"
       },
       "design": {
-        "imageFit": "auto"
+        "image": {
+          "fit": "auto"
+        }
       },
       "id": "image",
       "label": "Image",
@@ -1525,7 +2085,9 @@
               ],
               "role": "media",
               "max": 1,
-              "anchor": "middle"
+              "anchor": {
+                "y": "middle"
+              }
             },
             {
               "name": "body",
@@ -1537,7 +2099,9 @@
                 "group"
               ],
               "flow": "auto",
-              "anchor": "middle"
+              "anchor": {
+                "y": "middle"
+              }
             }
           ]
         }
@@ -1547,7 +2111,9 @@
         "vectorSrc": "https://www.pptx.gallery/layout-previews/image-beside.svg"
       },
       "design": {
-        "imageFit": "contain"
+        "image": {
+          "fit": "contain"
+        }
       },
       "id": "image-beside",
       "label": "Image beside",
@@ -1718,7 +2284,9 @@
               ],
               "role": "supporting",
               "flow": "column",
-              "anchor": "middle"
+              "anchor": {
+                "y": "middle"
+              }
             }
           ]
         }
@@ -1737,6 +2305,80 @@
       "zones": [
         {
           "role": "primary",
+          "placeholder": "body: chart, diagram"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "aside: text, list, metric, quote, chart"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "chart",
+        "diagram",
+        "text",
+        "list",
+        "metric",
+        "quote"
+      ]
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-layout/v2",
+      "name": "Chart under title",
+      "summary": "A title over a chart in one column, with the takeaway beside both.",
+      "tags": [
+        "Visuals"
+      ],
+      "direction": "row",
+      "regions": [
+        {
+          "direction": "column",
+          "size": 3,
+          "regions": [
+            {
+              "name": "title"
+            },
+            {
+              "name": "body",
+              "accepts": [
+                "chart",
+                "diagram"
+              ],
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "aside",
+          "size": 2,
+          "accepts": [
+            "text",
+            "list",
+            "metric",
+            "quote",
+            "chart"
+          ],
+          "role": "supporting",
+          "flow": "column",
+          "anchor": {
+            "y": "middle"
+          }
+        }
+      ],
+      "description": "Set the title over the chart only, and give the takeaway a column of its own that runs the full height of the slide. Use it when the supporting text, numbers or a second chart need more room than `chart-beside` leaves under its title.",
+      "preview": {
+        "vectorSrc": "https://www.pptx.gallery/layout-previews/chart-under-title.svg"
+      },
+      "id": "chart-under-title",
+      "label": "Chart under title",
+      "category": "Visuals",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "chart-under-title",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "body",
           "placeholder": "body: chart, diagram"
         },
         {
@@ -1910,7 +2552,9 @@
               ],
               "role": "supporting",
               "flow": "column",
-              "anchor": "middle"
+              "anchor": {
+                "y": "middle"
+              }
             }
           ]
         }
@@ -2038,9 +2682,6 @@
       "tags": [
         "Mixed"
       ],
-      "design": {
-        "contentBox": false
-      },
       "direction": "column",
       "regions": [
         {
@@ -2101,11 +2742,15 @@
         "Mixed"
       ],
       "design": {
-        "listBullet": "none",
-        "contentBox": true
+        "list": {
+          "bullet": "none"
+        },
+        "surface": "card"
       },
       "direction": "column",
-      "anchor": "middle",
+      "anchor": {
+        "y": "middle"
+      },
       "regions": [
         {
           "name": "title"
@@ -2168,7 +2813,9 @@
           ],
           "role": "media",
           "flow": "grid",
-          "anchor": "middle",
+          "anchor": {
+            "y": "middle"
+          },
           "max": 12
         }
       ],
@@ -2177,7 +2824,9 @@
         "vectorSrc": "https://www.pptx.gallery/layout-previews/logos.svg"
       },
       "design": {
-        "imageFit": "contain"
+        "image": {
+          "fit": "contain"
+        }
       },
       "id": "logos",
       "label": "Logos",

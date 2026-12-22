@@ -7,17 +7,22 @@
     "Openers and closers"
   ],
   "design": {
-    "titleAlignment": "start",
-    "contentAlignment": "start",
-    "imageFit": "contain",
+    "title": {
+      "rule": "above"
+    },
+    "align": "start",
+    "image": {
+      "fit": "contain"
+    },
     "variant": "brand"
   },
   "direction": "column",
-  "anchor": "bottom",
+  "anchor": {
+    "y": "bottom"
+  },
   "regions": [
     {
-      "name": "title",
-      "rule": true
+      "name": "title"
     },
     {
       "name": "body",
@@ -35,6 +40,7 @@
   "preview": {
     "vectorSrc": "https://www.pptx.gallery/layout-previews/closing.svg"
   },
+  "type": "title",
   "x-gallery": {
     "page": "https://opf.gallery/layouts/closing",
     "label": "Closing",

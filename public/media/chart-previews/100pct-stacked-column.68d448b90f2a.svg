@@ -1,0 +1,55 @@
+<svg aria-label="100% Stacked Column" aria-roledescription="slide" height="720" role="group" viewBox="33.6 87.308 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#F8F5EF" height="682.2" opacity="1" width="1212.8" x="33.6" y="87.308"/>
+<g><g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="189.053" xml:space="preserve" y="645.2">Q1 2024</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="312.717" xml:space="preserve" y="645.2">Q2 2024</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="436.382" xml:space="preserve" y="645.2">Q3 2024</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="560.048" xml:space="preserve" y="645.2">Q4 2024</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="683.712" xml:space="preserve" y="645.2">Q1 2025</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="807.377" xml:space="preserve" y="645.2">Q2 2025</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="931.043" xml:space="preserve" y="645.2">Q3 2025</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="1054.707" xml:space="preserve" y="645.2">Q4 2025</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="127.22" x2="1116.54" y1="622.4" y2="622.4"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="120.22" xml:space="preserve" y="630.2">0%</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="127.22" x2="1116.54" y1="541.803" y2="541.803"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="120.22" xml:space="preserve" y="549.603">20%</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="127.22" x2="1116.54" y1="461.206" y2="461.206"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="120.22" xml:space="preserve" y="469.006">40%</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="127.22" x2="1116.54" y1="380.61" y2="380.61"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="120.22" xml:space="preserve" y="388.41">60%</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="127.22" x2="1116.54" y1="300.013" y2="300.013"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="120.22" xml:space="preserve" y="307.813">80%</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="127.22" x2="1116.54" y1="219.416" y2="219.416"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="120.22" xml:space="preserve" y="227.216">100%</text></g>
+<rect fill="#097D65" height="65.492" width="82.443" x="147.831" y="556.908"/>
+<rect fill="#097D65" height="242.283" width="82.443" x="271.496" y="380.117"/>
+<rect fill="#097D65" height="157.548" width="82.443" x="395.161" y="464.852"/>
+<rect fill="#097D65" height="73.417" width="82.443" x="518.826" y="548.983"/>
+<rect fill="#097D65" height="196.736" width="82.443" x="642.491" y="425.664"/>
+<rect fill="#097D65" height="105.675" width="82.443" x="766.156" y="516.725"/>
+<rect fill="#097D65" height="104.139" width="82.443" x="889.821" y="518.261"/>
+<rect fill="#097D65" height="165.135" width="82.443" x="1013.486" y="457.265"/>
+<rect fill="#599B72" height="202.094" width="82.443" x="147.831" y="354.814"/>
+<rect fill="#599B72" height="122.387" width="82.443" x="271.496" y="257.73"/>
+<rect fill="#599B72" height="158.662" width="82.443" x="395.161" y="306.19"/>
+<rect fill="#599B72" height="187.896" width="82.443" x="518.826" y="361.087"/>
+<rect fill="#599B72" height="95.368" width="82.443" x="642.491" y="330.295"/>
+<rect fill="#599B72" height="250.418" width="82.443" x="766.156" y="266.307"/>
+<rect fill="#599B72" height="174.036" width="82.443" x="889.821" y="344.225"/>
+<rect fill="#599B72" height="40.544" width="82.443" x="1013.486" y="416.722"/>
+<rect fill="#48767E" height="135.398" width="82.443" x="147.831" y="219.416"/>
+<rect fill="#48767E" height="38.314" width="82.443" x="271.496" y="219.416"/>
+<rect fill="#48767E" height="86.774" width="82.443" x="395.161" y="219.416"/>
+<rect fill="#48767E" height="141.671" width="82.443" x="518.826" y="219.416"/>
+<rect fill="#48767E" height="110.879" width="82.443" x="642.491" y="219.416"/>
+<rect fill="#48767E" height="46.891" width="82.443" x="766.156" y="219.416"/>
+<rect fill="#48767E" height="124.809" width="82.443" x="889.821" y="219.416"/>
+<rect fill="#48767E" height="197.306" width="82.443" x="1013.486" y="219.416"/>
+<line stroke="#B8C5CE" stroke-width="1.333" x1="127.22" x2="127.22" y1="219.416" y2="622.4"/>
+<line stroke="#B8C5CE" stroke-width="1.333" x1="127.22" x2="1116.54" y1="622.4" y2="622.4"/>
+<rect fill="#097D65" height="12" width="12" x="1121.54" y="533.833"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="1141.54" xml:space="preserve" y="547.633">Value 1</text></g>
+<rect fill="#599B72" height="12" width="12" x="1121.54" y="430.994"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="1141.54" xml:space="preserve" y="444.794">Value 2</text></g>
+<rect fill="#48767E" height="12" width="12" x="1121.54" y="312.069"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="1141.54" xml:space="preserve" y="325.869">Value 3</text></g></g>
+</svg>
