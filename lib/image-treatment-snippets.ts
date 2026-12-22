@@ -107,7 +107,7 @@ export const IMAGE_TREATMENT_RECIPES: Record<string, ImageTreatmentRecipe> = {
     slide: (item) => ({ ...headed(item), design: { background: { type: "image", src: HERO, recolor: { dark: "accent1", light: "light1" } } } }),
   },
   "background-blur": {
-    slide: (item) => ({ ...headed(item), design: { contentBox: true, background: { type: "image", src: HERO, overlay: { color: "light1", opacity: 0.4 } } } }),
+    slide: (item) => ({ ...headed(item), design: { surface: "card", background: { type: "image", src: HERO, overlay: { color: "light1", opacity: 0.4 } } } }),
   },
   "image-strip": {
     slide: (item) => ({ ...headed(item), blocks: [{ image: HERO, fit: "cover", placement: { edge: "bottom", size: 0.3 } }] }),
@@ -115,7 +115,7 @@ export const IMAGE_TREATMENT_RECIPES: Record<string, ImageTreatmentRecipe> = {
   "collage-grid": {
     slide: (item) => ({
       title: item.name,
-      design: { imageFit: "cover" },
+      design: { image: { fit: "cover" } },
       composition: { mode: "grid", columns: 2 },
       blocks: [{ image: HERO }, { image: HERO }, { image: HERO }, { image: HERO }],
     }),

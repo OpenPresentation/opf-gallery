@@ -13,9 +13,9 @@ import { GET } from "@/src/pages/api/layout-examples.json";
 const root = path.resolve(import.meta.dirname, "..");
 
 describe("portable layout examples", () => {
-	it("covers all 38 package layouts with standalone valid OPF and use guidance", () => {
+	it("covers all 48 package layouts with standalone valid OPF and use guidance", () => {
 		const examples = getLayoutExamples();
-		expect(examples).toHaveLength(38);
+		expect(examples).toHaveLength(48);
 		expect(examples.map((item) => item.id).sort()).toEqual(
 			Object.keys(gallery.layouts).sort(),
 		);

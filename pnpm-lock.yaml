@@ -168,11 +168,11 @@ importers:
         specifier: 5.3.0
         version: 5.3.0
       '@openpresentation/gallery':
-        specifier: 0.37.1
-        version: 0.37.1
+        specifier: 0.38.0
+        version: 0.38.0
       '@openpresentation/opf':
-        specifier: 0.37.1
-        version: 0.37.1(@openpresentation/opf-pptx@0.37.1)(@openpresentation/opf-render@0.37.1)
+        specifier: 0.38.0
+        version: 0.38.0(@openpresentation/opf-pptx@0.38.0)(@openpresentation/opf-render@0.38.0)
       '@resvg/resvg-wasm':
         specifier: 2.4.1
         version: 2.4.1
@@ -355,11 +355,11 @@ importers:
         specifier: 0.4.2
         version: 0.4.2
       '@openpresentation/opf-pptx':
-        specifier: 0.37.1
-        version: 0.37.1(@openpresentation/opf-render@0.37.1)(@types/node@24.13.4)
+        specifier: 0.38.0
+        version: 0.38.0(@openpresentation/opf-render@0.38.0)(@types/node@24.13.4)
       '@openpresentation/opf-render':
-        specifier: 0.37.1
-        version: 0.37.1(ec5e0cfc21d0f1e1ddb2a9fb2abc75c8)
+        specifier: 0.38.0
+        version: 0.38.0(1e7adf795815197a800ae96cfe3bddd0)
       '@playwright/test':
         specifier: 1.63.0
         version: 1.63.0
@@ -1395,21 +1395,21 @@ packages:
   '@node-projects/jszip@4.3.0':
     resolution: {integrity: sha512-0rO404bil+Y6h3dNY/d0hMJjVd5sR22Gt8AkqDk8c6h/n0qic4wFzIRYrlNyQ+bduCpyfOKY9NpRYkNLSPJSiA==}
 
-  '@openpresentation/gallery@0.37.1':
-    resolution: {integrity: sha512-CGz7SR6F45gYatHV1IRcRr91/xM1a2/qaZEA7LOi0tLjZUR8j00pBNPAs6H/1vs8caD5UhDN0y5m+9fyCR46QA==}
+  '@openpresentation/gallery@0.38.0':
+    resolution: {integrity: sha512-JMIP+/13RkfwbSvd61JHMXwzEmUqtcHOgfbWKFJGD7JFKUURllZT/vg0SwkDKHMxwgmVuHSgqrmFKWrWGtVlZw==}
     engines: {node: '>=22'}
 
-  '@openpresentation/opf-pptx@0.37.1':
-    resolution: {integrity: sha512-3tcUD8zWkAy9C6tZ3a8RNFQMlk28ZeVa1aYn61AbIDnSmELdhzAa12IkgZi+EnaT9EkcKOdrsa4AHqYxprKUhg==}
+  '@openpresentation/opf-pptx@0.38.0':
+    resolution: {integrity: sha512-Dz/tjFw7BrTJMqDmayMvIdErbcWANWl+cFHWuI33rMwzVa35rmxXKzvognYoKFuc2yDsT3yQ7y2Wqugd6iME9A==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@openpresentation/opf-render': ^0.37.1
+      '@openpresentation/opf-render': ^0.38.0
     peerDependenciesMeta:
       '@openpresentation/opf-render':
         optional: true
 
-  '@openpresentation/opf-render@0.37.1':
-    resolution: {integrity: sha512-ueRr8oYl1ZGahQsySJJS31PoqrWjbGmBaeiqWFzbUxtj/VJCDxP46zV4WDGZN9UHdcCRuxjGAGifCIRCjR4+yw==}
+  '@openpresentation/opf-render@0.38.0':
+    resolution: {integrity: sha512-vl4H7qJGww1RjW2zBYNrMJlNSysK9O00JsDpZqQ6PhNOlvvhandJqf+yXAU1A+dCyNaVEMzz3QSok3bwH3DNFw==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -1556,12 +1556,12 @@ packages:
       sharp:
         optional: true
 
-  '@openpresentation/opf@0.37.1':
-    resolution: {integrity: sha512-YgMbcEPvBn0CWrE12HWbJzLv2K5sxRrhBBEW21UhMc1BmZOReqnnCJdAf4RUhE6H4OXT6o3CHpucWRLAMoLQMA==}
+  '@openpresentation/opf@0.38.0':
+    resolution: {integrity: sha512-nUeDZg5RJxIMxZoo9lnsvW37INIqtDKVHtkHjvQI1vM8FPksXtvMnkYF5EHCleyB/qnEGMdK/PPscCwptC0k5Q==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@openpresentation/opf-pptx': ^0.37.1
-      '@openpresentation/opf-render': ^0.37.1
+      '@openpresentation/opf-pptx': ^0.38.0
+      '@openpresentation/opf-render': ^0.38.0
     peerDependenciesMeta:
       '@openpresentation/opf-pptx':
         optional: true
@@ -4606,26 +4606,26 @@ snapshots:
       '@types/node': 26.6.5
       pako: 3.0.3
 
-  '@openpresentation/gallery@0.37.1': {}
+  '@openpresentation/gallery@0.38.0': {}
 
-  '@openpresentation/opf-pptx@0.37.1(@openpresentation/opf-render@0.37.1)(@types/node@24.13.4)':
+  '@openpresentation/opf-pptx@0.38.0(@openpresentation/opf-render@0.38.0)(@types/node@24.13.4)':
     dependencies:
       '@node-projects/jszip': 4.3.0
-      '@openpresentation/gallery': 0.37.1
-      '@openpresentation/opf': 0.37.1(@openpresentation/opf-pptx@0.37.1)(@openpresentation/opf-render@0.37.1)
+      '@openpresentation/gallery': 0.38.0
+      '@openpresentation/opf': 0.38.0(@openpresentation/opf-pptx@0.38.0)(@openpresentation/opf-render@0.38.0)
       '@rgrove/parse-xml': 5.2.0
       fast-xml-parser: 5.12.1
       fflate: 0.8.3
       pako: 3.0.3
       sharp: 0.35.5(@types/node@24.13.4)
     optionalDependencies:
-      '@openpresentation/opf-render': 0.37.1(ec5e0cfc21d0f1e1ddb2a9fb2abc75c8)
+      '@openpresentation/opf-render': 0.38.0(1e7adf795815197a800ae96cfe3bddd0)
     transitivePeerDependencies:
       - '@types/node'
 
-  '@openpresentation/opf-render@0.37.1(ec5e0cfc21d0f1e1ddb2a9fb2abc75c8)':
+  '@openpresentation/opf-render@0.38.0(1e7adf795815197a800ae96cfe3bddd0)':
     dependencies:
-      '@openpresentation/opf': 0.37.1(@openpresentation/opf-pptx@0.37.1)(@openpresentation/opf-render@0.37.1)
+      '@openpresentation/opf': 0.38.0(@openpresentation/opf-pptx@0.38.0)(@openpresentation/opf-render@0.38.0)
       bidi-js: 1.1.0
       fontkit: 3.0.0
       harfbuzzjs: 1.6.4
@@ -4681,16 +4681,16 @@ snapshots:
     transitivePeerDependencies:
       - '@openpresentation/opf-pptx'
 
-  '@openpresentation/opf@0.37.1(@openpresentation/opf-pptx@0.37.1)(@openpresentation/opf-render@0.37.1)':
+  '@openpresentation/opf@0.38.0(@openpresentation/opf-pptx@0.38.0)(@openpresentation/opf-render@0.38.0)':
     dependencies:
-      '@openpresentation/gallery': 0.37.1
+      '@openpresentation/gallery': 0.38.0
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       pele: 1.13.0
       yaml: 2.9.1
     optionalDependencies:
-      '@openpresentation/opf-pptx': 0.37.1(@openpresentation/opf-render@0.37.1)(@types/node@24.13.4)
-      '@openpresentation/opf-render': 0.37.1(ec5e0cfc21d0f1e1ddb2a9fb2abc75c8)
+      '@openpresentation/opf-pptx': 0.38.0(@openpresentation/opf-render@0.38.0)(@types/node@24.13.4)
+      '@openpresentation/opf-render': 0.38.0(1e7adf795815197a800ae96cfe3bddd0)
 
   '@oslojs/encoding@1.1.0': {}
 

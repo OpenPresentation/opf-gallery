@@ -32,7 +32,7 @@ for (const id of Object.keys(gallery.layouts)) test(`canonical ${id} deep link p
   const expected=await explorerDocument(page,id);
   await openExplorerDocument(page);
   const editor=page.frameLocator('iframe[title="OPF visual presentation editor"]');
-  await expect(editor.locator('#preview svg'),id).toBeVisible({timeout:30_000});
+  await expect(editor.locator('#preview svg[aria-label="Editable slide"]'),id).toBeVisible({timeout:30_000});
   await expect(editor.locator('#document-name'),id).toHaveValue(expected.name);
   await editor.getByRole('button',{name:'Source',exact:true}).click();
   const source=editor.getByRole('textbox',{name:'Presentation JSON',exact:true});
@@ -46,7 +46,7 @@ test('a site layout handoff exports editable PowerPoint with its authored conten
   const expected=await explorerDocument(page,'metrics');
   await openExplorerDocument(page);
   const editor=page.frameLocator('iframe[title="OPF visual presentation editor"]');
-  await expect(editor.locator('#preview svg')).toBeVisible({timeout:30_000});
+  await expect(editor.locator('#preview svg[aria-label="Editable slide"]')).toBeVisible({timeout:30_000});
   await expect(editor.locator('#document-name')).toHaveValue(expected.name);
   const download=await exportPowerPoint(page,editor);
   expect(await download.failure()).toBeNull();
@@ -81,5 +81,6 @@ for (const width of [1440,390]) test(`actual clipboard copy preserves the comple
   await expect(copyButton).toHaveAttribute('data-copy-ready','true');
   await copyButton.click();
   await expect(page.getByText('Copied',{exact:true})).toBeVisible();
-  expect(await page.evaluate(()=>navigator.clipboard.readText())).toBe(snippet);
+  // Windows writes CRLF to the system clipboard. Keep every other byte of the authored snippet significant.
+  expect((await page.evaluate(()=>navigator.clipboard.readText())).replace(/\r\n/g,'\n')).toBe(snippet);
 });

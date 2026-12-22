@@ -57,8 +57,8 @@ The number of series comes from your data, so a two- or three-series trend uses 
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -164,8 +164,8 @@ Add one series per dimension to compare trends; the chart type stays `line-with-
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -267,8 +267,8 @@ Show a metric with its confidence interval or range by plotting the bounds as ex
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],

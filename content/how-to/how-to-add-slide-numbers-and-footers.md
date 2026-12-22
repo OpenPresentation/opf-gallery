@@ -35,7 +35,7 @@ In a PowerPoint template with slide-number placeholders, recipients can turn the
 In an OPF deck, footer and header text uses `{{ }}` variables (see the [Headers & Footers gallery](/headers-footers)). The PowerPoint export writes them as PowerPoint's own fields where PowerPoint has one:
 
 - `{{slide.number}}` is PowerPoint's slide-number field, also with words around it ("Page {{slide.number}}"), so PowerPoint renumbers the slides when you move them.
-- A current date (`date: true` with a `dateFormat`) is PowerPoint's date field when PowerPoint has a date field in that format; otherwise it is the date as text.
+- A current date (`date: { format: "MMM d, yyyy" }`) is PowerPoint's date field when PowerPoint has a date field in that format; otherwise it is the date as text.
 - `{{deck.slideCount}}` and `{{slide.section}}` are written as text, because PowerPoint has no field for them.
 
 Keynote does not keep a slide-number field that has words around it; for a deck bound for Keynote, export with `slideNumberFields: "static"` to write the numbers as text.

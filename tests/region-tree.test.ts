@@ -16,7 +16,7 @@ function groups(nodes: RegionNode[]): RegionNode[][] {
 }
 
 describe("region list view model", () => {
-  it("lists every region of the 30 layouts in the engine's reading order", () => {
+  it("lists every package layout in the engine's reading order", () => {
     for (const [id, record] of Object.entries(records)) {
       const tree = regionTree(record);
       expect(leaves(tree.children).map((leaf) => leaf.name), id).toEqual(layoutEntries(record).map((entry) => entry.name));
@@ -68,12 +68,14 @@ describe("region list view model", () => {
 
   it("reads an anchor written once on the layout as inherited, and a heading as taking none", () => {
     const quote = regionTree(records.quote);
-    expect(quote.anchor).toBe("middle");
+    expect(quote.anchor).toEqual({ y: "middle" });
     const quotes = leaves(quote.children).find((leaf) => leaf.name === "body")!;
     expect(quotes.rules?.anchor).toBe("middle");
-    expect(quotes.anchorSource).toBe("layout");
+    expect(quotes.anchor).toEqual({ y: "middle" });
+    expect(quotes.anchorSource).toEqual({ x: "default", y: "layout" });
     const title = leaves(quote.children).find((leaf) => leaf.name === "title")!;
     expect(title.rules).toBeUndefined();
+    expect(title.anchor).toBeUndefined();
     expect(title.anchorSource).toBeUndefined();
   });
 
@@ -88,15 +90,27 @@ describe("region list view model", () => {
 
   it("tells an anchor on a split from one on a region and from the default", () => {
     const tree = regionTree({
+      anchor: { x: "end" },
       regions: [
-        { direction: "row", anchor: "bottom", regions: [{ name: "a" }, { name: "b", anchor: "middle" }] },
+        { name: "title", anchor: { y: "middle" } },
+        {
+          direction: "row",
+          anchor: { y: "bottom" },
+          regions: [{ name: "a" }, { name: "b", anchor: { y: "stretch" } }],
+        },
         { name: "c" },
       ],
     });
     const byName = Object.fromEntries(leaves(tree.children).map((leaf) => [leaf.name, leaf]));
-    expect([byName.a.rules?.anchor, byName.a.anchorSource]).toEqual(["bottom", "split"]);
-    expect([byName.b.rules?.anchor, byName.b.anchorSource]).toEqual(["middle", "own"]);
-    expect([byName.c.rules?.anchor, byName.c.anchorSource]).toEqual(["top", "default"]);
+    expect(byName.title.anchor).toEqual({ y: "middle" });
+    expect(byName.title.anchorSource).toBeUndefined();
+    expect(byName.a.anchor).toEqual({ x: "end", y: "bottom" });
+    expect(byName.a.anchorSource).toEqual({ x: "layout", y: "split" });
+    expect(byName.b.anchor).toEqual({ x: "end", y: "stretch" });
+    expect(byName.b.anchorSource).toEqual({ x: "layout", y: "own" });
+    expect(byName.c.anchor).toEqual({ x: "end" });
+    expect(byName.c.anchorSource).toEqual({ x: "layout", y: "default" });
+    expect(byName.a.rules).toMatchObject({ anchorX: "end", anchor: "bottom" });
     expect(byName.a.acceptsAny).toBe(true);
   });
 });
@@ -114,7 +128,7 @@ describe("layout region list component", () => {
     expect(page).toContain(">60%</span>");
     expect(page).toContain(">40%</span>");
     expect(page).toContain("size 2: 40% of the width");
-    expect(page).toContain("size 1: 100% of what the auto entries leave");
+    expect(page).toContain("default size 1: 100% of the space left after gaps and auto entries");
     expect(page).toContain("Accepts");
     expect(page).toContain("(default)");
     // The nested split is a list inside the list item.
@@ -125,8 +139,10 @@ describe("layout region list component", () => {
 
   it("shows an inherited anchor and a layout-wide anchor note", () => {
     const page = html("quote");
+    expect(page).toContain("Anchor y");
     expect(page).toContain("middle");
     expect(page).toContain("(from layout)");
+    expect(html("cover-top")).toContain("Vertical anchor: top.");
     expect(page).toContain("written once on the layout");
   });
 

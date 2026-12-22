@@ -28,14 +28,14 @@ Use title slide layouts as section dividers. Place a title slide before each gro
       "title": "Annual Strategy Review",
       "subtitle": "March 2026",
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     },
     {
       "layout": "cover",
       "title": "Section 1: Financial Performance",
       "design": {
-        "contentBox": true
+        "surface": "card"
       }
     },
     {
@@ -68,8 +68,8 @@ Use title slide layouts as section dividers. Place a title slide before each gro
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -97,15 +97,15 @@ Use title slide layouts as section dividers. Place a title slide before each gro
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
       "layout": "cover",
       "title": "Section 2: Product Roadmap",
       "design": {
-        "contentBox": true
+        "surface": "card"
       }
     },
     {
@@ -138,15 +138,15 @@ Use title slide layouts as section dividers. Place a title slide before each gro
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
       "layout": "cover",
       "title": "Section 3: Next Steps",
       "design": {
-        "contentBox": true
+        "surface": "card"
       }
     },
     {
@@ -154,7 +154,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
       "title": "Key Decision",
       "text": "Approve Q2 budget allocation and headcount plan.",
       "design": {
-        "contentAlignment": "center"
+        "align": "center"
       }
     }
   ],
@@ -169,15 +169,14 @@ Use title slide layouts as section dividers. Place a title slide before each gro
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",
@@ -202,7 +201,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
             "Numbers"
           ],
           "design": {
-            "contentAlignment": "center"
+            "align": "center"
           },
           "direction": "column",
           "regions": [
@@ -216,7 +215,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
                 "group"
               ],
               "flow": "grid",
-              "anchor": "middle"
+              "anchor": { "y": "middle" }
             },
             {
               "name": "aside",
@@ -374,7 +373,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
 | Pattern | Layout | Effect |
 |---------|--------|--------|
 | Section divider | `section` | Section heading with an optional subtitle |
-| Clean divider | `section` with `design.titleAlignment: "center"` | Centered heading on a blank slide |
+| Clean divider | `section` with `design.title.align: "center"` | Centered heading on a blank slide |
 | Image divider | `section` with an image `design.background` | Section heading over a background image |
 | Minimal divider | `text` | Short section intro as body text |
 

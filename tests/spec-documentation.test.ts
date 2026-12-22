@@ -17,6 +17,10 @@ const hash = (value: string) => createHash('sha256').update(value).digest('hex')
 // unchanged historical hashes below reject every unrelated schema/field delta.
 function applyDescriptions(target: any, key: 'previous' | 'current') {
   for (const change of currentDescriptions.descriptions) {
+    // The old listBullet description belongs only to the retired field. Applying
+    // it to design.list.bullet would overwrite the new field's own documentation.
+    if (change.field?.path === '/$defs/Design/properties/listBullet' &&
+        !Object.hasOwn(target.schemas.presentation.$defs.Design.properties, 'listBullet')) continue;
     const parent = change.schemaPath.slice(0, -1).reduce((node, part) => node[part], target.schemas);
     parent[change.schemaPath.at(-1)!] = change[key];
     if (change.field) target.fields.find((field: any) => field.schema === change.field!.schema && field.path === change.field!.path)!.description = change[key];
@@ -32,6 +36,16 @@ const legacyManifest = structuredClone(manifest);
 Object.assign(legacyManifest.packages.find(item => item.name === authority.published.name)!, authority.published);
 
 describe('one canonical filename documentation display correction', () => {
+  it('documents the nested list bullet from the installed 0.38 schema', () => {
+    const defs = reference.schemas.presentation.$defs;
+    expect(defs.Design.properties).not.toHaveProperty('listBullet');
+    expect(defs.Design.properties.list.$ref).toBe('#/$defs/DesignList');
+    const fields = reference.fields.filter(field => field.schema === 'presentation');
+    expect(fields.some(field => field.path === '/$defs/Design/properties/listBullet')).toBe(false);
+    const bullets = fields.filter(field => field.path === '/$defs/DesignList/properties/bullet');
+    expect(bullets).toHaveLength(1);
+    expect(schemas.presentation.$defs.DesignList).toHaveProperty('properties.bullet.description', bullets[0].description);
+  });
   it('leaves the exact declared and installed current Core schema payload unchanged', () => {
     expect(manifest.packages.find(item => item.name === authority.published.name)?.version).toBe(sitePackage.dependencies['@openpresentation/opf']);
     expect(corePackage.version).toBe(sitePackage.dependencies['@openpresentation/opf']);

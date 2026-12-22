@@ -36,10 +36,10 @@ Figtree 5.3.0 - OFL-1.1 - @fontsource-variable/figtree
 Gelasio 5.3.0 - OFL-1.1 - @fontsource-variable/gelasio
   Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio) Gelasio-Italic[wght].ttf: Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio)
 
-Intos 0.37.1 - OFL-1.1 - @openpresentation/opf-render@0.37.1 fonts/intos (unmodified vendored files: Intos-Regular.ttf)
+Intos 0.38.0 - OFL-1.1 - @openpresentation/opf-render@0.38.0 fonts/intos (unmodified vendored files: Intos-Regular.ttf)
   Copyright 2013 The Intos Project Authors (https://github.com/muglug/intos)
 
-Intos Display 0.37.1 - OFL-1.1 - @openpresentation/opf-render@0.37.1 fonts/intos (unmodified vendored files: IntosDisplay-Bold.ttf)
+Intos Display 0.38.0 - OFL-1.1 - @openpresentation/opf-render@0.38.0 fonts/intos (unmodified vendored files: IntosDisplay-Bold.ttf)
   Copyright 2013 The Intos Project Authors (https://github.com/muglug/intos)
 
 Libre Caslon Text 5.3.0 - OFL-1.1 - @fontsource/libre-caslon-text

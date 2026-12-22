@@ -7,11 +7,15 @@
     "Groups of items"
   ],
   "design": {
-    "contentBox": true,
-    "listBullet": "none"
+    "surface": "card",
+    "list": {
+      "bullet": "none"
+    }
   },
   "direction": "column",
-  "anchor": "middle",
+  "anchor": {
+    "y": "middle"
+  },
   "regions": [
     {
       "name": "title"

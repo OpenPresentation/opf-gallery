@@ -1616,7 +1616,28 @@
           "layout": "closing"
         }
       ],
-      "id": "operational-review"
+      "id": "operational-review",
+      "bestFor": "Operating reviews",
+      "slideCountRange": "8 slides",
+      "rhetoricalTone": "Evidence-led and action-oriented",
+      "exampleDeckTypes": [
+        "Operating reviews"
+      ],
+      "recommendedLayouts": [
+        "cover",
+        "metrics",
+        "chart",
+        "two-column",
+        "statement",
+        "timeline",
+        "list",
+        "closing"
+      ],
+      "recommendedColorSchemes": [
+        "studio",
+        "gazette"
+      ],
+      "example": "Show where the operation is falling short, explain the constraint, and agree on a corrective action."
     },
     {
       "$schema": "https://openpresentation.org/schema/opf-narrative/v1",
@@ -3791,7 +3812,25 @@
           "layout": "closing"
         }
       ],
-      "id": "quarterly-review"
+      "id": "quarterly-review",
+      "bestFor": "Quarterly team updates",
+      "slideCountRange": "10 slides",
+      "rhetoricalTone": "Evidence-led and action-oriented",
+      "exampleDeckTypes": [
+        "Quarterly team updates"
+      ],
+      "recommendedLayouts": [
+        "cover",
+        "text",
+        "metrics",
+        "list",
+        "closing"
+      ],
+      "recommendedColorSchemes": [
+        "studio",
+        "gazette"
+      ],
+      "example": "Review the goals, compare results with the plan, and assign the next quarter’s priorities."
     },
     {
       "$schema": "https://openpresentation.org/schema/opf-narrative/v1",

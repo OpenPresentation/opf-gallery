@@ -32,7 +32,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
       "title": "Acme Inc.",
       "subtitle": "Making presentations effortless for every team",
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     },
     {
@@ -40,7 +40,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
       "title": "Our Mission",
       "text": "We believe every team deserves beautiful, on-brand presentations — without spending hours in PowerPoint. Our API turns data into polished decks in seconds.",
       "design": {
-        "contentAlignment": "center"
+        "align": "center"
       }
     },
     {
@@ -73,8 +73,8 @@ First impressions matter. The default catalog’s `company-intro` narrative help
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -101,8 +101,8 @@ First impressions matter. The default catalog’s `company-intro` narrative help
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -117,15 +117,14 @@ First impressions matter. The default catalog’s `company-intro` narrative help
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",
@@ -205,7 +204,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
             "Numbers"
           ],
           "design": {
-            "contentAlignment": "center"
+            "align": "center"
           },
           "direction": "column",
           "regions": [
@@ -219,7 +218,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
                 "group"
               ],
               "flow": "grid",
-              "anchor": "middle"
+              "anchor": { "y": "middle" }
             },
             {
               "name": "aside",

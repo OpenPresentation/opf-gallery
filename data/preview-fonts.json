@@ -9,9 +9,9 @@
   ],
   "policy": {
     "repository": "https://github.com/OpenPresentation/opf",
-    "commit": "9c9fadf142756092c47a2eba3bfda13dcf406419",
+    "commit": "2c7d61f936542c68e73139414406d89ee63b3e21",
     "path": "spec/reference/font-policy.json",
-    "sha256": "cd06355c8c12b4cc0058bf9ea963926b65b1693130ca00e06f572630ba086704",
+    "sha256": "68d0f35f4897639d96fa42a1011449c855232351400057b3be2edfce86b739b6",
     "version": 1
   },
   "totals": {
@@ -32,9 +32,11 @@
       "source": "https://www.npmjs.com/package/@fontsource/anton/v/5.3.0",
       "upstream": "https://github.com/google/fonts",
       "usedAs": [
+        "Anton",
         "Impact"
       ],
       "weights": [
+        400,
         800
       ],
       "coverageGaps": "",
@@ -146,6 +148,7 @@
         "Bebas Neue"
       ],
       "weights": [
+        400,
         800
       ],
       "coverageGaps": "",
@@ -173,6 +176,7 @@
       "source": "https://www.npmjs.com/package/@fontsource-variable/bitter/v/5.3.0",
       "upstream": "https://github.com/google/fonts",
       "usedAs": [
+        "Bitter",
         "Rockwell"
       ],
       "weights": [
@@ -301,6 +305,7 @@
       "source": "https://www.npmjs.com/package/@fontsource-variable/eb-garamond/v/5.3.0",
       "upstream": "https://github.com/google/fonts",
       "usedAs": [
+        "EB Garamond",
         "Garamond"
       ],
       "weights": [
@@ -332,6 +337,7 @@
       "source": "https://www.npmjs.com/package/@fontsource-variable/figtree/v/5.3.0",
       "upstream": "https://github.com/google/fonts",
       "usedAs": [
+        "Figtree",
         "Tenorite",
         "Tenorite Display",
         "Trebuchet MS"
@@ -388,7 +394,7 @@
     {
       "family": "Intos",
       "package": "@openpresentation/opf-render",
-      "version": "0.37.1",
+      "version": "0.38.0",
       "kind": "renderer",
       "fontVersion": "1.000",
       "directory": "fonts/intos",
@@ -427,7 +433,7 @@
     {
       "family": "Intos Display",
       "package": "@openpresentation/opf-render",
-      "version": "0.37.1",
+      "version": "0.38.0",
       "kind": "renderer",
       "fontVersion": "1.000",
       "directory": "fonts/intos",
@@ -475,7 +481,8 @@
       "source": "https://www.npmjs.com/package/@fontsource/libre-caslon-text/v/5.3.0",
       "upstream": "https://github.com/google/fonts",
       "usedAs": [
-        "Bookman Old Style"
+        "Bookman Old Style",
+        "Libre Caslon Text"
       ],
       "weights": [
         400,
@@ -2296,6 +2303,7 @@
       "source": "https://www.npmjs.com/package/@fontsource-variable/red-hat-display/v/5.3.0",
       "upstream": "https://github.com/google/fonts",
       "usedAs": [
+        "Red Hat Display",
         "Segoe UI",
         "Segoe UI Light",
         "Segoe UI Semibold",
@@ -2331,6 +2339,7 @@
       "source": "https://www.npmjs.com/package/@fontsource/red-hat-text/v/5.3.0",
       "upstream": "https://github.com/google/fonts",
       "usedAs": [
+        "Red Hat Text",
         "Tahoma"
       ],
       "weights": [
@@ -2404,6 +2413,7 @@
       "usedAs": [
         "Seaford",
         "Seaford Display",
+        "Source Sans 3",
         "Source Sans Pro"
       ],
       "weights": [
@@ -2475,7 +2485,8 @@
       "source": "https://www.npmjs.com/package/@fontsource/work-sans/v/5.3.0",
       "upstream": "https://github.com/google/fonts",
       "usedAs": [
-        "Lucida Sans"
+        "Lucida Sans",
+        "Work Sans"
       ],
       "weights": [
         400,

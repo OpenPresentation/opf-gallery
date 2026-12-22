@@ -453,8 +453,8 @@
         "Label important values directly"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/column.5f7055274e6a.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/column.2528196bc8f1.svg"
+        "src": "https://opf.gallery/media/chart-previews/column.58b6c132d0b1.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/column.6e8536d2a3e5.svg"
       },
       "pageDescription": "Column is an OPF column chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -558,8 +558,8 @@
         "Label important values directly"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-column.c93d423179ce.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-column.0746cbdfda47.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-column.9824bcb80d3c.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-column.741f6a4a709c.svg"
       },
       "pageDescription": "Stacked Column is an OPF column chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -663,8 +663,8 @@
         "Label important values directly"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/100pct-stacked-column.94ccae2faa76.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/100pct-stacked-column.a944e9dea023.svg"
+        "src": "https://opf.gallery/media/chart-previews/100pct-stacked-column.9eab029c2925.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/100pct-stacked-column.68d448b90f2a.svg"
       },
       "pageDescription": "100% Stacked Column is an OPF column chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -740,8 +740,8 @@
         "Use markers only when individual points matter"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/line.acb319dded3b.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/line.da9d77f576c7.svg"
+        "src": "https://opf.gallery/media/chart-previews/line.f52fa746fae0.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/line.cca02abac03c.svg"
       },
       "pageDescription": "Line is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -817,8 +817,8 @@
         "Use markers only when individual points matter"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/line-with-markers.1378c5e5773a.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/line-with-markers.0af31df692ef.svg"
+        "src": "https://opf.gallery/media/chart-previews/line-with-markers.3e44e006ebb7.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/line-with-markers.3a678d42888d.svg"
       },
       "pageDescription": "Line with Markers is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -938,8 +938,8 @@
         "Use markers only when individual points matter"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-line.7c9f5d29f94a.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line.d134b8f93089.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-line.078147c5b922.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line.1e8cdbc49270.svg"
       },
       "pageDescription": "Stacked Line is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1059,8 +1059,8 @@
         "Use markers only when individual points matter"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.aed895d3113c.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.6c0290b9a5ee.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.0e281338e1e8.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.015c4b6316a8.svg"
       },
       "pageDescription": "Stacked Line with Markers is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1116,8 +1116,8 @@
         "Order slices by size or narrative priority"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/pie.98e0c4ff0d81.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/pie.ae4b2a5c5fe9.svg"
+        "src": "https://opf.gallery/media/chart-previews/pie.f8fda4142c3a.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/pie.49fb7d5060db.svg"
       },
       "pageDescription": "Pie is an OPF pie chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1173,8 +1173,8 @@
         "Order slices by size or narrative priority"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/doughnut.df7d8fd0e22c.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/doughnut.06caf73e8690.svg"
+        "src": "https://opf.gallery/media/chart-previews/doughnut.83b849e18616.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/doughnut.bc10521e39ae.svg"
       },
       "pageDescription": "Doughnut is an OPF pie chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1238,8 +1238,8 @@
         "Keep category labels readable"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/bar.ba27b8decb0a.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/bar.09f58d6c28d8.svg"
+        "src": "https://opf.gallery/media/chart-previews/bar.9b76a8e8cc9e.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/bar.f17bbacb02cd.svg"
       },
       "pageDescription": "Bar is an OPF bar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1335,8 +1335,8 @@
         "Keep category labels readable"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-bar.f4800f8715c2.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-bar.2faf0c254313.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-bar.dcbdc8219f92.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-bar.aed17235a8f6.svg"
       },
       "pageDescription": "Stacked Bar is an OPF bar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1432,8 +1432,8 @@
         "Keep category labels readable"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/100pct-stacked-bar.ed4e3cf802d8.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/100pct-stacked-bar.f800186edb97.svg"
+        "src": "https://opf.gallery/media/chart-previews/100pct-stacked-bar.cfa01232ffaa.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/100pct-stacked-bar.85dcc44ef631.svg"
       },
       "pageDescription": "100% Stacked Bar is an OPF bar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1509,8 +1509,8 @@
         "Reserve heavy fills for high-level stories"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/area.24a42597b3b6.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/area.9765856ff959.svg"
+        "src": "https://opf.gallery/media/chart-previews/area.1f51169fb886.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/area.c3e98dfd37c6.svg"
       },
       "pageDescription": "Area is an OPF area chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1630,8 +1630,8 @@
         "Reserve heavy fills for high-level stories"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-area.41e716585b64.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-area.61d3f350e2a2.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-area.4ab8405ed36b.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-area.5626ca022a4d.svg"
       },
       "pageDescription": "Stacked Area is an OPF area chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1751,8 +1751,8 @@
         "Reserve heavy fills for high-level stories"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/100pct-stacked-area.ed2a228e3a94.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/100pct-stacked-area.68bd6f8a935d.svg"
+        "src": "https://opf.gallery/media/chart-previews/100pct-stacked-area.8d67efa95f01.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/100pct-stacked-area.fdf85a9d5e86.svg"
       },
       "pageDescription": "100% Stacked Area is an OPF area chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1841,8 +1841,8 @@
         "Avoid overplotting with too many points"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/scatter.63c47d7a3069.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/scatter.fd801238a3ac.svg"
+        "src": "https://opf.gallery/media/chart-previews/scatter.e4fb1ec5384a.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/scatter.54af756b6a8c.svg"
       },
       "pageDescription": "Scatter is an OPF xy (scatter) chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1910,8 +1910,8 @@
         "Explain what a larger shape means"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/radar.a59d3a83c757.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/radar.9a8845f0aca6.svg"
+        "src": "https://opf.gallery/media/chart-previews/radar.e2c9aa47495d.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/radar.c3e1d7f113dd.svg"
       },
       "pageDescription": "Radar is an OPF radar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1979,8 +1979,8 @@
         "Explain what a larger shape means"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/radar-with-markers.c208c4ea55f6.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/radar-with-markers.05812eac3fc9.svg"
+        "src": "https://opf.gallery/media/chart-previews/radar-with-markers.2d12d43787ca.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/radar-with-markers.f15fa40a037f.svg"
       },
       "pageDescription": "Radar with Markers is an OPF radar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -2048,8 +2048,8 @@
         "Explain what a larger shape means"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/filled-radar.1a936ee92dc0.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/filled-radar.7e41093b6c5b.svg"
+        "src": "https://opf.gallery/media/chart-previews/filled-radar.c4ff495c379a.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/filled-radar.92566cf1da04.svg"
       },
       "pageDescription": "Filled Radar is an OPF radar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -2113,8 +2113,8 @@
         "Use grouping color consistently"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/treemap.2e08908bc9d1.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/treemap.7dbf638d976c.svg"
+        "src": "https://opf.gallery/media/chart-previews/treemap.c4d1692bca14.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/treemap.d4c58610262d.svg"
       },
       "pageDescription": "Treemap is an OPF treemap chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -2279,8 +2279,8 @@
         "Avoid decorative gradients that hide frequency"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/histogram.0361df2f179e.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/histogram.923fffae72c8.svg"
+        "src": "https://opf.gallery/media/chart-previews/histogram.0ee3936b1976.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/histogram.3fd8921a7855.svg"
       },
       "pageDescription": "Histogram is an OPF histogram chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -2346,8 +2346,8 @@
         "Avoid decorative gradients that hide frequency"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/pareto.50743aec9444.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/pareto.e1f1d18320a3.svg"
+        "src": "https://opf.gallery/media/chart-previews/pareto.346363e1a5f2.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/pareto.8c67a1dd734d.svg"
       },
       "pageDescription": "Pareto is an OPF histogram chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -2427,8 +2427,8 @@
         "Call out the business implication of the geography"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/world.24172ab9cc1b.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/world.137b61fa46dd.svg"
+        "src": "https://opf.gallery/media/chart-previews/world.9cdb0bed4a71.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/world.c6cdca4a7fea.svg"
       },
       "pageDescription": "Map is an OPF map chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -2576,8 +2576,8 @@
         "Prefer clarity over novelty"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/box-and-whisker.0536141f0a43.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/box-and-whisker.2a2942ed262d.svg"
+        "src": "https://opf.gallery/media/chart-previews/box-and-whisker.3d499dc77ab6.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/box-and-whisker.63aebaf1196d.svg"
       },
       "pageDescription": "Box & Whisker is an OPF other chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -2675,8 +2675,8 @@
         "Name the bands in the title or the notes"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/bullet.a5b246973b70.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/bullet.a094413631b3.svg"
+        "src": "https://opf.gallery/media/chart-previews/bullet.076ce507204c.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/bullet.068daa387218.svg"
       },
       "pageDescription": "Bullet is an OPF bar chart preset: one thin bar per measure against its target tick, over shaded ranges."
     },
@@ -2744,8 +2744,8 @@
         "Prefer clarity over novelty"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/waterfall.75ac7a87cc24.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/waterfall.ddffea3c8b50.svg"
+        "src": "https://opf.gallery/media/chart-previews/waterfall.cda6de868fa8.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/waterfall.16f7faabb1da.svg"
       },
       "pageDescription": "Waterfall is an OPF other chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -2807,8 +2807,8 @@
         "Prefer clarity over novelty"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/funnel.d6c4b167e56e.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/funnel.2b2ecd3146c3.svg"
+        "src": "https://opf.gallery/media/chart-previews/funnel.f42cf028501c.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/funnel.801f6599b0bd.svg"
       },
       "pageDescription": "Funnel is an OPF other chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -2894,34 +2894,497 @@
         "Keep one or two line series"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/combo.56a987c5ac26.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/combo.7209c2d2cc65.svg"
+        "src": "https://opf.gallery/media/chart-previews/combo.db04a4934aed.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/combo.53876528a765.svg"
       },
       "pageDescription": "Combo: Column and Line is an OPF combo chart preset: clustered columns with a line series, the line on a secondary value axis in its own number format."
+    },
+    "bubble": {
+      "type": "BUBBLE",
+      "categories": 6,
+      "seriesGroups": 1,
+      "useSecondaryCategories": false,
+      "workbookRange": "Sheet1!$A$1:$G$4",
+      "columns": [
+        "Site",
+        "Hours",
+        "Units",
+        "Orders"
+      ],
+      "dataColumns": [
+        {
+          "name": "Site",
+          "role": "categoryLabel",
+          "type": "string",
+          "position": "row0_col0"
+        },
+        {
+          "name": "Hours",
+          "role": "series",
+          "type": "number",
+          "position": "row1_col0"
+        },
+        {
+          "name": "Units",
+          "role": "series",
+          "type": "number",
+          "position": "row2_col0"
+        },
+        {
+          "name": "Orders",
+          "role": "series",
+          "type": "number",
+          "position": "row3_col0"
+        }
+      ],
+      "sampleData": {
+        "headers": [
+          "Site",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "rows": [
+          [
+            "Hours",
+            2,
+            3,
+            6,
+            8,
+            12,
+            16
+          ],
+          [
+            "Units",
+            34,
+            48,
+            62,
+            45,
+            72,
+            64
+          ],
+          [
+            "Orders",
+            32,
+            55,
+            84,
+            73,
+            38,
+            49
+          ]
+        ]
+      },
+      "opfChart": {
+        "mapping": {
+          "x": "Hours",
+          "series": [
+            "Units"
+          ],
+          "size": "Orders"
+        }
+      },
+      "use_case": "Compare output and hours across sites, with bubble area showing the number of orders.",
+      "data_requirements": "Site, Hours, Units, Orders",
+      "recommended_color_schemes": [
+        "studio",
+        "gazette"
+      ],
+      "when_to_use": "Compare output and hours across sites, with bubble area showing the number of orders.",
+      "when_to_avoid": "For exact rankings, use bars.",
+      "best_practices": [
+        "Label both axes with units.",
+        "Use positive sizes.",
+        "Keep bubbles far enough apart to compare their areas."
+      ],
+      "pagePreview": {
+        "vectorSrc": "https://opf.gallery/media/chart-previews/bubble.a35fce09f977.svg",
+        "src": "https://opf.gallery/media/chart-previews/bubble.3a6c5e8131cc.png"
+      },
+      "pageDescription": "Compare output and hours across sites, with bubble area showing the number of orders."
+    },
+    "scatter-straight-lines": {
+      "type": "SCATTER_STRAIGHT_LINES",
+      "categories": 6,
+      "seriesGroups": 1,
+      "useSecondaryCategories": false,
+      "workbookRange": "Sheet1!$A$1:$G$3",
+      "columns": [
+        "Stage",
+        "Minutes",
+        "Temperature"
+      ],
+      "dataColumns": [
+        {
+          "name": "Stage",
+          "role": "categoryLabel",
+          "type": "string",
+          "position": "row0_col0"
+        },
+        {
+          "name": "Minutes",
+          "role": "series",
+          "type": "number",
+          "position": "row1_col0"
+        },
+        {
+          "name": "Temperature",
+          "role": "series",
+          "type": "number",
+          "position": "row2_col0"
+        }
+      ],
+      "sampleData": {
+        "headers": [
+          "Stage",
+          "Start",
+          "Warm",
+          "Heat",
+          "Hold",
+          "Cool",
+          "End"
+        ],
+        "rows": [
+          [
+            "Minutes",
+            0,
+            3,
+            4,
+            8,
+            12,
+            16
+          ],
+          [
+            "Temperature",
+            18,
+            41,
+            63,
+            64,
+            32,
+            20
+          ]
+        ]
+      },
+      "opfChart": {
+        "mapping": {
+          "x": "Minutes",
+          "series": [
+            "Temperature"
+          ]
+        }
+      },
+      "use_case": "Trace a temperature cycle at uneven time intervals.",
+      "data_requirements": "Stage, Minutes, Temperature",
+      "recommended_color_schemes": [
+        "studio",
+        "gazette"
+      ],
+      "when_to_use": "Trace a temperature cycle at uneven time intervals.",
+      "when_to_avoid": "Leave the points unconnected if their order has no meaning.",
+      "best_practices": [
+        "Keep observations in sequence.",
+        "Give time a numeric axis.",
+        "Use markers to show individual readings."
+      ],
+      "pagePreview": {
+        "vectorSrc": "https://opf.gallery/media/chart-previews/scatter-straight-lines.04f82d8b85c0.svg",
+        "src": "https://opf.gallery/media/chart-previews/scatter-straight-lines.0bf61c3277da.png"
+      },
+      "pageDescription": "Trace a temperature cycle at uneven time intervals."
+    },
+    "scatter-straight-lines-with-markers": {
+      "type": "SCATTER_STRAIGHT_LINES_WITH_MARKERS",
+      "categories": 6,
+      "seriesGroups": 1,
+      "useSecondaryCategories": false,
+      "workbookRange": "Sheet1!$A$1:$G$3",
+      "columns": [
+        "Stage",
+        "Minutes",
+        "Temperature"
+      ],
+      "dataColumns": [
+        {
+          "name": "Stage",
+          "role": "categoryLabel",
+          "type": "string",
+          "position": "row0_col0"
+        },
+        {
+          "name": "Minutes",
+          "role": "series",
+          "type": "number",
+          "position": "row1_col0"
+        },
+        {
+          "name": "Temperature",
+          "role": "series",
+          "type": "number",
+          "position": "row2_col0"
+        }
+      ],
+      "sampleData": {
+        "headers": [
+          "Stage",
+          "Start",
+          "Warm",
+          "Heat",
+          "Hold",
+          "Cool",
+          "End"
+        ],
+        "rows": [
+          [
+            "Minutes",
+            0,
+            3,
+            4,
+            8,
+            12,
+            16
+          ],
+          [
+            "Temperature",
+            18,
+            41,
+            63,
+            64,
+            32,
+            20
+          ]
+        ]
+      },
+      "opfChart": {
+        "mapping": {
+          "x": "Minutes",
+          "series": [
+            "Temperature"
+          ]
+        }
+      },
+      "use_case": "Trace a temperature cycle at uneven time intervals. Mark each measurement to show the sampling times.",
+      "data_requirements": "Stage, Minutes, Temperature",
+      "recommended_color_schemes": [
+        "studio",
+        "gazette"
+      ],
+      "when_to_use": "Trace a temperature cycle at uneven time intervals. Mark each measurement to show the sampling times.",
+      "when_to_avoid": "Leave the points unconnected if their order has no meaning.",
+      "best_practices": [
+        "Keep observations in sequence.",
+        "Give time a numeric axis.",
+        "Use markers to show individual readings."
+      ],
+      "pagePreview": {
+        "vectorSrc": "https://opf.gallery/media/chart-previews/scatter-straight-lines-with-markers.e58d3607d505.svg",
+        "src": "https://opf.gallery/media/chart-previews/scatter-straight-lines-with-markers.be9ada9e5b21.png"
+      },
+      "pageDescription": "Trace a temperature cycle at uneven time intervals. Mark each measurement to show the sampling times."
+    },
+    "stock": {
+      "type": "STOCK",
+      "categories": 5,
+      "seriesGroups": 1,
+      "useSecondaryCategories": false,
+      "workbookRange": "Sheet1!$A$1:$F$5",
+      "columns": [
+        "Day",
+        "Open",
+        "High",
+        "Low",
+        "Close"
+      ],
+      "dataColumns": [
+        {
+          "name": "Day",
+          "role": "categoryLabel",
+          "type": "string",
+          "position": "row0_col0"
+        },
+        {
+          "name": "Open",
+          "role": "series",
+          "type": "number",
+          "position": "row1_col0"
+        },
+        {
+          "name": "High",
+          "role": "series",
+          "type": "number",
+          "position": "row2_col0"
+        },
+        {
+          "name": "Low",
+          "role": "series",
+          "type": "number",
+          "position": "row3_col0"
+        },
+        {
+          "name": "Close",
+          "role": "series",
+          "type": "number",
+          "position": "row4_col0"
+        }
+      ],
+      "sampleData": {
+        "headers": [
+          "Day",
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "rows": [
+          [
+            "Open",
+            32,
+            36,
+            33,
+            40,
+            39
+          ],
+          [
+            "High",
+            39,
+            37,
+            42,
+            44,
+            47
+          ],
+          [
+            "Low",
+            30,
+            31,
+            32,
+            37,
+            38
+          ],
+          [
+            "Close",
+            36,
+            33,
+            40,
+            39,
+            45
+          ]
+        ]
+      },
+      "use_case": "Compare opening and closing prices with the daily highs and lows.",
+      "data_requirements": "Day, Open, High, Low, Close",
+      "recommended_color_schemes": [
+        "studio",
+        "gazette"
+      ],
+      "when_to_use": "Compare opening and closing prices with the daily highs and lows.",
+      "when_to_avoid": "Use a line chart if only closing prices are available.",
+      "best_practices": [
+        "Keep dates in order.",
+        "Place open and close within the daily range.",
+        "Use one time interval throughout."
+      ],
+      "pagePreview": {
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stock.6f66e16c45ff.svg",
+        "src": "https://opf.gallery/media/chart-previews/stock.b8026df38de3.png"
+      },
+      "pageDescription": "Compare opening and closing prices with the daily highs and lows."
+    },
+    "sunburst": {
+      "type": "SUNBURST",
+      "categories": 6,
+      "seriesGroups": 1,
+      "useSecondaryCategories": false,
+      "workbookRange": "Sheet1!$A$1:$G$3",
+      "columns": [
+        "Channel",
+        "Category",
+        "Orders"
+      ],
+      "dataColumns": [
+        {
+          "name": "Channel",
+          "role": "categoryLabel",
+          "type": "string",
+          "position": "row0_col0"
+        },
+        {
+          "name": "Category",
+          "role": "series",
+          "type": "string",
+          "position": "row1_col0"
+        },
+        {
+          "name": "Orders",
+          "role": "series",
+          "type": "number",
+          "position": "row2_col0"
+        }
+      ],
+      "sampleData": {
+        "headers": [
+          "Channel",
+          "Online",
+          "Online",
+          "Online",
+          "Store",
+          "Store",
+          "Store"
+        ],
+        "rows": [
+          [
+            "Category",
+            "Books",
+            "Toys",
+            "Games",
+            "Books",
+            "Toys",
+            "Games"
+          ],
+          [
+            "Orders",
+            80,
+            43,
+            51,
+            64,
+            56,
+            39
+          ]
+        ]
+      },
+      "opfChart": {
+        "mapping": {
+          "category": "Channel",
+          "levels": [
+            "Category"
+          ],
+          "series": [
+            "Orders"
+          ]
+        }
+      },
+      "use_case": "Compare orders by channel in the inner ring and by product category in the outer ring.",
+      "data_requirements": "Channel, Category, Orders",
+      "recommended_color_schemes": [
+        "studio",
+        "gazette"
+      ],
+      "when_to_use": "Compare orders by channel in the inner ring and by product category in the outer ring.",
+      "when_to_avoid": "Use a bar chart for exact comparisons across branches.",
+      "best_practices": [
+        "Group siblings together.",
+        "Use a single unit for all leaves.",
+        "Limit the number of levels so labels fit."
+      ],
+      "pagePreview": {
+        "vectorSrc": "https://opf.gallery/media/chart-previews/sunburst.bf4a30d090a3.svg",
+        "src": "https://opf.gallery/media/chart-previews/sunburst.538a33e23493.png"
+      },
+      "pageDescription": "Compare orders by channel in the inner ring and by product category in the outer ring."
     }
   },
   "colorSchemes": {
-    "black-and-white": {
-      "usage": "Legal briefings, compliance updates, print-first handouts, analytical appendices",
-      "psychology": "Black and white removes decorative signal and puts emphasis on structure, evidence, and hierarchy.",
-      "moodTags": [
-        "minimal",
-        "formal",
-        "neutral",
-        "high-contrast",
-        "restrained"
-      ],
-      "industryFit": [
-        "legal",
-        "finance",
-        "government",
-        "academia",
-        "compliance"
-      ],
-      "wcagAaCompliant": true,
-      "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
-    },
     "bold-red": {
       "usage": "Turnaround plans, product launches, competitive reviews, sales kickoffs",
       "psychology": "Red creates urgency and momentum; cooler supporting accents keep the system from feeling one-note.",
@@ -2941,7 +3404,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.52:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "boost": {
       "usage": "Startup pitches, product demos, technology launches, conference decks",
@@ -2962,7 +3425,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.62:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "burnt-orange": {
       "usage": "Sales narratives, brand strategy, launches, team offsites, events",
@@ -2983,7 +3446,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.34:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "cool-horizon": {
       "usage": "Business reviews, investor decks, product overviews, technical presentations",
@@ -3004,7 +3467,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.43:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "corporate-blue": {
       "usage": "Corporate communications, board updates, policy presentations, business reporting",
@@ -3025,7 +3488,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.56:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "deep-purple": {
       "usage": "Innovation showcases, AI product decks, design reviews, premium brand stories",
@@ -3046,7 +3509,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.43:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "forest-green": {
       "usage": "ESG reports, wellness presentations, healthcare updates, impact decks",
@@ -3067,7 +3530,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.45:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "golden-yellow": {
       "usage": "Education decks, consumer campaigns, innovation updates, event recaps",
@@ -3088,7 +3551,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.40:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "luxury": {
       "usage": "Luxury brand decks, private equity updates, hospitality proposals, partner meetings",
@@ -3109,7 +3572,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.51:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "pastel-red": {
       "usage": "Consumer product decks, community updates, HR presentations, lifestyle campaigns",
@@ -3130,7 +3593,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.35:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "slate-gray": {
       "usage": "Executive summaries, legal materials, strategy decks, research reports",
@@ -3151,7 +3614,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.59:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "steel-blue": {
       "usage": "Research reports, operating reviews, healthcare decks, insurance presentations",
@@ -3172,7 +3635,7 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.46:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "vibes": {
       "usage": "Creative pitches, campaign concepts, product explorations, social media reports",
@@ -3193,7 +3656,64 @@
       ],
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
-      "contrastNote": "The default dark1/light1 pairing is 21:1, exceeding WCAG AAA for normal text. Check accent usage against the chosen background for small labels."
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.52:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
+    "studio": {
+      "usage": "Team updates, Project proposals, Operating reviews",
+      "psychology": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
+      "moodTags": [
+        "calm",
+        "neutral",
+        "professional",
+        "versatile",
+        "understated"
+      ],
+      "industryFit": [
+        "operations",
+        "consulting",
+        "education"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 11.69:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
+    "night": {
+      "usage": "Conference talks, Evening events, Large-screen presentations",
+      "psychology": "A dark scheme for a theme whose content ground is dark1: warm charcoal with a lighter panel in dark2, off-white text, and light stone for secondary text and a light break slide. One citron accent marks lines and numerals; a dimmer olive, stone, gray and sage fill out charts, and a deep olive (accent6) carries text on the light break slide.",
+      "moodTags": [
+        "dark",
+        "focused",
+        "modern",
+        "calm",
+        "low-light"
+      ],
+      "industryFit": [
+        "technology",
+        "events",
+        "media"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 14.86:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
+    "gazette": {
+      "usage": "Research briefings, Long-form reports, Feature stories",
+      "psychology": "An editorial scheme with a paper cream ground, a darker cream tint, brown-black text and a deep moss ground for covers and sections. A muted brick lead carries text and rules on cream; ochre is the accent on moss, and umber, sage, walnut and clay are the chart steps.",
+      "moodTags": [
+        "editorial",
+        "warm",
+        "classic",
+        "narrative",
+        "print"
+      ],
+      "industryFit": [
+        "publishing",
+        "research",
+        "education"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 10.03:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     }
   },
   "fontSchemes": {
@@ -5299,6 +5819,329 @@
       "sourceApp": "powerpoint",
       "whenToUse": "Multilingual decks that need reliable Hebrew typography.",
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
+    },
+    "playfair-source": {
+      "heading": "Playfair Display",
+      "body": "Source Sans 3",
+      "style": "Playfair Display and Source Sans 3",
+      "typeLabel": "Serif",
+      "languageLabel": "Latin",
+      "sampleText": "Headlines with presence",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "headingStack": "\"Playfair Display\", serif",
+      "bodyStack": "\"Source Sans 3\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Playfair Display",
+        "Source Sans 3"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "google/fonts/ofl/playfairdisplay@23e54b51ddffbc7713c583748e3bd86f62b1fa4a",
+        "@fontsource-variable/source-sans-3@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Playfair Display headings set the editorial tone, with Source Sans 3 carrying body text, lists and numbers in a quiet, legible sans. Playfair Display draws old-style figures in headings.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "lora-figtree": {
+      "heading": "Lora",
+      "body": "Figtree",
+      "style": "Lora and Figtree",
+      "typeLabel": "Serif",
+      "languageLabel": "Latin",
+      "sampleText": "A story worth telling",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "headingStack": "\"Lora\", serif",
+      "bodyStack": "\"Figtree\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Lora",
+        "Figtree"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "google/fonts/ofl/lora@23e54b51ddffbc7713c583748e3bd86f62b1fa4a",
+        "@fontsource-variable/figtree@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Lora gives headings a brushed, book-like warmth, and Figtree keeps body copy open and modern.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "garamond-figtree": {
+      "heading": "EB Garamond",
+      "body": "Figtree",
+      "style": "EB Garamond and Figtree",
+      "typeLabel": "Serif",
+      "languageLabel": "Latin",
+      "sampleText": "Measured and refined",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "headingStack": "\"EB Garamond\", serif",
+      "bodyStack": "\"Figtree\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "EB Garamond",
+        "Figtree"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource-variable/eb-garamond@5.3.0",
+        "@fontsource-variable/figtree@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "EB Garamond headings recall printed books and journals, with Figtree body text keeping slides light and current.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "bitter-roboto": {
+      "heading": "Bitter",
+      "body": "Roboto",
+      "style": "Bitter and Roboto",
+      "typeLabel": "Serif",
+      "languageLabel": "Latin",
+      "sampleText": "Firm headings, clear text",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "headingStack": "\"Bitter\", serif",
+      "bodyStack": "\"Roboto\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Bitter",
+        "Roboto"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource-variable/bitter@5.3.0",
+        "@fontsource-variable/roboto@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Bitter is a slab serif designed for screens; its headings read as firm and practical next to Roboto body text.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "caslon-work": {
+      "heading": "Libre Caslon Text",
+      "body": "Work Sans",
+      "style": "Libre Caslon Text and Work Sans",
+      "typeLabel": "Serif",
+      "languageLabel": "Latin",
+      "sampleText": "Heritage meets clarity",
+      "headingWeight": 400,
+      "bodyWeight": 400,
+      "headingStack": "\"Libre Caslon Text\", serif",
+      "bodyStack": "\"Work Sans\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Libre Caslon Text",
+        "Work Sans"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource/libre-caslon-text@5.3.0",
+        "@fontsource/work-sans@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Libre Caslon Text brings an eighteenth-century book face to headings, while Work Sans gives body text and figures a neutral, even texture. Libre Caslon Text draws old-style figures in headings.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "montserrat-source": {
+      "heading": "Montserrat",
+      "body": "Source Sans 3",
+      "style": "Montserrat and Source Sans 3",
+      "typeLabel": "Sans Serif",
+      "languageLabel": "Latin",
+      "sampleText": "Wide headings, tight text",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "headingStack": "\"Montserrat\", sans-serif",
+      "bodyStack": "\"Source Sans 3\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Montserrat",
+        "Source Sans 3"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource-variable/montserrat@5.3.0",
+        "@fontsource-variable/source-sans-3@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Montserrat headings are broad and urban; Source Sans 3 body text is narrower and sets more words per line.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "bebas-source": {
+      "heading": "Bebas Neue",
+      "body": "Source Sans 3",
+      "style": "Bebas Neue and Source Sans 3",
+      "typeLabel": "Sans Serif",
+      "languageLabel": "Latin",
+      "sampleText": "BOLD HEADLINES",
+      "headingWeight": 400,
+      "bodyWeight": 400,
+      "headingStack": "\"Bebas Neue\", sans-serif",
+      "bodyStack": "\"Source Sans 3\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Bebas Neue",
+        "Source Sans 3"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource/bebas-neue@5.3.0",
+        "@fontsource-variable/source-sans-3@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Bebas Neue draws capitals only, so headings read as posters or banners, with Source Sans 3 supplying the sentence-case body text.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "anton-work": {
+      "heading": "Anton",
+      "body": "Work Sans",
+      "style": "Anton and Work Sans",
+      "typeLabel": "Sans Serif",
+      "languageLabel": "Latin",
+      "sampleText": "Big, loud, short",
+      "headingWeight": 400,
+      "bodyWeight": 400,
+      "headingStack": "\"Anton\", sans-serif",
+      "bodyStack": "\"Work Sans\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Anton",
+        "Work Sans"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource/anton@5.3.0",
+        "@fontsource/work-sans@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Anton is a tall, heavy headline face for short titles and big numbers; Work Sans carries the body at ordinary weight.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "redhat": {
+      "heading": "Red Hat Display",
+      "body": "Red Hat Text",
+      "style": "Red Hat Display and Red Hat Text",
+      "typeLabel": "Sans Serif",
+      "languageLabel": "Latin",
+      "sampleText": "One family, two sizes",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "headingStack": "\"Red Hat Display\", sans-serif",
+      "bodyStack": "\"Red Hat Text\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Red Hat Display",
+        "Red Hat Text"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource-variable/red-hat-display@5.3.0",
+        "@fontsource/red-hat-text@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Red Hat Display has tighter spacing for large sizes, and Red Hat Text is spaced and drawn for reading at body size.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "raleway-source": {
+      "heading": "Raleway",
+      "body": "Source Sans 3",
+      "style": "Raleway and Source Sans 3",
+      "typeLabel": "Sans Serif",
+      "languageLabel": "Latin",
+      "sampleText": "Light and formal",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "headingStack": "\"Raleway\", sans-serif",
+      "bodyStack": "\"Source Sans 3\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Raleway",
+        "Source Sans 3"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "google/fonts/ofl/raleway@23e54b51ddffbc7713c583748e3bd86f62b1fa4a",
+        "@fontsource-variable/source-sans-3@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Raleway headings have a thin, tall, formal look, and Source Sans 3 keeps body text dense and plain.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "poppins-opensans": {
+      "heading": "Poppins",
+      "body": "Open Sans",
+      "style": "Poppins and Open Sans",
+      "typeLabel": "Sans Serif",
+      "languageLabel": "Latin",
+      "sampleText": "Round and approachable",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "headingStack": "\"Poppins\", sans-serif",
+      "bodyStack": "\"Open Sans\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Poppins",
+        "Open Sans"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource/poppins@5.3.0",
+        "@fontsource/open-sans@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Poppins headings are circular and even in weight, and Open Sans gives body text a familiar, open texture.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "figtree": {
+      "heading": "Figtree",
+      "body": "Figtree",
+      "style": "Figtree",
+      "typeLabel": "Sans Serif",
+      "languageLabel": "Latin",
+      "sampleText": "One family, clear hierarchy",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "headingStack": "\"Figtree\", sans-serif",
+      "bodyStack": "\"Figtree\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Figtree",
+        "Figtree"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource-variable/figtree@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "source-sans": {
+      "heading": "Source Sans 3",
+      "body": "Source Sans 3",
+      "style": "Source Sans 3",
+      "typeLabel": "Sans Serif",
+      "languageLabel": "Latin",
+      "sampleText": "Compact and legible",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "headingStack": "\"Source Sans 3\", sans-serif",
+      "bodyStack": "\"Source Sans 3\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Source Sans 3",
+        "Source Sans 3"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource-variable/source-sans-3@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Source Sans 3 is a compact humanist sans that sets many words per line; one family keeps hierarchy to size and weight.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
     }
   },
   "languages": {
@@ -6230,6 +7073,203 @@
       "contentTypeTags": [
         "list"
       ]
+    },
+    "cover-top": {
+      "label": "Cover top",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "cover-top",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "media: image, video"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "video"
+      ]
+    },
+    "cover-middle": {
+      "label": "Cover middle",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "cover-middle",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "media: image, video"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "video"
+      ]
+    },
+    "cover-split": {
+      "label": "Cover split",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "cover-split",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "media: image, video"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "video"
+      ]
+    },
+    "section-centered": {
+      "label": "Section centered",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "section-centered",
+      "groupDefault": true,
+      "zones": [],
+      "spatialCategory": "0 regions",
+      "contentTypeTags": []
+    },
+    "section-picture": {
+      "label": "Section picture",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "section-picture",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "media",
+          "placeholder": "media: image, video"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "image",
+        "video"
+      ]
+    },
+    "agenda-beside": {
+      "label": "Agenda beside",
+      "category": "Openers and closers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "agenda-beside",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "body",
+          "placeholder": "body: list, text"
+        },
+        {
+          "role": "media",
+          "placeholder": "media: image, video"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "list",
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    "list-beside": {
+      "label": "List beside",
+      "category": "Text",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "list-beside",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "body",
+          "placeholder": "body: list, text, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list",
+        "text",
+        "group"
+      ]
+    },
+    "metrics-beside": {
+      "label": "Metrics beside",
+      "category": "Numbers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "metrics-beside",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "body",
+          "placeholder": "body: metric, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "metric",
+        "group"
+      ]
+    },
+    "numbers": {
+      "label": "Numbers",
+      "category": "Numbers",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "numbers",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "supporting",
+          "placeholder": "body: metric, group"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "metric",
+        "group"
+      ]
+    },
+    "chart-under-title": {
+      "label": "Chart under title",
+      "category": "Visuals",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "chart-under-title",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "body",
+          "placeholder": "body: chart, diagram"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "aside: text, list, metric, quote, chart"
+        }
+      ],
+      "spatialCategory": "2 regions",
+      "contentTypeTags": [
+        "chart",
+        "diagram",
+        "text",
+        "list",
+        "metric",
+        "quote"
+      ]
     }
   },
   "narratives": {
@@ -6477,7 +7517,50 @@
     "trend-analysis": {},
     "employee-review": {},
     "performance-improvement-plan": {},
-    "capacity-planning": {}
+    "capacity-planning": {},
+    "quarterly-review": {
+      "bestFor": "Quarterly team updates",
+      "slideCountRange": "10 slides",
+      "rhetoricalTone": "Evidence-led and action-oriented",
+      "exampleDeckTypes": [
+        "Quarterly team updates"
+      ],
+      "recommendedLayouts": [
+        "cover",
+        "text",
+        "metrics",
+        "list",
+        "closing"
+      ],
+      "recommendedColorSchemes": [
+        "studio",
+        "gazette"
+      ],
+      "example": "Review the goals, compare results with the plan, and assign the next quarter’s priorities."
+    },
+    "operational-review": {
+      "bestFor": "Operating reviews",
+      "slideCountRange": "8 slides",
+      "rhetoricalTone": "Evidence-led and action-oriented",
+      "exampleDeckTypes": [
+        "Operating reviews"
+      ],
+      "recommendedLayouts": [
+        "cover",
+        "metrics",
+        "chart",
+        "two-column",
+        "statement",
+        "timeline",
+        "list",
+        "closing"
+      ],
+      "recommendedColorSchemes": [
+        "studio",
+        "gazette"
+      ],
+      "example": "Show where the operation is falling short, explain the constraint, and agree on a corrective action."
+    }
   },
   "purposes": {
     "inform": {},
@@ -6552,6 +7635,48 @@
       ],
       "references": {
         "defaultLayoutSlug": "cover"
+      }
+    },
+    "studio": {
+      "mood": "Calm, clear and understated",
+      "bestFor": [
+        "Team updates",
+        "Project proposals",
+        "Operating reviews"
+      ],
+      "avoid": [
+        "Events that call for a dark stage background"
+      ],
+      "references": {
+        "defaultLayoutSlug": "metrics-beside"
+      }
+    },
+    "night": {
+      "mood": "Dark, focused and vivid",
+      "bestFor": [
+        "Conference talks",
+        "Evening events",
+        "Large-screen presentations"
+      ],
+      "avoid": [
+        "Handouts for monochrome printers"
+      ],
+      "references": {
+        "defaultLayoutSlug": "numbers"
+      }
+    },
+    "gazette": {
+      "mood": "Warm, editorial and measured",
+      "bestFor": [
+        "Research briefings",
+        "Long-form reports",
+        "Feature stories"
+      ],
+      "avoid": [
+        "Fast-paced presentations with very little text"
+      ],
+      "references": {
+        "defaultLayoutSlug": "chart-under-title"
       }
     }
   },

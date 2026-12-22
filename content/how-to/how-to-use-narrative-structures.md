@@ -148,8 +148,8 @@ You author the slide sequence and each slide's layout using the narrative as gui
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],

@@ -75,8 +75,8 @@ Use the [OPF Image Treatments catalog](/image-treatments) when you need to choos
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -157,7 +157,7 @@ Any layout can sit on an image background: the slide's (or the deck's) `design.b
           "type": "image",
           "src": "https://example.com/conference-stage.jpg"
         },
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     }
   ],
@@ -172,15 +172,14 @@ Any layout can sit on an image background: the slide's (or the deck's) `design.b
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",

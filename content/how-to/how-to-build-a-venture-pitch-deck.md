@@ -38,7 +38,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Acme Inc.",
       "subtitle": "Series A — $8M Round",
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     },
     {
@@ -65,8 +65,8 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -96,8 +96,8 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -123,8 +123,8 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -157,9 +157,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center",
-        "listBullet": "image"
+        "title": { "align": "center" },
+        "align": "center",
+        "list": { "bullet": "image" }
       }
     },
     {
@@ -167,7 +167,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "The Ask",
       "text": "Raising $8M Series A to expand sales team, launch enterprise tier, and enter European market.",
       "design": {
-        "contentAlignment": "center"
+        "align": "center"
       }
     }
   ],
@@ -182,15 +182,14 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",
@@ -215,7 +214,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "Numbers"
           ],
           "design": {
-            "contentAlignment": "center"
+            "align": "center"
           },
           "direction": "column",
           "regions": [
@@ -229,7 +228,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
                 "group"
               ],
               "flow": "grid",
-              "anchor": "middle"
+              "anchor": { "y": "middle" }
             },
             {
               "name": "aside",

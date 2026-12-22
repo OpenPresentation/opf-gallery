@@ -1,0 +1,122 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+  "id": "bubble",
+  "name": "Bubble",
+  "mappings": {
+    "openxml": {
+      "element": "bubbleChart",
+      "composition": "single"
+    }
+  },
+  "group": "XY (Scatter)",
+  "groupSort": 9,
+  "series": 2,
+  "complexity": "simple",
+  "x-gallery": {
+    "page": "https://opf.gallery/charts/bubble",
+    "type": "BUBBLE",
+    "categories": 6,
+    "seriesGroups": 1,
+    "useSecondaryCategories": false,
+    "workbookRange": "Sheet1!$A$1:$G$4",
+    "columns": [
+      "Site",
+      "Hours",
+      "Units",
+      "Orders"
+    ],
+    "dataColumns": [
+      {
+        "name": "Site",
+        "role": "categoryLabel",
+        "type": "string",
+        "position": "row0_col0"
+      },
+      {
+        "name": "Hours",
+        "role": "series",
+        "type": "number",
+        "position": "row1_col0"
+      },
+      {
+        "name": "Units",
+        "role": "series",
+        "type": "number",
+        "position": "row2_col0"
+      },
+      {
+        "name": "Orders",
+        "role": "series",
+        "type": "number",
+        "position": "row3_col0"
+      }
+    ],
+    "sampleData": {
+      "headers": [
+        "Site",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "rows": [
+        [
+          "Hours",
+          2,
+          3,
+          6,
+          8,
+          12,
+          16
+        ],
+        [
+          "Units",
+          34,
+          48,
+          62,
+          45,
+          72,
+          64
+        ],
+        [
+          "Orders",
+          32,
+          55,
+          84,
+          73,
+          38,
+          49
+        ]
+      ]
+    },
+    "opfChart": {
+      "mapping": {
+        "x": "Hours",
+        "series": [
+          "Units"
+        ],
+        "size": "Orders"
+      }
+    },
+    "use_case": "Compare output and hours across sites, with bubble area showing the number of orders.",
+    "data_requirements": "Site, Hours, Units, Orders",
+    "recommended_color_schemes": [
+      "studio",
+      "gazette"
+    ],
+    "when_to_use": "Compare output and hours across sites, with bubble area showing the number of orders.",
+    "when_to_avoid": "For exact rankings, use bars.",
+    "best_practices": [
+      "Label both axes with units.",
+      "Use positive sizes.",
+      "Keep bubbles far enough apart to compare their areas."
+    ],
+    "pagePreview": {
+      "vectorSrc": "https://opf.gallery/media/chart-previews/bubble.a35fce09f977.svg",
+      "src": "https://opf.gallery/media/chart-previews/bubble.3a6c5e8131cc.png"
+    },
+    "pageDescription": "Compare output and hours across sites, with bubble area showing the number of orders."
+  }
+}

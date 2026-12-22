@@ -7,11 +7,15 @@
     "Mixed"
   ],
   "design": {
-    "listBullet": "none",
-    "contentBox": true
+    "list": {
+      "bullet": "none"
+    },
+    "surface": "card"
   },
   "direction": "column",
-  "anchor": "middle",
+  "anchor": {
+    "y": "middle"
+  },
   "regions": [
     {
       "name": "title"

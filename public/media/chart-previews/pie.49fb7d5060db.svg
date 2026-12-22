@@ -1,0 +1,13 @@
+<svg aria-label="Pie" aria-roledescription="slide" height="720" role="group" viewBox="33.6 87.308 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#F8F5EF" height="682.2" opacity="1" width="1212.8" x="33.6" y="87.308"/>
+<g><path d="M 465.005 428.408 L 465.005 226.815 A 201.593 201.593 0 0 1 580.098 593.917 Z" fill="#097D65" stroke="#F8F5EF" stroke-width="1"/>
+<path d="M 465.005 428.408 L 580.098 593.917 A 201.593 201.593 0 1 1 465.005 226.815 Z" fill="#599B72" stroke="#F8F5EF" stroke-width="1"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="1016.588" xml:space="preserve" y="364.208">Value 1</text></g>
+<rect fill="#097D65" height="15" width="15" x="706.598" y="399.908"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="1016.588" xml:space="preserve" y="415.208">56,357</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="731.598" xml:space="preserve" y="415.208">Q1 2024</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="706.598" x2="1016.588" y1="443.408" y2="443.408"/>
+<rect fill="#599B72" height="15" width="15" x="706.598" y="471.908"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="1016.588" xml:space="preserve" y="487.208">83,385</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="731.598" xml:space="preserve" y="487.208">Q2 2024</text></g></g>
+</svg>

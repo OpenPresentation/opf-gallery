@@ -1,0 +1,14 @@
+<svg aria-label="Doughnut" aria-roledescription="slide" height="720" role="group" viewBox="33.6 87.619 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#F8F5EF" height="682.2" opacity="1" width="1212.8" x="33.6" y="87.619"/>
+<g><circle cx="465.53" cy="428.719" fill="#F8F5EF" r="100.656"/>
+<path d="M 465.53 227.406 A 201.313 201.313 0 0 1 574.283 598.129 L 519.906 513.424 A 100.656 100.656 0 0 0 465.53 328.063 Z" fill="#097D65" stroke="#F8F5EF" stroke-width="1"/>
+<path d="M 574.283 598.129 A 201.313 201.313 0 1 1 465.53 227.406 L 465.53 328.063 A 100.656 100.656 0 1 0 519.906 513.424 Z" fill="#599B72" stroke="#F8F5EF" stroke-width="1"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="1015.783" xml:space="preserve" y="364.519">Value 1</text></g>
+<rect fill="#097D65" height="15" width="15" x="706.843" y="400.219"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="1015.783" xml:space="preserve" y="415.519">63,264</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="731.843" xml:space="preserve" y="415.519">Q1 2024</text></g>
+<line stroke="#CFD8DE" stroke-width="1.333" x1="706.843" x2="1015.783" y1="443.719" y2="443.719"/>
+<rect fill="#599B72" height="15" width="15" x="706.843" y="472.219"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="1015.783" xml:space="preserve" y="487.519">91,351</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="731.843" xml:space="preserve" y="487.519">Q2 2024</text></g></g>
+</svg>

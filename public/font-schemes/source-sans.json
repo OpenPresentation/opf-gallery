@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "source-sans",
+  "name": "Source Sans 3",
+  "scriptGroup": "latin",
+  "languages": [],
+  "major": "Source Sans 3",
+  "minor": "Source Sans 3",
+  "textSample": "Compact and legible",
+  "type": "sans-serif",
+  "summary": "Source Sans 3 for both headings and body text.",
+  "description": "Source Sans 3 is a compact humanist sans that sets many words per line; one family keeps hierarchy to size and weight.",
+  "tags": [
+    "latin",
+    "one-family",
+    "sans-heading",
+    "sans-body",
+    "humanist"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/source-sans",
+    "heading": "Source Sans 3",
+    "body": "Source Sans 3",
+    "style": "Source Sans 3",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Latin",
+    "sampleText": "Compact and legible",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Source Sans 3\", sans-serif",
+    "bodyStack": "\"Source Sans 3\", sans-serif",
+    "license": "SIL Open Font License 1.1",
+    "webFontFamilies": [
+      "Source Sans 3",
+      "Source Sans 3"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource-variable/source-sans-3@5.3.0"
+    ],
+    "scope": "system",
+    "whenToUse": "Source Sans 3 is a compact humanist sans that sets many words per line; one family keeps hierarchy to size and weight.",
+    "avoid": "Check that the typefaces support every script used in your presentation."
+  }
+}

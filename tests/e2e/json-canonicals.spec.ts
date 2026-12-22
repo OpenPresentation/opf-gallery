@@ -4,7 +4,7 @@ for (const [path, html] of [
   ["/languages/armenian.json", "/languages/armenian"],
   ["/languages/index.json", "/languages"],
   ["/chart-types/column.json", "/charts/column"],
-  ["/color-schemes/black-and-white.json", "/colors/black-and-white"],
+  ["/color-schemes/slate-gray.json", "/colors/slate-gray"],
   ["/registry/narratives/problem-solution.json", "/narratives/problem-solution"],
   ["/api/languages.json", "/languages"],
   ["/api/backgrounds.json", "/backgrounds"],

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "lora-figtree",
+  "name": "Lora and Figtree",
+  "scriptGroup": "latin",
+  "languages": [],
+  "major": "Lora",
+  "minor": "Figtree",
+  "textSample": "A story worth telling",
+  "type": "serif",
+  "summary": "A calligraphic serif heading over a friendly geometric sans body.",
+  "description": "Lora gives headings a brushed, book-like warmth, and Figtree keeps body copy open and modern.",
+  "tags": [
+    "latin",
+    "serif-heading",
+    "sans-body",
+    "warm"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/lora-figtree",
+    "heading": "Lora",
+    "body": "Figtree",
+    "style": "Lora and Figtree",
+    "typeLabel": "Serif",
+    "languageLabel": "Latin",
+    "sampleText": "A story worth telling",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Lora\", serif",
+    "bodyStack": "\"Figtree\", sans-serif",
+    "license": "SIL Open Font License 1.1",
+    "webFontFamilies": [
+      "Lora",
+      "Figtree"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "google/fonts/ofl/lora@23e54b51ddffbc7713c583748e3bd86f62b1fa4a",
+      "@fontsource-variable/figtree@5.3.0"
+    ],
+    "scope": "system",
+    "whenToUse": "Lora gives headings a brushed, book-like warmth, and Figtree keeps body copy open and modern.",
+    "avoid": "Check that the typefaces support every script used in your presentation."
+  }
+}

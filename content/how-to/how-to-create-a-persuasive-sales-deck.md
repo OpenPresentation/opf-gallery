@@ -34,7 +34,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
       "title": "Stop Wasting 6 Hours Per Week on Reports",
       "subtitle": "How Acme automates your quarterly reporting",
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     },
     {
@@ -79,8 +79,8 @@ Use the `persuasive-sales` narrative to guide this authored flow:
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -107,8 +107,8 @@ Use the `persuasive-sales` narrative to guide this authored flow:
         }
       ],
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     },
     {
@@ -116,7 +116,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
       "title": "Ready to Save 6 Hours a Week?",
       "text": "Choose a pilot team and schedule the first review.",
       "design": {
-        "contentAlignment": "center"
+        "align": "center"
       }
     }
   ],
@@ -131,15 +131,14 @@ Use the `persuasive-sales` narrative to guide this authored flow:
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",
@@ -219,7 +218,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
             "Numbers"
           ],
           "design": {
-            "contentAlignment": "center"
+            "align": "center"
           },
           "direction": "column",
           "regions": [
@@ -233,7 +232,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
                 "group"
               ],
               "flow": "grid",
-              "anchor": "middle"
+              "anchor": { "y": "middle" }
             },
             {
               "name": "aside",

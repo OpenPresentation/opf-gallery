@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "bitter-roboto",
+  "name": "Bitter and Roboto",
+  "scriptGroup": "latin",
+  "languages": [],
+  "major": "Bitter",
+  "minor": "Roboto",
+  "textSample": "Firm headings, clear text",
+  "type": "serif",
+  "summary": "A sturdy slab serif heading over a neutral sans body.",
+  "description": "Bitter is a slab serif designed for screens; its headings read as firm and practical next to Roboto body text.",
+  "tags": [
+    "latin",
+    "serif-heading",
+    "slab",
+    "sans-body"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/bitter-roboto",
+    "heading": "Bitter",
+    "body": "Roboto",
+    "style": "Bitter and Roboto",
+    "typeLabel": "Serif",
+    "languageLabel": "Latin",
+    "sampleText": "Firm headings, clear text",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Bitter\", serif",
+    "bodyStack": "\"Roboto\", sans-serif",
+    "license": "SIL Open Font License 1.1",
+    "webFontFamilies": [
+      "Bitter",
+      "Roboto"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource-variable/bitter@5.3.0",
+      "@fontsource-variable/roboto@5.3.0"
+    ],
+    "scope": "system",
+    "whenToUse": "Bitter is a slab serif designed for screens; its headings read as firm and practical next to Roboto body text.",
+    "avoid": "Check that the typefaces support every script used in your presentation."
+  }
+}

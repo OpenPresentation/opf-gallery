@@ -1,0 +1,46 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "anton-work",
+  "name": "Anton and Work Sans",
+  "scriptGroup": "latin",
+  "languages": [],
+  "major": "Anton",
+  "minor": "Work Sans",
+  "textSample": "Big, loud, short",
+  "type": "sans-serif",
+  "summary": "A heavy condensed display heading over a neutral sans body.",
+  "description": "Anton is a tall, heavy headline face for short titles and big numbers; Work Sans carries the body at ordinary weight.",
+  "tags": [
+    "latin",
+    "condensed",
+    "display",
+    "heavy",
+    "sans-body"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/anton-work",
+    "heading": "Anton",
+    "body": "Work Sans",
+    "style": "Anton and Work Sans",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Latin",
+    "sampleText": "Big, loud, short",
+    "headingWeight": 400,
+    "bodyWeight": 400,
+    "headingStack": "\"Anton\", sans-serif",
+    "bodyStack": "\"Work Sans\", sans-serif",
+    "license": "SIL Open Font License 1.1",
+    "webFontFamilies": [
+      "Anton",
+      "Work Sans"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource/anton@5.3.0",
+      "@fontsource/work-sans@5.3.0"
+    ],
+    "scope": "system",
+    "whenToUse": "Anton is a tall, heavy headline face for short titles and big numbers; Work Sans carries the body at ordinary weight.",
+    "avoid": "Check that the typefaces support every script used in your presentation."
+  }
+}

@@ -16,7 +16,7 @@ for(const width of [1440,390])test(`layout previews and copyable contracts agree
   await page.setViewportSize({width,height:1000});
   const cases=[
     ['metrics','metric',3],['quote','quote',1],['timeline','timeline',1],
-    ['gallery','image',3],['table','table',1],['text','text',3],
+    ['gallery','image',3],['table','table',1],['text','text',4],
     ['pyramid',null,0],['matrix',null,0],['cycle',null,0],
     ['chevrons',null,0],['process',null,0],['vertical-process',null,0],
   ] as const;
@@ -35,7 +35,17 @@ for(const width of [1440,390])test(`layout previews and copyable contracts agree
     const document=JSON.parse(await page.evaluate(()=>navigator.clipboard.readText()));
     expect(document,id).toEqual(example.document);
     expect(validate(document, { only: ["format"] }).valid,id).toBe(true);
-    if(field)expect((document.slides[0].blocks??[document.slides[0]]).filter((block:Record<string,unknown>)=>field in block),id).toHaveLength(count);
+    const blocks = document.slides[0].blocks ?? [document.slides[0]];
+    if (id === 'text') {
+      // The 0.38 text sample has two icon groups, each with a heading and a paragraph.
+      expect(blocks).toHaveLength(2);
+      for (const group of blocks) {
+        expect(group.icon).toBeTruthy();
+        expect(group.blocks).toHaveLength(2);
+      }
+    }
+    const content = id === 'text' ? blocks.flatMap((group: {blocks: unknown[]}) => group.blocks) : blocks;
+    if (field) expect(content.filter((block: Record<string, unknown>) => field in block), id).toHaveLength(count);
   }
   await page.goto('/');
   await expect(page.getByRole('link',{name:`All ${layoutCount} layouts`,exact:true})).toBeVisible();

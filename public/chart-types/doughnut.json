@@ -65,8 +65,8 @@
       "Order slices by size or narrative priority"
     ],
     "pagePreview": {
-      "src": "https://opf.gallery/media/chart-previews/doughnut.df7d8fd0e22c.png",
-      "vectorSrc": "https://opf.gallery/media/chart-previews/doughnut.06caf73e8690.svg"
+      "src": "https://opf.gallery/media/chart-previews/doughnut.83b849e18616.png",
+      "vectorSrc": "https://opf.gallery/media/chart-previews/doughnut.bc10521e39ae.svg"
     },
     "pageDescription": "Doughnut is an OPF pie chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
   }

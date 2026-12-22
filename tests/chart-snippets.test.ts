@@ -2,7 +2,7 @@ import fs from "node:fs";
 import { describe, expect, it } from "vitest";
 import { validate } from "@openpresentation/opf/validator";
 import { toSvg } from "@openpresentation/opf-render/svg";
-import { buildChartOpfSnippet, buildContentBlockOpfObject, buildOpfSnippet } from "@/lib/opf-snippets";
+import { buildChartOpfSnippet, buildOpfSnippet } from "@/lib/opf-snippets";
 import { chartItems } from "@/lib/reference-data";
 
 // OPF Chart.data is category-major: one row per category, and after the category column one column per series
@@ -159,9 +159,10 @@ function scottBinCount(values: number[]) {
     }
   });
 
-  it("orients the generic charts preview and the content block chart the same way", () => {
-    const generic = JSON.parse(buildOpfSnippet("charts", "column")) as { slides: { chart: { data: ChartData } }[] };
-    expect(generic.slides[0].chart.data).toEqual({ columns: ["Category", "Value"], rows: [["Q1", 12], ["Q2", 19], ["Q3", 27], ["Q4", 33]] });
+  it("uses the same catalog sample through the generic charts and detail-page entry points", () => {
+    for (const chart of chartItems) {
+      expect(buildOpfSnippet("charts", chart.id), chart.id).toBe(buildChartOpfSnippet(chart));
+    }
   });
 
   it("draws the kept chart kinds with the preview renderer's native chart", () => {

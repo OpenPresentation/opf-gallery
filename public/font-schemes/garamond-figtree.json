@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "garamond-figtree",
+  "name": "EB Garamond and Figtree",
+  "scriptGroup": "latin",
+  "languages": [],
+  "major": "EB Garamond",
+  "minor": "Figtree",
+  "textSample": "Measured and refined",
+  "type": "serif",
+  "summary": "A classical Garamond heading over a clean geometric sans body.",
+  "description": "EB Garamond headings recall printed books and journals, with Figtree body text keeping slides light and current.",
+  "tags": [
+    "latin",
+    "serif-heading",
+    "sans-body",
+    "classical"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/garamond-figtree",
+    "heading": "EB Garamond",
+    "body": "Figtree",
+    "style": "EB Garamond and Figtree",
+    "typeLabel": "Serif",
+    "languageLabel": "Latin",
+    "sampleText": "Measured and refined",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"EB Garamond\", serif",
+    "bodyStack": "\"Figtree\", sans-serif",
+    "license": "SIL Open Font License 1.1",
+    "webFontFamilies": [
+      "EB Garamond",
+      "Figtree"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource-variable/eb-garamond@5.3.0",
+      "@fontsource-variable/figtree@5.3.0"
+    ],
+    "scope": "system",
+    "whenToUse": "EB Garamond headings recall printed books and journals, with Figtree body text keeping slides light and current.",
+    "avoid": "Check that the typefaces support every script used in your presentation."
+  }
+}

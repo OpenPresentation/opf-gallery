@@ -1,14 +1,16 @@
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
+import type { ColorAccentSlot } from "@openpresentation/opf/composition";
 import { ThemeVariants } from "@/components/theme-variants";
 import { colorPalettes } from "@/lib/reference-data";
 import { variantBackground, variantColors, variantJson, type ThemeVariant } from "@/lib/theme-variants";
 
 const scheme = colorPalettes.find((palette) => palette.id === "cool-horizon")!;
-const alt = ["accent6", "accent5", "accent4", "accent1", "accent3", "accent2"];
+const alt: ColorAccentSlot[] = ["accent6", "accent5", "accent4", "accent1", "accent3", "accent2"];
 const variants: ThemeVariant[] = [
   { id: "light", name: "Light", variant: "light1" },
+  { id: "accent", name: "Accent ground", variant: "accent1" },
   { id: "dark-alt", name: "Dark alt", variant: { background: "dark1", accents: alt } },
 ];
 
@@ -35,15 +37,15 @@ describe("theme variants", () => {
     expect(JSON.parse(variantJson({ background: "dark1", accents: alt })).design.variant.accents).toEqual(alt);
   });
 
-  it("lists each variant with its value and says the feature is from core 0.23.0", () => {
+  it("lists each variant with its value including accent backgrounds", () => {
     const html = renderToStaticMarkup(createElement(ThemeVariants, { themeName: "Classic", variants, scheme }));
     expect(html).toContain("Variants");
     expect(html).toContain("Dark alt");
     expect(html).toContain("design.variant");
-    expect(html).toContain("from core 0.23.0");
+    expect(html).toContain("the theme&#x27;s color scheme");
+    expect(html).toContain("Accent ground");
+    expect(html).toMatch(/&quot;variant&quot;: &quot;accent1&quot;/);
     expect(html).toMatch(/&quot;background&quot;: &quot;dark1&quot;/);
-    // never a second scheme
-    expect(html).toContain("never a second scheme");
   });
 
   it("llms.txt describes design.variant, tone and the removed dark theme", async () => {
@@ -51,7 +53,8 @@ describe("theme variants", () => {
     const text = await GET().text();
     expect(text).toContain("`design.variant`");
     expect(text).toContain("`tone`");
-    expect(text).toContain("the `dark` theme is gone");
+    expect(text).toContain("the retired `dark` theme");
+    expect(text).toContain("or any of `accent1` through `accent6` as the background slot");
     expect(text).not.toMatch(/pins (an earlier )?core/);
   });
 
@@ -63,15 +66,17 @@ describe("theme variants", () => {
 
 // The same maps as core's resolveColorRoles, so the swatches on the theme pages cannot drift from the engines.
 describe("theme variants against the installed core", () => {
-  const slots = ["light1", "light2", "dark1", "dark2"] as const;
+  const slots = [
+    "light1", "light2", "dark1", "dark2", "accent1", "accent2", "accent3", "accent4", "accent5", "accent6",
+  ] as const;
   it("matches resolveColorRoles for every background slot and for an accent order", async () => {
     const { resolveColorRoles } = await import("@openpresentation/opf/composition");
     for (const background of slots) {
-      const roles = resolveColorRoles(scheme as never, { variant: background });
+      const roles = resolveColorRoles({ ...scheme }, { variant: background });
       expect(variantColors(background, scheme), background).toMatchObject({ background: roles.background, text: roles.text, surface: roles.surface });
     }
-    const ordered = resolveColorRoles(scheme as never, { variant: { background: "dark1", accents: alt as never } });
-    expect(variantColors({ background: "dark1", accents: alt }, scheme).accents).toEqual(ordered.accents!.slice(0, 6));
+    const ordered = resolveColorRoles({ ...scheme }, { variant: { background: "dark1", accents: alt } });
+    expect(variantColors({ background: "dark1", accents: alt }, scheme).accents).toEqual(ordered.accents);
   });
 
   it("is the value that every gallery theme variant carries, and normalizes under core", async () => {
@@ -82,7 +87,7 @@ describe("theme variants against the installed core", () => {
     for (const [id, theme] of themes) {
       for (const variant of (theme as { variants?: ThemeVariant[] }).variants ?? []) {
         expect(isColorVariant(variant.variant), `${id}.${variant.id}`).toBe(true);
-        expect(normalizeColorVariant(variant.variant)!.background, `${id}.${variant.id}`).toMatch(/^(light|dark)[12]$/);
+        expect(slots, `${id}.${variant.id}`).toContain(normalizeColorVariant(variant.variant)!.background);
       }
     }
   });

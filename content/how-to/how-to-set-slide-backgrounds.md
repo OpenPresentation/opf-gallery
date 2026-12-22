@@ -44,7 +44,7 @@ The simplest way to control backgrounds is through themes. Each theme includes a
       "title": "Dark Mode Presentation",
       "subtitle": "Modern and clean",
       "design": {
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     }
   ],
@@ -59,15 +59,14 @@ The simplest way to control backgrounds is through themes. Each theme includes a
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",
@@ -218,7 +217,7 @@ Any layout can sit on a full-bleed background image: set the slide's (or the dec
           "type": "image",
           "src": "https://example.com/conference-venue.jpg"
         },
-        "titleAlignment": "center"
+        "title": { "align": "center" }
       }
     }
   ],
@@ -233,15 +232,14 @@ Any layout can sit on a full-bleed background image: set the slide's (or the dec
             "Openers and closers"
           ],
           "design": {
-            "titleAlignment": "start",
-            "contentAlignment": "start"
+            "title": { "align": "start", "rule": "above" },
+            "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": "bottom",
-              "rule": true
+              "anchor": { "y": "bottom" }
             },
             {
               "name": "media",

@@ -98,7 +98,7 @@ describe("preview font stacks", () => {
 });
 
 describe("every font scheme resolves to a bundled face", () => {
-  it("covers the 93 upstream schemes and the legacy schemes", () => {
+  it("covers the 106 upstream schemes and the legacy schemes", () => {
     expect(schemes.length).toBe(schemesData.upstreamCount + schemesData.legacyCount);
   });
 

@@ -1,11 +1,17 @@
-<svg aria-label="From the problem to the next decision" aria-roledescription="slide" height="720" role="group" viewBox="0 0 1280 720" width="1280" xmlns="http://www.w3.org/2000/svg">
-<rect aria-hidden="true" fill="#FFFFFF" height="720" opacity="1" width="1280" x="0" y="0"/>
-<g><text fill="#000000" font-family="Aptos Display, sans-serif" font-size="54" font-weight="700" style="white-space:pre" text-anchor="start" x="57.6" xml:space="preserve" y="111.6">From the problem to the next decision</text></g>
-<g><text fill="#000000" font-family="Aptos, sans-serif" font-size="25" font-weight="400" style="white-space:pre" text-anchor="start" x="57.6" xml:space="preserve" y="160.48">Illustrative example • fictional data</text></g>
-<g><text aria-hidden="true" fill="#000000" font-family="Aptos, sans-serif" font-size="32" x="57.6" y="221.98">•</text>
-<g><text font-family="Aptos, sans-serif" font-size="32" font-weight="400" text-anchor="start" x="92.8" xml:space="preserve" y="221.98"><tspan fill="#000000" font-family="Aptos, sans-serif" font-size="32" font-style="normal" font-weight="400" xml:space="preserve">Define the problem</tspan></text></g>
-<text aria-hidden="true" fill="#000000" font-family="Aptos, sans-serif" font-size="32" x="57.6" y="269.98">•</text>
-<g><text font-family="Aptos, sans-serif" font-size="32" font-weight="400" text-anchor="start" x="92.8" xml:space="preserve" y="269.98"><tspan fill="#000000" font-family="Aptos, sans-serif" font-size="32" font-style="normal" font-weight="400" xml:space="preserve">Review the pilot evidence</tspan></text></g>
-<text aria-hidden="true" fill="#000000" font-family="Aptos, sans-serif" font-size="32" x="57.6" y="317.98">•</text>
-<g><text font-family="Aptos, sans-serif" font-size="32" font-weight="400" text-anchor="start" x="92.8" xml:space="preserve" y="317.98"><tspan fill="#000000" font-family="Aptos, sans-serif" font-size="32" font-style="normal" font-weight="400" xml:space="preserve">Agree the next decision</tspan></text></g></g>
+<svg aria-label="This evening at the boat shed" aria-roledescription="slide" height="720" lang="en-US" role="group" viewBox="0 0 1280 720" width="1280" xml:lang="en-US" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#F8F5EF" height="720" opacity="1" width="1280" x="0" y="0"/>
+<g><line aria-hidden="true" stroke="#C3CED6" stroke-width="2" x1="89.975" x2="89.975" y1="267.465" y2="539.4149999999998"/>
+<circle aria-hidden="true" cx="89.975" cy="267.465" fill="#046B56" r="32.375"/>
+<text aria-hidden="true" fill="#F8F5EF" font-family="Figtree, sans-serif" font-size="37" font-weight="700" text-anchor="middle" x="89.975" y="280.415">1</text>
+<circle aria-hidden="true" cx="89.975" cy="358.11499999999995" fill="#046B56" r="32.375"/>
+<text aria-hidden="true" fill="#F8F5EF" font-family="Figtree, sans-serif" font-size="37" font-weight="700" text-anchor="middle" x="89.975" y="371.065">2</text>
+<circle aria-hidden="true" cx="89.975" cy="448.76499999999993" fill="#046B56" r="32.375"/>
+<text aria-hidden="true" fill="#F8F5EF" font-family="Figtree, sans-serif" font-size="37" font-weight="700" text-anchor="middle" x="89.975" y="461.715">3</text>
+<circle aria-hidden="true" cx="89.975" cy="539.4149999999998" fill="#046B56" r="32.375"/>
+<text aria-hidden="true" fill="#F8F5EF" font-family="Figtree, sans-serif" font-size="37" font-weight="700" text-anchor="middle" x="89.975" y="552.365">4</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="54" font-weight="700" style="white-space:pre" text-anchor="start" x="57.6" xml:space="preserve" y="111.6">This evening at the boat shed</text></g>
+<g><g><text font-family="Figtree, sans-serif" font-size="37" font-weight="400" text-anchor="start" x="140.85" xml:space="preserve" y="280.415"><tspan fill="#29343C" font-family="Figtree, sans-serif" font-size="37" font-style="normal" font-weight="400" xml:space="preserve">The season in numbers</tspan></text></g>
+<g><text font-family="Figtree, sans-serif" font-size="37" font-weight="400" text-anchor="start" x="140.85" xml:space="preserve" y="371.065"><tspan fill="#29343C" font-family="Figtree, sans-serif" font-size="37" font-style="normal" font-weight="400" xml:space="preserve">What the January storms cost</tspan></text></g>
+<g><text font-family="Figtree, sans-serif" font-size="37" font-weight="400" text-anchor="start" x="140.85" xml:space="preserve" y="461.715"><tspan fill="#29343C" font-family="Figtree, sans-serif" font-size="37" font-style="normal" font-weight="400" xml:space="preserve">Three repairs for 2027</tspan></text></g>
+<g><text font-family="Figtree, sans-serif" font-size="37" font-weight="400" text-anchor="start" x="140.85" xml:space="preserve" y="552.365"><tspan fill="#29343C" font-family="Figtree, sans-serif" font-size="37" font-style="normal" font-weight="400" xml:space="preserve">How to adopt a kilometer</tspan></text></g></g>
 </svg>

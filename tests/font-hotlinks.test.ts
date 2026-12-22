@@ -60,6 +60,6 @@ describe("font hotlink guard", () => {
       expect(scheme.webFontPackages.length === 0 || scheme.webFontPackages.join() === expected.join(), scheme.name).toBe(true);
       for (const value of scheme.webFontPackages) expect(value).toMatch(/^(?:@fontsource(-variable)?\/[a-z0-9-]+@\d+\.\d+\.\d+|google\/fonts\/ofl\/[a-z0-9]+@[0-9a-f]{40})$/);
     }
-    expect(allFontSchemes.filter((scheme) => scheme.webFontPackages.length > 0)).toHaveLength(32);
+    expect(allFontSchemes.filter((scheme) => scheme.webFontPackages.length > 0)).toHaveLength(45);
   });
 });

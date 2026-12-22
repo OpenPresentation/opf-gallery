@@ -25,8 +25,8 @@ describe("chart previews", () => {
   // Preparing the bundled fonts for measurement takes a few seconds the first time.
   beforeAll(async () => { await chartPreviewFonts(); }, 120_000);
 
-  it("covers all 28 charts and nothing else", () => {
-    expect(chartItems).toHaveLength(28);
+  it("covers all 33 charts and nothing else", () => {
+    expect(chartItems).toHaveLength(33);
     expect(Object.keys(manifest.charts).sort()).toEqual(chartItems.map((chart) => chart.id).sort());
     const files = fs.readdirSync(CHART_PREVIEW_DIRECTORY).filter((name) => name.endsWith(".svg")).map((name) => name.slice(0, -4));
     expect(files.sort()).toEqual(chartItems.map((chart) => chart.id).sort());

@@ -1,0 +1,107 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+  "id": "scatter-straight-lines-with-markers",
+  "name": "Scatter with Straight Lines and Markers",
+  "mappings": {
+    "openxml": {
+      "element": "scatterChart",
+      "scatterStyle": "lineMarker",
+      "marker": true,
+      "composition": "single"
+    }
+  },
+  "group": "XY (Scatter)",
+  "groupSort": 8,
+  "series": 2,
+  "complexity": "simple",
+  "x-gallery": {
+    "page": "https://opf.gallery/charts/scatter-straight-lines-with-markers",
+    "type": "SCATTER_STRAIGHT_LINES_WITH_MARKERS",
+    "categories": 6,
+    "seriesGroups": 1,
+    "useSecondaryCategories": false,
+    "workbookRange": "Sheet1!$A$1:$G$3",
+    "columns": [
+      "Stage",
+      "Minutes",
+      "Temperature"
+    ],
+    "dataColumns": [
+      {
+        "name": "Stage",
+        "role": "categoryLabel",
+        "type": "string",
+        "position": "row0_col0"
+      },
+      {
+        "name": "Minutes",
+        "role": "series",
+        "type": "number",
+        "position": "row1_col0"
+      },
+      {
+        "name": "Temperature",
+        "role": "series",
+        "type": "number",
+        "position": "row2_col0"
+      }
+    ],
+    "sampleData": {
+      "headers": [
+        "Stage",
+        "Start",
+        "Warm",
+        "Heat",
+        "Hold",
+        "Cool",
+        "End"
+      ],
+      "rows": [
+        [
+          "Minutes",
+          0,
+          3,
+          4,
+          8,
+          12,
+          16
+        ],
+        [
+          "Temperature",
+          18,
+          41,
+          63,
+          64,
+          32,
+          20
+        ]
+      ]
+    },
+    "opfChart": {
+      "mapping": {
+        "x": "Minutes",
+        "series": [
+          "Temperature"
+        ]
+      }
+    },
+    "use_case": "Trace a temperature cycle at uneven time intervals. Mark each measurement to show the sampling times.",
+    "data_requirements": "Stage, Minutes, Temperature",
+    "recommended_color_schemes": [
+      "studio",
+      "gazette"
+    ],
+    "when_to_use": "Trace a temperature cycle at uneven time intervals. Mark each measurement to show the sampling times.",
+    "when_to_avoid": "Leave the points unconnected if their order has no meaning.",
+    "best_practices": [
+      "Keep observations in sequence.",
+      "Give time a numeric axis.",
+      "Use markers to show individual readings."
+    ],
+    "pagePreview": {
+      "vectorSrc": "https://opf.gallery/media/chart-previews/scatter-straight-lines-with-markers.e58d3607d505.svg",
+      "src": "https://opf.gallery/media/chart-previews/scatter-straight-lines-with-markers.be9ada9e5b21.png"
+    },
+    "pageDescription": "Trace a temperature cycle at uneven time intervals. Mark each measurement to show the sampling times."
+  }
+}

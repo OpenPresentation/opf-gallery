@@ -86,6 +86,27 @@
     }
   ],
   "x-gallery": {
-    "page": "https://opf.gallery/narratives/operational-review"
+    "page": "https://opf.gallery/narratives/operational-review",
+    "bestFor": "Operating reviews",
+    "slideCountRange": "8 slides",
+    "rhetoricalTone": "Evidence-led and action-oriented",
+    "exampleDeckTypes": [
+      "Operating reviews"
+    ],
+    "recommendedLayouts": [
+      "cover",
+      "metrics",
+      "chart",
+      "two-column",
+      "statement",
+      "timeline",
+      "list",
+      "closing"
+    ],
+    "recommendedColorSchemes": [
+      "studio",
+      "gazette"
+    ],
+    "example": "Show where the operation is falling short, explain the constraint, and agree on a corrective action."
   }
 }

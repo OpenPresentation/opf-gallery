@@ -2,13 +2,14 @@
   "$schema": "https://openpresentation.org/schema/opf-theme/v1",
   "id": "minimal",
   "name": "Minimal",
+  "summary": "A clean, minimalist theme on a dark ground, set in Aptos, for professional, straightforward presentations.",
+  "description": "A clean, minimalistic theme with a focus on simplicity and readability. Ideal for professional, straightforward presentations.",
+  "colorScheme": "cool-horizon",
+  "fontScheme": "aptos",
   "background": {
     "type": "theme",
     "slot": "dark2"
   },
-  "colorScheme": "cool-horizon",
-  "description": "A clean, minimalistic theme with a focus on simplicity and readability. Ideal for professional, straightforward presentations.",
-  "fontScheme": "aptos",
   "dimensions": "widescreen",
   "variants": [
     {
@@ -51,6 +52,11 @@
         ]
       }
     }
+  ],
+  "tags": [
+    "minimal",
+    "professional",
+    "dark"
   ],
   "x-gallery": {
     "page": "https://opf.gallery/themes/minimal",

@@ -7,11 +7,15 @@
     "Text"
   ],
   "design": {
-    "imageFit": "contain",
-    "contentBox": true
+    "image": {
+      "fit": "contain"
+    },
+    "surface": "card"
   },
   "direction": "column",
-  "anchor": "middle",
+  "anchor": {
+    "y": "middle"
+  },
   "regions": [
     {
       "name": "title"

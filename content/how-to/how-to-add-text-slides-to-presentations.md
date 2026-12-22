@@ -141,7 +141,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           "type": "image",
           "src": "https://example.com/team-photo.jpg"
         },
-        "contentAlignment": "center"
+        "align": "center"
       }
     }
   ],

@@ -55,8 +55,8 @@ The data columns determine the series count. A two- or three-series chart uses t
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -147,8 +147,8 @@ Use `column` with two numeric data columns to compare two years:
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -246,8 +246,8 @@ Use `stacked-column` with one numeric data column per segment to show the revenu
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -333,7 +333,7 @@ Horizontal bars work better when category labels are long:
         }
       },
       "design": {
-        "contentAlignment": "center"
+        "align": "center"
       }
     }
   ],

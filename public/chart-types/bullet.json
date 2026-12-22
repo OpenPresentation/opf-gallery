@@ -126,8 +126,8 @@
       "Name the bands in the title or the notes"
     ],
     "pagePreview": {
-      "src": "https://opf.gallery/media/chart-previews/bullet.a5b246973b70.png",
-      "vectorSrc": "https://opf.gallery/media/chart-previews/bullet.a094413631b3.svg"
+      "src": "https://opf.gallery/media/chart-previews/bullet.076ce507204c.png",
+      "vectorSrc": "https://opf.gallery/media/chart-previews/bullet.068daa387218.svg"
     },
     "pageDescription": "Bullet is an OPF bar chart preset: one thin bar per measure against its target tick, over shaded ranges."
   }

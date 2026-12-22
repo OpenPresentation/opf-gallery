@@ -80,8 +80,8 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       },
       "design": {
-        "titleAlignment": "center",
-        "contentAlignment": "center"
+        "title": { "align": "center" },
+        "align": "center"
       }
     }
   ],
@@ -202,7 +202,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       },
       "design": {
-        "contentAlignment": "center"
+        "align": "center"
       }
     }
   ],
@@ -318,7 +318,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "contentAlignment": "center"
+        "align": "center"
       }
     }
   ],

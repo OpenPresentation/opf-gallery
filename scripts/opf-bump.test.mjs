@@ -16,6 +16,14 @@ test('the font policy is read from the release commit of the tag, never from a s
   assert.deepEqual(fonts[1], ['scripts/sync-preview-fonts.mjs', '--core-repo={core}', '--core-ref={ref}']);
 });
 
+test('the font generators use the new catalog on the first bump', () => {
+  const steps = GENERATORS.map(([, args]) => args[0]);
+  const catalog = steps.indexOf('scripts/sync-package-catalog.mjs');
+  const replacements = steps.indexOf('scripts/import-font-replacements.mjs');
+  const previews = steps.indexOf('scripts/sync-preview-fonts.mjs');
+  assert.ok(catalog >= 0 && catalog < replacements && replacements < previews);
+});
+
 test('every generator has a check that reads what it wrote, and the checks end with the published-editor verification', () => {
   const written = GENERATORS.map(([, args]) => args[0]);
   const checked = CHECKS.map(([, args]) => args[0]);
