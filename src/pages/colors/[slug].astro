@@ -17,6 +17,7 @@ import {
   getColorBySlug,
   getColorRouteSlug,
   getColorSwatches,
+  getNamedColorSwatches,
 } from "@/lib/reference-data";
 import { buildOpfSnippet } from "@/lib/opf-snippets";
 import { OPF_CORE_VERSION } from "@/lib/opf-core-version";
@@ -57,6 +58,7 @@ const palette = getColorBySlug(slug);
 if (!palette) return new Response(null, { status: 404 });
 const routeSlug = getColorRouteSlug(palette);
 const swatches = getColorSwatches(palette);
+const namedSwatches = getNamedColorSwatches(palette);
 const canonicalSlug = getCanonicalColorSlug(slug);
 const jsonLd = {
     "@context": "https://schema.org",
@@ -146,6 +148,30 @@ const jsonLd = {
                 <code class="font-mono text-foreground">opf embed</code> command to embed the catalog records a deck
                 references (the snippets here already embed theirs) for portable offline decks; remote media and data remain separate.
               </p>
+            </section>
+
+            <section aria-labelledby="named-colors-heading" class="space-y-3">
+              <h2 id="named-colors-heading" class="font-serif text-2xl text-foreground">Named colors</h2>
+              <p class="text-sm text-muted-foreground leading-relaxed">
+                Beside its twelve slots, a scheme names five colors a deck can use by meaning:{" "}
+                <code class="font-mono text-foreground">good</code>, <code class="font-mono text-foreground">bad</code>,{" "}
+                <code class="font-mono text-foreground">neutral</code>, <code class="font-mono text-foreground">highlight</code> and{" "}
+                <code class="font-mono text-foreground">muted</code>. Text runs, shapes, lines, table cells and chart series take
+                them anywhere a color goes, for example <code class="font-mono text-foreground">"colors": ["good", "bad"]</code>{" "}
+                on a chart. Each is a hex color or a slot; muted is a tint of the text color, so it follows dark and light slides.
+              </p>
+              <div class="border border-border rounded-lg overflow-hidden grid grid-cols-2 sm:grid-cols-5">
+                {namedSwatches.map((swatch) => (
+                  <div class="min-h-24 p-3 flex flex-col justify-end" style={{ backgroundColor: swatch.hex }}>
+                    <span class="text-xs font-mono" style={{ color: getReadableSwatchTextColor(swatch.hex) }}>
+                      {swatch.label}
+                    </span>
+                    <span class="text-[11px] font-mono" style={{ color: getReadableSwatchTextColor(swatch.hex) }}>
+                      {swatch.takes}{swatch.explicit ? "" : " (default)"}
+                    </span>
+                  </div>
+                ))}
+              </div>
             </section>
 
             <ChartSeriesColors

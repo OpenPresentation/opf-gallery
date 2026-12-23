@@ -80,6 +80,12 @@ export interface ColorPalette {
   light2: string;
   hyperlink: string;
   followedHyperlink: string;
+  /** OPF 0.38 named colors: a hex color or the name of a slot or role. Unset ones take the defaults. */
+  good?: string;
+  bad?: string;
+  neutral?: string;
+  highlight?: string;
+  muted?: string;
   tags: string[];
   usage: string;
   psychology: string;
@@ -906,6 +912,71 @@ export function getColorSwatches(palette: ColorPalette): ColorSwatch[] {
     { label: "hyperlink", hex: palette.hyperlink },
     { label: "followedHyperlink", hex: palette.followedHyperlink },
   ];
+}
+
+export const NAMED_COLOR_NAMES = ["good", "bad", "neutral", "highlight", "muted"] as const;
+export type NamedColorName = (typeof NAMED_COLOR_NAMES)[number];
+
+/** OPF's defaults for a named color the scheme leaves unset (core `NAMED_COLOR_DEFAULTS`). */
+export const NAMED_COLOR_DEFAULTS: Record<Exclude<NamedColorName, "muted">, string> = {
+  good: "accent5",
+  bad: "accent4",
+  neutral: "accent6",
+  highlight: "accent1",
+};
+
+export interface NamedColorSwatch extends ColorSwatch {
+  /** What the scheme says (a slot, a role or a hex), or the default it falls back to. */
+  takes: string;
+  /** True when the scheme sets the name itself. */
+  explicit: boolean;
+}
+
+function mixHex(from: string, to: string, amount: number): string {
+  const rgb = (hex: string) => {
+    const h = hex.replace("#", "");
+    const full = h.length === 3 ? [...h].map((c) => c + c).join("") : h.slice(0, 6);
+    return [0, 2, 4].map((i) => Number.parseInt(full.slice(i, i + 2), 16));
+  };
+  const a = rgb(from);
+  const b = rgb(to);
+  return `#${a
+    .map((v, i) => Math.round(v + (b[i] - v) * amount).toString(16).padStart(2, "0"))
+    .join("")
+    .toUpperCase()}`;
+}
+
+/** The hex a slot or role name stands for on a light slide (the scheme's own color map). */
+function slotHex(palette: ColorPalette, ref: string): string | undefined {
+  if (ref.startsWith("#")) return ref;
+  // The roles a built-in scheme can name, as a theme with the default color map draws them.
+  const roles: Record<string, string> = {
+    background: palette.light1,
+    surface: palette.light2,
+    text: palette.dark1,
+    textSecondary: palette.dark2,
+  };
+  return roles[ref] ?? (palette as unknown as Record<string, string | undefined>)[ref];
+}
+
+/**
+ * The five named colors of a scheme as they show on a light slide. Muted with no value of its own
+ * is the text color mixed 70% toward the background, the tint OPF draws through the color map.
+ */
+export function getNamedColorSwatches(palette: ColorPalette): NamedColorSwatch[] {
+  return NAMED_COLOR_NAMES.map((name) => {
+    const own = palette[name];
+    if (name === "muted" && !own) {
+      return {
+        label: name,
+        hex: mixHex(palette.light1, palette.dark1, 0.3),
+        takes: "tint of text",
+        explicit: false,
+      };
+    }
+    const takes = own ?? NAMED_COLOR_DEFAULTS[name as Exclude<NamedColorName, "muted">];
+    return { label: name, hex: slotHex(palette, takes) ?? palette.accent1, takes, explicit: own !== undefined };
+  });
 }
 
 export function getColorAccentSwatches(palette: ColorPalette): ColorSwatch[] {

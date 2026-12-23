@@ -3,7 +3,7 @@ import type { ColorSwatch } from "@/lib/reference-data";
 const CHART_COLORS_EXAMPLE = `"chart": {
   "type": "column",
   "data": { "columns": ["Quarter", "Revenue", "Costs"], "rows": [["Q1", 12, 8], ["Q2", 18, 11]] },
-  "colors": ["accent3", "#7B241C"]
+  "colors": ["good", "bad"]
 }`;
 
 interface ChartSeriesColorsProps {
@@ -59,7 +59,12 @@ export function ChartSeriesColors({
           pie) <em>i</em> and the rest of the palette is unchanged. An entry is any{" "}
           <code className="font-mono text-foreground">ColorRef</code>: a hex color, a color-scheme slot
           or role such as <code className="font-mono text-foreground">accent3</code> (it follows the
-          deck if its scheme changes), or a <code className="font-mono text-foreground">var:</code>{" "}
+          deck if its scheme changes), one of the scheme&apos;s five named colors (
+          <code className="font-mono text-foreground">good</code>,{" "}
+          <code className="font-mono text-foreground">bad</code>,{" "}
+          <code className="font-mono text-foreground">neutral</code>,{" "}
+          <code className="font-mono text-foreground">highlight</code> or{" "}
+          <code className="font-mono text-foreground">muted</code>, one per series), or a <code className="font-mono text-foreground">var:</code>{" "}
           color variable. The contrast adjustment still applies to authored colors, and the{" "}
           <code className="font-mono text-foreground">opf/chart-colors-adjusted</code> warning says
           when an entry was unresolvable or had to be moved.
