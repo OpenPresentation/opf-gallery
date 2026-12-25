@@ -1,0 +1,1280 @@
+[
+  {
+    "key": "graphics/big-arcs.41ad4b96ef6a.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 359,
+    "sha256": "41ad4b96ef6ac61b60159454552452b31ac616b6985712007bf3b2707bd22b10"
+  },
+  {
+    "key": "graphics/blueprint.955004a77928.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 1122,
+    "sha256": "955004a779285bfd70e8422e0a8f1628565eb4d63f2daeb859d507dea660786c"
+  },
+  {
+    "key": "graphics/bridge.f345b1cf1574.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2923,
+    "sha256": "f345b1cf15741123020e4e473d909f38678d0688303601f24072d18204affbe0"
+  },
+  {
+    "key": "graphics/contour-map.7bd2c3587aaa.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 6794,
+    "sha256": "7bd2c3587aaa2c4b65d9e8195a1dfdb12efc7747c32ef886eeb3b1ead482a502"
+  },
+  {
+    "key": "graphics/corner-rings.7eb6ff3045dd.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 411,
+    "sha256": "7eb6ff3045dd40d1da8caae8225ec508547a7784151a2b1623ce3e0630c502ed"
+  },
+  {
+    "key": "graphics/corner-steps.a1a60c14d56b.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 1660,
+    "sha256": "a1a60c14d56b5feb04f87380ce3989f603bd7a145ac26cd7e5a477fda072c920"
+  },
+  {
+    "key": "graphics/corner-wave.a70e3d1fee58.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 382,
+    "sha256": "a70e3d1fee588f15b50e9b411a1e51eaac22a4d47e4f1d3a2f582441d91773ba"
+  },
+  {
+    "key": "graphics/dot-burst.dcc0116ad7d8.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 6993,
+    "sha256": "dcc0116ad7d8cd7ca0a8e73e1c713d6ecd78ea68619ba885c5cf38bf887233fd"
+  },
+  {
+    "key": "graphics/dot-divider.2f501559670d.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 1319,
+    "sha256": "2f501559670d6e574572b49aa5c6aaa1cc0569354dad6f4d0e30f6b7ceed8781"
+  },
+  {
+    "key": "graphics/dot-fade.63c67ed586f0.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 4507,
+    "sha256": "63c67ed586f007a5b8458a0a96601c94dd3abed51d12f688db120e5d07ea760d"
+  },
+  {
+    "key": "graphics/far-hills.202d39a6250e.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2650,
+    "sha256": "202d39a6250ee56fd33fecbf0a8c647d30bf24dc6e5da81b499e7a8d2b3fb4a0"
+  },
+  {
+    "key": "graphics/low-waves.ef3648a613a6.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2002,
+    "sha256": "ef3648a613a6c74fb043475381b8f1f1942f4ceead8b85129d4f67903c9511b0"
+  },
+  {
+    "key": "graphics/mosaic-edge.34d35f8d20a9.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 5781,
+    "sha256": "34d35f8d20a9ad5f9ece282e91214d5e9cc0b46474e5a154cdd0bb5fad20c80c"
+  },
+  {
+    "key": "graphics/night-glow.89818eab120b.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 715,
+    "sha256": "89818eab120ba66aebe7ba4b3cf70813cc46293c94dad8f81e4b128bfad0c8f6"
+  },
+  {
+    "key": "graphics/orbit.1caf7fdc8db6.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 914,
+    "sha256": "1caf7fdc8db6c3b49990c403ad0e654bc05e6428f6ac16e5e6c5b4c8586a2093"
+  },
+  {
+    "key": "graphics/paper-blocks.74c36a87486b.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 424,
+    "sha256": "74c36a87486b9beb40fd10e197a0ce40f7f74a3bf38f68963c8865725d2190a1"
+  },
+  {
+    "key": "graphics/ribbon-divider.445591ff43e7.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 1081,
+    "sha256": "445591ff43e788a1d3f36ca4c7de95bbc72204ab00385c3701428fa0492aa55b"
+  },
+  {
+    "key": "graphics/slant-lines.d574babcfa86.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2190,
+    "sha256": "d574babcfa861d1f662af7dfd222ba68797d3c162da495a6acd987965a83830a"
+  },
+  {
+    "key": "graphics/soft-blob.9f920fdf1345.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 736,
+    "sha256": "9f920fdf134521e7ef968ae9be5b4ad54f8231fe046609ee8e5d5f4cd27243f9"
+  },
+  {
+    "key": "graphics/soft-light.664c68e55e2f.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 713,
+    "sha256": "664c68e55e2fa429fba64c4bb4ace9be9229f42b6b4cc6aeeb8deb06307b37eb"
+  },
+  {
+    "key": "graphics/sprout.396151b73b2a.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 1419,
+    "sha256": "396151b73b2a825ab69d4aa279ab71abdfdc34ef2eee2876a04c4d2972c91982"
+  },
+  {
+    "key": "graphics/summit.77820cb30de1.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 573,
+    "sha256": "77820cb30de144b9f391ed6093c5fac17e384fbce3e304cfb7a7d9b48e5e8388"
+  },
+  {
+    "key": "graphics/sunburst.b593d5fa724f.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2580,
+    "sha256": "b593d5fa724f0d5ab2c672bb0d1aea266576b2aff157fffa230d29c5a92b3efd"
+  },
+  {
+    "key": "graphics/wave-divider.81957fa34c51.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2743,
+    "sha256": "81957fa34c51b792ef55ae8bef5235790ae914cfbf7ee944dda36b32a23c3409"
+  },
+  {
+    "key": "photos/agave-leaves-640.bc4f438c22ef.avif",
+    "contentType": "image/avif",
+    "bytes": 9990,
+    "sha256": "bc4f438c22ef75a095104770a4ae45415dd370c1a8e4987f3b78565e9342afcc"
+  },
+  {
+    "key": "photos/agave-leaves.a4f74ca65389.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 99236,
+    "sha256": "a4f74ca653896d2ebe2c711316959036c53891ca6b7b980fd3774a4fe9e25b4b"
+  },
+  {
+    "key": "photos/agave-leaves.f82feda46bd9.avif",
+    "contentType": "image/avif",
+    "bytes": 38724,
+    "sha256": "f82feda46bd9b63dc696fd0c88a067680fba3a8f4604521684d3f69f53f874db"
+  },
+  {
+    "key": "photos/arctic-plain-640.48f194c11a2c.avif",
+    "contentType": "image/avif",
+    "bytes": 20350,
+    "sha256": "48f194c11a2c6be4ffef7bbf297b9751e4956805d6d1dc3d37f7113612b6839c"
+  },
+  {
+    "key": "photos/arctic-plain.559ad5b1c94c.avif",
+    "contentType": "image/avif",
+    "bytes": 127911,
+    "sha256": "559ad5b1c94c3c073cf97944d8c528c589043b916990534670b539962a6e4b74"
+  },
+  {
+    "key": "photos/arctic-plain.fd7fe695fef5.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 231341,
+    "sha256": "fd7fe695fef5f101aeee156ad069714b625f77e3ac181fcc3d604b090dd406db"
+  },
+  {
+    "key": "photos/braided-river-aerial-640.8064a43b0ff9.avif",
+    "contentType": "image/avif",
+    "bytes": 21874,
+    "sha256": "8064a43b0ff9ff1649c968772c8858852203ba10bfbc1a3b5397105e6820712d"
+  },
+  {
+    "key": "photos/braided-river-aerial.1c27d4c6f69b.avif",
+    "contentType": "image/avif",
+    "bytes": 133708,
+    "sha256": "1c27d4c6f69b45eca12771f74a6eccdff8cd2273b5688e590ce2d6ceb3b1538d"
+  },
+  {
+    "key": "photos/braided-river-aerial.576a1e27b05a.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 249609,
+    "sha256": "576a1e27b05a2fe1dff39f845a874ded74896ed76f348dc45f6078f19541cfc0"
+  },
+  {
+    "key": "photos/cherries-640.f32242e6b297.avif",
+    "contentType": "image/avif",
+    "bytes": 12298,
+    "sha256": "f32242e6b297bc7bce19ea74ff064340d234d2922fc0d2ec4c662fca7460b997"
+  },
+  {
+    "key": "photos/cherries.3f4ace10569a.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 92623,
+    "sha256": "3f4ace10569af61796a171672a2e680ec191391a7de6577d39146b3dac95bf1c"
+  },
+  {
+    "key": "photos/cherries.6826b43967fe.avif",
+    "contentType": "image/avif",
+    "bytes": 42895,
+    "sha256": "6826b43967fee0693040d8e03d3c38c8a239edc44fda1024b6a77cc14fec625f"
+  },
+  {
+    "key": "photos/chisel-marks-640.8ef5ca12f1dc.avif",
+    "contentType": "image/avif",
+    "bytes": 17225,
+    "sha256": "8ef5ca12f1dc6d73f9b11fe49af3d94a1abb8fde41c7a7f976bb2059ee018819"
+  },
+  {
+    "key": "photos/chisel-marks.357e3d3a07a7.avif",
+    "contentType": "image/avif",
+    "bytes": 74287,
+    "sha256": "357e3d3a07a7e9c5e41e43cc51c160482a4024ea7bd47e82535e2b4bd40fec73"
+  },
+  {
+    "key": "photos/chisel-marks.4ceb74310a43.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 145108,
+    "sha256": "4ceb74310a430bb3475dbb4669d453fb8aeef7e8f8313e61a4d12a0c08358092"
+  },
+  {
+    "key": "photos/city-bay-haze-640.16da1027d4b5.avif",
+    "contentType": "image/avif",
+    "bytes": 18581,
+    "sha256": "16da1027d4b5a65135705dd348e1cb420384c2f9236e50eb100fbd3b23979836"
+  },
+  {
+    "key": "photos/city-bay-haze.6e6b5fb456d4.avif",
+    "contentType": "image/avif",
+    "bytes": 109555,
+    "sha256": "6e6b5fb456d491f833fed22e0208fb4844e274ac2f2cbd6fccef705abf7a16ac"
+  },
+  {
+    "key": "photos/city-bay-haze.88e019569a80.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 189139,
+    "sha256": "88e019569a80fb34fce3c0796aa889bd2da61e1b46887a583f8c76bfa9bb13b7"
+  },
+  {
+    "key": "photos/city-beyond-forest-640.850341fe167b.avif",
+    "contentType": "image/avif",
+    "bytes": 17661,
+    "sha256": "850341fe167be1961d44b2403e21d4ccf9bb6af6bca2f554913ef1e928be455c"
+  },
+  {
+    "key": "photos/city-beyond-forest.cbe389e3c835.avif",
+    "contentType": "image/avif",
+    "bytes": 87752,
+    "sha256": "cbe389e3c8359e8c41ae944feb69b2695ca3cd3a6f5e61cab4b0bd8a2220fae2"
+  },
+  {
+    "key": "photos/city-beyond-forest.dbba4e7ec232.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 168968,
+    "sha256": "dbba4e7ec2328f6a691d9b367f5df7e8af0ceecab6e8c7dfacfb734113961db8"
+  },
+  {
+    "key": "photos/city-lights-from-orbit-640.171025607b8d.avif",
+    "contentType": "image/avif",
+    "bytes": 27576,
+    "sha256": "171025607b8d58dd831dbc8f0ed8cca28c437ad01608a72c0beb79b22eb6c075"
+  },
+  {
+    "key": "photos/city-lights-from-orbit.16ff804bd821.avif",
+    "contentType": "image/avif",
+    "bytes": 187339,
+    "sha256": "16ff804bd821421f0771f926c15135daa1dd89a8fc172f6f5fbd065787a2dd51"
+  },
+  {
+    "key": "photos/city-lights-from-orbit.759a464ac611.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 290042,
+    "sha256": "759a464ac61102e37bfd6d1927cd977a7cbd187eeaea50b61b0c77d2d79375c8"
+  },
+  {
+    "key": "photos/clay-jar-640.c1c5dea9d6eb.avif",
+    "contentType": "image/avif",
+    "bytes": 8318,
+    "sha256": "c1c5dea9d6eb746a0849103331b4a52a31a56c375ef646e02a5d8a786541ce92"
+  },
+  {
+    "key": "photos/clay-jar.0259c5e418ba.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 107086,
+    "sha256": "0259c5e418ba26590a00425acd4d99097c1bbc5225f33da64c55aa2f644eda21"
+  },
+  {
+    "key": "photos/clay-jar.6127f4e474d3.avif",
+    "contentType": "image/avif",
+    "bytes": 65438,
+    "sha256": "6127f4e474d34e03fd662a74960147ebaac12477743c9a1c1e2ed3341465d01e"
+  },
+  {
+    "key": "photos/cloud-break-640.119afbbafaf4.avif",
+    "contentType": "image/avif",
+    "bytes": 10725,
+    "sha256": "119afbbafaf47669dde00906b2ba34de9cc5de9dc08386e7b0ac15721d7d4f39"
+  },
+  {
+    "key": "photos/cloud-break.5f69cb542276.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 103069,
+    "sha256": "5f69cb542276f4eb5d4c2c5e9535d826a222ff49eb819d38c842b4acdc1a338e"
+  },
+  {
+    "key": "photos/cloud-break.b459c201cafd.avif",
+    "contentType": "image/avif",
+    "bytes": 41585,
+    "sha256": "b459c201cafd0618bacfd65fa367b15b1c98748c40d64fcbbecea68a572365a6"
+  },
+  {
+    "key": "photos/cloud-sea-sunset-640.be3b34ff9881.avif",
+    "contentType": "image/avif",
+    "bytes": 14872,
+    "sha256": "be3b34ff988161202398cf180f08a95bb34b935c4960ef1306bb46407f3639e5"
+  },
+  {
+    "key": "photos/cloud-sea-sunset.078687252e58.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 112687,
+    "sha256": "078687252e58b53864345fdd1bfdd9f18b4b70a3d98e3e0bd2134f17415ff59f"
+  },
+  {
+    "key": "photos/cloud-sea-sunset.d582d3300140.avif",
+    "contentType": "image/avif",
+    "bytes": 54431,
+    "sha256": "d582d33001404ee74b62e4a397fa69965ed48e6f29c919789364fa239bd1788b"
+  },
+  {
+    "key": "photos/coast-from-orbit-640.5ec102c545f7.avif",
+    "contentType": "image/avif",
+    "bytes": 19902,
+    "sha256": "5ec102c545f743ba675794e0f105eacd85f0fa0b5ca3a599361ed5efa5594bc7"
+  },
+  {
+    "key": "photos/coast-from-orbit.985e849f446c.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 206805,
+    "sha256": "985e849f446c387e6d31cb0aeab46c5674d1b46933a673bf49b6467626fe5084"
+  },
+  {
+    "key": "photos/coast-from-orbit.c131fc42a1c6.avif",
+    "contentType": "image/avif",
+    "bytes": 123754,
+    "sha256": "c131fc42a1c61461528bccf51ceedc4f5d576f4e2de699231bca50891569572c"
+  },
+  {
+    "key": "photos/coffee-beans-dark-640.d51205179877.avif",
+    "contentType": "image/avif",
+    "bytes": 30451,
+    "sha256": "d51205179877737fa012862070415bae6137d10671ef85a7b48e5321e2bb7a17"
+  },
+  {
+    "key": "photos/coffee-beans-dark.147063976777.avif",
+    "contentType": "image/avif",
+    "bytes": 119301,
+    "sha256": "1470639767772e3726067e4895e18404bb7e9603166f818815333cd99d943478"
+  },
+  {
+    "key": "photos/coffee-beans-dark.beff180c6f0a.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 237331,
+    "sha256": "beff180c6f0a2aa067fb550aaa2c8b8f056ab7d72531c4293a945502c60dba6f"
+  },
+  {
+    "key": "photos/coffee-beans-on-white-640.bbcf4d691154.avif",
+    "contentType": "image/avif",
+    "bytes": 7179,
+    "sha256": "bbcf4d6911540211eb268d4b40c97041fb818d2388b4afdf08a9c20a466ffa42"
+  },
+  {
+    "key": "photos/coffee-beans-on-white.d526dc65f22a.avif",
+    "contentType": "image/avif",
+    "bytes": 31089,
+    "sha256": "d526dc65f22a968756ecea2f62483188655b061c4cc7ea3bc83ed8bc4ade1778"
+  },
+  {
+    "key": "photos/coffee-beans-on-white.ff803eaa9a89.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 69828,
+    "sha256": "ff803eaa9a89bf9ec8e41e62f02f86630f9b9b57a9db2ea904a3358c32756248"
+  },
+  {
+    "key": "photos/driftwood-grain-640.2ada00bb05e9.avif",
+    "contentType": "image/avif",
+    "bytes": 37372,
+    "sha256": "2ada00bb05e90fc4a629047c2dc0ef99e82913a7765b4c90f0cfbba159de045e"
+  },
+  {
+    "key": "photos/driftwood-grain.1ff2205fcc48.avif",
+    "contentType": "image/avif",
+    "bytes": 219880,
+    "sha256": "1ff2205fcc48f8ee03e6754d5d60f7a60e75ae81bb91059db83db97783b60c26"
+  },
+  {
+    "key": "photos/driftwood-grain.b859c1b2fa9a.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 393027,
+    "sha256": "b859c1b2fa9a201dd12be28bb745b840259cc86a4e13e172582d1cbf340d7706"
+  },
+  {
+    "key": "photos/dune-ripples-640.8a0b6bb70309.avif",
+    "contentType": "image/avif",
+    "bytes": 6638,
+    "sha256": "8a0b6bb7030987cccf331af2e76015b87bc6501547b9d3a99b3e9963855192a4"
+  },
+  {
+    "key": "photos/dune-ripples.1580f689a782.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 82274,
+    "sha256": "1580f689a7822fb65d5aa1e71767330a65b09d28522850a43a3c5f0483ba5193"
+  },
+  {
+    "key": "photos/dune-ripples.d5c3e16ad101.avif",
+    "contentType": "image/avif",
+    "bytes": 35227,
+    "sha256": "d5c3e16ad101796cad270da9c423b7ad39b61c60cc9b6237382b5022c31f5289"
+  },
+  {
+    "key": "photos/dune-sundown-640.461896dc06b5.avif",
+    "contentType": "image/avif",
+    "bytes": 4980,
+    "sha256": "461896dc06b54fe2b720c5d6711fea8785acac3b0216739147a96054cace23e9"
+  },
+  {
+    "key": "photos/dune-sundown.0e5acd4d9046.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 59492,
+    "sha256": "0e5acd4d90468c581745c67add8afe035e8c8de0a52669c295e2b8a82c467ee2"
+  },
+  {
+    "key": "photos/dune-sundown.d2f07c2f907b.avif",
+    "contentType": "image/avif",
+    "bytes": 22226,
+    "sha256": "d2f07c2f907b508b3caff3472f2c72d488d4e5533b5d3a4a034a79d464422f57"
+  },
+  {
+    "key": "photos/dunes-below-peaks-640.deee694b0e17.avif",
+    "contentType": "image/avif",
+    "bytes": 19132,
+    "sha256": "deee694b0e17aa7d42566c61037ef920afc4f93daac8b6c012dbe1e2de990038"
+  },
+  {
+    "key": "photos/dunes-below-peaks.335f8b0a6740.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 204285,
+    "sha256": "335f8b0a6740f3a84a19fcc6b6c812659cd72a7cf5910494f660167aabb6c1c0"
+  },
+  {
+    "key": "photos/dunes-below-peaks.5493cd6b8344.avif",
+    "contentType": "image/avif",
+    "bytes": 131428,
+    "sha256": "5493cd6b83447ad386d31a1874acf5e784c683e21eec7af3cd341f554bad2ec3"
+  },
+  {
+    "key": "photos/empty-highway-640.3b9190b91683.avif",
+    "contentType": "image/avif",
+    "bytes": 16800,
+    "sha256": "3b9190b91683889859b51c45a42de318c1f51c1cd0ab2c645aea638282225cef"
+  },
+  {
+    "key": "photos/empty-highway.b70ad2bff790.avif",
+    "contentType": "image/avif",
+    "bytes": 98249,
+    "sha256": "b70ad2bff790ab8914524639c4fba17e7a945eb329153c20f4b13202ecf66dca"
+  },
+  {
+    "key": "photos/empty-highway.bdda94e86e7e.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 168471,
+    "sha256": "bdda94e86e7eb2be9927060d79aa08dcfc7f2614bb5b8b1e6ae1952b338450e6"
+  },
+  {
+    "key": "photos/empty-studio-640.7ca0c7133db0.avif",
+    "contentType": "image/avif",
+    "bytes": 11500,
+    "sha256": "7ca0c7133db0adf10804cc05c2658f874ea623db2d54b0b83890dd7fedfe6d50"
+  },
+  {
+    "key": "photos/empty-studio.341ba04a5fc7.avif",
+    "contentType": "image/avif",
+    "bytes": 67992,
+    "sha256": "341ba04a5fc74bfcebe08f090361c29cbdf33eafaa1d55a3321696fcc62edca5"
+  },
+  {
+    "key": "photos/empty-studio.bf4fe61694d6.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 127200,
+    "sha256": "bf4fe61694d6e42cc007944879c2e1abe08e1d0a85b87df89b0f311c79ad8ece"
+  },
+  {
+    "key": "photos/fallen-leaves-640.004428bb9664.avif",
+    "contentType": "image/avif",
+    "bytes": 44447,
+    "sha256": "004428bb9664476927b0d046522559de4103720ff27aa58d9d1e428cec8838db"
+  },
+  {
+    "key": "photos/fallen-leaves.0bc906274dbd.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 387635,
+    "sha256": "0bc906274dbd879aefadad206ae778b4b5104e3e6c947f24dba3218f8f0ad778"
+  },
+  {
+    "key": "photos/fallen-leaves.8661ba59ed84.avif",
+    "contentType": "image/avif",
+    "bytes": 232867,
+    "sha256": "8661ba59ed84fb1e1d02af417cd43072c5a8db0ce2e55038e64c375e602a03e5"
+  },
+  {
+    "key": "photos/field-after-harvest-640.bf764947afce.avif",
+    "contentType": "image/avif",
+    "bytes": 20026,
+    "sha256": "bf764947afce8dde650a2c3c431796bbfe14513a7585ada9aaf720ef310ae715"
+  },
+  {
+    "key": "photos/field-after-harvest.19cfb3fa326d.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 242587,
+    "sha256": "19cfb3fa326d6d984aea382238024976b08d20dcc4fb5ab9a61dbe6508cf046e"
+  },
+  {
+    "key": "photos/field-after-harvest.3f1d1e6b1fab.avif",
+    "contentType": "image/avif",
+    "bytes": 150030,
+    "sha256": "3f1d1e6b1fab2483b73ff4dc36d19e60be5fa11944c7f92f7765f667d2536bd8"
+  },
+  {
+    "key": "photos/flower-on-dark-640.eaba6b172556.avif",
+    "contentType": "image/avif",
+    "bytes": 6216,
+    "sha256": "eaba6b172556125897d590771efb2aedc405a6f9b73bab22e512e4dc63bf512d"
+  },
+  {
+    "key": "photos/flower-on-dark.859c9cb603db.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 62931,
+    "sha256": "859c9cb603db4489e28cc9a7270fd34c49145e6625f83f1b5682a8f2d1e9161e"
+  },
+  {
+    "key": "photos/flower-on-dark.a7acb3691c1e.avif",
+    "contentType": "image/avif",
+    "bytes": 32556,
+    "sha256": "a7acb3691c1ebcd3c163c050c5efc97ab9340cfe2018559782eae7451c31ca8d"
+  },
+  {
+    "key": "photos/forest-road-dusk-640.7354e71e2600.avif",
+    "contentType": "image/avif",
+    "bytes": 18950,
+    "sha256": "7354e71e2600b20012442ff51f10df8262c7e9bf5f8faf85cc47cabec915a284"
+  },
+  {
+    "key": "photos/forest-road-dusk.06dc41acb115.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 187245,
+    "sha256": "06dc41acb115425a13be83762e7d813f2e64a1a599ff24ce368bf86a8667e696"
+  },
+  {
+    "key": "photos/forest-road-dusk.b81e94b95746.avif",
+    "contentType": "image/avif",
+    "bytes": 118503,
+    "sha256": "b81e94b957463dfa4839bd9796b6d150215761532cddd7bf8d2e32620f658e2e"
+  },
+  {
+    "key": "photos/glacier-lagoon-640.9c980fbbd34d.avif",
+    "contentType": "image/avif",
+    "bytes": 13315,
+    "sha256": "9c980fbbd34d369d29309faa5d73b7d264296cab57ec86e0149cfbfee4bf1fe6"
+  },
+  {
+    "key": "photos/glacier-lagoon.48a5edde96ea.avif",
+    "contentType": "image/avif",
+    "bytes": 71590,
+    "sha256": "48a5edde96eaac3c4c4b971ddff58fc2cc0d477645f6501c4857056cbaff1819"
+  },
+  {
+    "key": "photos/glacier-lagoon.66be7e77e4fb.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 137736,
+    "sha256": "66be7e77e4fb2b5962208d285086b8afbfc9d9ec19c126b89f4ea48c1e64a43b"
+  },
+  {
+    "key": "photos/glacier-under-cloud-640.985ba8059230.avif",
+    "contentType": "image/avif",
+    "bytes": 18217,
+    "sha256": "985ba80592303d211d98c18b918f1b647dd54b439ed7fb388fca4444cf3026a6"
+  },
+  {
+    "key": "photos/glacier-under-cloud.588ce8817312.avif",
+    "contentType": "image/avif",
+    "bytes": 112497,
+    "sha256": "588ce8817312d70e63a6a44f0c8585b25c29a85d225a88af6ac14cdb547db0f4"
+  },
+  {
+    "key": "photos/glacier-under-cloud.d6ac1972b638.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 190466,
+    "sha256": "d6ac1972b638ad6dad267b3e8c12a6a81c4b3499edb4354df530acb9f7e7fb8f"
+  },
+  {
+    "key": "photos/glass-basket-640.c10a8db97ca6.avif",
+    "contentType": "image/avif",
+    "bytes": 16117,
+    "sha256": "c10a8db97ca66ea4f2e6bb26ade2eba5e4119375befe7f261cae23d574fb1e42"
+  },
+  {
+    "key": "photos/glass-basket.38a92b9f1914.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 147205,
+    "sha256": "38a92b9f1914e4dc4fdcddda581f2ddc69c52314e519620c7997df941c302e6b"
+  },
+  {
+    "key": "photos/glass-basket.6478fa523390.avif",
+    "contentType": "image/avif",
+    "bytes": 70900,
+    "sha256": "6478fa523390540a895fc46bdc51ed2e3cabf05bd088c8e1963760e86c5653be"
+  },
+  {
+    "key": "photos/hand-planes-640.fb795a14781a.avif",
+    "contentType": "image/avif",
+    "bytes": 18144,
+    "sha256": "fb795a14781a4cfc58293866e75e4d1475d93340d906d0589b7e340ca41b828f"
+  },
+  {
+    "key": "photos/hand-planes.c4759fb45e49.avif",
+    "contentType": "image/avif",
+    "bytes": 113643,
+    "sha256": "c4759fb45e4922ef94a0a6d7489ba7cb4aef878480f007cf2a216c02d397d777"
+  },
+  {
+    "key": "photos/hand-planes.ceb9780128e5.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 214687,
+    "sha256": "ceb9780128e54d54869662ed4b5659a28dbec1f59cb9239f54137d76058985a4"
+  },
+  {
+    "key": "photos/harbor-town-aerial-640.7310ebb5c218.avif",
+    "contentType": "image/avif",
+    "bytes": 26856,
+    "sha256": "7310ebb5c2187eae238ff9654780e6c31e9a84db149afe33913b6e2620758d89"
+  },
+  {
+    "key": "photos/harbor-town-aerial.e2467f735f22.avif",
+    "contentType": "image/avif",
+    "bytes": 152658,
+    "sha256": "e2467f735f22eaef5cc7b5f78221c7a74d4c762bebdfeb068c28831c654930d1"
+  },
+  {
+    "key": "photos/harbor-town-aerial.e8376fd0df73.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 262263,
+    "sha256": "e8376fd0df73ddf6a899cacf0ae8796c3ded924ac6baa4603121ddf56834ebb8"
+  },
+  {
+    "key": "photos/hillside-lane-640.db542eb1a7fd.avif",
+    "contentType": "image/avif",
+    "bytes": 37670,
+    "sha256": "db542eb1a7fdcae7a1ea66856822736d5c8d8a8102b93823e60f49033d647fae"
+  },
+  {
+    "key": "photos/hillside-lane.bf39c90d33a6.avif",
+    "contentType": "image/avif",
+    "bytes": 226593,
+    "sha256": "bf39c90d33a6a15b19c83ea49c898a6aa69c3ab3a1efa05197ab6eb5c9565c9b"
+  },
+  {
+    "key": "photos/hillside-lane.c8f75ec01b95.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 409838,
+    "sha256": "c8f75ec01b950f95e9e4b22af6bf05909cc44daef424fc7fb48557e8752c2cf5"
+  },
+  {
+    "key": "photos/ice-cave-640.06e37ec53ec1.avif",
+    "contentType": "image/avif",
+    "bytes": 15985,
+    "sha256": "06e37ec53ec16992cb1b123b0bef4c77704808cb07adc601eb0bb0be9d4dc04f"
+  },
+  {
+    "key": "photos/ice-cave.827692982c84.avif",
+    "contentType": "image/avif",
+    "bytes": 84283,
+    "sha256": "827692982c8413d8c08a3886b7cea08f9ba7438503274d801e158e8e81e74cb1"
+  },
+  {
+    "key": "photos/ice-cave.97963d53b52e.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 146318,
+    "sha256": "97963d53b52e0ca212ce21b91cb2001a2adb4898cc31bd163fb19a87b852ab3a"
+  },
+  {
+    "key": "photos/kelp-coast-aerial-640.0330c2916633.avif",
+    "contentType": "image/avif",
+    "bytes": 30196,
+    "sha256": "0330c29166332ff251617aa78b8ba85b25ca682a334705fe1441a195653e34c1"
+  },
+  {
+    "key": "photos/kelp-coast-aerial.a11e1ee2ae42.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 296599,
+    "sha256": "a11e1ee2ae42f2e1f43725a0d2c247a7a25a25e70405a8a9df7e2873c554b9f3"
+  },
+  {
+    "key": "photos/kelp-coast-aerial.d1b93bc752e4.avif",
+    "contentType": "image/avif",
+    "bytes": 186214,
+    "sha256": "d1b93bc752e4c7e80e9f70f7c845f5b43dfcd50473de90be5366188cbc6443d6"
+  },
+  {
+    "key": "photos/lacquer-box-640.2b3b6f1e85f9.avif",
+    "contentType": "image/avif",
+    "bytes": 17692,
+    "sha256": "2b3b6f1e85f95fa1d26bf3b87b28d9f505a193daa6ef1c9b1c66e6312783e307"
+  },
+  {
+    "key": "photos/lacquer-box.c67025033404.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 160820,
+    "sha256": "c670250334043b2abc4177835895051086406a9d3ad708503f77a5d9f373cedc"
+  },
+  {
+    "key": "photos/lacquer-box.e8e498ac5c2a.avif",
+    "contentType": "image/avif",
+    "bytes": 79384,
+    "sha256": "e8e498ac5c2a00477360b84c3b9bf5583adf4f81159652cad984b6962eb2bc5e"
+  },
+  {
+    "key": "photos/leaf-veins-640.e497b1007ca2.avif",
+    "contentType": "image/avif",
+    "bytes": 15607,
+    "sha256": "e497b1007ca27806d372cd766e4b0f2c1689b4d11193dcbedbf1175ce8a7eec8"
+  },
+  {
+    "key": "photos/leaf-veins.15141c2153a4.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 152273,
+    "sha256": "15141c2153a411fa89343f7a45832c770492df84582e1a992115852b69e1c211"
+  },
+  {
+    "key": "photos/leaf-veins.e91bfe36981f.avif",
+    "contentType": "image/avif",
+    "bytes": 75226,
+    "sha256": "e91bfe36981fb2bf0a7995e1e5bc81c99a5c7878745005ec3ffd8a39d7c6aa23"
+  },
+  {
+    "key": "photos/library-stacks-640.9198e7421216.avif",
+    "contentType": "image/avif",
+    "bytes": 36135,
+    "sha256": "9198e742121624f4944864f71fa7365999426e685c8a84046e28d8ecd3080c98"
+  },
+  {
+    "key": "photos/library-stacks.8f093044cbef.avif",
+    "contentType": "image/avif",
+    "bytes": 153813,
+    "sha256": "8f093044cbef0e49e9461df867d2fa27108e77e9f51ad24d11ab1fee306b23ff"
+  },
+  {
+    "key": "photos/library-stacks.9fbd3b21c9c0.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 333061,
+    "sha256": "9fbd3b21c9c082e2287811eb049afa389c1cace2c59aada811deba7de6c79588"
+  },
+  {
+    "key": "photos/mangrove-coast-aerial-640.57c4585cec81.avif",
+    "contentType": "image/avif",
+    "bytes": 31488,
+    "sha256": "57c4585cec811f34ee2037d94a912f87fd0e66052c91cd90764733611d45436f"
+  },
+  {
+    "key": "photos/mangrove-coast-aerial.20fd0fc950a0.avif",
+    "contentType": "image/avif",
+    "bytes": 210986,
+    "sha256": "20fd0fc950a0b73c713315913963ee95cd873f23d5dc8b5d802ba93d9db0271a"
+  },
+  {
+    "key": "photos/mangrove-coast-aerial.629ec1418b22.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 337669,
+    "sha256": "629ec1418b22a0ae6374f51d9d992805a8288c06cb7c27a85e66c5a1b2883c72"
+  },
+  {
+    "key": "photos/mown-rows-640.50d9c98c608b.avif",
+    "contentType": "image/avif",
+    "bytes": 33766,
+    "sha256": "50d9c98c608b9c9b23a74f4f988cb13fdb98000fcf8b0669872e85d16d0a8ddd"
+  },
+  {
+    "key": "photos/mown-rows.2e3f8ae9fcfb.avif",
+    "contentType": "image/avif",
+    "bytes": 223024,
+    "sha256": "2e3f8ae9fcfb770f2b1ae1f5307b0dd603f9d700f417976f4c48e631bb9d6db9"
+  },
+  {
+    "key": "photos/mown-rows.96ccb5d142e6.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 369871,
+    "sha256": "96ccb5d142e63985340c9c91606492f727e01265667c0e3a0ec8c5350304c750"
+  },
+  {
+    "key": "photos/old-laboratory-640.5551f646f568.avif",
+    "contentType": "image/avif",
+    "bytes": 18211,
+    "sha256": "5551f646f5682685a31416e156cec7ad1d837ccf1955dbd52f49a73c06849f19"
+  },
+  {
+    "key": "photos/old-laboratory.49cf31529f2d.avif",
+    "contentType": "image/avif",
+    "bytes": 88440,
+    "sha256": "49cf31529f2d9aa1c760167222b7fd02c711b44fa146ab00d56ae159dd5be6d7"
+  },
+  {
+    "key": "photos/old-laboratory.58ce3864069e.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 173342,
+    "sha256": "58ce3864069ecc43bafb91aeb382906393dc1cf78716e82ee5607c26f40acf38"
+  },
+  {
+    "key": "photos/optics-assembly-640.8991045cc713.avif",
+    "contentType": "image/avif",
+    "bytes": 13316,
+    "sha256": "8991045cc71310c877361bb16112c65ec82dc4514efe47d572efcb6c7692b2ee"
+  },
+  {
+    "key": "photos/optics-assembly.340b9af7ba5a.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 116065,
+    "sha256": "340b9af7ba5aa6be84b5f6c82f318ba9e4d4c8700e6450d4749dd945477fd042"
+  },
+  {
+    "key": "photos/optics-assembly.f51a0825f6fd.avif",
+    "contentType": "image/avif",
+    "bytes": 50980,
+    "sha256": "f51a0825f6fd298bb45633ecf17bacd0c013f6e1e5886f284d4904bd4ecc4db3"
+  },
+  {
+    "key": "photos/pasta-nest-640.695a16951ec6.avif",
+    "contentType": "image/avif",
+    "bytes": 7065,
+    "sha256": "695a16951ec63972c367b678eb48491db2e6aa48f206a04ad2bbe559f4179574"
+  },
+  {
+    "key": "photos/pasta-nest.789be8a9443f.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 77128,
+    "sha256": "789be8a9443fade67bf073940d1ec21221ef87cd36ff971238b74ae9c114da9c"
+  },
+  {
+    "key": "photos/pasta-nest.c01f70ebbff7.avif",
+    "contentType": "image/avif",
+    "bytes": 33717,
+    "sha256": "c01f70ebbff7c5faec2bef359c2b809008144e686447846e495399613e5ef4d6"
+  },
+  {
+    "key": "photos/plankton-swirl-640.789d5ddb2024.avif",
+    "contentType": "image/avif",
+    "bytes": 7701,
+    "sha256": "789d5ddb2024a9b069a9f7366f39991d6a5066e894d750e2ccc1424af66a0783"
+  },
+  {
+    "key": "photos/plankton-swirl.2db93c27d954.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 88911,
+    "sha256": "2db93c27d95473c53eec1e0ad390c1122d1fe2b7472c04156a749969c526620e"
+  },
+  {
+    "key": "photos/plankton-swirl.a7387c884ee9.avif",
+    "contentType": "image/avif",
+    "bytes": 49766,
+    "sha256": "a7387c884ee9dcb2f08c9a330a162d2ea7e103ebaf51b8e74df5605e90f5e831"
+  },
+  {
+    "key": "photos/pylons-in-fog-640.12e25a7aa830.avif",
+    "contentType": "image/avif",
+    "bytes": 5366,
+    "sha256": "12e25a7aa830b57812798cdd66f557986b2e874938b28356038e9947f9c7185b"
+  },
+  {
+    "key": "photos/pylons-in-fog.7870bd5a1348.avif",
+    "contentType": "image/avif",
+    "bytes": 19904,
+    "sha256": "7870bd5a134899abd68f167296f8b26a1b1ec2838dc988773896f0096ef12449"
+  },
+  {
+    "key": "photos/pylons-in-fog.9d0bb0e4e01a.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 51521,
+    "sha256": "9d0bb0e4e01a8c05ba32805aa21605f7975096989f0829c412a760a30cc12b6c"
+  },
+  {
+    "key": "photos/reading-room-640.d7022729458a.avif",
+    "contentType": "image/avif",
+    "bytes": 28405,
+    "sha256": "d7022729458a6c77c783b6af455e284b95bd2fb1effa43a912b7167d793fdefd"
+  },
+  {
+    "key": "photos/reading-room.741d78d5c390.avif",
+    "contentType": "image/avif",
+    "bytes": 119383,
+    "sha256": "741d78d5c390c18b6bb1bcc40fe457c5f7c7e455104347f39ed39169588c21f6"
+  },
+  {
+    "key": "photos/reading-room.e2e3c509996e.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 299316,
+    "sha256": "e2e3c509996e0fc469cf4f35e29621bf84f35b111c9ca921605285b6d7d29e16"
+  },
+  {
+    "key": "photos/red-dunes-640.8d82c506c39c.avif",
+    "contentType": "image/avif",
+    "bytes": 11851,
+    "sha256": "8d82c506c39ccc6b8e1cc74eb84168f45eecaaeeff267322ac648c764c42125e"
+  },
+  {
+    "key": "photos/red-dunes.ce6874f205c4.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 139055,
+    "sha256": "ce6874f205c45e7791f8cae6507eac14962e901d541af54bd094ee77f839543c"
+  },
+  {
+    "key": "photos/red-dunes.e2fe07c49736.avif",
+    "contentType": "image/avif",
+    "bytes": 76790,
+    "sha256": "e2fe07c49736ac8a234b5304b4bcaa098f587c7c0e10a2425641b8fbcf32c854"
+  },
+  {
+    "key": "photos/river-lights-from-orbit-640.b32484c5c950.avif",
+    "contentType": "image/avif",
+    "bytes": 11236,
+    "sha256": "b32484c5c9503f2f7b3175b970f130f5b6bb8fe8e170887036db884e4ed824c7"
+  },
+  {
+    "key": "photos/river-lights-from-orbit.4200d39f030f.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 98129,
+    "sha256": "4200d39f030f78c38519b4cfdcfc1de2a3b8a223391c2e83211330f603c7d940"
+  },
+  {
+    "key": "photos/river-lights-from-orbit.766a72a05c11.avif",
+    "contentType": "image/avif",
+    "bytes": 57313,
+    "sha256": "766a72a05c11b4d9caa1a48902ffad053a1f40551e52ba4617f08d6575c6850f"
+  },
+  {
+    "key": "photos/scaffolding-640.3001ac8796e3.avif",
+    "contentType": "image/avif",
+    "bytes": 18932,
+    "sha256": "3001ac8796e37875c0a5ace6a3ad5dbcfc796cd46fd62cfb98a6fdc61a78492e"
+  },
+  {
+    "key": "photos/scaffolding.1ec6910edb64.avif",
+    "contentType": "image/avif",
+    "bytes": 84816,
+    "sha256": "1ec6910edb644cc2a6f485f49603cedbd026adfe531c5e3188419cddd5cab461"
+  },
+  {
+    "key": "photos/scaffolding.70d58ed47342.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 174786,
+    "sha256": "70d58ed473421c50ba1d78522c4393780d7850f8f605d59932c249834237b3fb"
+  },
+  {
+    "key": "photos/sea-and-sky-640.cd9e86e4d9fe.avif",
+    "contentType": "image/avif",
+    "bytes": 5516,
+    "sha256": "cd9e86e4d9fe1a7afbd544cf34d70edaeb1d1e5a15f865c9d3cda0377c87c596"
+  },
+  {
+    "key": "photos/sea-and-sky.1e74bcd7fec1.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 60351,
+    "sha256": "1e74bcd7fec145ef1befde36433cd6da3963f16fa2ca84c5b3b8857bb14f0a75"
+  },
+  {
+    "key": "photos/sea-and-sky.47de7f3ea847.avif",
+    "contentType": "image/avif",
+    "bytes": 31564,
+    "sha256": "47de7f3ea84737941452ff9960fa5a03d922e3bae6973f75cf53661c5371a313"
+  },
+  {
+    "key": "photos/shore-in-fog-640.e27d8dd8e726.avif",
+    "contentType": "image/avif",
+    "bytes": 13914,
+    "sha256": "e27d8dd8e726f037cc725b9d05714ec491c880e237227711c23c71a221c1409d"
+  },
+  {
+    "key": "photos/shore-in-fog.8126a877bfb7.avif",
+    "contentType": "image/avif",
+    "bytes": 120529,
+    "sha256": "8126a877bfb77b12c5887cf243b617bb4c89ae31d215b66c724d80e34ae49fc3"
+  },
+  {
+    "key": "photos/shore-in-fog.874a2e2054e9.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 196526,
+    "sha256": "874a2e2054e9d0e2ef67f46a8c0f69e956e7b26b7d9517d18c92e003cdea4eef"
+  },
+  {
+    "key": "photos/snow-and-spruce-640.b1b2cecc96aa.avif",
+    "contentType": "image/avif",
+    "bytes": 16873,
+    "sha256": "b1b2cecc96aac717640a0672f348f8eabba30e9c0a593964476d641e9542bb0b"
+  },
+  {
+    "key": "photos/snow-and-spruce.13fda228552e.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 219688,
+    "sha256": "13fda228552e2ac1f766facad6b9f58545ef355f73b70adea187ec6dfd063f2f"
+  },
+  {
+    "key": "photos/snow-and-spruce.72ff9f367d74.avif",
+    "contentType": "image/avif",
+    "bytes": 137038,
+    "sha256": "72ff9f367d74cd96ad7da48d53471c3e2a0972d594b06c401451e8d762c1042e"
+  },
+  {
+    "key": "photos/snow-ridge-640.f5b3ab925e6f.avif",
+    "contentType": "image/avif",
+    "bytes": 12026,
+    "sha256": "f5b3ab925e6f22d95c4007ebf989ffba52148c3b68f3f7d883b14642436cae2f"
+  },
+  {
+    "key": "photos/snow-ridge.29f7953e0dcb.avif",
+    "contentType": "image/avif",
+    "bytes": 58675,
+    "sha256": "29f7953e0dcb74b46822b932e6374b423ed5800cc7b9337e8bfd6c48f7765c33"
+  },
+  {
+    "key": "photos/snow-ridge.c35e96c84a20.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 112260,
+    "sha256": "c35e96c84a20dce70fba810bf21dd2b1096f3347eadf90f4c68276378ab3c74f"
+  },
+  {
+    "key": "photos/sowing-by-hand-640.96562be3eda5.avif",
+    "contentType": "image/avif",
+    "bytes": 27288,
+    "sha256": "96562be3eda53be7ee748f2fe5eb459f552e1fc6006486fed350a38842541630"
+  },
+  {
+    "key": "photos/sowing-by-hand.40d5e664275b.avif",
+    "contentType": "image/avif",
+    "bytes": 169572,
+    "sha256": "40d5e664275b503ee4673d0f45ba959c62e4def075348324ddbc9fa986230ef2"
+  },
+  {
+    "key": "photos/sowing-by-hand.42c48dd9a1ba.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 266357,
+    "sha256": "42c48dd9a1ba45e22d9f5c635b7abdc60fcbaa6f73cfe44ffd29063e7f1fba2f"
+  },
+  {
+    "key": "photos/storm-over-meadow-640.b166568eb821.avif",
+    "contentType": "image/avif",
+    "bytes": 16577,
+    "sha256": "b166568eb821092952e8ed0fa206709ac89dafac57c44d72ab70cdc2a5054c19"
+  },
+  {
+    "key": "photos/storm-over-meadow.997867b88620.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 204197,
+    "sha256": "997867b88620c37cbb26a7b518cdba21a1845c41792c2ab3d39113d3b693cab2"
+  },
+  {
+    "key": "photos/storm-over-meadow.cd86e953b2f2.avif",
+    "contentType": "image/avif",
+    "bytes": 114949,
+    "sha256": "cd86e953b2f29bb985d194e02720a9124faa8d810d27bdaed49d5f619f23507e"
+  },
+  {
+    "key": "photos/stove-embers-640.b739c8b28ae1.avif",
+    "contentType": "image/avif",
+    "bytes": 14038,
+    "sha256": "b739c8b28ae1c253dcb04e8a7d6b138fe83c884102f27f4405ff87e928c65558"
+  },
+  {
+    "key": "photos/stove-embers.129e4253e357.avif",
+    "contentType": "image/avif",
+    "bytes": 59937,
+    "sha256": "129e4253e35757d8cb2abce9c74487366c10f5bb35eed64abe56ed72979f9be5"
+  },
+  {
+    "key": "photos/stove-embers.7afa350a155e.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 123463,
+    "sha256": "7afa350a155e1e382bd6d6cf5997e16f1c0efa9bb8ffb065a0711c0de9ebcd0d"
+  },
+  {
+    "key": "photos/stubble-close-up-640.b478125f2925.avif",
+    "contentType": "image/avif",
+    "bytes": 22893,
+    "sha256": "b478125f2925727a06eb347dcddb23c96073259913a25532ee388a37a6e3d730"
+  },
+  {
+    "key": "photos/stubble-close-up.4d83d7190fc7.avif",
+    "contentType": "image/avif",
+    "bytes": 91007,
+    "sha256": "4d83d7190fc78e6dee3a0b8872ee49ecd4f89b960939a13a6de827930ab5f675"
+  },
+  {
+    "key": "photos/stubble-close-up.f45f229c49fd.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 207130,
+    "sha256": "f45f229c49fd7dbd064a1fd08395322ef426b7caae3f529737c4b5fc97fb9250"
+  },
+  {
+    "key": "photos/suburb-waterways-aerial-640.2180b0e87972.avif",
+    "contentType": "image/avif",
+    "bytes": 30158,
+    "sha256": "2180b0e8797269cd322b6228356e8e38ddf60d09777929e94b9dc59f5ada3b21"
+  },
+  {
+    "key": "photos/suburb-waterways-aerial.6c267b92ec1c.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 282247,
+    "sha256": "6c267b92ec1cc7125788c0c84a52d2b51764969466afe3f5b3de2c65fafa7880"
+  },
+  {
+    "key": "photos/suburb-waterways-aerial.9d00a8534f26.avif",
+    "contentType": "image/avif",
+    "bytes": 174057,
+    "sha256": "9d00a8534f26d15101c9e9a05bca9452e720270f555a94c4c87fe8855513f056"
+  },
+  {
+    "key": "photos/tiled-roof-gate-640.e02aff8c3e4e.avif",
+    "contentType": "image/avif",
+    "bytes": 31751,
+    "sha256": "e02aff8c3e4e2067010ecbc43741eca178fa2051fb5f6eaf00cda2342e5d7b07"
+  },
+  {
+    "key": "photos/tiled-roof-gate.1af70f892d32.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 384270,
+    "sha256": "1af70f892d326a6c31e22366789e970e224b03bfbbbee0108ceeccc8f9a4ac0a"
+  },
+  {
+    "key": "photos/tiled-roof-gate.8dc7322014f2.avif",
+    "contentType": "image/avif",
+    "bytes": 205200,
+    "sha256": "8dc7322014f27dab85f87853c707a3376524319dbf20337b6a38bb71a3cb1bc7"
+  },
+  {
+    "key": "photos/timber-frame-aerial-640.cd1096cebf3b.avif",
+    "contentType": "image/avif",
+    "bytes": 59859,
+    "sha256": "cd1096cebf3bcd2bf6844a9ffca9aa9207c9433626c1da13002913cd033bdcbf"
+  },
+  {
+    "key": "photos/timber-frame-aerial.1d3151029a24.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 576839,
+    "sha256": "1d3151029a24e88dd0862b94b93995044efed3447f7625c01b8756f61a57ab32"
+  },
+  {
+    "key": "photos/timber-frame-aerial.7d9d1ba25dc4.avif",
+    "contentType": "image/avif",
+    "bytes": 332978,
+    "sha256": "7d9d1ba25dc48dfbe8a3406bdbcc5fbb571c912136633e19f4887e03d21195bb"
+  },
+  {
+    "key": "photos/warp-weighted-loom-640.4ee9464a19ec.avif",
+    "contentType": "image/avif",
+    "bytes": 18143,
+    "sha256": "4ee9464a19ecccbd176a95d8ccc582b38a920a6371085281002c84f1a8d6fbcb"
+  },
+  {
+    "key": "photos/warp-weighted-loom.9534ac27fdbc.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 240131,
+    "sha256": "9534ac27fdbc861f20fe1e761587d16a1b624b8c078155b12348ba71d2b15f91"
+  },
+  {
+    "key": "photos/warp-weighted-loom.e683a8252cd8.avif",
+    "contentType": "image/avif",
+    "bytes": 116918,
+    "sha256": "e683a8252cd8ad192024216e0a73140bf84e6dcddc8df3cb097d587c356dda4a"
+  },
+  {
+    "key": "photos/wharf-shed-640.eadc31966075.avif",
+    "contentType": "image/avif",
+    "bytes": 20784,
+    "sha256": "eadc31966075e735359b72cca39e21f418f6f5d8fe2e0d12406f9c4b309a2467"
+  },
+  {
+    "key": "photos/wharf-shed.1125a41cd4ba.avif",
+    "contentType": "image/avif",
+    "bytes": 120779,
+    "sha256": "1125a41cd4ba1ebaa029f458b2690983925a982e9a5fac7ff7ce00ec05f3a6af"
+  },
+  {
+    "key": "photos/wharf-shed.51e68afbf2cf.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 258891,
+    "sha256": "51e68afbf2cffb834aa3b692cd8a8ff309fd7ecb3cff418ac7ed3c629f5bd56d"
+  },
+  {
+    "key": "photos/wheat-hills-640.a83ddad8db0d.avif",
+    "contentType": "image/avif",
+    "bytes": 34443,
+    "sha256": "a83ddad8db0d71f63988f8ea8af3538782da50f81458cb76842cfce6a67f0d4d"
+  },
+  {
+    "key": "photos/wheat-hills.1abf22873fa0.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 371869,
+    "sha256": "1abf22873fa09d8201d8b8ddbcd64fa43fbef9e01e811bc7120b803a5af19a9c"
+  },
+  {
+    "key": "photos/wheat-hills.bd922ca378ec.avif",
+    "contentType": "image/avif",
+    "bytes": 225396,
+    "sha256": "bd922ca378ec9e05d27b88ee2332afef8cd2a368dc62ca01e4cf0007c29236fd"
+  },
+  {
+    "key": "photos/worn-stone-stairs-640.cca86e9c575c.avif",
+    "contentType": "image/avif",
+    "bytes": 16542,
+    "sha256": "cca86e9c575c493108f5cf6fbfcee0e8dacef21dc75f9235a7c9fdbdcf11f8f7"
+  },
+  {
+    "key": "photos/worn-stone-stairs.4959a3afd1c3.avif",
+    "contentType": "image/avif",
+    "bytes": 116024,
+    "sha256": "4959a3afd1c3f47ed9616595670911ee62110ca9cdefeffe998a0d22d2f2dc33"
+  },
+  {
+    "key": "photos/worn-stone-stairs.facfba0d2892.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 213898,
+    "sha256": "facfba0d28926ad40e861f4d8b7313ad6894780bdbc99b548f839be84cabb11a"
+  },
+  {
+    "key": "photos/woven-basket-640.3ecdc90a2a5d.avif",
+    "contentType": "image/avif",
+    "bytes": 9593,
+    "sha256": "3ecdc90a2a5d3be629b301bda62bf3eaf0c601e467f550ac02d6e1bbaf358f22"
+  },
+  {
+    "key": "photos/woven-basket.56908b2642a8.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 101862,
+    "sha256": "56908b2642a8c7309286e74fde9ef8234253ffb459c839efd39649a404227b7d"
+  },
+  {
+    "key": "photos/woven-basket.67b308d38763.avif",
+    "contentType": "image/avif",
+    "bytes": 40750,
+    "sha256": "67b308d38763ac0c95a2fcecf6a7fa8127aee11c58f4ae3322500f5df9da83ad"
+  },
+  {
+    "key": "photos/yellow-leaf-640.666cfce224d9.avif",
+    "contentType": "image/avif",
+    "bytes": 21732,
+    "sha256": "666cfce224d9199b563acfdc65d2d8d6dc292972bc4be35daaaf306b43a48f93"
+  },
+  {
+    "key": "photos/yellow-leaf.31e9ea68dc64.avif",
+    "contentType": "image/avif",
+    "bytes": 104694,
+    "sha256": "31e9ea68dc646180fcba8acc81ab6b5d3fcc1732706f8fb825e8ec848b1a32bd"
+  },
+  {
+    "key": "photos/yellow-leaf.ecf9255eaca8.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 191338,
+    "sha256": "ecf9255eaca8afecfbbccd3af7900f4fe05e428f60f5e4d72c5fe2ef02b5bbda"
+  }
+]

@@ -1,0 +1,44 @@
+---
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { GraphicDetail } from "@/components/graphics-browser";
+import { SITE_URL } from "@/lib/reference-data";
+import { getGraphicSnippet, GRAPHIC_SOURCE } from "@/lib/stock";
+import { graphicKindLabels, stockGraphics, stockGraphicsScheme, type StockGraphic } from "@/lib/stock-items";
+import { artworkSchemes } from "@/src/page-parts/graphics";
+
+export function getStaticPaths() {
+  return stockGraphics.map((graphic) => ({ params: { id: graphic.id }, props: { graphic } }));
+}
+
+const { graphic } = Astro.props as { graphic: StockGraphic };
+const background = graphic.kind === "background";
+const what = background ? "Free Slide Background" : "Free SVG Design";
+const metadata: PageMetadata = {
+  title: `${graphic.name} | ${what}`,
+  description: `${graphic.description} Free SVG (CC0) in the colors of any OPF color scheme.`,
+  alternates: { canonical: `/graphics/${graphic.id}` },
+  openGraph: { title: `${graphic.name} | ${what}`, description: graphic.description, url: `${SITE_URL}/graphics/${graphic.id}`, type: "website" },
+};
+---
+
+<Base metadata={metadata}>
+  <Header client:load />
+  <main class="py-8">
+    <div class="wrap">
+      <Breadcrumb parent={background ? { href: "/backgrounds", label: "Backgrounds" } : { href: "/graphics", label: "Graphics" }} current={graphic.name} />
+      <div class="mx-auto max-w-4xl">
+        <header class="mb-8">
+          <p class="mb-2 text-sm uppercase tracking-widest text-accent">{graphicKindLabels[graphic.kind]}</p>
+          <h1 class="mb-4 text-balance font-display text-4xl text-foreground md:text-5xl">{graphic.name}</h1>
+          <p class="text-lg leading-relaxed text-muted-foreground">{graphic.description} Free to use (CC0), no credit needed.</p>
+        </header>
+        <GraphicDetail client:load graphic={graphic} schemes={artworkSchemes} initialScheme={stockGraphicsScheme} snippet={getGraphicSnippet(graphic)} source={GRAPHIC_SOURCE} />
+      </div>
+    </div>
+  </main>
+  <Footer />
+</Base>

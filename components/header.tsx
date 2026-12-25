@@ -12,6 +12,9 @@ const groups = {
     ["Narratives", "/narratives"], ["Charts", "/charts"], ["Diagrams", "/diagrams"],
     ["Icons", "/icons"], ["Shapes", "/shapes"],
   ],
+  Stock: [
+    ["Photos", "/photos"], ["Graphics", "/graphics"], ["Backgrounds", "/backgrounds"],
+  ],
   Tools: [
     ["Editor", "/editor"], ["OPF Spec", "/spec"], ["Docs", "/docs"],
   ],

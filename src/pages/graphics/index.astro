@@ -1,0 +1,38 @@
+---
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { GraphicsBrowser } from "@/components/graphics-browser";
+import { SITE_URL } from "@/lib/reference-data";
+import { stockGraphics, stockGraphicsScheme } from "@/lib/stock-items";
+import { artworkSchemes } from "@/src/page-parts/graphics";
+
+const graphics = stockGraphics.filter((graphic) => graphic.kind !== "background");
+const metadata: PageMetadata = {
+  title: "Graphics | Free SVG Designs for Slides",
+  description: `${graphics.length} free SVG designs for slides: corners, dividers, accents and small pictures. Pick a color scheme, then download the SVG or copy it as OPF.`,
+  keywords: ["free SVG designs", "slide graphics", "presentation graphics", "PowerPoint SVG", "slide dividers"],
+  alternates: { canonical: "/graphics" },
+  openGraph: { title: "Graphics | Free SVG Designs for Slides", description: "Free SVG designs in the colors of your deck.", url: `${SITE_URL}/graphics`, type: "website" },
+};
+---
+
+<Base metadata={metadata}>
+  <Header client:load />
+  <main class="py-8">
+    <div class="wrap">
+      <div class="mb-10 max-w-3xl">
+        <h1 class="catalog-title">Graphics</h1>
+        <p class="text-lg leading-relaxed text-muted-foreground">
+          Small SVG designs to finish a slide. Pick your color scheme and every design follows. Free to use (CC0), no credit needed.
+        </p>
+      </div>
+      <GraphicsBrowser client:load graphics={graphics} schemes={artworkSchemes} initialScheme={stockGraphicsScheme} />
+      <p class="text-sm text-muted-foreground">
+        Need a full-slide picture? See the <a href="/backgrounds#ready-made" class="text-accent underline-offset-4 hover:underline">ready-made backgrounds</a>.
+      </p>
+    </div>
+  </main>
+  <Footer />
+</Base>

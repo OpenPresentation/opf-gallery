@@ -38,7 +38,7 @@
   max-height: calc(100dvh - 65px); overflow-y: auto; overscroll-behavior: contain;
   box-shadow: 0 16px 24px -20px rgb(19 19 42 / .25);
 }
-.browse-menu .wrap { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; padding-block: 24px; }
+.browse-menu .wrap { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; padding-block: 24px; }
 .browse-menu .compact-collection { display: none; }
 .browse-menu strong { display: block; margin-bottom: 6px; font-size: 14px; color: var(--ink-600); }
 .header-right { margin-left: auto; flex: none; }

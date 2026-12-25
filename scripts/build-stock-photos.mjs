@@ -1,0 +1,62 @@
+// Prepare the stock photos of /photos from the photo set of OpenPresentation/opf (packages/photos).
+//
+//   node scripts/build-stock-photos.mjs --from ../opf/packages/photos
+//
+// Each photo is published under /media/photos/ in three files with a content hash in the name: the original JPEG,
+// byte for byte (1600 px, what PowerPoint reads), an AVIF of the same size for the web, and a 640 px AVIF thumbnail.
+// Writes data/photos.json and the photo entries of media/stock.json; scripts/check-media-urls.mjs verifies the files.
+import { createHash } from "node:crypto";
+import fs from "node:fs/promises";
+import { availableParallelism } from "node:os";
+import path from "node:path";
+import sharp from "sharp";
+import { writeStockEntries } from "./stock-media.mjs";
+
+const root = path.resolve(import.meta.dirname, "..");
+const at = process.argv.indexOf("--from");
+if (at < 0 || !process.argv[at + 1]) throw new Error("Usage: node scripts/build-stock-photos.mjs --from <packages/photos of OpenPresentation/opf>");
+const from = path.resolve(process.argv[at + 1]);
+const outDir = path.join(root, "public/media/photos");
+const digest = (bytes) => createHash("sha256").update(bytes).digest("hex");
+
+/** A record id as a short title: "sea-and-sky" is "Sea and sky". */
+const label = (id) => id.charAt(0).toUpperCase() + id.slice(1).replaceAll("-", " ");
+
+const source = JSON.parse(await fs.readFile(path.join(from, "photos.manifest.json"), "utf8"));
+await fs.rm(outDir, { recursive: true, force: true });
+await fs.mkdir(outDir, { recursive: true });
+const entries = [];
+const items = [];
+
+async function prepare(photo, at) {
+  if (!["CC0-1.0", "public-domain"].includes(photo.license)) throw new Error(`${photo.id}: license ${photo.license} is not allowed`);
+  const jpeg = await fs.readFile(path.join(from, photo.file));
+  if (digest(jpeg) !== photo.sha256) throw new Error(`${photo.id}: the JPEG differs from its record`);
+  const files = {};
+  for (const [name, extension, contentType, bytes] of [
+    ["jpeg", "jpg", "image/jpeg", jpeg],
+    ["avif", "avif", "image/avif", await sharp(jpeg).avif({ quality: 50, effort: 5 }).toBuffer()],
+    ["thumbnail", "avif", "image/avif", await sharp(jpeg).resize(640, 640, { fit: "inside" }).avif({ quality: 50, effort: 5 }).toBuffer()],
+  ]) {
+    const sha256 = digest(bytes);
+    const key = `photos/${photo.id}${name === "thumbnail" ? "-640" : ""}.${sha256.slice(0, 12)}.${extension}`;
+    await fs.writeFile(path.join(root, "public/media", key), bytes);
+    entries.push({ key, contentType, bytes: bytes.length, sha256 });
+    files[name] = { key, bytes: bytes.length };
+  }
+  const { id, group, mood, uses, titleSpace, focal, alt, width, height, title, author, page, license, licenseBasis, evidence, checked, edits } = photo;
+  items[at] = {
+    id, name: label(id), description: alt, tags: [group, mood, ...uses], group, mood, uses, titleSpace, focal, width, height, files,
+    license, licenseBasis, evidence, checked, author, sourceTitle: title, sourceName: photo.source, sourcePage: page, edits: edits ?? [],
+  };
+}
+
+// AVIF encoding is slow, so several photos are prepared at a time.
+const queue = [...source.photos.entries()];
+await Promise.all(Array.from({ length: availableParallelism() }, async () => {
+  for (let next = queue.shift(); next; next = queue.shift()) await prepare(next[1], next[0]);
+}));
+
+await writeStockEntries("photos", entries);
+await fs.writeFile(path.join(root, "data/photos.json"), `${JSON.stringify({ category: "photos", source: "packages/photos of OpenPresentation/opf", items }, null, 2)}\n`);
+console.log(`Prepared ${items.length} photos in ${entries.length} files.`);

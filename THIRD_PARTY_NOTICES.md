@@ -17,6 +17,11 @@ The build materializes the editor's HarfBuzz WebAssembly binaries from the versi
 - Gallery preview fonts have a combined notice listing upstream releases, copyright holders and license text by family. The checked-in upstream fonts also include their original notices beside each family. The chart PNG renderer uses Intos from the pinned OPF renderer. [Preview font notices](public/preview-fonts/LICENSES.txt) · [Upstream fonts](fonts/upstream) · [Intos attribution](public/licenses/intos-notice.md) · [Intos license](public/licenses/intos-ofl.txt)
 - The editor records copyright and license text for its embedded and base fonts. Its lazy and script font manifests specify the upstream packages and hashes used by the build. The build distributes their licenses in `/opf-editor/fonts/LICENSES.txt` and `/opf-editor/script-fonts/LICENSES.txt`. [Base fonts](public/opf-editor/base-fonts.json) · [Embedded fonts](public/opf-editor/fonts.json) · [Lazy font manifest](public/opf-editor/lazy-fonts.json) · [Script font manifest](public/opf-editor/script-fonts.json)
 
+## Stock photos and graphics
+
+- The photos of `/photos` come from the photo set of OpenPresentation/opf. They are not under this project's MIT license: each is dedicated to the public domain with CC0 1.0 or is a work of the United States federal government. `data/photos.json` records the author, source page, license evidence and edits of each one. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [Photo records](data/photos.json)
+- The SVG graphics and backgrounds are original drawings of this project, dedicated to CC0 1.0. [Drawing source](scripts/stock-artwork.mjs)
+
 ## Site assets and runtime
 
 - The site uses Lucide React for interface icons and Simple Icons for brand marks. Trademarks belong to their respective owners. [Lucide React notices](public/licenses/lucide-react.txt) · [Simple Icons notice](public/licenses/simple-icons.md)
