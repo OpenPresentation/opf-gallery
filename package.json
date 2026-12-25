@@ -126,7 +126,7 @@
     "remark": "^15.0.1",
     "remark-gfm": "^4.0.1",
     "remark-html": "^16.0.1",
-    "satori": "0.29.0",
+    "satori": "0.67.1",
     "simple-icons": "16.31.0",
     "tailwind-merge": "^3.7.1"
   },
