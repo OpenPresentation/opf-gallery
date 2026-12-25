@@ -2,14 +2,14 @@ import logo from "@/public/brand/logo.svg?raw";
 import { IS_DEFAULT_SITE, galleryBrand as site } from "@/lib/gallery-site.mjs";
 // Ported from app/api/og/route.tsx (D-59): the 1200x630 social card of a page, drawn per query string
 // (`title`, `eyebrow`, `description`), so it is rendered by the Worker on request. next/og drew it with satori, resvg
-// and its bundled Geist Regular. This is the same pipeline at the versions next/og 16 bundled (satori 0.29.0 through
-// satori/standalone and @resvg/resvg-wasm 2.4.1; both WASM modules byte-identical and uploaded with the Worker) and the
-// Geist Regular face from @fontsource/geist (OFL-1.1). The face only rasterizes the PNG; it is never served as a font.
+// and its bundled Geist Regular. This is the same pipeline (satori through satori/standalone and @resvg/resvg-wasm 2.4.1;
+// both WASM modules are uploaded with the Worker) and the Geist Regular face from @fontsource/geist (OFL-1.1). The face only
+// rasterizes the PNG; it is never served as a font. It is the one weight, so no style asks for bold: satori would fake it.
 import type { APIRoute } from "astro";
 import { initWasm, Resvg } from "@resvg/resvg-wasm";
 import resvgWasm from "@resvg/resvg-wasm/index_bg.wasm?module";
 import satori, { init as initSatori } from "satori/standalone";
-import yogaWasm from "satori/yoga.wasm?module";
+import layoutWasm from "satori/layout.wasm?module";
 import geistRegular from "@fontsource/geist/files/geist-latin-400-normal.woff?inline";
 
 export const prerender = false;
@@ -36,7 +36,7 @@ const el = (type: string, style: Style, ...children: (Node | string | null)[]): 
 let ready: Promise<ArrayBuffer> | undefined;
 function setup() {
   ready ??= (async () => {
-    await Promise.all([initSatori(yogaWasm as WebAssembly.Module), initWasm(resvgWasm as WebAssembly.Module)]);
+    await Promise.all([initSatori(layoutWasm as WebAssembly.Module), initWasm(resvgWasm as WebAssembly.Module)]);
     const base64 = (geistRegular as string).slice((geistRegular as string).indexOf(",") + 1);
     return Uint8Array.from(atob(base64), (char) => char.charCodeAt(0)).buffer;
   })();
@@ -52,6 +52,7 @@ export function card(title: string, eyebrow: string, description: string): Node 
       display: "flex",
       flexDirection: "column",
       justifyContent: "space-between",
+      boxSizing: "border-box",
       padding: "72px 80px",
       backgroundColor: "#fafaff",
       backgroundImage:
@@ -61,14 +62,14 @@ export function card(title: string, eyebrow: string, description: string): Node 
     },
     IS_DEFAULT_SITE
       ? { type: "img", props: { src: "data:image/svg+xml;base64," + btoa(logo), style: { width: 219, height: 48 } } }
-      : el("div", { fontSize: 32, fontWeight: 700, letterSpacing: -0.5 }, site.name),
+      : el("div", { fontSize: 32, letterSpacing: -0.5 }, site.name),
     el(
       "div",
       { display: "flex", flexDirection: "column", gap: 24, maxWidth: 980 },
       eyebrow
-        ? el("div", { fontSize: 26, fontWeight: 600, letterSpacing: 5, textTransform: "uppercase", color: "#7c5dfa" }, eyebrow)
+        ? el("div", { fontSize: 26, letterSpacing: 5, textTransform: "uppercase", color: "#7c5dfa" }, eyebrow)
         : null,
-      el("div", { fontSize: title.length > 36 ? 64 : 84, fontWeight: 700, letterSpacing: -2, lineHeight: 1.05 }, title),
+      el("div", { fontSize: title.length > 36 ? 64 : 84, letterSpacing: -2, lineHeight: 1.05 }, title),
       description ? el("div", { fontSize: 30, lineHeight: 1.4, color: "#5b5870" }, description) : null,
     ),
     el(

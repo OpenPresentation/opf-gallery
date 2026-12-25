@@ -4,7 +4,7 @@
   "contract": "opf-gallery-font-replacements/v1",
   "source": {
     "repository": "https://github.com/OpenPresentation/opf",
-    "commit": "2c7d61f936542c68e73139414406d89ee63b3e21",
+    "commit": "da8489bdea72ef4166594f43a6c1283d3f39d6a6",
     "policy": {
       "path": "spec/reference/font-policy.json",
       "sha256": "68d0f35f4897639d96fa42a1011449c855232351400057b3be2edfce86b739b6",

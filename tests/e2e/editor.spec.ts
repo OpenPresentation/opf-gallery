@@ -198,19 +198,19 @@ test('author, preview, edit and undo, export OPF and editable PowerPoint, then r
   const {fromPptx}=await import('@openpresentation/opf-pptx');
   const {createRequire}=await import('node:module');
   const require=createRequire(`${process.cwd()}/package.json`);
-  // opf-pptx 0.13 depends on @node-projects/jszip (same API) instead of jszip.
+  // Read the package with the zip library the installed opf-pptx depends on.
   const pptxRequire=createRequire(require.resolve('@openpresentation/opf-pptx'));
-  const JSZip=(()=>{try{return pptxRequire('@node-projects/jszip').default}catch{return pptxRequire('jszip')}})();
-  const archive=await JSZip.loadAsync(bytes);
+  const {strFromU8,unzipSync}=pptxRequire('fflate');
+  const files:Record<string,Uint8Array>=unzipSync(bytes);
   const {XMLParser}=pptxRequire('fast-xml-parser');
   const parser=new XMLParser({ignoreAttributes:false,attributeNamePrefix:''});
-  const masters=Object.keys(archive.files).filter(path=>/^ppt\/slideMasters\/slideMaster\d+\.xml$/.test(path));
+  const masters=Object.keys(files).filter(path=>/^ppt\/slideMasters\/slideMaster\d+\.xml$/.test(path));
   expect(masters.length).toBeGreaterThan(0);
-  for(const path of masters)expect(parser.parse(await archive.file(path).async('string'))['p:sldMaster']['p:cSld'].name).toBe('pptx.gallery');
-  expect(parser.parse(await archive.file('ppt/theme/theme1.xml').async('string'))['a:theme'].name).toBe(defaultCatalog.themes.classic.name);
-  expect(await archive.file('docProps/core.xml').async('string')).toContain(deck.name);
+  for(const path of masters)expect(parser.parse(strFromU8(files[path]))['p:sldMaster']['p:cSld'].name).toBe('pptx.gallery');
+  expect(parser.parse(strFromU8(files['ppt/theme/theme1.xml']))['a:theme'].name).toBe(defaultCatalog.themes.classic.name);
+  expect(strFromU8(files['docProps/core.xml'])).toContain(deck.name);
   await writeFile(test.info().outputPath('registry-editor-0201.pptx'),bytes);
-  const slideXml=await archive.file('ppt/slides/slide1.xml').async('string');
+  const slideXml=strFromU8(files['ppt/slides/slide1.xml']);
   expect(slideXml).toContain('Reviewed in the browser');
   expect(slideXml).toContain('<a:tbl>');
   expect(slideXml).toContain('gridSpan="2"');

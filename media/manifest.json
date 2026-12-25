@@ -48,34 +48,34 @@
     "field": "src"
   },
   {
-    "key": "chart-previews/area.c3e98dfd37c6.svg",
+    "key": "chart-previews/area.f013582bf104.svg",
     "contentType": "image/svg+xml",
     "bytes": 5895,
-    "sha256": "c3e98dfd37c6f36fbd8dee07145bca5d9ecce148d0dadcade6e9e94c1666cd5c",
+    "sha256": "f013582bf1045993241af299bbdb709163440941f9ff557646e35d3fc0a6659d",
     "chartId": "area",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/area.1f51169fb886.png",
+    "key": "chart-previews/area.1691a46313d3.png",
     "contentType": "image/png",
-    "bytes": 15673,
-    "sha256": "1f51169fb8867394efd60d1b88277353cc36b79a30bec2ea66b4cf8d94e985b9",
+    "bytes": 15664,
+    "sha256": "1691a46313d3e558e88f1d5d60e4d7092de5bbf8894b7cda8769dc4d156d75bd",
     "chartId": "area",
     "field": "src"
   },
   {
-    "key": "chart-previews/bar.f17bbacb02cd.svg",
+    "key": "chart-previews/bar.049e011910bb.svg",
     "contentType": "image/svg+xml",
     "bytes": 3884,
-    "sha256": "f17bbacb02cda4480fedb5f537af1274319615dc9994b2e7d0bbeaa2463c6f0f",
+    "sha256": "049e011910bb0beadcfad312af3859322b388ac8de316a6113fc9c93e663eb22",
     "chartId": "bar",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/bar.9b76a8e8cc9e.png",
+    "key": "chart-previews/bar.da26e9138c12.png",
     "contentType": "image/png",
-    "bytes": 10539,
-    "sha256": "9b76a8e8cc9ed6feb4aebeef6f21203e0ec979e4c36a1aa9bbb6bab7fd13a777",
+    "bytes": 10648,
+    "sha256": "da26e9138c12bcf409d9f8f31036a258bf7e75e0d7933f995f167ecc9580b5bd",
     "chartId": "bar",
     "field": "src"
   },
@@ -128,34 +128,34 @@
     "field": "src"
   },
   {
-    "key": "chart-previews/column.6e8536d2a3e5.svg",
+    "key": "chart-previews/column.8f15cf01fd9b.svg",
     "contentType": "image/svg+xml",
-    "bytes": 4950,
-    "sha256": "6e8536d2a3e5d3eec260abfd252d8587a1115cfcc1c31ad27a2952cc4312978f",
+    "bytes": 4966,
+    "sha256": "8f15cf01fd9bc903020d0e5bc5202bfc6365ef422bbf6ba8b68a2ba2dbfe961e",
     "chartId": "column",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/column.58b6c132d0b1.png",
+    "key": "chart-previews/column.02f1e87c4702.png",
     "contentType": "image/png",
-    "bytes": 13351,
-    "sha256": "58b6c132d0b1b91a6ca1a8a4d27a2b88024e70a085c736c59932603d47bcddb4",
+    "bytes": 13337,
+    "sha256": "02f1e87c4702b0164308854a687bdbe3cda9afb586d154396eb6be837ecf9c6b",
     "chartId": "column",
     "field": "src"
   },
   {
-    "key": "chart-previews/combo.53876528a765.svg",
+    "key": "chart-previews/combo.dd68618877e5.svg",
     "contentType": "image/svg+xml",
-    "bytes": 6510,
-    "sha256": "53876528a7655bc05f8690d1c10fbc1f1b070f52ccdbebc7aeb69a76f9f7ebef",
+    "bytes": 6518,
+    "sha256": "dd68618877e5a021d3453b6bcaa6a45b148f78115d2decbfae8c29a77ffdaeea",
     "chartId": "combo",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/combo.db04a4934aed.png",
+    "key": "chart-previews/combo.212ad95444f2.png",
     "contentType": "image/png",
-    "bytes": 15182,
-    "sha256": "db04a4934aedc3dc0555f7bb81af4374e18bf93c856bcfa7ba6f90f3e4f290d5",
+    "bytes": 15648,
+    "sha256": "212ad95444f2a0bba9b8ba22159bfdfc85a99b81bcbff0a113df53640cd602a9",
     "chartId": "combo",
     "field": "src"
   },
@@ -176,18 +176,18 @@
     "field": "src"
   },
   {
-    "key": "chart-previews/filled-radar.92566cf1da04.svg",
+    "key": "chart-previews/filled-radar.afc670b43461.svg",
     "contentType": "image/svg+xml",
-    "bytes": 5834,
-    "sha256": "92566cf1da041d12db4a9ec8c7b2645d6277191cdcd0cdb027abac9e5591f237",
+    "bytes": 5916,
+    "sha256": "afc670b4346147f08d408cd2418f28d7b1723c9ade387cc6078ea46a63356012",
     "chartId": "filled-radar",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/filled-radar.c4ff495c379a.png",
+    "key": "chart-previews/filled-radar.2743df8bfb26.png",
     "contentType": "image/png",
-    "bytes": 23731,
-    "sha256": "c4ff495c379a81c3e24a53cf9a080c3272a3f30f17a66d5419f25840c7802ea7",
+    "bytes": 28540,
+    "sha256": "2743df8bfb26a5c14b6f20f31f5770e46191f20724634cf81087272159dcd465",
     "chartId": "filled-radar",
     "field": "src"
   },
@@ -224,34 +224,34 @@
     "field": "src"
   },
   {
-    "key": "chart-previews/line.cca02abac03c.svg",
+    "key": "chart-previews/line.6f894d776de6.svg",
     "contentType": "image/svg+xml",
     "bytes": 6528,
-    "sha256": "cca02abac03c708b13d2e1b17534263f174e5f0e51e2bd81c53f1dbc0771d2c4",
+    "sha256": "6f894d776de62e60b57bcd0cdcc9d5f6634c73966742e15b9d68eae681885c42",
     "chartId": "line",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/line.f52fa746fae0.png",
+    "key": "chart-previews/line.3f2f1454d5e2.png",
     "contentType": "image/png",
-    "bytes": 19630,
-    "sha256": "f52fa746fae051902622078200ef31d55d880dd771a865040cbf767230c7317e",
+    "bytes": 19614,
+    "sha256": "3f2f1454d5e23c35901510673dad26b74a48962390a727c2a85fb2da6594abe7",
     "chartId": "line",
     "field": "src"
   },
   {
-    "key": "chart-previews/line-with-markers.3a678d42888d.svg",
+    "key": "chart-previews/line-with-markers.f95e3078eca1.svg",
     "contentType": "image/svg+xml",
     "bytes": 7628,
-    "sha256": "3a678d42888d5aedd370adabaea59dbca9e7f86e87d6db819dc082e324cb7720",
+    "sha256": "f95e3078eca1758c7ce63c922f3e97fa41c84f20eaec95594ba1bb07bd02bfdc",
     "chartId": "line-with-markers",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/line-with-markers.3e44e006ebb7.png",
+    "key": "chart-previews/line-with-markers.7224c9bb311e.png",
     "contentType": "image/png",
-    "bytes": 20456,
-    "sha256": "3e44e006ebb7c1b7599460005bb1690b223c34b1532e64f070ea4ab76b0f1b8f",
+    "bytes": 20439,
+    "sha256": "7224c9bb311e1068d67fa920d00cc23ce53041e592c24d35af27e268d8532913",
     "chartId": "line-with-markers",
     "field": "src"
   },
@@ -384,18 +384,18 @@
     "field": "src"
   },
   {
-    "key": "chart-previews/stacked-bar.aed17235a8f6.svg",
+    "key": "chart-previews/stacked-bar.f23229268020.svg",
     "contentType": "image/svg+xml",
     "bytes": 9901,
-    "sha256": "aed17235a8f6b28d25b4814e9324842630efc4b328d482dc1134f4b11715bc35",
+    "sha256": "f2322926802015c7816e5244908af2e963a39bd990d9a0333f1799751b46810a",
     "chartId": "stacked-bar",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/stacked-bar.dcbdc8219f92.png",
+    "key": "chart-previews/stacked-bar.a00b287920ee.png",
     "contentType": "image/png",
-    "bytes": 21229,
-    "sha256": "dcbdc8219f92851851dfabd313ddc944af8d89186e0fdd6eeeb25afb48de6de4",
+    "bytes": 21181,
+    "sha256": "a00b287920ee97625218ea42590b0f854bbe3b6790d94f75ffcdf15150aa06ce",
     "chartId": "stacked-bar",
     "field": "src"
   },
@@ -416,50 +416,50 @@
     "field": "src"
   },
   {
-    "key": "chart-previews/stacked-line.1e8cdbc49270.svg",
+    "key": "chart-previews/stacked-line.da7457350d09.svg",
     "contentType": "image/svg+xml",
-    "bytes": 7149,
-    "sha256": "1e8cdbc49270d5ef91e036547c6cd43ac987f61b2904459edb1ac24316c3eea4",
+    "bytes": 7148,
+    "sha256": "da7457350d09cabb3748992ad0b9ee4336884431c86971a234fc0cfad766e70c",
     "chartId": "stacked-line",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/stacked-line.078147c5b922.png",
+    "key": "chart-previews/stacked-line.e9a0b23e7181.png",
     "contentType": "image/png",
-    "bytes": 24390,
-    "sha256": "078147c5b92229b7a0ee2d2787b387e6b83434934cd57079eef11e5bfaa7d819",
+    "bytes": 24364,
+    "sha256": "e9a0b23e7181500bba17120303dab6a660b9ad0d931c2c2b65d264c18762d44a",
     "chartId": "stacked-line",
     "field": "src"
   },
   {
-    "key": "chart-previews/stacked-line-with-markers.015c4b6316a8.svg",
+    "key": "chart-previews/stacked-line-with-markers.7697e807036e.svg",
     "contentType": "image/svg+xml",
-    "bytes": 11037,
-    "sha256": "015c4b6316a8b4b925a7bf9829068d368fa828b790be4fde8a89cbecec285b55",
+    "bytes": 11036,
+    "sha256": "7697e807036ec228f78a629ac9ece6d147d46eb3a436a5ebca83c9575135e05b",
     "chartId": "stacked-line-with-markers",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/stacked-line-with-markers.0e281338e1e8.png",
+    "key": "chart-previews/stacked-line-with-markers.35826f080180.png",
     "contentType": "image/png",
-    "bytes": 27039,
-    "sha256": "0e281338e1e81a08a7be67670642558af9423c4bac6223bbc1718efbfe0fd313",
+    "bytes": 26997,
+    "sha256": "35826f080180458fec16f8dc174702b9d31a94fa42e89e295534e02dc0a67d59",
     "chartId": "stacked-line-with-markers",
     "field": "src"
   },
   {
-    "key": "chart-previews/stock.6f66e16c45ff.svg",
+    "key": "chart-previews/stock.8feb001c038a.svg",
     "contentType": "image/svg+xml",
-    "bytes": 4436,
-    "sha256": "6f66e16c45ffa899ba3fe2e4dbea0bec3de83e52060b4fb057897505db5d2961",
+    "bytes": 4416,
+    "sha256": "8feb001c038a4e30258162ac835d9d10fbadf1a25198cb2321f2b607b2f19a8b",
     "chartId": "stock",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/stock.b8026df38de3.png",
+    "key": "chart-previews/stock.f1d760b31c77.png",
     "contentType": "image/png",
-    "bytes": 6322,
-    "sha256": "b8026df38de3425e10160880b99e51d447558b3c8036e244caf2a729d1ebeec6",
+    "bytes": 6284,
+    "sha256": "f1d760b31c7759ea7295b383b295030e7fe90b7c0ee861bc32e76a927e097111",
     "chartId": "stock",
     "field": "src"
   },
@@ -512,18 +512,18 @@
     "field": "src"
   },
   {
-    "key": "chart-previews/world.c6cdca4a7fea.svg",
+    "key": "chart-previews/world.76c9a5881dbf.svg",
     "contentType": "image/svg+xml",
-    "bytes": 8248,
-    "sha256": "c6cdca4a7feac95a84a589b0b1e74115bc4da79be1cdb8602dd4c96a089dc5d3",
+    "bytes": 8247,
+    "sha256": "76c9a5881dbfec3124c4113ae9535a696c5ed2eb76dea3cc53c566cb9c8981f5",
     "chartId": "world",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/world.9cdb0bed4a71.png",
+    "key": "chart-previews/world.7ed0f48fea65.png",
     "contentType": "image/png",
-    "bytes": 18008,
-    "sha256": "9cdb0bed4a7194b041c9df16a366e41ce791a327ff4b9921422965d19909b9ae",
+    "bytes": 18103,
+    "sha256": "7ed0f48fea65cf9805c13c00bbe4f3b7dffa269b319ad5a1138f2259f593d317",
     "chartId": "world",
     "field": "src"
   }
