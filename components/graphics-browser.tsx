@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Download } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
 import { colorArtwork } from "@/lib/artwork-colors.mjs";
-import { fileSize, graphicKindLabels, type StockGraphic } from "@/lib/stock-items";
+import { fileSize, graphicKindLabels, graphicPath, type StockGraphic } from "@/lib/stock-items";
 
 export interface ArtworkScheme { id: string; name: string; [slot: string]: string }
 export type GraphicTile = Pick<StockGraphic, "id" | "name" | "description" | "kind" | "width" | "height" | "appearance" | "svg">;
@@ -66,9 +66,9 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
               const svg = colorArtwork(graphic.svg, scheme);
               return (
                 <li key={graphic.id} data-graphic={graphic.id}>
-                  <a href={`/graphics/${graphic.id}`} className="block"><Preview graphic={graphic} svg={svg} scheme={scheme} /></a>
+                  <a href={graphicPath(graphic)} className="block"><Preview graphic={graphic} svg={svg} scheme={scheme} /></a>
                   <div className="mt-1 flex items-center justify-between gap-3">
-                    <a href={`/graphics/${graphic.id}`} className="tap inline-flex min-h-11 items-center text-sm font-medium text-foreground hover:text-accent">{graphic.name}</a>
+                    <a href={graphicPath(graphic)} className="tap inline-flex min-h-11 items-center text-sm font-medium text-foreground hover:text-accent">{graphic.name}</a>
                     <a href={svgSource(svg)} download={`${graphic.id}-${schemeId}.svg`} aria-label={`Download ${graphic.name} as SVG`}
                       className="tap inline-flex min-h-11 shrink-0 items-center gap-1.5 text-xs text-muted-foreground hover:text-accent">
                       <Download className="h-3.5 w-3.5" aria-hidden="true" /> {fileSize(svg.length)}
@@ -103,10 +103,10 @@ export function GraphicDetail({ graphic, schemes, initialScheme, snippet, source
       <section className="border-t border-border pt-8" aria-labelledby="graphic-opf-heading">
         <div className="mb-4 flex flex-wrap items-baseline justify-between gap-4">
           <h2 id="graphic-opf-heading" className="font-display text-2xl text-foreground">OPF Config</h2>
-          <CopySnippetButton snippet={snippet.replace(source, svgSource(svg))} dimension="graphics" slug={graphic.id} />
+          <CopySnippetButton snippet={snippet.replace(source, svgSource(svg))} dimension={graphic.kind === "background" ? "backgrounds" : "graphics"} slug={graphic.id} />
         </div>
         <pre className="max-h-[28rem] overflow-auto rounded-lg border border-border bg-card p-4 font-mono text-xs text-foreground"><code>{snippet.replace(source, "data:image/svg+xml;base64,…")}</code></pre>
-        <p className="mt-3 text-sm text-muted-foreground">The copied deck holds the whole drawing in the colors you picked. It needs no other file and exports to PowerPoint.</p>
+        <p className="mt-3 text-sm text-muted-foreground">The copied deck holds the whole drawing in the colors you picked. It needs no other file. To export it to PowerPoint, the opf command asks for one more package, resvg-napi.</p>
       </section>
     </div>
   );

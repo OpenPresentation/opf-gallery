@@ -2,9 +2,13 @@ import fs from "node:fs";
 import { describe, expect, it } from "vitest";
 import { validate } from "@openpresentation/opf";
 import { toPptx } from "@openpresentation/opf-pptx";
+import { Resvg } from "@resvg/resvg-js";
 import { artwork } from "../scripts/stock-artwork.mjs";
 import { ARTWORK_SLOTS, colorArtwork } from "@/lib/artwork-colors.mjs";
 import { getGraphicSnippet, getPhotoSnippet, GRAPHIC_SOURCE } from "@/lib/stock";
+import { backgroundItems } from "@/lib/reference-data";
+import { buildSearchIndex } from "@/lib/search-index";
+import sitemapEntries from "@/lib/sitemap";
 import { stockGraphics, stockPhotos } from "@/lib/stock-items";
 import { artworkSchemes } from "@/src/page-parts/graphics";
 
@@ -61,10 +65,28 @@ describe("stock graphics", () => {
     }
   });
 
+  it("links a background under /backgrounds and any other graphic under /graphics", () => {
+    const search = buildSearchIndex().records.map((record) => record.href);
+    const sitemap = sitemapEntries().map((entry) => entry.url.replace("https://opf.gallery", ""));
+    const styleGuides = backgroundItems.map((item) => item.slug);
+    for (const { id, kind } of stockGraphics) {
+      const [page, other] = kind === "background" ? ["backgrounds", "graphics"] : ["graphics", "backgrounds"];
+      for (const links of [search, sitemap]) {
+        expect(links).toContain(`/${page}/${id}`);
+        expect(links).not.toContain(`/${other}/${id}`);
+      }
+      expect(styleGuides).not.toContain(id);
+    }
+  });
+
   it("exports a design and a background to PowerPoint with the picture inside", async () => {
     for (const id of ["summit", "night-glow"]) {
       const problems: string[] = [];
-      const file = await toPptx(portable(stockGraphics.find((graphic) => graphic.id === id)!), { onDiagnostic: (item: { code: string }) => problems.push(item.code) });
+      const file = await toPptx(portable(stockGraphics.find((graphic) => graphic.id === id)!), {
+        onDiagnostic: (item: { code: string }) => problems.push(item.code),
+        // The converter opf-render uses by default is an optional package that this site does not install.
+        svgRasterizer: (svg: string, { width }: { width: number }) => new Resvg(svg, { fitTo: { mode: "width", value: width } }).render().asPng(),
+      });
       expect(problems.filter((code) => code.includes("asset")), id).toEqual([]);
       expect(Buffer.from(file).includes("ppt/media/"), id).toBe(true);
     }

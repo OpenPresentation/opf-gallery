@@ -40,9 +40,18 @@ test("a graphic takes the picked color scheme in its preview, download and OPF",
   expect(Buffer.from(deck.assets.summit.src.split(",")[1], "base64").toString()).toBe(svg);
 });
 
+test("a ready-made background opens under /backgrounds", async ({ page }) => {
+  await page.goto("/backgrounds");
+  await page.locator('[data-graphic="far-hills"] a').first().click();
+  await expect(page).toHaveURL(/\/backgrounds\/far-hills$/);
+  await expect(page.locator("main h1")).toHaveText("Far hills");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/backgrounds\/far-hills$/);
+  expect((await page.request.get("/graphics/far-hills")).status()).toBe(404);
+});
+
 test("stock pages fit a phone", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  for (const path of ["/photos", "/photos/sea-and-sky", "/graphics", "/graphics/soft-light", "/backgrounds"]) {
+  for (const path of ["/photos", "/photos/sea-and-sky", "/graphics", "/graphics/summit", "/backgrounds/soft-light", "/backgrounds"]) {
     await page.goto(path);
     expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(390);
   }

@@ -1,7 +1,7 @@
 // Shared server-side discovery: presentation pages include package catalog kinds and engine vocabulary.
 // Keep this separate from reference-data, which client components import without catalog loaders.
-import { catalogDimensions, OPF_SCHEMA_URL } from "@/lib/reference-data";
-import { stockGraphics, stockPhotos } from "@/lib/stock-items";
+import { catalogDimensions, getCatalogItemRouteSlug, OPF_SCHEMA_URL } from "@/lib/reference-data";
+import { graphicPath, stockGraphics, stockPhotos, type StockGraphic } from "@/lib/stock-items";
 import { iconSets, iconSetsDescription, shapeReferenceItems } from "@/lib/browser-reference-data";
 
 export const referenceDimensions = [
@@ -29,7 +29,7 @@ export const referenceDimensions = [
   },
   {
     slug: "graphics", name: "Graphics",
-    description: "Free SVG designs and slide backgrounds (CC0). In `svg`, a color is a token such as {accent1}: replace it with that color of the deck's color scheme.",
+    description: "Free SVG designs and slide backgrounds (CC0). In `svg`, a color is a token such as {accent1}: replace it with that color of the deck's color scheme. An item of kind `background` has its page under /backgrounds.",
     pagePath: "/graphics", apiPath: "/api/graphics.json",
     opfSchemaName: "image", opfSchemaUrl: `${OPF_SCHEMA_URL}#/$defs/ImagePayload`,
     category: "graphics", items: stockGraphics,
@@ -37,6 +37,11 @@ export const referenceDimensions = [
 ] as const;
 
 export type ReferenceDimension = (typeof referenceDimensions)[number];
+
+/** The page of an item: under its dimension's page, except the ready-made backgrounds of `graphics`. */
+export function getReferenceItemPath(dimension: ReferenceDimension, item: { id?: string; slug?: string }): string {
+  return dimension.slug === "graphics" ? graphicPath(item as StockGraphic) : `${dimension.pagePath}/${getCatalogItemRouteSlug(item)}`;
+}
 
 export function getReferenceDimensionByEndpoint(endpoint: string) {
   if (!endpoint.endsWith(".json")) return undefined;
