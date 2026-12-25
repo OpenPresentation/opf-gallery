@@ -1,0 +1,3791 @@
+{
+  "category": "photos",
+  "source": "packages/photos of OpenPresentation/opf",
+  "items": [
+    {
+      "id": "reading-room",
+      "name": "Reading room",
+      "description": "A round library reading room with curved desks under tall windows.",
+      "tags": [
+        "places",
+        "dark",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "places",
+      "mood": "dark",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.55,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.55,
+          "y": 0.5
+        }
+      },
+      "width": 1536,
+      "height": 1600,
+      "files": {
+        "jpeg": {
+          "key": "photos/reading-room.e2e3c509996e.jpg",
+          "bytes": 299316
+        },
+        "avif": {
+          "key": "photos/reading-room.741d78d5c390.avif",
+          "bytes": 119383
+        },
+        "thumbnail": {
+          "key": "photos/reading-room-640.d7022729458a.avif",
+          "bytes": 28405
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:British_Museum_Reading_Room_interior,_Nov_2024.jpg",
+      "checked": "2026-12-04",
+      "author": "14GTR",
+      "sourceTitle": "British Museum Reading Room interior, Nov 2024",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:British_Museum_Reading_Room_interior,_Nov_2024.jpg",
+      "edits": [
+        "Cropped 36% from the right: removes a readable welcome sign naming the museum and a donor's name lettered on the cornice."
+      ]
+    },
+    {
+      "id": "suburb-waterways-aerial",
+      "name": "Suburb waterways aerial",
+      "description": "An aerial view of a suburb threaded by winding waterways catching the light.",
+      "tags": [
+        "places",
+        "dark",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "places",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.472,
+          "y": 0.55
+        },
+        "portrait": {
+          "x": 0.472,
+          "y": 0.55
+        },
+        "square": {
+          "x": 0.472,
+          "y": 0.55
+        }
+      },
+      "width": 1600,
+      "height": 851,
+      "files": {
+        "jpeg": {
+          "key": "photos/suburb-waterways-aerial.6c267b92ec1c.jpg",
+          "bytes": 282247
+        },
+        "avif": {
+          "key": "photos/suburb-waterways-aerial.9d00a8534f26.avif",
+          "bytes": 174057
+        },
+        "thumbnail": {
+          "key": "photos/suburb-waterways-aerial-640.2180b0e87972.avif",
+          "bytes": 30158
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Foster_City,_CA.jpg",
+      "checked": "2026-12-04",
+      "author": "Mertbiol",
+      "sourceTitle": "Aerial photograph of Foster City, CA",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Foster_City,_CA.jpg",
+      "edits": [
+        "Cropped 11% from the right: removes the aircraft window frame in the lower right corner."
+      ]
+    },
+    {
+      "id": "city-bay-haze",
+      "name": "City bay haze",
+      "description": "A city skyline on a bay with hazy mountains behind and a beach in front.",
+      "tags": [
+        "places",
+        "neutral",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "places",
+      "mood": "neutral",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.45,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.48,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/city-bay-haze.88e019569a80.jpg",
+          "bytes": 189139
+        },
+        "avif": {
+          "key": "photos/city-bay-haze.6e6b5fb456d4.avif",
+          "bytes": 109555
+        },
+        "thumbnail": {
+          "key": "photos/city-bay-haze-640.16da1027d4b5.avif",
+          "bytes": 18581
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Rio_de_Janeiro_coastline,_Brazil.jpg",
+      "checked": "2026-12-04",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "sourceTitle": "Aerial view of the Rio de Janeiro coastline, Brazil",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Rio_de_Janeiro_coastline,_Brazil.jpg",
+      "edits": []
+    },
+    {
+      "id": "kelp-coast-aerial",
+      "name": "Kelp coast aerial",
+      "description": "An aerial view of a forested coast meeting turquoise water with kelp beds.",
+      "tags": [
+        "places",
+        "bright",
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "group": "places",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.4,
+          "y": 0.4
+        },
+        "square": {
+          "x": 0.45,
+          "y": 0.42
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/kelp-coast-aerial.a11e1ee2ae42.jpg",
+          "bytes": 296599
+        },
+        "avif": {
+          "key": "photos/kelp-coast-aerial.d1b93bc752e4.avif",
+          "bytes": 186214
+        },
+        "thumbnail": {
+          "key": "photos/kelp-coast-aerial-640.0330c2916633.avif",
+          "bytes": 30196
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (Forest Service, U.S. Forest Service (USDA))",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Kelp_forest_aerial_survey_view_Glacier_Bay_National_Park-Alaska-RM-010_(52503069583).jpg",
+      "checked": "2026-12-04",
+      "author": "Forest Service Alaska Region, USDA",
+      "sourceTitle": "Kelp forest aerial survey view Glacier Bay National Park-Alaska-RM-010 (52503069583)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kelp_forest_aerial_survey_view_Glacier_Bay_National_Park-Alaska-RM-010_(52503069583).jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "library-stacks",
+      "name": "Library stacks",
+      "description": "Hanging steel bookshelves in a tall library hall.",
+      "tags": [
+        "places",
+        "neutral",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "places",
+      "mood": "neutral",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1199,
+      "files": {
+        "jpeg": {
+          "key": "photos/library-stacks.9fbd3b21c9c0.jpg",
+          "bytes": 333061
+        },
+        "avif": {
+          "key": "photos/library-stacks.8f093044cbef.avif",
+          "bytes": 153813
+        },
+        "thumbnail": {
+          "key": "photos/library-stacks-640.9198e7421216.avif",
+          "bytes": 36135
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Estanter%C3%ADa_de_la_Biblioteca_Vasconcelos.jpg",
+      "checked": "2026-12-04",
+      "author": "Jorge Mendoza",
+      "sourceTitle": "Estantería de la Biblioteca Vasconcelos",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Estanter%C3%ADa_de_la_Biblioteca_Vasconcelos.jpg",
+      "edits": []
+    },
+    {
+      "id": "forest-road-dusk",
+      "name": "Forest road dusk",
+      "description": "An empty road curving into dark trees at dusk.",
+      "tags": [
+        "places",
+        "dark",
+        "full-bleed",
+        "half",
+        "band"
+      ],
+      "group": "places",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.7,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.72,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.7,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 901,
+      "files": {
+        "jpeg": {
+          "key": "photos/forest-road-dusk.06dc41acb115.jpg",
+          "bytes": 187245
+        },
+        "avif": {
+          "key": "photos/forest-road-dusk.b81e94b95746.avif",
+          "bytes": 118503
+        },
+        "thumbnail": {
+          "key": "photos/forest-road-dusk-640.7354e71e2600.avif",
+          "bytes": 18950
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Empty_roads.jpg",
+      "checked": "2026-12-04",
+      "author": "Satyam Shukla 28",
+      "sourceTitle": "Empty roads",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Empty_roads.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "empty-highway",
+      "name": "Empty highway",
+      "description": "An empty multi-lane highway running straight to the horizon under a blue sky.",
+      "tags": [
+        "places",
+        "bright",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "places",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.3,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.3,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.35,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1059,
+      "files": {
+        "jpeg": {
+          "key": "photos/empty-highway.bdda94e86e7e.jpg",
+          "bytes": 168471
+        },
+        "avif": {
+          "key": "photos/empty-highway.b70ad2bff790.avif",
+          "bytes": 98249
+        },
+        "thumbnail": {
+          "key": "photos/empty-highway-640.3b9190b91683.avif",
+          "bytes": 16800
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:EmptyHwy407-2.jpg",
+      "checked": "2026-12-04",
+      "author": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine",
+      "sourceTitle": "EmptyHwy407-2",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:EmptyHwy407-2.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file.",
+        "Cropped 34% from the left and 34% from the bottom: removes an office tower with a company logo and a blank billboard."
+      ]
+    },
+    {
+      "id": "harbor-town-aerial",
+      "name": "Harbor town aerial",
+      "description": "An aerial view of a small harbor town with docks on clear green water.",
+      "tags": [
+        "places",
+        "neutral",
+        "band",
+        "half",
+        "tile"
+      ],
+      "group": "places",
+      "mood": "neutral",
+      "uses": [
+        "band",
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.62
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.62
+        }
+      },
+      "width": 1600,
+      "height": 900,
+      "files": {
+        "jpeg": {
+          "key": "photos/harbor-town-aerial.e8376fd0df73.jpg",
+          "bytes": 262263
+        },
+        "avif": {
+          "key": "photos/harbor-town-aerial.e2467f735f22.avif",
+          "bytes": 152658
+        },
+        "thumbnail": {
+          "key": "photos/harbor-town-aerial-640.7310ebb5c218.avif",
+          "bytes": 26856
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Harbor_Springs,_Michigan.jpg",
+      "checked": "2026-12-04",
+      "author": "WMrapids",
+      "sourceTitle": "Harbor Springs, Michigan",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Harbor_Springs,_Michigan.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "tiled-roof-gate",
+      "name": "Tiled roof gate",
+      "description": "A traditional wooden gate with a tiled roof in a patterned white wall.",
+      "tags": [
+        "places",
+        "bright",
+        "half",
+        "tile"
+      ],
+      "group": "places",
+      "mood": "bright",
+      "uses": [
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.7,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.8,
+          "y": 0.55
+        },
+        "square": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      },
+      "width": 1488,
+      "height": 1600,
+      "files": {
+        "jpeg": {
+          "key": "photos/tiled-roof-gate.1af70f892d32.jpg",
+          "bytes": 384270
+        },
+        "avif": {
+          "key": "photos/tiled-roof-gate.8dc7322014f2.avif",
+          "bytes": 205200
+        },
+        "thumbnail": {
+          "key": "photos/tiled-roof-gate-640.e02aff8c3e4e.avif",
+          "bytes": 31751
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_03.jpg",
+      "checked": "2026-12-04",
+      "author": "Bgag",
+      "sourceTitle": "Bukchon Hanok Village 03",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_03.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file.",
+        "Cropped 38% from the right: removes a house-number plaque with an address and a security company's sticker with a phone number."
+      ]
+    },
+    {
+      "id": "mangrove-coast-aerial",
+      "name": "Mangrove coast aerial",
+      "description": "An aerial view of green mangrove wetland between blue water with towers on the horizon.",
+      "tags": [
+        "places",
+        "bright",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "places",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.55,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.55,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/mangrove-coast-aerial.629ec1418b22.jpg",
+          "bytes": 337669
+        },
+        "avif": {
+          "key": "photos/mangrove-coast-aerial.20fd0fc950a0.avif",
+          "bytes": 210986
+        },
+        "thumbnail": {
+          "key": "photos/mangrove-coast-aerial-640.57c4585cec81.avif",
+          "bytes": 31488
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Macarthur_State_Park.jpg",
+      "checked": "2026-12-04",
+      "author": "Floridalooper",
+      "sourceTitle": "Macarthur State Park",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Macarthur_State_Park.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "empty-studio",
+      "name": "Empty studio",
+      "description": "An empty studio room with a large arched window and worn floorboards.",
+      "tags": [
+        "places",
+        "neutral",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "places",
+      "mood": "neutral",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.6,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.72,
+          "y": 0.45
+        },
+        "square": {
+          "x": 0.68,
+          "y": 0.45
+        }
+      },
+      "width": 1600,
+      "height": 900,
+      "files": {
+        "jpeg": {
+          "key": "photos/empty-studio.bf4fe61694d6.jpg",
+          "bytes": 127200
+        },
+        "avif": {
+          "key": "photos/empty-studio.341ba04a5fc7.avif",
+          "bytes": 67992
+        },
+        "thumbnail": {
+          "key": "photos/empty-studio-640.7ca0c7133db0.avif",
+          "bytes": 11500
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Interior_of_Camille_Pissarro_s_studio_at_%C3%89ragny-sur-Epte_-_2026.jpg",
+      "checked": "2026-12-04",
+      "author": "AlexDS05",
+      "sourceTitle": "Interior of Camille Pissarro s studio at Éragny-sur-Epte - 2026",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior_of_Camille_Pissarro_s_studio_at_%C3%89ragny-sur-Epte_-_2026.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "worn-stone-stairs",
+      "name": "Worn stone stairs",
+      "description": "Worn stone steps curving up through a medieval passage.",
+      "tags": [
+        "places",
+        "warm",
+        "half",
+        "tile"
+      ],
+      "group": "places",
+      "mood": "warm",
+      "uses": [
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.45,
+          "y": 0.55
+        },
+        "portrait": {
+          "x": 0.4,
+          "y": 0.55
+        },
+        "square": {
+          "x": 0.42,
+          "y": 0.55
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/worn-stone-stairs.facfba0d2892.jpg",
+          "bytes": 213898
+        },
+        "avif": {
+          "key": "photos/worn-stone-stairs.4959a3afd1c3.avif",
+          "bytes": 116024
+        },
+        "thumbnail": {
+          "key": "photos/worn-stone-stairs-640.cca86e9c575c.avif",
+          "bytes": 16542
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Stairs_to_Chapter_House_Wells_01.jpg",
+      "checked": "2026-12-04",
+      "author": "Poliphilo",
+      "sourceTitle": "Stairs to Chapter House Wells 01",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Stairs_to_Chapter_House_Wells_01.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "wharf-shed",
+      "name": "Wharf shed",
+      "description": "A small turquoise shed on a wharf under a clear blue sky.",
+      "tags": [
+        "places",
+        "bright",
+        "half",
+        "tile",
+        "band"
+      ],
+      "group": "places",
+      "mood": "bright",
+      "uses": [
+        "half",
+        "tile",
+        "band"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.402,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.368,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.379,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1225,
+      "files": {
+        "jpeg": {
+          "key": "photos/wharf-shed.51e68afbf2cf.jpg",
+          "bytes": 258891
+        },
+        "avif": {
+          "key": "photos/wharf-shed.1125a41cd4ba.avif",
+          "bytes": 120779
+        },
+        "thumbnail": {
+          "key": "photos/wharf-shed-640.eadc31966075.avif",
+          "bytes": 20784
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Petone_wharf_shed_(before_2016_earthquake_-_now_gone).jpg",
+      "checked": "2026-12-04",
+      "author": "Um Vs Camera",
+      "sourceTitle": "Petone wharf shed (before 2016 earthquake - now gone)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Petone_wharf_shed_(before_2016_earthquake_-_now_gone).jpg",
+      "edits": [
+        "Cropped 13% from the right: removes a warning tape printed with text tied to the railing."
+      ]
+    },
+    {
+      "id": "braided-river-aerial",
+      "name": "Braided river aerial",
+      "description": "An aerial view of a braided river winding through a snowy plain.",
+      "tags": [
+        "places",
+        "neutral",
+        "half",
+        "full-bleed",
+        "tile"
+      ],
+      "group": "places",
+      "mood": "neutral",
+      "uses": [
+        "half",
+        "full-bleed",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.65
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.7
+        }
+      },
+      "width": 1200,
+      "height": 1600,
+      "files": {
+        "jpeg": {
+          "key": "photos/braided-river-aerial.576a1e27b05a.jpg",
+          "bytes": 249609
+        },
+        "avif": {
+          "key": "photos/braided-river-aerial.1c27d4c6f69b.avif",
+          "bytes": 133708
+        },
+        "thumbnail": {
+          "key": "photos/braided-river-aerial-640.8064a43b0ff9.avif",
+          "bytes": 21874
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (FWS, U.S. Fish and Wildlife Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Aerial_photo_-_Yukon_River_(46971285084).jpg",
+      "checked": "2026-12-04",
+      "author": "USFWSAlaska",
+      "sourceTitle": "Aerial photo - Yukon River (46971285084)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_photo_-_Yukon_River_(46971285084).jpg",
+      "edits": []
+    },
+    {
+      "id": "hillside-lane",
+      "name": "Hillside lane",
+      "description": "A narrow lane between tiled-roof houses with a city in the distance.",
+      "tags": [
+        "places",
+        "neutral",
+        "band",
+        "half",
+        "tile"
+      ],
+      "group": "places",
+      "mood": "neutral",
+      "uses": [
+        "band",
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.609,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.551,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.609,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1545,
+      "files": {
+        "jpeg": {
+          "key": "photos/hillside-lane.c8f75ec01b95.jpg",
+          "bytes": 409838
+        },
+        "avif": {
+          "key": "photos/hillside-lane.bf39c90d33a6.avif",
+          "bytes": 226593
+        },
+        "thumbnail": {
+          "key": "photos/hillside-lane-640.db542eb1a7fd.avif",
+          "bytes": 37670
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_01.jpg",
+      "checked": "2026-12-04",
+      "author": "Bgag",
+      "sourceTitle": "Bukchon Hanok Village 01",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_01.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file.",
+        "Cropped 31% from the right: removes a house-number plate with a street name and a meter box."
+      ]
+    },
+    {
+      "id": "snow-ridge",
+      "name": "Snow ridge",
+      "description": "A snowfield in front of a mountain range under a deep blue sky.",
+      "tags": [
+        "nature",
+        "bright",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "nature",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.6,
+          "y": 0.55
+        },
+        "portrait": {
+          "x": 0.62,
+          "y": 0.55
+        },
+        "square": {
+          "x": 0.6,
+          "y": 0.55
+        }
+      },
+      "width": 1600,
+      "height": 1205,
+      "files": {
+        "jpeg": {
+          "key": "photos/snow-ridge.c35e96c84a20.jpg",
+          "bytes": 112260
+        },
+        "avif": {
+          "key": "photos/snow-ridge.29f7953e0dcb.avif",
+          "bytes": 58675
+        },
+        "thumbnail": {
+          "key": "photos/snow-ridge-640.f5b3ab925e6f.avif",
+          "bytes": 12026
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Glacier_d%27Aletsch,_Suisse_(26822).jpg",
+      "checked": "2026-12-04",
+      "author": "Cactus0625",
+      "sourceTitle": "Glacier d'Aletsch, Suisse (26822)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Glacier_d%27Aletsch,_Suisse_(26822).jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "cloud-sea-sunset",
+      "name": "Cloud sea sunset",
+      "description": "A sea of clouds seen from above, lit pink and gold at sunset.",
+      "tags": [
+        "nature",
+        "warm",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "nature",
+      "mood": "warm",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "portrait": {
+          "x": 0.65,
+          "y": 0.35
+        },
+        "square": {
+          "x": 0.62,
+          "y": 0.32
+        }
+      },
+      "width": 1600,
+      "height": 904,
+      "files": {
+        "jpeg": {
+          "key": "photos/cloud-sea-sunset.078687252e58.jpg",
+          "bytes": 112687
+        },
+        "avif": {
+          "key": "photos/cloud-sea-sunset.d582d3300140.avif",
+          "bytes": 54431
+        },
+        "thumbnail": {
+          "key": "photos/cloud-sea-sunset-640.be3b34ff9881.avif",
+          "bytes": 14872
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Evening_sunset_skies.jpg",
+      "checked": "2026-12-04",
+      "author": "Anonymous0006",
+      "sourceTitle": "Evening sunset skies",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Evening_sunset_skies.jpg",
+      "edits": []
+    },
+    {
+      "id": "cloud-break",
+      "name": "Cloud break",
+      "description": "White cumulus clouds parting around a patch of dark blue sky.",
+      "tags": [
+        "nature",
+        "bright",
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "group": "nature",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.4,
+          "y": 0.4
+        },
+        "portrait": {
+          "x": 0.4,
+          "y": 0.4
+        },
+        "square": {
+          "x": 0.4,
+          "y": 0.4
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/cloud-break.5f69cb542276.jpg",
+          "bytes": 103069
+        },
+        "avif": {
+          "key": "photos/cloud-break.b459c201cafd.avif",
+          "bytes": 41585
+        },
+        "thumbnail": {
+          "key": "photos/cloud-break-640.119afbbafaf4.avif",
+          "bytes": 10725
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Clouds_over_Pittsburgh,_2022-07-22,_01.jpg",
+      "checked": "2026-12-04",
+      "author": "Cbaile19",
+      "sourceTitle": "Clouds over Pittsburgh, 2022-07-22, 01",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Clouds_over_Pittsburgh,_2022-07-22,_01.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "shore-in-fog",
+      "name": "Shore in fog",
+      "description": "A rocky shore fading into bright fog with birds on the water.",
+      "tags": [
+        "nature",
+        "dark",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "nature",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.65
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.65
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.65
+        }
+      },
+      "width": 1600,
+      "height": 900,
+      "files": {
+        "jpeg": {
+          "key": "photos/shore-in-fog.874a2e2054e9.jpg",
+          "bytes": 196526
+        },
+        "avif": {
+          "key": "photos/shore-in-fog.8126a877bfb7.avif",
+          "bytes": 120529
+        },
+        "thumbnail": {
+          "key": "photos/shore-in-fog-640.e27d8dd8e726.avif",
+          "bytes": 13914
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Swans_in_the_fog,_Bornholm.jpg",
+      "checked": "2026-12-04",
+      "author": "Socket0",
+      "sourceTitle": "Swans in the fog, Bornholm",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Swans_in_the_fog,_Bornholm.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "city-beyond-forest",
+      "name": "City beyond forest",
+      "description": "A city skyline at dusk seen across a dark forest valley.",
+      "tags": [
+        "nature",
+        "neutral",
+        "band",
+        "half",
+        "full-bleed"
+      ],
+      "group": "nature",
+      "mood": "neutral",
+      "uses": [
+        "band",
+        "half",
+        "full-bleed"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.75,
+          "y": 0.52
+        },
+        "portrait": {
+          "x": 0.8,
+          "y": 0.52
+        },
+        "square": {
+          "x": 0.78,
+          "y": 0.52
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/city-beyond-forest.dbba4e7ec232.jpg",
+          "bytes": 168968
+        },
+        "avif": {
+          "key": "photos/city-beyond-forest.cbe389e3c835.avif",
+          "bytes": 87752
+        },
+        "thumbnail": {
+          "key": "photos/city-beyond-forest-640.850341fe167b.avif",
+          "bytes": 17661
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:North_Saskatchewan_River_Valley_from_Highlands_Edmonton_Alberta_Canada_03.jpg",
+      "checked": "2026-12-04",
+      "author": "WinterE229 WinterforceMedia",
+      "sourceTitle": "North Saskatchewan River Valley from Highlands Edmonton Alberta Canada 03",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:North_Saskatchewan_River_Valley_from_Highlands_Edmonton_Alberta_Canada_03.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "pylons-in-fog",
+      "name": "Pylons in fog",
+      "description": "Electricity pylons receding into gray fog.",
+      "tags": [
+        "nature",
+        "dark",
+        "full-bleed",
+        "half",
+        "band"
+      ],
+      "group": "nature",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.45,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.42,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.44,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/pylons-in-fog.9d0bb0e4e01a.jpg",
+          "bytes": 51521
+        },
+        "avif": {
+          "key": "photos/pylons-in-fog.7870bd5a1348.avif",
+          "bytes": 19904
+        },
+        "thumbnail": {
+          "key": "photos/pylons-in-fog-640.12e25a7aa830.avif",
+          "bytes": 5366
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Powerlines_in_fog_in_Utrecht.jpg",
+      "checked": "2026-12-04",
+      "author": "Omegium",
+      "sourceTitle": "Powerlines in fog in Utrecht",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Powerlines_in_fog_in_Utrecht.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "dune-ripples",
+      "name": "Dune ripples",
+      "description": "A low sand dune with rippled slopes under a pale sky.",
+      "tags": [
+        "nature",
+        "bright",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "nature",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.4,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.35,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.38,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 900,
+      "files": {
+        "jpeg": {
+          "key": "photos/dune-ripples.1580f689a782.jpg",
+          "bytes": 82274
+        },
+        "avif": {
+          "key": "photos/dune-ripples.d5c3e16ad101.avif",
+          "bytes": 35227
+        },
+        "thumbnail": {
+          "key": "photos/dune-ripples-640.8a0b6bb70309.avif",
+          "bytes": 6638
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Mongolian_Gobi_desert_dune_112.jpg",
+      "checked": "2026-12-04",
+      "author": "Orgio89",
+      "sourceTitle": "Mongolian Gobi desert dune 112",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mongolian_Gobi_desert_dune_112.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "red-dunes",
+      "name": "Red dunes",
+      "description": "Orange sand dunes with deep shadows between their crests.",
+      "tags": [
+        "nature",
+        "warm",
+        "half",
+        "tile",
+        "band"
+      ],
+      "group": "nature",
+      "mood": "warm",
+      "uses": [
+        "half",
+        "tile",
+        "band"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.55
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.52,
+          "y": 0.58
+        }
+      },
+      "width": 1600,
+      "height": 1068,
+      "files": {
+        "jpeg": {
+          "key": "photos/red-dunes.ce6874f205c4.jpg",
+          "bytes": 139055
+        },
+        "avif": {
+          "key": "photos/red-dunes.e2fe07c49736.avif",
+          "bytes": 76790
+        },
+        "thumbnail": {
+          "key": "photos/red-dunes-640.8d82c506c39c.avif",
+          "bytes": 11851
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:The_Merzouga_dunes_of_Morocco.jpg",
+      "checked": "2026-12-04",
+      "author": "Mustang Joe",
+      "sourceTitle": "The Merzouga dunes of Morocco",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Merzouga_dunes_of_Morocco.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "dune-sundown",
+      "name": "Dune sundown",
+      "description": "The sun setting on a dark dune horizon under a streak of cloud.",
+      "tags": [
+        "nature",
+        "dark",
+        "full-bleed",
+        "band"
+      ],
+      "group": "nature",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "band"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.72,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.78,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.75,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 900,
+      "files": {
+        "jpeg": {
+          "key": "photos/dune-sundown.0e5acd4d9046.jpg",
+          "bytes": 59492
+        },
+        "avif": {
+          "key": "photos/dune-sundown.d2f07c2f907b.avif",
+          "bytes": 22226
+        },
+        "thumbnail": {
+          "key": "photos/dune-sundown-640.461896dc06b5.avif",
+          "bytes": 4980
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Mongolian_Gobi_desert_dune_1131.jpg",
+      "checked": "2026-12-04",
+      "author": "Orgio89",
+      "sourceTitle": "Mongolian Gobi desert dune 1131",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mongolian_Gobi_desert_dune_1131.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "glacier-lagoon",
+      "name": "Glacier lagoon",
+      "description": "Icebergs floating on a still lagoon below a glacier.",
+      "tags": [
+        "nature",
+        "bright",
+        "band",
+        "half",
+        "full-bleed"
+      ],
+      "group": "nature",
+      "mood": "bright",
+      "uses": [
+        "band",
+        "half",
+        "full-bleed"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.65
+        },
+        "portrait": {
+          "x": 0.45,
+          "y": 0.65
+        },
+        "square": {
+          "x": 0.48,
+          "y": 0.65
+        }
+      },
+      "width": 1600,
+      "height": 760,
+      "files": {
+        "jpeg": {
+          "key": "photos/glacier-lagoon.66be7e77e4fb.jpg",
+          "bytes": 137736
+        },
+        "avif": {
+          "key": "photos/glacier-lagoon.48a5edde96ea.avif",
+          "bytes": 71590
+        },
+        "thumbnail": {
+          "key": "photos/glacier-lagoon-640.9c980fbbd34d.avif",
+          "bytes": 13315
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_glacier.jpg",
+      "checked": "2026-12-04",
+      "author": "DCheretovich",
+      "sourceTitle": "Vatnajökull glacier",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Vatnaj%C3%B6kull_glacier.jpg",
+      "edits": []
+    },
+    {
+      "id": "sea-and-sky",
+      "name": "Sea and sky",
+      "description": "A calm blue sea meeting a sky of small white clouds.",
+      "tags": [
+        "nature",
+        "bright",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "nature",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.585
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.585
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.585
+        }
+      },
+      "width": 1600,
+      "height": 846,
+      "files": {
+        "jpeg": {
+          "key": "photos/sea-and-sky.1e74bcd7fec1.jpg",
+          "bytes": 60351
+        },
+        "avif": {
+          "key": "photos/sea-and-sky.47de7f3ea847.avif",
+          "bytes": 31564
+        },
+        "thumbnail": {
+          "key": "photos/sea-and-sky-640.cd9e86e4d9fe.avif",
+          "bytes": 5516
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Sea_sky_and_clouds,_Ibiza,_Spain.jpg",
+      "checked": "2026-12-04",
+      "author": "Joselodos",
+      "sourceTitle": "Sea sky and clouds, Ibiza, Spain",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sea_sky_and_clouds,_Ibiza,_Spain.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file.",
+        "Cropped 6% from the bottom: removes the photographer's signature in the lower right corner."
+      ]
+    },
+    {
+      "id": "coast-from-orbit",
+      "name": "Coast from orbit",
+      "description": "Swirling cloud bands over a desert coast seen from orbit.",
+      "tags": [
+        "nature",
+        "neutral",
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "group": "nature",
+      "mood": "neutral",
+      "uses": [
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/coast-from-orbit.985e849f446c.jpg",
+          "bytes": 206805
+        },
+        "avif": {
+          "key": "photos/coast-from-orbit.c131fc42a1c6.avif",
+          "bytes": 123754
+        },
+        "thumbnail": {
+          "key": "photos/coast-from-orbit-640.5ec102c545f7.avif",
+          "bytes": 19902
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (NASA); NASA media usage guidelines: not copyrighted",
+      "evidence": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "checked": "2026-12-04",
+      "author": "NASA (JSC)",
+      "sourceTitle": "Clouds move in over the coast of Morocco",
+      "sourceName": "NASA Image and Video Library",
+      "sourcePage": "https://images.nasa.gov/details/iss071e414090",
+      "edits": []
+    },
+    {
+      "id": "city-lights-from-orbit",
+      "name": "City lights from orbit",
+      "description": "A large city at night seen from orbit, split by a dark river.",
+      "tags": [
+        "nature",
+        "dark",
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "group": "nature",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.48,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.48,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.48,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/city-lights-from-orbit.759a464ac611.jpg",
+          "bytes": 290042
+        },
+        "avif": {
+          "key": "photos/city-lights-from-orbit.16ff804bd821.avif",
+          "bytes": 187339
+        },
+        "thumbnail": {
+          "key": "photos/city-lights-from-orbit-640.171025607b8d.avif",
+          "bytes": 27576
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (NASA); NASA media usage guidelines: not copyrighted",
+      "evidence": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "checked": "2026-12-04",
+      "author": "NASA (JSC)",
+      "sourceTitle": "The Cairo metropolitan area is split by the Nile River at the base of the Nile Delta",
+      "sourceName": "NASA Image and Video Library",
+      "sourcePage": "https://images.nasa.gov/details/iss074e0043697",
+      "edits": []
+    },
+    {
+      "id": "river-lights-from-orbit",
+      "name": "River lights from orbit",
+      "description": "A thin trail of city lights along a river at night seen from orbit.",
+      "tags": [
+        "nature",
+        "dark",
+        "full-bleed",
+        "band"
+      ],
+      "group": "nature",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "band"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.75,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.82,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.78,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/river-lights-from-orbit.4200d39f030f.jpg",
+          "bytes": 98129
+        },
+        "avif": {
+          "key": "photos/river-lights-from-orbit.766a72a05c11.avif",
+          "bytes": 57313
+        },
+        "thumbnail": {
+          "key": "photos/river-lights-from-orbit-640.b32484c5c950.avif",
+          "bytes": 11236
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (NASA); NASA media usage guidelines: not copyrighted",
+      "evidence": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "checked": "2026-12-04",
+      "author": "NASA (JSC)",
+      "sourceTitle": "Egypt’s Nile River stretches is pictured at night from the International Space Station",
+      "sourceName": "NASA Image and Video Library",
+      "sourcePage": "https://images.nasa.gov/details/iss073e0422279",
+      "edits": []
+    },
+    {
+      "id": "dunes-below-peaks",
+      "name": "Dunes below peaks",
+      "description": "Sunset light on dunes and snowy peaks under pink clouds.",
+      "tags": [
+        "nature",
+        "warm",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "nature",
+      "mood": "warm",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.4,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.3,
+          "y": 0.45
+        },
+        "square": {
+          "x": 0.35,
+          "y": 0.48
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/dunes-below-peaks.335f8b0a6740.jpg",
+          "bytes": 204285
+        },
+        "avif": {
+          "key": "photos/dunes-below-peaks.5493cd6b8344.avif",
+          "bytes": 131428
+        },
+        "thumbnail": {
+          "key": "photos/dunes-below-peaks-640.deee694b0e17.avif",
+          "bytes": 19132
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (NPS, National Park Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Dune_and_Cleveland_Peak_at_Sunset_-_Flickr_-_Great_Sand_Dunes_National_Park_and_Preserve.jpg",
+      "checked": "2026-12-04",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "sourceTitle": "Dune and Cleveland Peak at Sunset - Flickr - Great Sand Dunes National Park and Preserve",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dune_and_Cleveland_Peak_at_Sunset_-_Flickr_-_Great_Sand_Dunes_National_Park_and_Preserve.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "snow-and-spruce",
+      "name": "Snow and spruce",
+      "description": "Wind-carved snow in front of a line of dark spruce trees.",
+      "tags": [
+        "nature",
+        "bright",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "nature",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.45,
+          "y": 0.3
+        },
+        "portrait": {
+          "x": 0.4,
+          "y": 0.32
+        },
+        "square": {
+          "x": 0.42,
+          "y": 0.32
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/snow-and-spruce.13fda228552e.jpg",
+          "bytes": 219688
+        },
+        "avif": {
+          "key": "photos/snow-and-spruce.72ff9f367d74.avif",
+          "bytes": 137038
+        },
+        "thumbnail": {
+          "key": "photos/snow-and-spruce-640.b1b2cecc96aa.avif",
+          "bytes": 16873
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (FWS, U.S. Fish and Wildlife Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Textures_of_snow_on_the_tundra_(52828310883).jpg",
+      "checked": "2026-12-04",
+      "author": "USFWSAlaska",
+      "sourceTitle": "Textures of snow on the tundra (52828310883)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Textures_of_snow_on_the_tundra_(52828310883).jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "glacier-under-cloud",
+      "name": "Glacier under cloud",
+      "description": "A glacier draped across a gray mountain under heavy cloud.",
+      "tags": [
+        "nature",
+        "dark",
+        "band",
+        "half",
+        "full-bleed"
+      ],
+      "group": "nature",
+      "mood": "dark",
+      "uses": [
+        "band",
+        "half",
+        "full-bleed"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.6,
+          "y": 0.45
+        },
+        "square": {
+          "x": 0.58,
+          "y": 0.45
+        }
+      },
+      "width": 1600,
+      "height": 870,
+      "files": {
+        "jpeg": {
+          "key": "photos/glacier-under-cloud.d6ac1972b638.jpg",
+          "bytes": 190466
+        },
+        "avif": {
+          "key": "photos/glacier-under-cloud.588ce8817312.avif",
+          "bytes": 112497
+        },
+        "thumbnail": {
+          "key": "photos/glacier-under-cloud-640.985ba8059230.avif",
+          "bytes": 18217
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (NPS, National Park Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Blackfoot_Glacier_and_Blackfoot_Mountain.jpg",
+      "checked": "2026-12-04",
+      "author": "GlacierNPS",
+      "sourceTitle": "Blackfoot Glacier and Blackfoot Mountain",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Blackfoot_Glacier_and_Blackfoot_Mountain.jpg",
+      "edits": []
+    },
+    {
+      "id": "plankton-swirl",
+      "name": "Plankton swirl",
+      "description": "A green swirl of plankton in dark water seen from above.",
+      "tags": [
+        "nature",
+        "dark",
+        "full-bleed",
+        "tile",
+        "half"
+      ],
+      "group": "nature",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "tile",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.55,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.55,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/plankton-swirl.2db93c27d954.jpg",
+          "bytes": 88911
+        },
+        "avif": {
+          "key": "photos/plankton-swirl.a7387c884ee9.avif",
+          "bytes": 49766
+        },
+        "thumbnail": {
+          "key": "photos/plankton-swirl-640.789d5ddb2024.avif",
+          "bytes": 7701
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (NASA Earth Observatory, with U.S. Geological Survey Landsat data)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:A_Swirl_of_a_Day_for_Phytoplankton_(154086).jpg",
+      "checked": "2026-12-04",
+      "author": "NASA Earth Observatory (Wanmei Liang), using Landsat data from the U.S. Geological Survey",
+      "sourceTitle": "A Swirl of a Day for Phytoplankton (154086)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Swirl_of_a_Day_for_Phytoplankton_(154086).jpg",
+      "edits": []
+    },
+    {
+      "id": "storm-over-meadow",
+      "name": "Storm over meadow",
+      "description": "Dark storm clouds over a wide green meadow and low hills.",
+      "tags": [
+        "nature",
+        "dark",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "nature",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/storm-over-meadow.997867b88620.jpg",
+          "bytes": 204197
+        },
+        "avif": {
+          "key": "photos/storm-over-meadow.cd86e953b2f2.avif",
+          "bytes": 114949
+        },
+        "thumbnail": {
+          "key": "photos/storm-over-meadow-640.b166568eb821.avif",
+          "bytes": 16577
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (FWS, U.S. Fish and Wildlife Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Mesic_meadow_in_sagebrush_landscape_(53125720487).jpg",
+      "checked": "2026-12-04",
+      "author": "USFWS Mountain Prairie",
+      "sourceTitle": "Mesic meadow in sagebrush landscape (53125720487)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mesic_meadow_in_sagebrush_landscape_(53125720487).jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "ice-cave",
+      "name": "Ice cave",
+      "description": "Blue glacier ice framing a small opening onto water and mountains.",
+      "tags": [
+        "nature",
+        "bright",
+        "half",
+        "tile"
+      ],
+      "group": "nature",
+      "mood": "bright",
+      "uses": [
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.52,
+          "y": 0.55
+        },
+        "portrait": {
+          "x": 0.52,
+          "y": 0.55
+        },
+        "square": {
+          "x": 0.52,
+          "y": 0.55
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/ice-cave.97963d53b52e.jpg",
+          "bytes": 146318
+        },
+        "avif": {
+          "key": "photos/ice-cave.827692982c84.avif",
+          "bytes": 84283
+        },
+        "thumbnail": {
+          "key": "photos/ice-cave-640.06e37ec53ec1.avif",
+          "bytes": 15985
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (NPS, National Park Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Glacier_Features_Glacier_Ice_Cave,_Glacier_Bay_National_Park_II_(31805619423).jpg",
+      "checked": "2026-12-04",
+      "author": "NPS Natural Resources",
+      "sourceTitle": "Glacier Features Glacier Ice Cave, Glacier Bay National Park II (31805619423)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Glacier_Features_Glacier_Ice_Cave,_Glacier_Bay_National_Park_II_(31805619423).jpg",
+      "edits": []
+    },
+    {
+      "id": "arctic-plain",
+      "name": "Arctic plain",
+      "description": "A golden wetland plain below a long range of snowy mountains.",
+      "tags": [
+        "nature",
+        "bright",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "nature",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.4
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/arctic-plain.fd7fe695fef5.jpg",
+          "bytes": 231341
+        },
+        "avif": {
+          "key": "photos/arctic-plain.559ad5b1c94c.avif",
+          "bytes": 127911
+        },
+        "thumbnail": {
+          "key": "photos/arctic-plain-640.48f194c11a2c.avif",
+          "bytes": 20350
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (FWS, U.S. Fish and Wildlife Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Arctic_landscape_(48752868026).jpg",
+      "checked": "2026-12-04",
+      "author": "USFWSAlaska",
+      "sourceTitle": "Arctic landscape (48752868026)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Arctic_landscape_(48752868026).jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "scaffolding",
+      "name": "Scaffolding",
+      "description": "Scaffolding covering a row of apartment blocks under construction, with a crane.",
+      "tags": [
+        "work",
+        "bright",
+        "band",
+        "half",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "bright",
+      "uses": [
+        "band",
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.45,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.4,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.42,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 693,
+      "files": {
+        "jpeg": {
+          "key": "photos/scaffolding.70d58ed47342.jpg",
+          "bytes": 174786
+        },
+        "avif": {
+          "key": "photos/scaffolding.1ec6910edb64.avif",
+          "bytes": 84816
+        },
+        "thumbnail": {
+          "key": "photos/scaffolding-640.3001ac8796e3.avif",
+          "bytes": 18932
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Construction_site_Daumstra%C3%9Fe_north_2019-10-29_07.jpg",
+      "checked": "2026-12-04",
+      "author": "Leonhard Lenz",
+      "sourceTitle": "Construction site Daumstraße north 2019-10-29 07",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Construction_site_Daumstra%C3%9Fe_north_2019-10-29_07.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file.",
+        "Cropped 48% from the bottom and 10% from the right: removes the crane cab's maker name and the maker labels on the steel props stacked below the scaffold."
+      ]
+    },
+    {
+      "id": "field-after-harvest",
+      "name": "Field after harvest",
+      "description": "A harvested field on a slope under heavy gray clouds.",
+      "tags": [
+        "work",
+        "dark",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "work",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.55,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.52,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/field-after-harvest.19cfb3fa326d.jpg",
+          "bytes": 242587
+        },
+        "avif": {
+          "key": "photos/field-after-harvest.3f1d1e6b1fab.avif",
+          "bytes": 150030
+        },
+        "thumbnail": {
+          "key": "photos/field-after-harvest-640.bf764947afce.avif",
+          "bytes": 20026
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Harvested_field,_heavy_clouds,_Ehrenbach.jpg",
+      "checked": "2026-12-04",
+      "author": "Gerda Arendt",
+      "sourceTitle": "Harvested field, heavy clouds, Ehrenbach",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Harvested_field,_heavy_clouds,_Ehrenbach.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "sowing-by-hand",
+      "name": "Sowing by hand",
+      "description": "A farmer walking through a young rice field at sunrise, scattering by hand.",
+      "tags": [
+        "work",
+        "warm",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "warm",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.625,
+          "y": 0.585
+        },
+        "portrait": {
+          "x": 0.635,
+          "y": 0.585
+        },
+        "square": {
+          "x": 0.625,
+          "y": 0.585
+        }
+      },
+      "width": 1600,
+      "height": 998,
+      "files": {
+        "jpeg": {
+          "key": "photos/sowing-by-hand.42c48dd9a1ba.jpg",
+          "bytes": 266357
+        },
+        "avif": {
+          "key": "photos/sowing-by-hand.40d5e664275b.avif",
+          "bytes": 169572
+        },
+        "thumbnail": {
+          "key": "photos/sowing-by-hand-640.96562be3eda5.avif",
+          "bytes": 27288
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Farmer_using_in_his_field.jpg",
+      "checked": "2026-12-04",
+      "author": "Faysal24227",
+      "sourceTitle": "Farmer using in his field",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Farmer_using_in_his_field.jpg",
+      "edits": [
+        "Trimmed the white border baked into the file (about 1.5% on the sides and 2.3% at the top and bottom, cut at 1.8% and 2.7%)."
+      ]
+    },
+    {
+      "id": "mown-rows",
+      "name": "Mown rows",
+      "description": "Curving rows of cut grass leading to a tractor at the edge of a forest.",
+      "tags": [
+        "work",
+        "bright",
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "group": "work",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "band",
+        "half"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.6,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.7,
+          "y": 0.48
+        },
+        "square": {
+          "x": 0.66,
+          "y": 0.48
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/mown-rows.96ccb5d142e6.jpg",
+          "bytes": 369871
+        },
+        "avif": {
+          "key": "photos/mown-rows.2e3f8ae9fcfb.avif",
+          "bytes": 223024
+        },
+        "thumbnail": {
+          "key": "photos/mown-rows-640.50d9c98c608b.avif",
+          "bytes": 33766
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Silage_windrows_and_tractor_1.jpg",
+      "checked": "2026-12-04",
+      "author": "W.carter",
+      "sourceTitle": "Silage windrows and tractor 1",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Silage_windrows_and_tractor_1.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "wheat-hills",
+      "name": "Wheat hills",
+      "description": "Rolling wheat fields with a combine cutting a line across the slope.",
+      "tags": [
+        "work",
+        "warm",
+        "full-bleed",
+        "half",
+        "band"
+      ],
+      "group": "work",
+      "mood": "warm",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.4,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.4,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.4,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1087,
+      "files": {
+        "jpeg": {
+          "key": "photos/wheat-hills.1abf22873fa0.jpg",
+          "bytes": 371869
+        },
+        "avif": {
+          "key": "photos/wheat-hills.bd922ca378ec.avif",
+          "bytes": 225396
+        },
+        "thumbnail": {
+          "key": "photos/wheat-hills-640.a83ddad8db0d.avif",
+          "bytes": 34443
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (USDA, Agricultural Research Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Wheat_harvest_on_the_Palouse.jpg",
+      "checked": "2026-12-04",
+      "author": "U.S. Department of Agriculture, Agricultural Research Service (photographer not named; ARS image K1441-5)",
+      "sourceTitle": "Wheat harvest on the Palouse",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Wheat_harvest_on_the_Palouse.jpg",
+      "edits": []
+    },
+    {
+      "id": "stubble-close-up",
+      "name": "Stubble close up",
+      "description": "Cut crop stubble seen from ground level under a bright cloudy sky.",
+      "tags": [
+        "work",
+        "bright",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "bright",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.45,
+          "y": 0.65
+        },
+        "portrait": {
+          "x": 0.45,
+          "y": 0.65
+        },
+        "square": {
+          "x": 0.45,
+          "y": 0.65
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/stubble-close-up.f45f229c49fd.jpg",
+          "bytes": 207130
+        },
+        "avif": {
+          "key": "photos/stubble-close-up.4d83d7190fc7.avif",
+          "bytes": 91007
+        },
+        "thumbnail": {
+          "key": "photos/stubble-close-up-640.b478125f2925.avif",
+          "bytes": 22893
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (USDA, U.S. Department of Agriculture)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Harvest_(20200724-NRCS-LSC-0353).jpg",
+      "checked": "2026-12-04",
+      "author": "USDAgov",
+      "sourceTitle": "Harvest (20200724-NRCS-LSC-0353)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Harvest_(20200724-NRCS-LSC-0353).jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "hand-planes",
+      "name": "Hand planes",
+      "description": "Old wooden hand planes and drawknives mounted on a gray board.",
+      "tags": [
+        "work",
+        "neutral",
+        "tile",
+        "half"
+      ],
+      "group": "work",
+      "mood": "neutral",
+      "uses": [
+        "tile",
+        "half"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.535,
+          "y": 0.497
+        },
+        "portrait": {
+          "x": 0.535,
+          "y": 0.497
+        },
+        "square": {
+          "x": 0.535,
+          "y": 0.497
+        }
+      },
+      "width": 1600,
+      "height": 1553,
+      "files": {
+        "jpeg": {
+          "key": "photos/hand-planes.ceb9780128e5.jpg",
+          "bytes": 214687
+        },
+        "avif": {
+          "key": "photos/hand-planes.c4759fb45e49.avif",
+          "bytes": 113643
+        },
+        "thumbnail": {
+          "key": "photos/hand-planes-640.fb795a14781a.avif",
+          "bytes": 18144
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Planes,_drawknives_-_Kasimov_museum-reserve.jpg",
+      "checked": "2026-12-04",
+      "author": "Лапоть",
+      "sourceTitle": "Planes, drawknives - Kasimov museum-reserve",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Planes,_drawknives_-_Kasimov_museum-reserve.jpg",
+      "edits": [
+        "Cropped 5.5% from the top, 6.5% from the right and 5% from the bottom: removes the white frame of the museum display case."
+      ]
+    },
+    {
+      "id": "warp-weighted-loom",
+      "name": "Warp weighted loom",
+      "description": "A small wooden loom with hanging clay weights against a dark copper wall.",
+      "tags": [
+        "work",
+        "warm",
+        "half",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "warm",
+      "uses": [
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.431,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.431,
+          "y": 0.45
+        },
+        "square": {
+          "x": 0.431,
+          "y": 0.45
+        }
+      },
+      "width": 1600,
+      "height": 1481,
+      "files": {
+        "jpeg": {
+          "key": "photos/warp-weighted-loom.9534ac27fdbc.jpg",
+          "bytes": 240131
+        },
+        "avif": {
+          "key": "photos/warp-weighted-loom.e683a8252cd8.avif",
+          "bytes": 116918
+        },
+        "thumbnail": {
+          "key": "photos/warp-weighted-loom-640.4ee9464a19ec.avif",
+          "bytes": 18143
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Weaving_Loom_%26_Weights_(27965109953).jpg",
+      "checked": "2026-12-04",
+      "author": "Gary Todd from Xinzheng, China",
+      "sourceTitle": "Ancient Greece Weaving Loom & Weights (27965109953)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Weaving_Loom_%26_Weights_(27965109953).jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file.",
+        "Cropped 21% from the left and 7% from the right: removes a painted vase, a spindle and the edge of a jug from neighboring museum displays."
+      ]
+    },
+    {
+      "id": "stove-embers",
+      "name": "Stove embers",
+      "description": "Glowing embers seen through the open ring of a cast-iron stove.",
+      "tags": [
+        "work",
+        "dark",
+        "half",
+        "tile",
+        "full-bleed"
+      ],
+      "group": "work",
+      "mood": "dark",
+      "uses": [
+        "half",
+        "tile",
+        "full-bleed"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.35,
+          "y": 0.48
+        },
+        "portrait": {
+          "x": 0.36,
+          "y": 0.48
+        },
+        "square": {
+          "x": 0.36,
+          "y": 0.48
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/stove-embers.7afa350a155e.jpg",
+          "bytes": 123463
+        },
+        "avif": {
+          "key": "photos/stove-embers.129e4253e357.avif",
+          "bytes": 59937
+        },
+        "thumbnail": {
+          "key": "photos/stove-embers-640.b739c8b28ae1.avif",
+          "bytes": 14038
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Ringe_einer_K%C3%BCchenexe.jpg",
+      "checked": "2026-12-04",
+      "author": "Stefano Tübingen",
+      "sourceTitle": "Ringe einer Küchenexe",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ringe_einer_K%C3%BCchenexe.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "timber-frame-aerial",
+      "name": "Timber frame aerial",
+      "description": "An aerial view of a timber building frame going up beside a plowed field.",
+      "tags": [
+        "work",
+        "warm",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "warm",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.534,
+          "y": 0.58
+        },
+        "portrait": {
+          "x": 0.534,
+          "y": 0.58
+        },
+        "square": {
+          "x": 0.534,
+          "y": 0.58
+        }
+      },
+      "width": 1557,
+      "height": 1600,
+      "files": {
+        "jpeg": {
+          "key": "photos/timber-frame-aerial.1d3151029a24.jpg",
+          "bytes": 576839
+        },
+        "avif": {
+          "key": "photos/timber-frame-aerial.7d9d1ba25dc4.avif",
+          "bytes": 332978
+        },
+        "thumbnail": {
+          "key": "photos/timber-frame-aerial-640.cd1096cebf3b.avif",
+          "bytes": 59859
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Post_frame_garage_connected_to_traditional_frame_house-3.jpg",
+      "checked": "2026-12-04",
+      "author": "Wikideas1",
+      "sourceTitle": "Post frame garage connected to traditional frame house-3",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Post_frame_garage_connected_to_traditional_frame_house-3.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file.",
+        "Cropped 13% from the left and 14% from the right: removes the printed maker name on the house wrap under the stair and the partial maker name on the telehandler."
+      ]
+    },
+    {
+      "id": "optics-assembly",
+      "name": "Optics assembly",
+      "description": "A gloved hand fitting an iridescent optical part into a metal housing.",
+      "tags": [
+        "work",
+        "bright",
+        "half",
+        "tile",
+        "band"
+      ],
+      "group": "work",
+      "mood": "bright",
+      "uses": [
+        "half",
+        "tile",
+        "band"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.62,
+          "y": 0.42
+        },
+        "portrait": {
+          "x": 0.64,
+          "y": 0.42
+        },
+        "square": {
+          "x": 0.63,
+          "y": 0.42
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/optics-assembly.340b9af7ba5a.jpg",
+          "bytes": 116065
+        },
+        "avif": {
+          "key": "photos/optics-assembly.f51a0825f6fd.avif",
+          "bytes": 50980
+        },
+        "thumbnail": {
+          "key": "photos/optics-assembly-640.8991045cc713.avif",
+          "bytes": 13316
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (NASA); NASA media usage guidelines: not copyrighted",
+      "evidence": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "checked": "2026-12-04",
+      "author": "DESIREE STOVER/NASA",
+      "sourceTitle": "OCI Optical Lens Installation",
+      "sourceName": "NASA Image and Video Library",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20210719_PACE_71302",
+      "edits": []
+    },
+    {
+      "id": "old-laboratory",
+      "name": "Old laboratory",
+      "description": "An old laboratory room with two arched windows, a steel sink and peeling walls.",
+      "tags": [
+        "work",
+        "neutral",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "neutral",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.45,
+          "y": 0.45
+        },
+        "square": {
+          "x": 0.48,
+          "y": 0.45
+        }
+      },
+      "width": 1600,
+      "height": 1063,
+      "files": {
+        "jpeg": {
+          "key": "photos/old-laboratory.58ce3864069e.jpg",
+          "bytes": 173342
+        },
+        "avif": {
+          "key": "photos/old-laboratory.49cf31529f2d.avif",
+          "bytes": 88440
+        },
+        "thumbnail": {
+          "key": "photos/old-laboratory-640.5551f646f568.avif",
+          "bytes": 18211
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (NPS, National Park Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:1st_floor_laboratory_in_Pharmacist%E2%80%99s_house,_also_known_as_%E2%80%9CThe_Laboratory%E2%80%9D,_Island_3_(37bbf8c9-155d-451f-671d-62883efcd23b).jpg",
+      "checked": "2026-12-04",
+      "author": "NPS Photo",
+      "sourceTitle": "1st floor laboratory in Pharmacist’s house, also known as “The Laboratory”, Island 3 (37bbf8c9-155d-451f-671d-62883efcd23b)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:1st_floor_laboratory_in_Pharmacist%E2%80%99s_house,_also_known_as_%E2%80%9CThe_Laboratory%E2%80%9D,_Island_3_(37bbf8c9-155d-451f-671d-62883efcd23b).jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "coffee-beans-on-white",
+      "name": "Coffee beans on white",
+      "description": "Roasted coffee beans scattered on a white surface.",
+      "tags": [
+        "objects",
+        "bright",
+        "half",
+        "tile",
+        "band"
+      ],
+      "group": "objects",
+      "mood": "bright",
+      "uses": [
+        "half",
+        "tile",
+        "band"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.48,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.48,
+          "y": 0.45
+        },
+        "square": {
+          "x": 0.48,
+          "y": 0.45
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/coffee-beans-on-white.ff803eaa9a89.jpg",
+          "bytes": 69828
+        },
+        "avif": {
+          "key": "photos/coffee-beans-on-white.d526dc65f22a.avif",
+          "bytes": 31089
+        },
+        "thumbnail": {
+          "key": "photos/coffee-beans-on-white-640.bbcf4d691154.avif",
+          "bytes": 7179
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:CoffeeBeansWhiteBackground.jpg",
+      "checked": "2026-12-04",
+      "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+      "sourceTitle": "CoffeeBeansWhiteBackground",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:CoffeeBeansWhiteBackground.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "coffee-beans-dark",
+      "name": "Coffee beans dark",
+      "description": "A dense layer of dark roasted coffee beans.",
+      "tags": [
+        "objects",
+        "dark",
+        "full-bleed",
+        "tile",
+        "half"
+      ],
+      "group": "objects",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "tile",
+        "half"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/coffee-beans-dark.beff180c6f0a.jpg",
+          "bytes": 237331
+        },
+        "avif": {
+          "key": "photos/coffee-beans-dark.147063976777.avif",
+          "bytes": 119301
+        },
+        "thumbnail": {
+          "key": "photos/coffee-beans-dark-640.d51205179877.avif",
+          "bytes": 30451
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Coffee_beans_(25953929733).jpg",
+      "checked": "2026-12-04",
+      "author": "Michelle Grewe from 'Murica",
+      "sourceTitle": "Coffee beans (25953929733)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Coffee_beans_(25953929733).jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "leaf-veins",
+      "name": "Leaf veins",
+      "description": "A large green leaf with a pale midrib and fine veins, filling the frame.",
+      "tags": [
+        "objects",
+        "bright",
+        "half",
+        "tile"
+      ],
+      "group": "objects",
+      "mood": "bright",
+      "uses": [
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "width": 900,
+      "height": 1600,
+      "files": {
+        "jpeg": {
+          "key": "photos/leaf-veins.15141c2153a4.jpg",
+          "bytes": 152273
+        },
+        "avif": {
+          "key": "photos/leaf-veins.e91bfe36981f.avif",
+          "bytes": 75226
+        },
+        "thumbnail": {
+          "key": "photos/leaf-veins-640.e497b1007ca2.avif",
+          "bytes": 15607
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Giant_leaf.jpg",
+      "checked": "2026-12-04",
+      "author": "SpessiG",
+      "sourceTitle": "Giant leaf",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Giant_leaf.jpg",
+      "edits": []
+    },
+    {
+      "id": "agave-leaves",
+      "name": "Agave leaves",
+      "description": "Blue-green agave leaves with dew on a curled edge.",
+      "tags": [
+        "objects",
+        "dark",
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "group": "objects",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.6,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.58,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/agave-leaves.a4f74ca65389.jpg",
+          "bytes": 99236
+        },
+        "avif": {
+          "key": "photos/agave-leaves.f82feda46bd9.avif",
+          "bytes": 38724
+        },
+        "thumbnail": {
+          "key": "photos/agave-leaves-640.bc4f438c22ef.avif",
+          "bytes": 9990
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Dew_on_agave_leaf.jpg",
+      "checked": "2026-12-04",
+      "author": "Hallo3800",
+      "sourceTitle": "Dew on agave leaf",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dew_on_agave_leaf.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "flower-on-dark",
+      "name": "Flower on dark",
+      "description": "A single pale violet flower on a stem against a dark background.",
+      "tags": [
+        "objects",
+        "dark",
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "group": "objects",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.48,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.48,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.48,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/flower-on-dark.859c9cb603db.jpg",
+          "bytes": 62931
+        },
+        "avif": {
+          "key": "photos/flower-on-dark.a7acb3691c1e.avif",
+          "bytes": 32556
+        },
+        "thumbnail": {
+          "key": "photos/flower-on-dark-640.eaba6b172556.avif",
+          "bytes": 6216
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Narrow-Leaf_Blue-Eyed_Grass.jpg",
+      "checked": "2026-12-04",
+      "author": "Tfbybyhf",
+      "sourceTitle": "Narrow-Leaf Blue-Eyed Grass",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Narrow-Leaf_Blue-Eyed_Grass.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "pasta-nest",
+      "name": "Pasta nest",
+      "description": "A nest of dried ribbon pasta on a white surface.",
+      "tags": [
+        "objects",
+        "bright",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "objects",
+      "mood": "bright",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.52,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.52,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.52,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1037,
+      "files": {
+        "jpeg": {
+          "key": "photos/pasta-nest.789be8a9443f.jpg",
+          "bytes": 77128
+        },
+        "avif": {
+          "key": "photos/pasta-nest.c01f70ebbff7.avif",
+          "bytes": 33717
+        },
+        "thumbnail": {
+          "key": "photos/pasta-nest-640.695a16951ec6.avif",
+          "bytes": 7065
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Rustiche_side.jpg",
+      "checked": "2026-12-04",
+      "author": "Popo le Chien",
+      "sourceTitle": "Rustiche side",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rustiche_side.jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "yellow-leaf",
+      "name": "Yellow leaf",
+      "description": "A curled yellow leaf lying on pale stone.",
+      "tags": [
+        "objects",
+        "warm",
+        "half",
+        "tile",
+        "band"
+      ],
+      "group": "objects",
+      "mood": "warm",
+      "uses": [
+        "half",
+        "tile",
+        "band"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.45,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.4,
+          "y": 0.45
+        },
+        "square": {
+          "x": 0.42,
+          "y": 0.45
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/yellow-leaf.ecf9255eaca8.jpg",
+          "bytes": 191338
+        },
+        "avif": {
+          "key": "photos/yellow-leaf.31e9ea68dc64.avif",
+          "bytes": 104694
+        },
+        "thumbnail": {
+          "key": "photos/yellow-leaf-640.666cfce224d9.avif",
+          "bytes": 21732
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Yellow_leaf_detail.jpg",
+      "checked": "2026-12-04",
+      "author": "ゴスロリ",
+      "sourceTitle": "Yellow leaf detail",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Yellow_leaf_detail.jpg",
+      "edits": []
+    },
+    {
+      "id": "lacquer-box",
+      "name": "Lacquer box",
+      "description": "A round carved red lacquer box on a light gray ground.",
+      "tags": [
+        "objects",
+        "warm",
+        "half",
+        "tile"
+      ],
+      "group": "objects",
+      "mood": "warm",
+      "uses": [
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.48,
+          "y": 0.52
+        },
+        "portrait": {
+          "x": 0.48,
+          "y": 0.52
+        },
+        "square": {
+          "x": 0.48,
+          "y": 0.52
+        }
+      },
+      "width": 1600,
+      "height": 1195,
+      "files": {
+        "jpeg": {
+          "key": "photos/lacquer-box.c67025033404.jpg",
+          "bytes": 160820
+        },
+        "avif": {
+          "key": "photos/lacquer-box.e8e498ac5c2a.avif",
+          "bytes": 79384
+        },
+        "thumbnail": {
+          "key": "photos/lacquer-box-640.2b3b6f1e85f9.avif",
+          "bytes": 17692
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 (The Met Open Access: isPublicDomain)",
+      "evidence": "https://www.metmuseum.org/art/collection/search/40274",
+      "checked": "2026-12-04",
+      "author": "The Metropolitan Museum of Art (photograph of a museum object)",
+      "sourceTitle": "Covered Incense Box (Kōgō) with Tree Peonies",
+      "sourceName": "The Met Open Access",
+      "sourcePage": "https://www.metmuseum.org/art/collection/search/40274",
+      "edits": []
+    },
+    {
+      "id": "woven-basket",
+      "name": "Woven basket",
+      "description": "A dark woven basket with a looped handle on a light gray ground.",
+      "tags": [
+        "objects",
+        "neutral",
+        "half",
+        "tile"
+      ],
+      "group": "objects",
+      "mood": "neutral",
+      "uses": [
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.55
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.55
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.55
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/woven-basket.56908b2642a8.jpg",
+          "bytes": 101862
+        },
+        "avif": {
+          "key": "photos/woven-basket.67b308d38763.avif",
+          "bytes": 40750
+        },
+        "thumbnail": {
+          "key": "photos/woven-basket-640.3ecdc90a2a5d.avif",
+          "bytes": 9593
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 (The Met Open Access: isPublicDomain)",
+      "evidence": "https://www.metmuseum.org/art/collection/search/62180",
+      "checked": "2026-12-04",
+      "author": "The Metropolitan Museum of Art (photograph of a museum object)",
+      "sourceTitle": "Basket",
+      "sourceName": "The Met Open Access",
+      "sourcePage": "https://www.metmuseum.org/art/collection/search/62180",
+      "edits": []
+    },
+    {
+      "id": "glass-basket",
+      "name": "Glass basket",
+      "description": "A clear openwork glass basket on a white ground.",
+      "tags": [
+        "objects",
+        "bright",
+        "tile",
+        "half"
+      ],
+      "group": "objects",
+      "mood": "bright",
+      "uses": [
+        "tile",
+        "half"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1600,
+      "files": {
+        "jpeg": {
+          "key": "photos/glass-basket.38a92b9f1914.jpg",
+          "bytes": 147205
+        },
+        "avif": {
+          "key": "photos/glass-basket.6478fa523390.avif",
+          "bytes": 70900
+        },
+        "thumbnail": {
+          "key": "photos/glass-basket-640.c10a8db97ca6.avif",
+          "bytes": 16117
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 (The Met Open Access: isPublicDomain)",
+      "evidence": "https://www.metmuseum.org/art/collection/search/187393",
+      "checked": "2026-12-04",
+      "author": "The Metropolitan Museum of Art (photograph of a museum object)",
+      "sourceTitle": "Fruit basket",
+      "sourceName": "The Met Open Access",
+      "sourcePage": "https://www.metmuseum.org/art/collection/search/187393",
+      "edits": []
+    },
+    {
+      "id": "clay-jar",
+      "name": "Clay jar",
+      "description": "A tall pale clay storage jar on a gray ground.",
+      "tags": [
+        "objects",
+        "warm",
+        "half",
+        "tile"
+      ],
+      "group": "objects",
+      "mood": "warm",
+      "uses": [
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "width": 1047,
+      "height": 1600,
+      "files": {
+        "jpeg": {
+          "key": "photos/clay-jar.0259c5e418ba.jpg",
+          "bytes": 107086
+        },
+        "avif": {
+          "key": "photos/clay-jar.6127f4e474d3.avif",
+          "bytes": 65438
+        },
+        "thumbnail": {
+          "key": "photos/clay-jar-640.c1c5dea9d6eb.avif",
+          "bytes": 8318
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 (The Met Open Access: isPublicDomain)",
+      "evidence": "https://www.metmuseum.org/art/collection/search/547505",
+      "checked": "2026-12-04",
+      "author": "The Metropolitan Museum of Art (photograph of a museum object)",
+      "sourceTitle": "Jar",
+      "sourceName": "The Met Open Access",
+      "sourcePage": "https://www.metmuseum.org/art/collection/search/547505",
+      "edits": []
+    },
+    {
+      "id": "chisel-marks",
+      "name": "Chisel marks",
+      "description": "Pale wood carved in facets by a chisel.",
+      "tags": [
+        "objects",
+        "bright",
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "group": "objects",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.6,
+          "y": 0.479
+        },
+        "portrait": {
+          "x": 0.62,
+          "y": 0.479
+        },
+        "square": {
+          "x": 0.6,
+          "y": 0.479
+        }
+      },
+      "width": 1600,
+      "height": 1152,
+      "files": {
+        "jpeg": {
+          "key": "photos/chisel-marks.4ceb74310a43.jpg",
+          "bytes": 145108
+        },
+        "avif": {
+          "key": "photos/chisel-marks.357e3d3a07a7.avif",
+          "bytes": 74287
+        },
+        "thumbnail": {
+          "key": "photos/chisel-marks-640.8ef5ca12f1dc.avif",
+          "bytes": 17225
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (NPS, National Park Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Here_you_can_see_the_chisel_work_that_adds_continuous_texture,_as_Tommy_carefully_chisels_the_details_of_each_character_on_the_(63eae45c-63f8-4cfd-90b9-3e4fb3307f0a).JPG",
+      "checked": "2026-12-04",
+      "author": "NPS Photo",
+      "sourceTitle": "Here you can see the chisel work that adds continuous texture, as Tommy carefully chisels the details of each character on the (63eae45c-63f8-4cfd-90b9-3e4fb3307f0a)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Here_you_can_see_the_chisel_work_that_adds_continuous_texture,_as_Tommy_carefully_chisels_the_details_of_each_character_on_the_(63eae45c-63f8-4cfd-90b9-3e4fb3307f0a).JPG",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file.",
+        "Cropped 4% from the top: removes the partial orange lettering of a sign behind the carving."
+      ]
+    },
+    {
+      "id": "driftwood-grain",
+      "name": "Driftwood grain",
+      "description": "Weathered wood with flowing grain around a knot.",
+      "tags": [
+        "objects",
+        "warm",
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "group": "objects",
+      "mood": "warm",
+      "uses": [
+        "full-bleed",
+        "half",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/driftwood-grain.b859c1b2fa9a.jpg",
+          "bytes": 393027
+        },
+        "avif": {
+          "key": "photos/driftwood-grain.1ff2205fcc48.avif",
+          "bytes": 219880
+        },
+        "thumbnail": {
+          "key": "photos/driftwood-grain-640.2ada00bb05e9.avif",
+          "bytes": 37372
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (NPS, National Park Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Tree_texture_(49830803143).jpg",
+      "checked": "2026-12-04",
+      "author": "evergladesnps",
+      "sourceTitle": "Tree texture (49830803143)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tree_texture_(49830803143).jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    },
+    {
+      "id": "cherries",
+      "name": "Cherries",
+      "description": "Dark red cherries with green stems, filling the frame.",
+      "tags": [
+        "objects",
+        "warm",
+        "tile",
+        "half"
+      ],
+      "group": "objects",
+      "mood": "warm",
+      "uses": [
+        "tile",
+        "half"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.48,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.48,
+          "y": 0.45
+        },
+        "square": {
+          "x": 0.48,
+          "y": 0.45
+        }
+      },
+      "width": 1064,
+      "height": 1600,
+      "files": {
+        "jpeg": {
+          "key": "photos/cherries.3f4ace10569a.jpg",
+          "bytes": 92623
+        },
+        "avif": {
+          "key": "photos/cherries.6826b43967fe.avif",
+          "bytes": 42895
+        },
+        "thumbnail": {
+          "key": "photos/cherries-640.f32242e6b297.avif",
+          "bytes": 12298
+        }
+      },
+      "license": "public-domain",
+      "licenseBasis": "US federal government work (USDA, Agricultural Research Service)",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Bing_Cherries_(USDA_ARS).jpg",
+      "checked": "2026-12-04",
+      "author": "Peggy Greb, USDA ARS",
+      "sourceTitle": "Bing Cherries (USDA ARS)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bing_Cherries_(USDA_ARS).jpg",
+      "edits": []
+    },
+    {
+      "id": "fallen-leaves",
+      "name": "Fallen leaves",
+      "description": "Orange and brown fallen leaves covering the ground at the foot of a tree.",
+      "tags": [
+        "objects",
+        "warm",
+        "half",
+        "tile",
+        "band"
+      ],
+      "group": "objects",
+      "mood": "warm",
+      "uses": [
+        "half",
+        "tile",
+        "band"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.45,
+          "y": 0.55
+        },
+        "portrait": {
+          "x": 0.35,
+          "y": 0.55
+        },
+        "square": {
+          "x": 0.4,
+          "y": 0.55
+        }
+      },
+      "width": 1600,
+      "height": 900,
+      "files": {
+        "jpeg": {
+          "key": "photos/fallen-leaves.0bc906274dbd.jpg",
+          "bytes": 387635
+        },
+        "avif": {
+          "key": "photos/fallen-leaves.8661ba59ed84.avif",
+          "bytes": 232867
+        },
+        "thumbnail": {
+          "key": "photos/fallen-leaves-640.004428bb9664.avif",
+          "bytes": 44447
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal dedication by the author",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Autumn_leaves_(10110609464).jpg",
+      "checked": "2026-12-04",
+      "author": "Joe deSousa",
+      "sourceTitle": "Autumn leaves (10110609464)",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Autumn_leaves_(10110609464).jpg",
+      "edits": [
+        "Made from the source's 3840 px rendition of the original file."
+      ]
+    }
+  ]
+}

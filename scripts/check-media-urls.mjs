@@ -1,12 +1,13 @@
-// Chart preview images are checked into public/media and served by the gallery at /media/<key>.
+// Chart previews, stock photos and graphics are checked into public/media and served by the gallery at /media/<key>.
 //
 // Fails when
 //   - a file under data/ or public/ (or, with --built, a build output directory) references the Xano media host
 //     (xano.storyd.ai, or a *.xano.io / *.xano.com / *.xano.dev host);
-//   - a https://opf.gallery/media/<key> URL in data/ names a key that media/manifest.json does not list;
-//   - a manifest entry is malformed: key not `chart-previews/<chart-id>.<first 12 hex of sha256>.<ext>`, bad digest, duplicate key.
+//   - a https://opf.gallery/media/<key> URL in data/ names a key that neither media/manifest.json nor media/stock.json lists;
+//   - a manifest entry is malformed: key not `<folder>/<id>.<first 12 hex of sha256>.<ext>`, bad digest, duplicate key.
 //
-// The manifest (media/manifest.json) is the source of truth for the published chart media (docs/cloudflare.md).
+// The manifests (media/manifest.json for charts, media/stock.json for photos and graphics) are the source of truth for the
+// published media (docs/cloudflare.md).
 // The scan identifies media hosts independently of unrelated page links.
 //
 // Usage:
@@ -31,7 +32,8 @@ export const FORBIDDEN_MEDIA_HOST = new RegExp(
 );
 const mediaOrigins = [...new Set([DEFAULT_GALLERY_ORIGIN, SITE_URL])].map(escapeRe).join("|");
 export const MEDIA_URL = new RegExp(`(?:${mediaOrigins})/media/` + /([^\s"'<>)\\]+)/.source, "g");
-const KEY_PATTERN = /^chart-previews\/([a-z0-9][a-z0-9-]*)\.([0-9a-f]{12})\.(png|svg)$/;
+const KEY_PATTERN = /^(?:chart-previews|graphics|photos)\/([a-z0-9][a-z0-9-]*)\.([0-9a-f]{12})\.(png|svg|jpg|avif)$/;
+const CONTENT_TYPES = { svg: "image/svg+xml", png: "image/png", jpg: "image/jpeg", avif: "image/avif" };
 const TEXT_EXTENSIONS = new Set([".json", ".js", ".mjs", ".txt", ".html", ".md", ".svg", ".xml", ".css", ".rsc", ".map", ".meta", ".body"]);
 
 /** @returns {string[]} problems found in the manifest entries. */
@@ -42,13 +44,13 @@ export function manifestProblems(manifest) {
   for (const entry of manifest) {
     const where = `media/manifest.json ${entry?.key ?? "(no key)"}`;
     const match = KEY_PATTERN.exec(entry?.key ?? "");
-    if (!match) problems.push(`${where}: key must be chart-previews/<chart-id>.<12 hex>.<png|svg>`);
+    if (!match) problems.push(`${where}: key must be <chart-previews|graphics|photos>/<id>.<12 hex>.<png|svg|jpg|avif>`);
     if (seen.has(entry?.key)) problems.push(`${where}: duplicate key`);
     seen.add(entry?.key);
     if (!/^[0-9a-f]{64}$/.test(entry?.sha256 ?? "")) problems.push(`${where}: sha256 must be 64 hex characters`);
     else if (match && !entry.sha256.startsWith(match[2])) problems.push(`${where}: key hash ${match[2]} is not the start of sha256 ${entry.sha256}`);
     if (!Number.isInteger(entry?.bytes) || entry.bytes <= 0) problems.push(`${where}: bytes must be a positive integer`);
-    const expected = match?.[3] === "svg" ? "image/svg+xml" : match?.[3] === "png" ? "image/png" : null;
+    const expected = match ? CONTENT_TYPES[match[3]] : null;
     if (expected && entry.contentType !== expected) problems.push(`${where}: contentType must be ${expected}`);
   }
   return problems;
@@ -80,19 +82,20 @@ function* walk(dir) {
 
 export function run(root, builtDirs = []) {
   const manifestFile = path.join(root, "media/manifest.json");
-  const manifest = JSON.parse(readFileSync(manifestFile, "utf8"));
+  const stockFile = path.join(root, "media/stock.json");
+  const manifest = [manifestFile, stockFile].filter((file) => existsSync(file)).flatMap((file) => JSON.parse(readFileSync(file, "utf8")));
   const problems = manifestProblems(manifest);
   const keys = new Set(manifest.map((entry) => entry.key));
   for (const entry of manifest) {
     if (!KEY_PATTERN.test(entry?.key ?? "")) continue;
     const file = path.join(root, "public/media", entry.key);
     if (!existsSync(file)) {
-      problems.push(`Missing chart preview: public/media/${entry.key}`);
+      problems.push(`Missing media file: public/media/${entry.key}`);
       continue;
     }
     const bytes = readFileSync(file);
     if (bytes.length !== entry.bytes || createHash("sha256").update(bytes).digest("hex") !== entry.sha256) {
-      problems.push(`Chart preview differs from the manifest: public/media/${entry.key}`);
+      problems.push(`Media file differs from the manifest: public/media/${entry.key}`);
     }
   }
   let scanned = 0;

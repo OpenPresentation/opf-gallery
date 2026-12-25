@@ -1,0 +1,34 @@
+---
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { PhotoBrowser } from "@/components/photo-browser";
+import { SITE_URL } from "@/lib/reference-data";
+import { stockPhotos } from "@/lib/stock-items";
+
+const metadata: PageMetadata = {
+  title: "Photos | Free Stock Photos for Slides",
+  description: `${stockPhotos.length} free photos for slides, all CC0 or public domain. Filter by mood, size on the slide and room for a title, then download or copy as OPF.`,
+  keywords: ["free slide photos", "presentation photos", "CC0 photos", "PowerPoint pictures", "public domain photos"],
+  alternates: { canonical: "/photos" },
+  openGraph: { title: "Photos | Free Stock Photos for Slides", description: "Free photos chosen for slides, ready to download.", url: `${SITE_URL}/photos`, type: "website" },
+};
+const tiles = stockPhotos.map(({ id, name, description, tags, group, mood, uses, titleSpace, focal, files }) => ({ id, name, description, tags, group, mood, uses, titleSpace, focal, files }));
+---
+
+<Base metadata={metadata}>
+  <Header client:load />
+  <main class="py-8">
+    <div class="wrap">
+      <div class="mb-10 max-w-3xl">
+        <h1 class="catalog-title">Photos</h1>
+        <p class="text-lg leading-relaxed text-muted-foreground">
+          Free photos chosen for slides. Every one is CC0 or public domain: use it at work, change it, no credit needed.
+        </p>
+      </div>
+      <PhotoBrowser client:load photos={tiles} />
+    </div>
+  </main>
+  <Footer />
+</Base>

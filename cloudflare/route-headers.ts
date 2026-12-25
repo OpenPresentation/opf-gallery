@@ -65,6 +65,8 @@ export const API_DIMENSION_PAGES: Record<string, string> = {
   diagrams: "/diagrams",
   icons: "/icons",
   shapes: "/shapes",
+  photos: "/photos",
+  graphics: "/graphics",
 };
 
 /** Registry categories (lib/registry.ts) -> the HTML page of their dimension. */

@@ -1,0 +1,12 @@
+---
+import GraphicPage from "@/src/components/GraphicPage.astro";
+import { stockGraphics, type StockGraphic } from "@/lib/stock-items";
+
+export function getStaticPaths() {
+  return stockGraphics.filter((graphic) => graphic.kind !== "background").map((graphic) => ({ params: { id: graphic.id }, props: { graphic } }));
+}
+
+const { graphic } = Astro.props as { graphic: StockGraphic };
+---
+
+<GraphicPage graphic={graphic} />

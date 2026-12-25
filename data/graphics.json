@@ -1,0 +1,465 @@
+{
+  "category": "graphics",
+  "colorScheme": "studio",
+  "items": [
+    {
+      "id": "corner-wave",
+      "name": "Corner wave",
+      "kind": "corner",
+      "description": "Three soft waves for the lower right corner of a slide.",
+      "tags": [
+        "waves",
+        "organic"
+      ],
+      "width": 480,
+      "height": 480,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/corner-wave.a70e3d1fee58.svg",
+        "bytes": 382
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 480\" width=\"480\" height=\"480\"><path d=\"M480 40C390 90 420 200 320 250C210 305 230 400 60 480H480Z\" fill=\"{accent1}\" opacity=\"0.2\"/><path d=\"M480 150C410 190 430 280 340 325C250 370 260 430 150 480H480Z\" fill=\"{accent2}\" opacity=\"0.7\"/><path d=\"M480 280C430 300 440 350 380 385C320 420 330 455 270 480H480Z\" fill=\"{accent1}\"/></svg>"
+    },
+    {
+      "id": "corner-rings",
+      "name": "Corner rings",
+      "kind": "corner",
+      "description": "Quarter rings that open from the upper right corner.",
+      "tags": [
+        "circles",
+        "geometric"
+      ],
+      "width": 480,
+      "height": 480,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/corner-rings.7eb6ff3045dd.svg",
+        "bytes": 411
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 480\" width=\"480\" height=\"480\"><path d=\"M50 0A430 430 0 0 0 480 430\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"44\"/><path d=\"M150 0A330 330 0 0 0 480 330\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"44\"/><path d=\"M250 0A230 230 0 0 0 480 230\" fill=\"none\" stroke=\"{accent4}\" stroke-width=\"44\"/><path d=\"M350 0A130 130 0 0 0 480 130V0Z\" fill=\"{accent1}\"/></svg>"
+    },
+    {
+      "id": "corner-steps",
+      "name": "Corner steps",
+      "kind": "corner",
+      "description": "Square steps that climb into the lower right corner.",
+      "tags": [
+        "squares",
+        "geometric"
+      ],
+      "width": 480,
+      "height": 480,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/corner-steps.a1a60c14d56b.svg",
+        "bytes": 1660
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 480\" width=\"480\" height=\"480\"><rect x=\"4\" y=\"404\" width=\"72\" height=\"72\" fill=\"{accent2}\" opacity=\"0.4\"/><rect x=\"84\" y=\"324\" width=\"72\" height=\"72\" fill=\"{accent1}\" opacity=\"0.4\"/><rect x=\"84\" y=\"404\" width=\"72\" height=\"72\" fill=\"{accent3}\" opacity=\"0.5\"/><rect x=\"164\" y=\"244\" width=\"72\" height=\"72\" fill=\"{accent3}\" opacity=\"0.4\"/><rect x=\"164\" y=\"324\" width=\"72\" height=\"72\" fill=\"{accent1}\" opacity=\"0.5\"/><rect x=\"164\" y=\"404\" width=\"72\" height=\"72\" fill=\"{accent2}\" opacity=\"0.6\"/><rect x=\"244\" y=\"164\" width=\"72\" height=\"72\" fill=\"{accent1}\" opacity=\"0.4\"/><rect x=\"244\" y=\"244\" width=\"72\" height=\"72\" fill=\"{accent2}\" opacity=\"0.5\"/><rect x=\"244\" y=\"324\" width=\"72\" height=\"72\" fill=\"{accent1}\" opacity=\"0.6\"/><rect x=\"244\" y=\"404\" width=\"72\" height=\"72\" fill=\"{accent3}\" opacity=\"0.7\"/><rect x=\"324\" y=\"84\" width=\"72\" height=\"72\" fill=\"{accent2}\" opacity=\"0.4\"/><rect x=\"324\" y=\"164\" width=\"72\" height=\"72\" fill=\"{accent1}\" opacity=\"0.5\"/><rect x=\"324\" y=\"244\" width=\"72\" height=\"72\" fill=\"{accent3}\" opacity=\"0.6\"/><rect x=\"324\" y=\"324\" width=\"72\" height=\"72\" fill=\"{accent1}\" opacity=\"0.7\"/><rect x=\"324\" y=\"404\" width=\"72\" height=\"72\" fill=\"{accent2}\" opacity=\"0.8\"/><rect x=\"404\" y=\"4\" width=\"72\" height=\"72\" fill=\"{accent1}\" opacity=\"0.4\"/><rect x=\"404\" y=\"84\" width=\"72\" height=\"72\" fill=\"{accent3}\" opacity=\"0.5\"/><rect x=\"404\" y=\"164\" width=\"72\" height=\"72\" fill=\"{accent1}\" opacity=\"0.6\"/><rect x=\"404\" y=\"244\" width=\"72\" height=\"72\" fill=\"{accent2}\" opacity=\"0.7\"/><rect x=\"404\" y=\"324\" width=\"72\" height=\"72\" fill=\"{accent1}\" opacity=\"0.8\"/><rect x=\"404\" y=\"404\" width=\"72\" height=\"72\" fill=\"{accent3}\" opacity=\"0.9\"/></svg>"
+    },
+    {
+      "id": "wave-divider",
+      "name": "Wave divider",
+      "kind": "divider",
+      "description": "A double wave to part two sections.",
+      "tags": [
+        "waves",
+        "line"
+      ],
+      "width": 960,
+      "height": 96,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/wave-divider.81957fa34c51.svg",
+        "bytes": 2743
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 960 96\" width=\"960\" height=\"96\"><path d=\"M0 48C3.3 50.8 13.3 61 20 65C26.7 69 33.3 72 40 72C46.7 72 53.3 69 60 65C66.7 61 73.3 53.7 80 48C86.7 42.3 93.3 35 100 31C106.7 27 113.3 24 120 24C126.7 24 133.3 27 140 31C146.7 35 153.3 42.3 160 48C166.7 53.7 173.3 61 180 65C186.7 69 193.3 72 200 72C206.7 72 213.3 69 220 65C226.7 61 233.3 53.7 240 48C246.7 42.3 253.3 35 260 31C266.7 27 273.3 24 280 24C286.7 24 293.3 27 300 31C306.7 35 313.3 42.3 320 48C326.7 53.7 333.3 61 340 65C346.7 69 353.3 72 360 72C366.7 72 373.3 69 380 65C386.7 61 393.3 53.7 400 48C406.7 42.3 413.3 35 420 31C426.7 27 433.3 24 440 24C446.7 24 453.3 27 460 31C466.7 35 473.3 42.3 480 48C486.7 53.7 493.3 61 500 65C506.7 69 513.3 72 520 72C526.7 72 533.3 69 540 65C546.7 61 553.3 53.7 560 48C566.7 42.3 573.3 35 580 31C586.7 27 593.3 24 600 24C606.7 24 613.3 27 620 31C626.7 35 633.3 42.3 640 48C646.7 53.7 653.3 61 660 65C666.7 69 673.3 72 680 72C686.7 72 693.3 69 700 65C706.7 61 713.3 53.7 720 48C726.7 42.3 733.3 35 740 31C746.7 27 753.3 24 760 24C766.7 24 773.3 27 780 31C786.7 35 793.3 42.3 800 48C806.7 53.7 813.3 61 820 65C826.7 69 833.3 72 840 72C846.7 72 853.3 69 860 65C866.7 61 873.3 53.7 880 48C886.7 42.3 893.3 35 900 31C906.7 27 913.3 24 920 24C926.7 24 933.3 27 940 31C946.7 35 956.7 45.2 960 48\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M0 48C3.3 45.2 13.3 35 20 31C26.7 27 33.3 24 40 24C46.7 24 53.3 27 60 31C66.7 35 73.3 42.3 80 48C86.7 53.7 93.3 61 100 65C106.7 69 113.3 72 120 72C126.7 72 133.3 69 140 65C146.7 61 153.3 53.7 160 48C166.7 42.3 173.3 35 180 31C186.7 27 193.3 24 200 24C206.7 24 213.3 27 220 31C226.7 35 233.3 42.3 240 48C246.7 53.7 253.3 61 260 65C266.7 69 273.3 72 280 72C286.7 72 293.3 69 300 65C306.7 61 313.3 53.7 320 48C326.7 42.3 333.3 35 340 31C346.7 27 353.3 24 360 24C366.7 24 373.3 27 380 31C386.7 35 393.3 42.3 400 48C406.7 53.7 413.3 61 420 65C426.7 69 433.3 72 440 72C446.7 72 453.3 69 460 65C466.7 61 473.3 53.7 480 48C486.7 42.3 493.3 35 500 31C506.7 27 513.3 24 520 24C526.7 24 533.3 27 540 31C546.7 35 553.3 42.3 560 48C566.7 53.7 573.3 61 580 65C586.7 69 593.3 72 600 72C606.7 72 613.3 69 620 65C626.7 61 633.3 53.7 640 48C646.7 42.3 653.3 35 660 31C666.7 27 673.3 24 680 24C686.7 24 693.3 27 700 31C706.7 35 713.3 42.3 720 48C726.7 53.7 733.3 61 740 65C746.7 69 753.3 72 760 72C766.7 72 773.3 69 780 65C786.7 61 793.3 53.7 800 48C806.7 42.3 813.3 35 820 31C826.7 27 833.3 24 840 24C846.7 24 853.3 27 860 31C866.7 35 873.3 42.3 880 48C886.7 53.7 893.3 61 900 65C906.7 69 913.3 72 920 72C926.7 72 933.3 69 940 65C946.7 61 956.7 50.8 960 48\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>"
+    },
+    {
+      "id": "dot-divider",
+      "name": "Dot divider",
+      "kind": "divider",
+      "description": "A row of dots that swells in the middle.",
+      "tags": [
+        "dots",
+        "line"
+      ],
+      "width": 960,
+      "height": 96,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/dot-divider.2f501559670d.svg",
+        "bytes": 1319
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 960 96\" width=\"960\" height=\"96\"><circle cx=\"36\" cy=\"48\" r=\"3\" fill=\"{accent2}\"/><circle cx=\"73\" cy=\"48\" r=\"3.2\" fill=\"{accent1}\"/><circle cx=\"110\" cy=\"48\" r=\"3.9\" fill=\"{accent1}\"/><circle cx=\"147\" cy=\"48\" r=\"4.9\" fill=\"{accent2}\"/><circle cx=\"184\" cy=\"48\" r=\"6.2\" fill=\"{accent1}\"/><circle cx=\"221\" cy=\"48\" r=\"7.8\" fill=\"{accent1}\"/><circle cx=\"258\" cy=\"48\" r=\"9.5\" fill=\"{accent2}\"/><circle cx=\"295\" cy=\"48\" r=\"11.2\" fill=\"{accent1}\"/><circle cx=\"332\" cy=\"48\" r=\"12.7\" fill=\"{accent1}\"/><circle cx=\"369\" cy=\"48\" r=\"14.1\" fill=\"{accent2}\"/><circle cx=\"406\" cy=\"48\" r=\"15.1\" fill=\"{accent1}\"/><circle cx=\"443\" cy=\"48\" r=\"15.8\" fill=\"{accent1}\"/><circle cx=\"480\" cy=\"48\" r=\"16\" fill=\"{accent2}\"/><circle cx=\"517\" cy=\"48\" r=\"15.8\" fill=\"{accent1}\"/><circle cx=\"554\" cy=\"48\" r=\"15.1\" fill=\"{accent1}\"/><circle cx=\"591\" cy=\"48\" r=\"14.1\" fill=\"{accent2}\"/><circle cx=\"628\" cy=\"48\" r=\"12.8\" fill=\"{accent1}\"/><circle cx=\"665\" cy=\"48\" r=\"11.2\" fill=\"{accent1}\"/><circle cx=\"702\" cy=\"48\" r=\"9.5\" fill=\"{accent2}\"/><circle cx=\"739\" cy=\"48\" r=\"7.8\" fill=\"{accent1}\"/><circle cx=\"776\" cy=\"48\" r=\"6.2\" fill=\"{accent1}\"/><circle cx=\"813\" cy=\"48\" r=\"4.9\" fill=\"{accent2}\"/><circle cx=\"850\" cy=\"48\" r=\"3.9\" fill=\"{accent1}\"/><circle cx=\"887\" cy=\"48\" r=\"3.2\" fill=\"{accent1}\"/><circle cx=\"924\" cy=\"48\" r=\"3\" fill=\"{accent2}\"/></svg>"
+    },
+    {
+      "id": "ribbon-divider",
+      "name": "Ribbon divider",
+      "kind": "divider",
+      "description": "Slanted bands of color in a strip.",
+      "tags": [
+        "bands",
+        "bold"
+      ],
+      "width": 960,
+      "height": 96,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/ribbon-divider.445591ff43e7.svg",
+        "bytes": 1081
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 960 96\" width=\"960\" height=\"96\"><path d=\"M24 24H48L24 72H0Z\" fill=\"{accent1}\"/><path d=\"M72 24H96L72 72H48Z\" fill=\"{accent2}\"/><path d=\"M120 24H144L120 72H96Z\" fill=\"{accent1}\"/><path d=\"M168 24H192L168 72H144Z\" fill=\"{accent4}\"/><path d=\"M216 24H240L216 72H192Z\" fill=\"{accent1}\"/><path d=\"M264 24H288L264 72H240Z\" fill=\"{accent2}\"/><path d=\"M312 24H336L312 72H288Z\" fill=\"{accent1}\"/><path d=\"M360 24H384L360 72H336Z\" fill=\"{accent4}\"/><path d=\"M408 24H432L408 72H384Z\" fill=\"{accent1}\"/><path d=\"M456 24H480L456 72H432Z\" fill=\"{accent2}\"/><path d=\"M504 24H528L504 72H480Z\" fill=\"{accent1}\"/><path d=\"M552 24H576L552 72H528Z\" fill=\"{accent4}\"/><path d=\"M600 24H624L600 72H576Z\" fill=\"{accent1}\"/><path d=\"M648 24H672L648 72H624Z\" fill=\"{accent2}\"/><path d=\"M696 24H720L696 72H672Z\" fill=\"{accent1}\"/><path d=\"M744 24H768L744 72H720Z\" fill=\"{accent4}\"/><path d=\"M792 24H816L792 72H768Z\" fill=\"{accent1}\"/><path d=\"M840 24H864L840 72H816Z\" fill=\"{accent2}\"/><path d=\"M888 24H912L888 72H864Z\" fill=\"{accent1}\"/><path d=\"M936 24H960L936 72H912Z\" fill=\"{accent4}\"/></svg>"
+    },
+    {
+      "id": "soft-blob",
+      "name": "Soft blob",
+      "kind": "accent",
+      "description": "A rounded shape to sit behind a photo, an icon or a number.",
+      "tags": [
+        "organic",
+        "shape"
+      ],
+      "width": 480,
+      "height": 480,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/soft-blob.9f920fdf1345.svg",
+        "bytes": 736
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 480\" width=\"480\" height=\"480\"><path d=\"M456.2 286.1C447.1 327.8 386.4 364.5 344.9 391.6C303.5 418.6 250.1 454.8 207.4 448.4C164.7 441.9 118.1 393.3 88.9 352.8C59.6 312.3 21.8 246.7 31.9 205.2C41.9 163.6 107.4 129.7 149.3 103.7C191.3 77.8 241.7 43.3 283.5 49.5C325.2 55.8 371 102 399.8 141.5C428.6 180.9 465.4 244.4 456.2 286.1Z\" fill=\"{accent2}\" opacity=\"0.35\"/><path d=\"M395.5 319.7C373.9 355.1 325.2 379.3 282.9 393.3C240.6 407.3 174.7 423.3 141.6 403.8C108.5 384.2 94.2 318.8 84.3 276.1C74.3 233.3 65.2 184.6 81.8 147.2C98.3 109.8 145 60.7 183.5 51.5C222.1 42.2 274.9 70.3 313.1 91.8C351.3 113.3 399 142.7 412.7 180.7C426.4 218.6 417.1 284.2 395.5 319.7Z\" fill=\"{accent1}\"/></svg>"
+    },
+    {
+      "id": "dot-burst",
+      "name": "Dot burst",
+      "kind": "accent",
+      "description": "Dots in a spiral, larger toward the rim.",
+      "tags": [
+        "dots",
+        "spiral"
+      ],
+      "width": 480,
+      "height": 480,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/dot-burst.dcc0116ad7d8.svg",
+        "bytes": 6993
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 480\" width=\"480\" height=\"480\"><circle cx=\"253.4\" cy=\"240\" r=\"2.7\" fill=\"{accent2}\"/><circle cx=\"222.8\" cy=\"255.7\" r=\"3\" fill=\"{accent1}\"/><circle cx=\"242.6\" cy=\"210.1\" r=\"3.2\" fill=\"{accent1}\"/><circle cx=\"261.6\" cy=\"268.2\" r=\"3.4\" fill=\"{accent1}\"/><circle cx=\"200.3\" cy=\"233\" r=\"3.6\" fill=\"{accent1}\"/><circle cx=\"277.6\" cy=\"216.1\" r=\"3.7\" fill=\"{accent2}\"/><circle cx=\"227.4\" cy=\"286.8\" r=\"3.8\" fill=\"{accent1}\"/><circle cx=\"216\" cy=\"193.8\" r=\"4\" fill=\"{accent1}\"/><circle cx=\"292\" cy=\"259\" r=\"4.1\" fill=\"{accent1}\"/><circle cx=\"185.9\" cy=\"262.3\" r=\"4.2\" fill=\"{accent1}\"/><circle cx=\"266.1\" cy=\"184.2\" r=\"4.3\" fill=\"{accent2}\"/><circle cx=\"259.3\" cy=\"301.5\" r=\"4.4\" fill=\"{accent1}\"/><circle cx=\"181.9\" cy=\"206.3\" r=\"4.5\" fill=\"{accent1}\"/><circle cx=\"308.2\" cy=\"225\" r=\"4.6\" fill=\"{accent1}\"/><circle cx=\"198.4\" cy=\"299.2\" r=\"4.7\" fill=\"{accent1}\"/><circle cx=\"230.4\" cy=\"165.8\" r=\"4.7\" fill=\"{accent2}\"/><circle cx=\"299\" cy=\"289.7\" r=\"4.8\" fill=\"{accent1}\"/><circle cx=\"160.6\" cy=\"243.3\" r=\"4.9\" fill=\"{accent1}\"/><circle cx=\"297.9\" cy=\"182.4\" r=\"5\" fill=\"{accent1}\"/><circle cx=\"236.1\" cy=\"323.8\" r=\"5.1\" fill=\"{accent1}\"/><circle cx=\"184.9\" cy=\"174\" r=\"5.1\" fill=\"{accent2}\"/><circle cx=\"327.3\" cy=\"251.7\" r=\"5.2\" fill=\"{accent1}\"/><circle cx=\"166\" cy=\"291.5\" r=\"5.3\" fill=\"{accent1}\"/><circle cx=\"260.2\" cy=\"150.1\" r=\"5.3\" fill=\"{accent1}\"/><circle cx=\"286.8\" cy=\"321.6\" r=\"5.4\" fill=\"{accent1}\"/><circle cx=\"148.6\" cy=\"210.8\" r=\"5.5\" fill=\"{accent2}\"/><circle cx=\"328.8\" cy=\"199\" r=\"5.5\" fill=\"{accent1}\"/><circle cx=\"201.5\" cy=\"331.9\" r=\"5.6\" fill=\"{accent1}\"/><circle cx=\"205.7\" cy=\"144.6\" r=\"5.6\" fill=\"{accent1}\"/><circle cx=\"331.3\" cy=\"288\" r=\"5.7\" fill=\"{accent1}\"/><circle cx=\"138.5\" cy=\"266.7\" r=\"5.8\" fill=\"{accent2}\"/><circle cx=\"297.7\" cy=\"150.3\" r=\"5.8\" fill=\"{accent1}\"/><circle cx=\"258.3\" cy=\"346.8\" r=\"5.9\" fill=\"{accent1}\"/><circle cx=\"153.1\" cy=\"172.7\" r=\"5.9\" fill=\"{accent1}\"/><circle cx=\"351.2\" cy=\"230.8\" r=\"6\" fill=\"{accent1}\"/><circle cx=\"163.1\" cy=\"323.1\" r=\"6\" fill=\"{accent2}\"/><circle cx=\"240.6\" cy=\"125.2\" r=\"6.1\" fill=\"{accent1}\"/><circle cx=\"318.2\" cy=\"326.2\" r=\"6.2\" fill=\"{accent1}\"/><circle cx=\"122.6\" cy=\"229.1\" r=\"6.2\" fill=\"{accent1}\"/><circle cx=\"335.1\" cy=\"167.8\" r=\"6.3\" fill=\"{accent1}\"/><circle cx=\"218.4\" cy=\"359\" r=\"6.3\" fill=\"{accent2}\"/><circle cx=\"174.8\" cy=\"136.4\" r=\"6.4\" fill=\"{accent1}\"/><circle cx=\"359.5\" cy=\"272.7\" r=\"6.4\" fill=\"{accent1}\"/><circle cx=\"128.5\" cy=\"297.2\" r=\"6.5\" fill=\"{accent1}\"/><circle cx=\"284.1\" cy=\"121.2\" r=\"6.5\" fill=\"{accent1}\"/><circle cx=\"288.3\" cy=\"358.7\" r=\"6.6\" fill=\"{accent2}\"/><circle cx=\"122.9\" cy=\"184.5\" r=\"6.6\" fill=\"{accent1}\"/><circle cx=\"365.1\" cy=\"201.4\" r=\"6.7\" fill=\"{accent1}\"/><circle cx=\"173.1\" cy=\"354.2\" r=\"6.7\" fill=\"{accent1}\"/><circle cx=\"211.9\" cy=\"109.3\" r=\"6.7\" fill=\"{accent1}\"/><circle cx=\"350.1\" cy=\"318.2\" r=\"6.8\" fill=\"{accent2}\"/><circle cx=\"104.7\" cy=\"256.9\" r=\"6.8\" fill=\"{accent1}\"/><circle cx=\"329.2\" cy=\"135.2\" r=\"6.9\" fill=\"{accent1}\"/><circle cx=\"245.1\" cy=\"378.9\" r=\"6.9\" fill=\"{accent1}\"/><circle cx=\"141.5\" cy=\"140.1\" r=\"7\" fill=\"{accent1}\"/><circle cx=\"381.4\" cy=\"247.2\" r=\"7\" fill=\"{accent2}\"/><circle cx=\"129.9\" cy=\"331\" r=\"7.1\" fill=\"{accent1}\"/><circle cx=\"259.9\" cy=\"97.3\" r=\"7.1\" fill=\"{accent1}\"/><circle cx=\"322.4\" cy=\"359.7\" r=\"7.1\" fill=\"{accent1}\"/><circle cx=\"97.2\" cy=\"207.1\" r=\"7.2\" fill=\"{accent1}\"/><circle cx=\"368.6\" cy=\"167.1\" r=\"7.2\" fill=\"{accent2}\"/><circle cx=\"194\" cy=\"381.7\" r=\"7.3\" fill=\"{accent1}\"/><circle cx=\"177.7\" cy=\"103.3\" r=\"7.3\" fill=\"{accent1}\"/><circle cx=\"379.4\" cy=\"299.1\" r=\"7.3\" fill=\"{accent1}\"/><circle cx=\"96.2\" cy=\"290.9\" r=\"7.4\" fill=\"{accent1}\"/><circle cx=\"312.2\" cy=\"104.2\" r=\"7.4\" fill=\"{accent2}\"/><circle cx=\"278.8\" cy=\"390\" r=\"7.5\" fill=\"{accent1}\"/><circle cx=\"109.1\" cy=\"154.9\" r=\"7.5\" fill=\"{accent1}\"/><circle cx=\"395.1\" cy=\"214.1\" r=\"7.5\" fill=\"{accent1}\"/><circle cx=\"142.4\" cy=\"364.8\" r=\"7.6\" fill=\"{accent1}\"/><circle cx=\"227.6\" cy=\"81\" r=\"7.6\" fill=\"{accent2}\"/><circle cx=\"357.4\" cy=\"349.7\" r=\"7.7\" fill=\"{accent1}\"/><circle cx=\"78.2\" cy=\"238.4\" r=\"7.7\" fill=\"{accent1}\"/><circle cx=\"361.2\" cy=\"131.1\" r=\"7.7\" fill=\"{accent1}\"/><circle cx=\"224.1\" cy=\"403.2\" r=\"7.8\" fill=\"{accent1}\"/><circle cx=\"140.8\" cy=\"108\" r=\"7.8\" fill=\"{accent2}\"/><circle cx=\"403.4\" cy=\"270.5\" r=\"7.9\" fill=\"{accent1}\"/><circle cx=\"98\" cy=\"328.4\" r=\"7.9\" fill=\"{accent1}\"/><circle cx=\"285.3\" cy=\"77.9\" r=\"7.9\" fill=\"{accent1}\"/><circle cx=\"316.6\" cy=\"391.1\" r=\"8\" fill=\"{accent1}\"/><circle cx=\"80.5\" cy=\"180\" r=\"8\" fill=\"{accent2}\"/><circle cx=\"399.2\" cy=\"176.1\" r=\"8\" fill=\"{accent1}\"/><circle cx=\"165.3\" cy=\"395.6\" r=\"8.1\" fill=\"{accent1}\"/><circle cx=\"189.7\" cy=\"73.8\" r=\"8.1\" fill=\"{accent1}\"/><circle cx=\"390.3\" cy=\"329\" r=\"8.1\" fill=\"{accent1}\"/><circle cx=\"68.1\" cy=\"276\" r=\"8.2\" fill=\"{accent2}\"/><circle cx=\"343\" cy=\"96.4\" r=\"8.2\" fill=\"{accent1}\"/><circle cx=\"261.1\" cy=\"416.5\" r=\"8.2\" fill=\"{accent1}\"/><circle cx=\"104.5\" cy=\"123.5\" r=\"8.3\" fill=\"{accent1}\"/><circle cx=\"419.7\" cy=\"234.3\" r=\"8.3\" fill=\"{accent1}\"/><circle cx=\"110.6\" cy=\"366.2\" r=\"8.3\" fill=\"{accent2}\"/><circle cx=\"250.2\" cy=\"58.5\" r=\"8.4\" fill=\"{accent1}\"/><circle cx=\"355.7\" cy=\"381.4\" r=\"8.4\" fill=\"{accent1}\"/><circle cx=\"58.2\" cy=\"213.7\" r=\"8.4\" fill=\"{accent1}\"/><circle cx=\"392.6\" cy=\"136\" r=\"8.5\" fill=\"{accent1}\"/><circle cx=\"197.5\" cy=\"420.7\" r=\"8.5\" fill=\"{accent2}\"/><circle cx=\"148.8\" cy=\"77.2\" r=\"8.5\" fill=\"{accent1}\"/><circle cx=\"418.2\" cy=\"298.8\" r=\"8.6\" fill=\"{accent1}\"/><circle cx=\"68.1\" cy=\"317.4\" r=\"8.6\" fill=\"{accent1}\"/><circle cx=\"314.9\" cy=\"65.9\" r=\"8.6\" fill=\"{accent1}\"/><circle cx=\"302.7\" cy=\"419.9\" r=\"8.7\" fill=\"{accent2}\"/><circle cx=\"71.4\" cy=\"149.3\" r=\"8.7\" fill=\"{accent1}\"/><circle cx=\"426.5\" cy=\"192.8\" r=\"8.7\" fill=\"{accent1}\"/><circle cx=\"133.9\" cy=\"401.6\" r=\"8.8\" fill=\"{accent1}\"/><circle cx=\"209\" cy=\"48.3\" r=\"8.8\" fill=\"{accent1}\"/><circle cx=\"393.1\" cy=\"361\" r=\"8.8\" fill=\"{accent2}\"/><circle cx=\"44.4\" cy=\"254.3\" r=\"8.9\" fill=\"{accent1}\"/><circle cx=\"375.2\" cy=\"96.7\" r=\"8.9\" fill=\"{accent1}\"/><circle cx=\"237.1\" cy=\"437.9\" r=\"8.9\" fill=\"{accent1}\"/><circle cx=\"107.9\" cy=\"91.4\" r=\"9\" fill=\"{accent1}\"/><circle cx=\"438.7\" cy=\"260.4\" r=\"9\" fill=\"{accent2}\"/><circle cx=\"79\" cy=\"359.7\" r=\"9\" fill=\"{accent1}\"/><circle cx=\"278\" cy=\"42.1\" r=\"9.1\" fill=\"{accent1}\"/><circle cx=\"346.1\" cy=\"412.4\" r=\"9.1\" fill=\"{accent1}\"/><circle cx=\"44.5\" cy=\"184.4\" r=\"9.1\" fill=\"{accent1}\"/><circle cx=\"422.6\" cy=\"148.5\" r=\"9.1\" fill=\"{accent2}\"/><circle cx=\"166.8\" cy=\"431.6\" r=\"9.2\" fill=\"{accent1}\"/><circle cx=\"164.2\" cy=\"48.5\" r=\"9.2\" fill=\"{accent1}\"/><circle cx=\"426\" cy=\"330.4\" r=\"9.2\" fill=\"{accent1}\"/><circle cx=\"40.9\" cy=\"299.3\" r=\"9.3\" fill=\"{accent1}\"/><circle cx=\"347.2\" cy=\"61.1\" r=\"9.3\" fill=\"{accent2}\"/><circle cx=\"282\" cy=\"445.2\" r=\"9.3\" fill=\"{accent1}\"/><circle cx=\"69.8\" cy=\"116.6\" r=\"9.3\" fill=\"{accent1}\"/><circle cx=\"449.8\" cy=\"215.9\" r=\"9.4\" fill=\"{accent1}\"/><circle cx=\"101\" cy=\"400.1\" r=\"9.4\" fill=\"{accent1}\"/><circle cx=\"234.3\" cy=\"27.2\" r=\"9.4\" fill=\"{accent2}\"/><circle cx=\"388.5\" cy=\"393.7\" r=\"9.5\" fill=\"{accent1}\"/><circle cx=\"25.9\" cy=\"227\" r=\"9.5\" fill=\"{accent1}\"/><circle cx=\"407.4\" cy=\"104.4\" r=\"9.5\" fill=\"{accent1}\"/><circle cx=\"208\" cy=\"453.8\" r=\"9.6\" fill=\"{accent1}\"/></svg>"
+    },
+    {
+      "id": "sunburst",
+      "name": "Sunburst",
+      "kind": "accent",
+      "description": "Rays around a disc, to announce a launch or a win.",
+      "tags": [
+        "rays",
+        "celebrate"
+      ],
+      "width": 480,
+      "height": 480,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/sunburst.b593d5fa724f.svg",
+        "bytes": 2580
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 480\" width=\"480\" height=\"480\"><path d=\"M358 240L462 240\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M354 270.5L410 285.6\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M342.2 299L432.3 351\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M323.4 323.4L364.5 364.5\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M299 342.2L351 432.3\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M270.5 354L285.6 410\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M240 358L240 462\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M209.5 354L194.4 410\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M181 342.2L129 432.3\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M156.6 323.4L115.5 364.5\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M137.8 299L47.7 351\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M126 270.5L70 285.6\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M122 240L18 240\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M126 209.5L70 194.4\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M137.8 181L47.7 129\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M156.6 156.6L115.5 115.5\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M181 137.8L129 47.7\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M209.5 126L194.4 70\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M240 122L240 18\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M270.5 126L285.6 70\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M299 137.8L351 47.7\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M323.4 156.6L364.5 115.5\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M342.2 181L432.3 129\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M354 209.5L410 194.4\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"13\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"240\" r=\"84\" fill=\"{accent1}\"/></svg>"
+    },
+    {
+      "id": "summit",
+      "name": "Summit",
+      "kind": "picture",
+      "description": "A flag on a mountain top. For goals and milestones.",
+      "tags": [
+        "goal",
+        "mountain",
+        "milestone"
+      ],
+      "width": 640,
+      "height": 480,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/summit.77820cb30de1.svg",
+        "bytes": 573
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\" width=\"640\" height=\"480\"><circle cx=\"490\" cy=\"130\" r=\"52\" fill=\"{accent4}\" opacity=\"0.8\"/><path d=\"M20 440L210 190L300 300L360 230L620 440Z\" fill=\"{accent2}\" opacity=\"0.45\"/><path d=\"M90 440L310 120L530 440Z\" fill=\"{accent1}\"/><path d=\"M310 120L372 210L338 236L312 208L284 238L248 210Z\" fill=\"{light2}\"/><path d=\"M310 124V44\" fill=\"none\" stroke=\"{dark1}\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M313 46L384 68L313 92Z\" fill=\"{accent4}\"/><rect x=\"20\" y=\"438\" width=\"600\" height=\"8\" fill=\"{dark1}\" rx=\"4\"/></svg>"
+    },
+    {
+      "id": "sprout",
+      "name": "Sprout",
+      "kind": "picture",
+      "description": "Three plants, each taller than the last. For growth over time.",
+      "tags": [
+        "growth",
+        "plant",
+        "progress"
+      ],
+      "width": 640,
+      "height": 480,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/sprout.396151b73b2a.svg",
+        "bytes": 1419
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\" width=\"640\" height=\"480\"><path d=\"M150 430V300\" fill=\"none\" stroke=\"{dark1}\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M150 306C162.4 267.6 194.6 260.1 212 265.1C207 294.8 181 311 150 306Z\" fill=\"{accent1}\"/><path d=\"M150 306C137.6 267.6 105.4 260.1 88 265.1C93 294.8 119 311 150 306Z\" fill=\"{accent2}\"/><path d=\"M315 430V225\" fill=\"none\" stroke=\"{dark1}\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M315 231C331 181.4 372.6 171.8 395 178.2C388.6 216.6 355 237.4 315 231Z\" fill=\"{accent1}\"/><path d=\"M315 231C299 181.4 257.4 171.8 235 178.2C241.4 216.6 275 237.4 315 231Z\" fill=\"{accent2}\"/><path d=\"M315 305C331 255.4 372.6 245.8 395 252.2C388.6 290.6 355 311.4 315 305Z\" fill=\"{accent1}\"/><path d=\"M315 329C299 279.4 257.4 269.8 235 276.2C241.4 314.6 275 335.4 315 329Z\" fill=\"{accent2}\"/><path d=\"M500 430V130\" fill=\"none\" stroke=\"{dark1}\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M500 136C519.6 75.2 570.6 63.5 598 71.3C590.2 118.4 549 143.8 500 136Z\" fill=\"{accent1}\"/><path d=\"M500 136C480.4 75.2 429.4 63.5 402 71.3C409.8 118.4 451 143.8 500 136Z\" fill=\"{accent2}\"/><path d=\"M500 228C519.6 167.2 570.6 155.5 598 163.3C590.2 210.4 549 235.8 500 228Z\" fill=\"{accent1}\"/><path d=\"M500 257.4C480.4 196.6 429.4 184.9 402 192.7C409.8 239.8 451 265.2 500 257.4Z\" fill=\"{accent2}\"/><rect x=\"20\" y=\"428\" width=\"600\" height=\"8\" fill=\"{dark1}\" rx=\"4\"/></svg>"
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "kind": "picture",
+      "description": "A cable bridge from shore to shore. For partnerships and change.",
+      "tags": [
+        "bridge",
+        "partnership",
+        "transition"
+      ],
+      "width": 640,
+      "height": 480,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/bridge.f345b1cf1574.svg",
+        "bytes": 2923
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\" width=\"640\" height=\"480\"><circle cx=\"320\" cy=\"190\" r=\"96\" fill=\"{accent4}\" opacity=\"0.45\"/><path d=\"M0 330H96V440H0ZM544 330H640V440H544Z\" fill=\"{accent2}\"/><path d=\"M20 318Q110 290 190 118Q320 372 450 118Q530 290 620 318\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"9\"/><path d=\"M210 154.1V322\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4\"/><path d=\"M232 186.8V322\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4\"/><path d=\"M254 212.3V322\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4\"/><path d=\"M276 230.5V322\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4\"/><path d=\"M298 241.4V322\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4\"/><path d=\"M320 245V322\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4\"/><path d=\"M342 241.4V322\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4\"/><path d=\"M364 230.5V322\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4\"/><path d=\"M386 212.3V322\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4\"/><path d=\"M408 186.8V322\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4\"/><path d=\"M430 154.1V322\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4\"/><rect x=\"182\" y=\"104\" width=\"16\" height=\"336\" fill=\"{dark1}\"/><rect x=\"442\" y=\"104\" width=\"16\" height=\"336\" fill=\"{dark1}\"/><rect x=\"0\" y=\"318\" width=\"640\" height=\"16\" fill=\"{dark1}\"/><path d=\"M0 452C2.2 452.9 8.9 456.3 13.3 457.7C17.8 459 22.2 460 26.7 460C31.1 460 35.6 459 40 457.7C44.4 456.3 48.9 453.9 53.3 452C57.8 450.1 62.2 447.7 66.7 446.3C71.1 445 75.6 444 80 444C84.4 444 88.9 445 93.3 446.3C97.8 447.7 102.2 450.1 106.7 452C111.1 453.9 115.6 456.3 120 457.7C124.4 459 128.9 460 133.3 460C137.8 460 142.2 459 146.7 457.7C151.1 456.3 155.6 453.9 160 452C164.4 450.1 168.9 447.7 173.3 446.3C177.8 445 182.2 444 186.7 444C191.1 444 195.6 445 200 446.3C204.4 447.7 208.9 450.1 213.3 452C217.8 453.9 222.2 456.3 226.7 457.7C231.1 459 235.6 460 240 460C244.4 460 248.9 459 253.3 457.7C257.8 456.3 262.2 453.9 266.7 452C271.1 450.1 275.6 447.7 280 446.3C284.4 445 288.9 444 293.3 444C297.8 444 302.2 445 306.7 446.3C311.1 447.7 315.6 450.1 320 452C324.4 453.9 328.9 456.3 333.3 457.7C337.8 459 342.2 460 346.7 460C351.1 460 355.6 459 360 457.7C364.4 456.3 368.9 453.9 373.3 452C377.8 450.1 382.2 447.7 386.7 446.3C391.1 445 395.6 444 400 444C404.4 444 408.9 445 413.3 446.3C417.8 447.7 422.2 450.1 426.7 452C431.1 453.9 435.6 456.3 440 457.7C444.4 459 448.9 460 453.3 460C457.8 460 462.2 459 466.7 457.7C471.1 456.3 475.6 453.9 480 452C484.4 450.1 488.9 447.7 493.3 446.3C497.8 445 502.2 444 506.7 444C511.1 444 515.6 445 520 446.3C524.4 447.7 528.9 450.1 533.3 452C537.8 453.9 542.2 456.3 546.7 457.7C551.1 459 555.6 460 560 460C564.4 460 568.9 459 573.3 457.7C577.8 456.3 582.2 453.9 586.7 452C591.1 450.1 595.6 447.7 600 446.3C604.4 445 608.9 444 613.3 444C617.8 444 622.2 445 626.7 446.3C631.1 447.7 637.8 451.1 640 452\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soft-light",
+      "name": "Soft light",
+      "kind": "background",
+      "appearance": "light",
+      "description": "Two faint glows of color on a pale ground. Calm enough for a full slide of text.",
+      "tags": [
+        "gradient",
+        "calm",
+        "plain"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/soft-light.664c68e55e2f.svg",
+        "bytes": 713
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{light1}\"/><defs><radialGradient id=\"a\" gradientUnits=\"userSpaceOnUse\" cx=\"1500\" cy=\"60\" r=\"900\"><stop offset=\"0\" stop-color=\"{accent1}\" stop-opacity=\"0.24\"/><stop offset=\"1\" stop-color=\"{accent1}\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"b\" gradientUnits=\"userSpaceOnUse\" cx=\"1200\" cy=\"980\" r=\"760\"><stop offset=\"0\" stop-color=\"{accent2}\" stop-opacity=\"0.24\"/><stop offset=\"1\" stop-color=\"{accent2}\" stop-opacity=\"0\"/></radialGradient></defs><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"url(#a)\"/><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"url(#b)\"/></svg>"
+    },
+    {
+      "id": "night-glow",
+      "name": "Night glow",
+      "kind": "background",
+      "appearance": "dark",
+      "description": "A dark ground with a glow of color from the lower right. For covers and section slides.",
+      "tags": [
+        "gradient",
+        "cover",
+        "section"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/night-glow.89818eab120b.svg",
+        "bytes": 715
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{dark2}\"/><defs><radialGradient id=\"a\" gradientUnits=\"userSpaceOnUse\" cx=\"1450\" cy=\"940\" r=\"1000\"><stop offset=\"0\" stop-color=\"{accent2}\" stop-opacity=\"0.6\"/><stop offset=\"1\" stop-color=\"{accent2}\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"b\" gradientUnits=\"userSpaceOnUse\" cx=\"1000\" cy=\"1050\" r=\"700\"><stop offset=\"0\" stop-color=\"{accent1}\" stop-opacity=\"0.75\"/><stop offset=\"1\" stop-color=\"{accent1}\" stop-opacity=\"0\"/></radialGradient></defs><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"url(#a)\"/><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"url(#b)\"/></svg>"
+    },
+    {
+      "id": "low-waves",
+      "name": "Low waves",
+      "kind": "background",
+      "appearance": "light",
+      "description": "Three layers of waves along the bottom edge. The space above stays clear.",
+      "tags": [
+        "waves",
+        "organic",
+        "footer"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/low-waves.ef3648a613a6.svg",
+        "bytes": 2002
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{light1}\"/><path d=\"M0 747C16.7 750.1 66.7 763.7 100 765.4C133.3 767.1 166.7 763.6 200 757.2C233.3 750.8 266.7 737.9 300 727.2C333.3 716.5 366.7 701.7 400 693C433.3 684.2 466.7 676.3 500 674.6C533.3 672.9 566.7 676.4 600 682.8C633.3 689.2 666.7 702.1 700 712.8C733.3 723.5 766.7 738.3 800 747C833.3 755.8 866.7 763.7 900 765.4C933.3 767.1 966.7 763.6 1000 757.2C1033.3 750.8 1066.7 737.9 1100 727.2C1133.3 716.5 1166.7 701.7 1200 693C1233.3 684.2 1266.7 676.3 1300 674.6C1333.3 672.9 1366.7 676.4 1400 682.8C1433.3 689.2 1466.7 702.1 1500 712.8C1533.3 723.5 1583.3 741.3 1600 747L1600 900L0 900Z\" fill=\"{accent1}\" opacity=\"0.16\"/><path d=\"M0 791.7C16.7 786.9 66.7 770.7 100 762.7C133.3 754.8 166.7 746.6 200 743.9C233.3 741.1 266.7 742.1 300 746.1C333.3 750.2 366.7 759.7 400 768.3C433.3 776.8 466.7 789.3 500 797.3C533.3 805.2 566.7 813.4 600 816.1C633.3 818.9 666.7 817.9 700 813.9C733.3 809.8 766.7 800.3 800 791.7C833.3 783.2 866.7 770.7 900 762.7C933.3 754.8 966.7 746.6 1000 743.9C1033.3 741.1 1066.7 742.1 1100 746.1C1133.3 750.2 1166.7 759.7 1200 768.3C1233.3 776.8 1266.7 789.3 1300 797.3C1333.3 805.2 1366.7 813.4 1400 816.1C1433.3 818.9 1466.7 817.9 1500 813.9C1533.3 809.8 1583.3 795.4 1600 791.7L1600 900L0 900Z\" fill=\"{accent2}\" opacity=\"0.4\"/><path d=\"M0 810.3C16.7 812.4 66.7 817.7 100 823.2C133.3 828.7 166.7 837.2 200 843C233.3 848.9 266.7 855.4 300 858.2C333.3 860.9 366.7 861.6 400 859.7C433.3 857.8 466.7 852.3 500 846.8C533.3 841.3 566.7 832.8 600 827C633.3 821.1 666.7 814.6 700 811.8C733.3 809.1 766.7 808.4 800 810.3C833.3 812.2 866.7 817.7 900 823.2C933.3 828.7 966.7 837.2 1000 843C1033.3 848.9 1066.7 855.4 1100 858.2C1133.3 860.9 1166.7 861.6 1200 859.7C1233.3 857.8 1266.7 852.3 1300 846.8C1333.3 841.3 1366.7 832.8 1400 827C1433.3 821.1 1466.7 814.6 1500 811.8C1533.3 809.1 1583.3 810.5 1600 810.3L1600 900L0 900Z\" fill=\"{accent1}\"/></svg>"
+    },
+    {
+      "id": "far-hills",
+      "name": "Far hills",
+      "kind": "background",
+      "appearance": "dark",
+      "description": "Layered hills under a low sun, with open sky for a title.",
+      "tags": [
+        "landscape",
+        "cover",
+        "layers"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/far-hills.202d39a6250e.svg",
+        "bytes": 2650
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{dark2}\"/><circle cx=\"1230\" cy=\"430\" r=\"120\" fill=\"{accent2}\" opacity=\"0.9\"/><path d=\"M0 578.5C16.7 584.4 66.7 607 100 613.5C133.3 619.9 166.7 621.4 200 617.1C233.3 612.7 266.7 599.8 300 587.2C333.3 574.6 366.7 554.9 400 541.5C433.3 528 466.7 513 500 506.5C533.3 500.1 566.7 498.6 600 502.9C633.3 507.3 666.7 520.2 700 532.8C733.3 545.4 766.7 565.1 800 578.5C833.3 592 866.7 607 900 613.5C933.3 619.9 966.7 621.4 1000 617.1C1033.3 612.7 1066.7 599.8 1100 587.2C1133.3 574.6 1166.7 554.9 1200 541.5C1233.3 528 1266.7 513 1300 506.5C1333.3 500.1 1366.7 498.6 1400 502.9C1433.3 507.3 1466.7 520.2 1500 532.8C1533.3 545.4 1583.3 570.9 1600 578.5L1600 900L0 900Z\" fill=\"{accent1}\" opacity=\"0.22\"/><path d=\"M0 686C16.7 679.2 66.7 657.2 100 644.9C133.3 632.7 166.7 618.8 200 612.7C233.3 606.5 266.7 604.6 300 608.1C333.3 611.7 366.7 622.8 400 634C433.3 645.1 466.7 662.8 500 675.1C533.3 687.3 566.7 701.2 600 707.3C633.3 713.5 666.7 715.4 700 711.9C733.3 708.3 766.7 697.2 800 686C833.3 674.9 866.7 657.2 900 644.9C933.3 632.7 966.7 618.8 1000 612.7C1033.3 606.5 1066.7 604.6 1100 608.1C1133.3 611.7 1166.7 622.8 1200 634C1233.3 645.1 1266.7 662.8 1300 675.1C1333.3 687.3 1366.7 701.2 1400 707.3C1433.3 713.5 1466.7 715.4 1500 711.9C1533.3 708.3 1583.3 690.3 1600 686L1600 900L0 900Z\" fill=\"{accent1}\" opacity=\"0.42\"/><path d=\"M0 718C16.7 720.1 66.7 723.3 100 730.3C133.3 737.3 166.7 750.1 200 760C233.3 769.9 266.7 782.7 300 789.7C333.3 796.7 366.7 802 400 802C433.3 802 466.7 796.7 500 789.7C533.3 782.7 566.7 769.9 600 760C633.3 750.1 666.7 737.3 700 730.3C733.3 723.3 766.7 718 800 718C833.3 718 866.7 723.3 900 730.3C933.3 737.3 966.7 750.1 1000 760C1033.3 769.9 1066.7 782.7 1100 789.7C1133.3 796.7 1166.7 802 1200 802C1233.3 802 1266.7 796.7 1300 789.7C1333.3 782.7 1366.7 769.9 1400 760C1433.3 750.1 1466.7 737.3 1500 730.3C1533.3 723.3 1583.3 720.1 1600 718L1600 900L0 900Z\" fill=\"{accent1}\" opacity=\"0.7\"/><path d=\"M0 871.6C16.7 871.3 66.7 872.9 100 869.9C133.3 867 166.7 859.9 200 853.7C233.3 847.4 266.7 838.2 300 832.3C333.3 826.4 366.7 820.4 400 818.4C433.3 816.3 466.7 817.1 500 820.1C533.3 823 566.7 830.1 600 836.3C633.3 842.6 666.7 851.8 700 857.7C733.3 863.6 766.7 869.6 800 871.6C833.3 873.7 866.7 872.9 900 869.9C933.3 867 966.7 859.9 1000 853.7C1033.3 847.4 1066.7 838.2 1100 832.3C1133.3 826.4 1166.7 820.4 1200 818.4C1233.3 816.3 1266.7 817.1 1300 820.1C1333.3 823 1366.7 830.1 1400 836.3C1433.3 842.6 1466.7 851.8 1500 857.7C1533.3 863.6 1583.3 869.3 1600 871.6L1600 900L0 900Z\" fill=\"{dark1}\"/></svg>"
+    },
+    {
+      "id": "dot-fade",
+      "name": "Dot fade",
+      "kind": "background",
+      "appearance": "light",
+      "description": "A grid of dots that grows toward the right edge.",
+      "tags": [
+        "dots",
+        "pattern",
+        "technology"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/dot-fade.63c67ed586f0.svg",
+        "bytes": 4507
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{light1}\"/><path d=\"M690 44h0M690 102h0M690 160h0M690 218h0M690 276h0M690 334h0M690 392h0M690 450h0M690 508h0M690 566h0M690 624h0M690 682h0M690 740h0M690 798h0M690 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\"0.2\"/><path d=\"M748 44h0M748 102h0M748 160h0M748 218h0M748 276h0M748 334h0M748 392h0M748 450h0M748 508h0M748 566h0M748 624h0M748 682h0M748 740h0M748 798h0M748 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"3.4\" stroke-linecap=\"round\" opacity=\"0.2\"/><path d=\"M806 44h0M806 102h0M806 160h0M806 218h0M806 276h0M806 334h0M806 392h0M806 450h0M806 508h0M806 566h0M806 624h0M806 682h0M806 740h0M806 798h0M806 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"4.9\" stroke-linecap=\"round\" opacity=\"0.2\"/><path d=\"M864 44h0M864 102h0M864 160h0M864 218h0M864 276h0M864 334h0M864 392h0M864 450h0M864 508h0M864 566h0M864 624h0M864 682h0M864 740h0M864 798h0M864 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"6.3\" stroke-linecap=\"round\" opacity=\"0.3\"/><path d=\"M922 44h0M922 102h0M922 160h0M922 218h0M922 276h0M922 334h0M922 392h0M922 450h0M922 508h0M922 566h0M922 624h0M922 682h0M922 740h0M922 798h0M922 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"7.8\" stroke-linecap=\"round\" opacity=\"0.3\"/><path d=\"M980 44h0M980 102h0M980 160h0M980 218h0M980 276h0M980 334h0M980 392h0M980 450h0M980 508h0M980 566h0M980 624h0M980 682h0M980 740h0M980 798h0M980 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"9.2\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M1038 44h0M1038 102h0M1038 160h0M1038 218h0M1038 276h0M1038 334h0M1038 392h0M1038 450h0M1038 508h0M1038 566h0M1038 624h0M1038 682h0M1038 740h0M1038 798h0M1038 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"10.6\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M1096 44h0M1096 102h0M1096 160h0M1096 218h0M1096 276h0M1096 334h0M1096 392h0M1096 450h0M1096 508h0M1096 566h0M1096 624h0M1096 682h0M1096 740h0M1096 798h0M1096 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"12.1\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M1154 44h0M1154 102h0M1154 160h0M1154 218h0M1154 276h0M1154 334h0M1154 392h0M1154 450h0M1154 508h0M1154 566h0M1154 624h0M1154 682h0M1154 740h0M1154 798h0M1154 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"13.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M1212 44h0M1212 102h0M1212 160h0M1212 218h0M1212 276h0M1212 334h0M1212 392h0M1212 450h0M1212 508h0M1212 566h0M1212 624h0M1212 682h0M1212 740h0M1212 798h0M1212 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"15\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M1270 44h0M1270 102h0M1270 160h0M1270 218h0M1270 276h0M1270 334h0M1270 392h0M1270 450h0M1270 508h0M1270 566h0M1270 624h0M1270 682h0M1270 740h0M1270 798h0M1270 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"16.4\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M1328 44h0M1328 102h0M1328 160h0M1328 218h0M1328 276h0M1328 334h0M1328 392h0M1328 450h0M1328 508h0M1328 566h0M1328 624h0M1328 682h0M1328 740h0M1328 798h0M1328 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"17.8\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M1386 44h0M1386 102h0M1386 160h0M1386 218h0M1386 276h0M1386 334h0M1386 392h0M1386 450h0M1386 508h0M1386 566h0M1386 624h0M1386 682h0M1386 740h0M1386 798h0M1386 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"19.3\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M1444 44h0M1444 102h0M1444 160h0M1444 218h0M1444 276h0M1444 334h0M1444 392h0M1444 450h0M1444 508h0M1444 566h0M1444 624h0M1444 682h0M1444 740h0M1444 798h0M1444 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"20.7\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M1502 44h0M1502 102h0M1502 160h0M1502 218h0M1502 276h0M1502 334h0M1502 392h0M1502 450h0M1502 508h0M1502 566h0M1502 624h0M1502 682h0M1502 740h0M1502 798h0M1502 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"22.2\" stroke-linecap=\"round\" opacity=\"0.8\"/><path d=\"M1560 44h0M1560 102h0M1560 160h0M1560 218h0M1560 276h0M1560 334h0M1560 392h0M1560 450h0M1560 508h0M1560 566h0M1560 624h0M1560 682h0M1560 740h0M1560 798h0M1560 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"23.6\" stroke-linecap=\"round\" opacity=\"0.8\"/><path d=\"M1618 44h0M1618 102h0M1618 160h0M1618 218h0M1618 276h0M1618 334h0M1618 392h0M1618 450h0M1618 508h0M1618 566h0M1618 624h0M1618 682h0M1618 740h0M1618 798h0M1618 856h0\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"25\" stroke-linecap=\"round\" opacity=\"0.9\"/></svg>"
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "kind": "background",
+      "appearance": "dark",
+      "description": "A fine grid with heavier lines at every fifth step. For plans and technical topics.",
+      "tags": [
+        "grid",
+        "pattern",
+        "technical"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/blueprint.955004a77928.svg",
+        "bytes": 1122
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{dark2}\"/><path d=\"M0 0V900M40 0V900M80 0V900M120 0V900M160 0V900M200 0V900M240 0V900M280 0V900M320 0V900M360 0V900M400 0V900M440 0V900M480 0V900M520 0V900M560 0V900M600 0V900M640 0V900M680 0V900M720 0V900M760 0V900M800 0V900M840 0V900M880 0V900M920 0V900M960 0V900M1000 0V900M1040 0V900M1080 0V900M1120 0V900M1160 0V900M1200 0V900M1240 0V900M1280 0V900M1320 0V900M1360 0V900M1400 0V900M1440 0V900M1480 0V900M1520 0V900M1560 0V900M1600 0V900M0 50H1600M0 90H1600M0 130H1600M0 170H1600M0 210H1600M0 250H1600M0 290H1600M0 330H1600M0 370H1600M0 410H1600M0 450H1600M0 490H1600M0 530H1600M0 570H1600M0 610H1600M0 650H1600M0 690H1600M0 730H1600M0 770H1600M0 810H1600M0 850H1600M0 890H1600M0 930H1600\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1\" opacity=\"0.13\"/><path d=\"M0 0V900M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900M1600 0V900M0 50H1600M0 250H1600M0 450H1600M0 650H1600M0 850H1600\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.5\" opacity=\"0.28\"/></svg>"
+    },
+    {
+      "id": "slant-lines",
+      "name": "Slant lines",
+      "kind": "background",
+      "appearance": "light",
+      "description": "Thin slanted lines gathered in the upper right corner.",
+      "tags": [
+        "lines",
+        "pattern",
+        "editorial"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/slant-lines.d574babcfa86.svg",
+        "bytes": 2190
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{light1}\"/><path d=\"M820 0L1600 780\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M856 0L1600 744\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M892 0L1600 708\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"7\" opacity=\"0.9\"/><path d=\"M928 0L1600 672\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M964 0L1600 636\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1000 0L1600 600\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1036 0L1600 564\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1072 0L1600 528\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1108 0L1600 492\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"7\" opacity=\"0.9\"/><path d=\"M1144 0L1600 456\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1180 0L1600 420\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1216 0L1600 384\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1252 0L1600 348\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1288 0L1600 312\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1324 0L1600 276\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"7\" opacity=\"0.9\"/><path d=\"M1360 0L1600 240\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1396 0L1600 204\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1432 0L1600 168\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1468 0L1600 132\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1504 0L1600 96\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1540 0L1600 60\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"7\" opacity=\"0.9\"/><path d=\"M1576 0L1600 24\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/><path d=\"M1612 0L1600 -12\" fill=\"none\" stroke=\"{accent1}\" stroke-width=\"2\" opacity=\"0.45\"/></svg>"
+    },
+    {
+      "id": "contour-map",
+      "name": "Contour map",
+      "kind": "background",
+      "appearance": "dark",
+      "description": "Height lines as on a hiking map. A quiet texture for a dark slide.",
+      "tags": [
+        "lines",
+        "organic",
+        "map"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/contour-map.7bd2c3587aaa.svg",
+        "bytes": 6794
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{dark2}\"/><path d=\"M1359.1 420C1360.3 429.3 1356.4 441.6 1351.2 449.5C1345.9 457.4 1335.9 463.2 1327.8 467.4C1319.7 471.6 1310.9 473.5 1302.5 474.8C1294.1 476 1285.5 476.5 1277.5 474.7C1269.6 472.9 1261.3 469.1 1254.8 464.1C1248.4 459.1 1243.2 452 1238.9 444.6C1234.6 437.3 1230.7 429 1229.1 420C1227.4 411 1226 399.6 1229 390.6C1232 381.7 1239.2 371.1 1247.1 366.2C1255.1 361.4 1267.7 360.7 1276.7 361.5C1285.6 362.4 1293.7 368.3 1301 371.6C1308.4 374.9 1313.8 377.4 1321 381.1C1328.2 384.8 1337.9 387.4 1344.3 393.9C1350.6 400.4 1358 410.7 1359.1 420Z\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"2.5\" opacity=\"0.8\"/><path d=\"M1442.6 420C1443.4 440.7 1432.8 465.7 1421.4 483.3C1409.9 500.8 1391 514.7 1373.9 525.2C1356.8 535.7 1337.6 543.4 1318.9 546.5C1300.2 549.6 1279.2 548.9 1261.8 543.7C1244.3 538.5 1227.9 526.9 1214 515.3C1200.1 503.6 1189.1 489.6 1178.4 473.8C1167.7 457.9 1154.8 440.3 1149.8 420C1144.9 399.7 1141.2 371.8 1148.8 352C1156.3 332.2 1176.5 310.5 1195.3 301.3C1214.2 292.1 1242 294.4 1261.8 296.6C1281.6 298.8 1297.2 309.2 1314.1 314.5C1330.9 319.9 1345.7 321.3 1362.8 328.7C1379.9 336.2 1403.2 343.9 1416.5 359.1C1429.8 374.3 1441.8 399.3 1442.6 420Z\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.4\" opacity=\"0.3\"/><path d=\"M1520 420C1519.8 452 1505 488 1488.7 515.7C1472.5 543.4 1448.1 568.6 1422.7 586.4C1397.2 604.1 1365.4 618.3 1336.1 622.1C1306.8 625.9 1273.4 619 1246.9 609C1220.3 598.9 1198.7 579.3 1176.9 561.8C1155.1 544.2 1135.1 527.4 1116 503.8C1096.9 480.2 1070.6 451.9 1062.3 420C1054.1 388.1 1051.9 341.9 1066.2 312.2C1080.5 282.6 1117.8 254.4 1148.1 242.1C1178.5 229.8 1218.7 236.5 1248.6 238.6C1278.5 240.7 1300.9 249.3 1327.8 254.6C1354.6 259.8 1382.5 258.5 1409.6 270.1C1436.6 281.6 1471.5 298.7 1490 323.7C1508.4 348.7 1520.2 388 1520 420Z\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.4\" opacity=\"0.3\"/><path d=\"M1591.7 420C1591.7 463.2 1578.2 510.7 1558.9 549.5C1539.5 588.3 1509.9 628.3 1475.6 652.7C1441.3 677.2 1393.3 694.1 1353.1 696.3C1312.8 698.5 1269.1 680.9 1233.9 666C1198.6 651 1172.7 627.8 1141.4 606.4C1110.1 584.9 1075.1 568.5 1046.1 537.4C1017.1 506.4 977 463.8 967.3 420C957.5 376.2 964.2 312.6 987.6 274.3C1010.9 236.1 1065.8 206.1 1107.2 190.7C1148.5 175.3 1196.3 182.6 1235.7 182C1275 181.3 1305.9 182.5 1343.2 186.8C1380.5 191 1423.5 190.2 1459.5 207.5C1495.4 224.8 1537 255 1559 290.4C1581.1 325.9 1591.8 376.8 1591.7 420Z\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.4\" opacity=\"0.3\"/><path d=\"M1663.1 420C1665.8 474.4 1658.9 536.7 1636.8 587C1614.8 637.3 1575.5 692.7 1530.8 721.9C1486 751.1 1419.4 763.3 1368.1 762.1C1316.8 760.9 1266.9 732.6 1222.7 714.7C1178.5 696.8 1145.7 677.7 1102.9 654.6C1060 631.6 1004.5 615.3 965.7 576.2C927 537.1 878.3 475.9 870.4 420C862.4 364.1 884.8 286.8 918.1 240.9C951.5 195 1020 165 1070.5 144.8C1121.1 124.6 1173.1 125.5 1221.5 119.8C1269.8 114.1 1312.8 106.2 1360.6 110.6C1408.4 115.1 1464.7 121.5 1508.1 146.5C1551.4 171.5 1594.8 215.2 1620.7 260.7C1646.5 306.3 1660.4 365.6 1663.1 420Z\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"2.5\" opacity=\"0.8\"/><path d=\"M1742.1 420C1749.8 485.9 1750 567.5 1723.5 628.8C1697.1 690.1 1640.6 756.8 1583.4 787.9C1526.2 819 1442.1 819.9 1380.3 815.4C1318.4 810.9 1266.1 778.1 1212.2 760.9C1158.3 743.7 1112.8 735.9 1056.9 712.3C1001.1 688.6 923.2 667.6 877 618.9C830.9 570.2 783 487.7 780 420C777 352.3 816.9 266.1 859.2 212.5C901.5 159 976 126 1033.6 98.5C1091.2 70.9 1147.4 58.5 1204.9 47.3C1262.5 36.1 1321 23.9 1378.7 31.4C1436.4 38.9 1501.5 58.8 1551.2 92.5C1600.9 126.2 1645.2 179 1677 233.6C1708.8 288.2 1734.3 354.1 1742.1 420Z\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.4\" opacity=\"0.3\"/><path d=\"M1834.5 420C1847.7 497.8 1848.6 601.8 1814.2 672.4C1779.8 743.1 1698.9 813.2 1628.2 844.1C1557.5 875 1461.2 862.7 1389.9 857.6C1318.5 852.5 1264.9 826.2 1200.2 813.5C1135.5 800.8 1070.6 806.7 1001.8 781.4C932.9 756.2 837 722.4 787.2 662.1C737.3 601.9 699.4 499.2 702.6 420C705.8 340.8 758.3 249.6 806.4 187.1C854.5 124.6 927.7 82 991 45.1C1054.4 8.2 1118.9 -19.7 1186.3 -34.3C1253.7 -48.8 1328.7 -55.9 1395.5 -42.3C1462.3 -28.7 1530.6 6 1587.2 47.4C1643.8 88.7 1693.8 143.6 1735 205.7C1776.2 267.8 1821.3 342.2 1834.5 420Z\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.4\" opacity=\"0.3\"/><path d=\"M1940.5 420C1956.6 510.2 1946.2 635.9 1899.8 713.7C1853.5 791.5 1745.8 856.4 1662.3 886.9C1578.8 917.3 1478.3 897.4 1398.7 896.4C1319.2 895.4 1261.3 887 1184.8 880.7C1108.4 874.5 1019.9 888.8 939.9 859C860 829.1 755.5 774.8 705.2 701.6C655 628.4 631 510.2 638.6 420C646.2 329.8 700.8 233.6 751.1 160.5C801.3 87.3 870.7 27.5 940 -18.8C1009.4 -65.2 1089.1 -103.5 1167.3 -117.6C1245.5 -131.6 1334.1 -123.8 1409.4 -102.9C1484.6 -82 1553 -38.1 1618.7 7.9C1684.4 53.8 1749.9 104 1803.5 172.7C1857.2 241.4 1924.5 329.8 1940.5 420Z\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.4\" opacity=\"0.3\"/><path d=\"M2052.8 420C2066.5 522.7 2032.1 665 1971.2 748.1C1910.3 831.1 1781.1 885.9 1687.5 918.4C1593.8 950.9 1496.3 935.2 1409.4 943C1322.4 950.7 1254.2 966 1165.6 965C1077 964 965.8 975.4 877.7 937C789.7 898.5 686.9 820.4 637.5 734.2C588.1 648.1 573.4 521 581.2 420C589 319 634.1 213.5 684.3 128.3C734.5 43.1 804.5 -38 882.2 -91.4C959.9 -144.7 1060.8 -182.4 1150.3 -191.9C1239.9 -201.4 1336.1 -174.7 1419.7 -148.3C1503.3 -122 1573.9 -80.7 1652 -34C1730.2 12.7 1821.8 56.1 1888.6 131.7C1955.4 207.4 2039 317.3 2052.8 420Z\" fill=\"none\" stroke=\"{accent2}\" stroke-width=\"2.5\" opacity=\"0.8\"/><path d=\"M2158.8 420C2164.5 535.1 2098.7 685.7 2023.8 773.4C1949 861.1 1809.8 907.5 1709.8 946.4C1609.8 985.3 1518.2 987.5 1423.9 1006.6C1329.5 1025.7 1243.9 1060.9 1143.7 1060.9C1043.5 1060.8 915.9 1056.2 822.6 1006.1C729.2 956 634.4 857.8 583.7 760.1C533 662.4 515.4 531.9 518.4 420C521.4 308.1 550.8 186 601.7 88.5C652.6 -8.9 734.4 -108.6 823.6 -164.8C912.9 -220.9 1036.7 -245.1 1137.5 -248.3C1238.2 -251.6 1335.1 -211.2 1427.9 -184.4C1520.8 -157.6 1601.2 -132.2 1694.8 -87.6C1788.4 -43 1912.3 -1.5 1989.7 83C2067 167.6 2153.1 304.9 2158.8 420Z\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.4\" opacity=\"0.3\"/><path d=\"M2246.6 420C2240.4 546.8 2145.7 697.7 2060.9 791.3C1976.1 884.8 1840.8 931.8 1737.8 981.5C1634.8 1031.3 1545.5 1060.6 1442.9 1089.8C1340.2 1118.9 1232.5 1161.3 1121.9 1156.4C1011.3 1151.5 877 1122.6 779.3 1060.4C681.7 998.1 592.7 889.9 535.9 783.1C479.2 676.4 443.6 543.4 438.7 420C433.9 296.6 451.2 151 506.8 42.9C562.5 -65.2 669 -174 772.7 -228.6C876.5 -283.2 1018.4 -285.8 1129.1 -284.9C1239.8 -284 1333.1 -244.4 1436.9 -223.4C1540.6 -202.4 1641.5 -201.4 1751.8 -159C1862 -116.7 2016.1 -65.9 2098.6 30.6C2181 127.1 2252.9 293.2 2246.6 420Z\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.4\" opacity=\"0.3\"/></svg>"
+    },
+    {
+      "id": "big-arcs",
+      "name": "Big arcs",
+      "kind": "background",
+      "appearance": "light",
+      "description": "Broad quarter circles in the lower right corner.",
+      "tags": [
+        "circles",
+        "geometric",
+        "bold"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/big-arcs.41ad4b96ef6a.svg",
+        "bytes": 359
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{light1}\"/><circle cx=\"1600\" cy=\"900\" r=\"620\" fill=\"{accent1}\"/><circle cx=\"1600\" cy=\"900\" r=\"480\" fill=\"{accent2}\"/><circle cx=\"1600\" cy=\"900\" r=\"340\" fill=\"{light1}\"/><circle cx=\"1600\" cy=\"900\" r=\"200\" fill=\"{accent4}\"/></svg>"
+    },
+    {
+      "id": "mosaic-edge",
+      "name": "Mosaic edge",
+      "kind": "background",
+      "appearance": "light",
+      "description": "Triangles in the deck's colors that thin out toward the text.",
+      "tags": [
+        "triangles",
+        "geometric",
+        "pattern"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/mosaic-edge.34d35f8d20a9.svg",
+        "bytes": 5781
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{light1}\"/><path d=\"M800 0H900V100Z\" fill=\"{accent1}\" opacity=\"0.4\"/><path d=\"M900 300V400H800Z\" fill=\"{light2}\" opacity=\"0.4\"/><path d=\"M800 500H900L800 600Z\" fill=\"{accent3}\" opacity=\"0.4\"/><path d=\"M900 100H1000V200Z\" fill=\"{light2}\" opacity=\"0.4\"/><path d=\"M1000 200V300H900Z\" fill=\"{accent3}\" opacity=\"0.4\"/><path d=\"M900 500H1000V600Z\" fill=\"{light2}\" opacity=\"0.4\"/><path d=\"M1000 600V700H900Z\" fill=\"{accent3}\" opacity=\"0.4\"/><path d=\"M1000 300H1100L1000 400Z\" fill=\"{accent1}\" opacity=\"0.5\"/><path d=\"M1000 400H1100V500Z\" fill=\"{accent3}\" opacity=\"0.5\"/><path d=\"M1000 500H1100L1000 600Z\" fill=\"{accent1}\" opacity=\"0.5\"/><path d=\"M1100 500V600H1000Z\" fill=\"{accent2}\" opacity=\"0.5\"/><path d=\"M1000 600L1100 700H1000Z\" fill=\"{light2}\" opacity=\"0.5\"/><path d=\"M1100 700V800H1000Z\" fill=\"{accent2}\" opacity=\"0.5\"/><path d=\"M1100 0H1200L1100 100Z\" fill=\"{light2}\" opacity=\"0.6\"/><path d=\"M1200 0V100H1100Z\" fill=\"{accent1}\" opacity=\"0.6\"/><path d=\"M1100 100H1200V200Z\" fill=\"{accent2}\" opacity=\"0.6\"/><path d=\"M1100 100L1200 200H1100Z\" fill=\"{accent3}\" opacity=\"0.6\"/><path d=\"M1100 200H1200L1100 300Z\" fill=\"{light2}\" opacity=\"0.6\"/><path d=\"M1200 200V300H1100Z\" fill=\"{accent1}\" opacity=\"0.6\"/><path d=\"M1100 300H1200V400Z\" fill=\"{accent2}\" opacity=\"0.6\"/><path d=\"M1100 300L1200 400H1100Z\" fill=\"{accent3}\" opacity=\"0.6\"/><path d=\"M1100 400H1200L1100 500Z\" fill=\"{light2}\" opacity=\"0.6\"/><path d=\"M1200 400V500H1100Z\" fill=\"{accent1}\" opacity=\"0.6\"/><path d=\"M1100 500H1200V600Z\" fill=\"{accent2}\" opacity=\"0.6\"/><path d=\"M1100 500L1200 600H1100Z\" fill=\"{accent3}\" opacity=\"0.6\"/><path d=\"M1100 600H1200L1100 700Z\" fill=\"{light2}\" opacity=\"0.6\"/><path d=\"M1200 600V700H1100Z\" fill=\"{accent1}\" opacity=\"0.6\"/><path d=\"M1100 700H1200V800Z\" fill=\"{accent2}\" opacity=\"0.6\"/><path d=\"M1100 700L1200 800H1100Z\" fill=\"{accent3}\" opacity=\"0.6\"/><path d=\"M1100 800H1200L1100 900Z\" fill=\"{light2}\" opacity=\"0.6\"/><path d=\"M1200 800V900H1100Z\" fill=\"{accent1}\" opacity=\"0.6\"/><path d=\"M1200 0H1300V100Z\" fill=\"{accent1}\" opacity=\"0.7\"/><path d=\"M1200 100H1300L1200 200Z\" fill=\"{accent3}\" opacity=\"0.7\"/><path d=\"M1300 300V400H1200Z\" fill=\"{light2}\" opacity=\"0.7\"/><path d=\"M1200 400H1300V500Z\" fill=\"{accent1}\" opacity=\"0.7\"/><path d=\"M1200 400L1300 500H1200Z\" fill=\"{accent2}\" opacity=\"0.7\"/><path d=\"M1200 500H1300L1200 600Z\" fill=\"{accent3}\" opacity=\"0.7\"/><path d=\"M1300 500V600H1200Z\" fill=\"{light2}\" opacity=\"0.7\"/><path d=\"M1200 600H1300V700Z\" fill=\"{accent1}\" opacity=\"0.7\"/><path d=\"M1200 600L1300 700H1200Z\" fill=\"{accent2}\" opacity=\"0.7\"/><path d=\"M1200 700H1300L1200 800Z\" fill=\"{accent3}\" opacity=\"0.7\"/><path d=\"M1300 700V800H1200Z\" fill=\"{light2}\" opacity=\"0.7\"/><path d=\"M1200 800H1300V900Z\" fill=\"{accent1}\" opacity=\"0.7\"/><path d=\"M1400 0V100H1300Z\" fill=\"{accent3}\" opacity=\"0.8\"/><path d=\"M1300 100H1400V200Z\" fill=\"{light2}\" opacity=\"0.8\"/><path d=\"M1300 100L1400 200H1300Z\" fill=\"{accent1}\" opacity=\"0.8\"/><path d=\"M1300 200H1400L1300 300Z\" fill=\"{accent2}\" opacity=\"0.8\"/><path d=\"M1400 200V300H1300Z\" fill=\"{accent3}\" opacity=\"0.8\"/><path d=\"M1300 300H1400V400Z\" fill=\"{light2}\" opacity=\"0.8\"/><path d=\"M1400 400V500H1300Z\" fill=\"{accent3}\" opacity=\"0.8\"/><path d=\"M1300 500H1400V600Z\" fill=\"{light2}\" opacity=\"0.8\"/><path d=\"M1300 500L1400 600H1300Z\" fill=\"{accent1}\" opacity=\"0.8\"/><path d=\"M1300 600H1400L1300 700Z\" fill=\"{accent2}\" opacity=\"0.8\"/><path d=\"M1400 600V700H1300Z\" fill=\"{accent3}\" opacity=\"0.8\"/><path d=\"M1300 700H1400V800Z\" fill=\"{light2}\" opacity=\"0.8\"/><path d=\"M1400 800V900H1300Z\" fill=\"{accent3}\" opacity=\"0.8\"/><path d=\"M1400 0H1500V100Z\" fill=\"{accent3}\" opacity=\"0.8\"/><path d=\"M1400 0L1500 100H1400Z\" fill=\"{light2}\" opacity=\"0.8\"/><path d=\"M1400 100H1500L1400 200Z\" fill=\"{accent1}\" opacity=\"0.8\"/><path d=\"M1500 100V200H1400Z\" fill=\"{accent2}\" opacity=\"0.8\"/><path d=\"M1400 200H1500V300Z\" fill=\"{accent3}\" opacity=\"0.8\"/><path d=\"M1400 200L1500 300H1400Z\" fill=\"{light2}\" opacity=\"0.8\"/><path d=\"M1400 300H1500L1400 400Z\" fill=\"{accent1}\" opacity=\"0.8\"/><path d=\"M1500 300V400H1400Z\" fill=\"{accent2}\" opacity=\"0.8\"/><path d=\"M1400 400H1500V500Z\" fill=\"{accent3}\" opacity=\"0.8\"/><path d=\"M1400 400L1500 500H1400Z\" fill=\"{light2}\" opacity=\"0.8\"/><path d=\"M1400 500H1500L1400 600Z\" fill=\"{accent1}\" opacity=\"0.8\"/><path d=\"M1500 500V600H1400Z\" fill=\"{accent2}\" opacity=\"0.8\"/><path d=\"M1400 600H1500V700Z\" fill=\"{accent3}\" opacity=\"0.8\"/><path d=\"M1400 600L1500 700H1400Z\" fill=\"{light2}\" opacity=\"0.8\"/><path d=\"M1500 700V800H1400Z\" fill=\"{accent2}\" opacity=\"0.8\"/><path d=\"M1400 800H1500V900Z\" fill=\"{accent3}\" opacity=\"0.8\"/><path d=\"M1400 800L1500 900H1400Z\" fill=\"{light2}\" opacity=\"0.8\"/><path d=\"M1500 0H1600L1500 100Z\" fill=\"{light2}\" opacity=\"0.9\"/><path d=\"M1600 0V100H1500Z\" fill=\"{accent1}\" opacity=\"0.9\"/><path d=\"M1500 100H1600V200Z\" fill=\"{accent2}\" opacity=\"0.9\"/><path d=\"M1500 100L1600 200H1500Z\" fill=\"{accent3}\" opacity=\"0.9\"/><path d=\"M1500 200H1600L1500 300Z\" fill=\"{light2}\" opacity=\"0.9\"/><path d=\"M1600 200V300H1500Z\" fill=\"{accent1}\" opacity=\"0.9\"/><path d=\"M1500 300H1600V400Z\" fill=\"{accent2}\" opacity=\"0.9\"/><path d=\"M1500 300L1600 400H1500Z\" fill=\"{accent3}\" opacity=\"0.9\"/><path d=\"M1500 400H1600L1500 500Z\" fill=\"{light2}\" opacity=\"0.9\"/><path d=\"M1600 400V500H1500Z\" fill=\"{accent1}\" opacity=\"0.9\"/><path d=\"M1500 500H1600V600Z\" fill=\"{accent2}\" opacity=\"0.9\"/><path d=\"M1500 500L1600 600H1500Z\" fill=\"{accent3}\" opacity=\"0.9\"/><path d=\"M1500 600H1600L1500 700Z\" fill=\"{light2}\" opacity=\"0.9\"/><path d=\"M1600 600V700H1500Z\" fill=\"{accent1}\" opacity=\"0.9\"/><path d=\"M1500 700H1600V800Z\" fill=\"{accent2}\" opacity=\"0.9\"/><path d=\"M1500 700L1600 800H1500Z\" fill=\"{accent3}\" opacity=\"0.9\"/><path d=\"M1500 800H1600L1500 900Z\" fill=\"{light2}\" opacity=\"0.9\"/><path d=\"M1600 800V900H1500Z\" fill=\"{accent1}\" opacity=\"0.9\"/></svg>"
+    },
+    {
+      "id": "paper-blocks",
+      "name": "Paper blocks",
+      "kind": "background",
+      "appearance": "light",
+      "description": "Overlapping sheets of color on the right third.",
+      "tags": [
+        "blocks",
+        "geometric",
+        "editorial"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/paper-blocks.74c36a87486b.svg",
+        "bytes": 424
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{light1}\"/><rect x=\"1080\" y=\"0\" width=\"520\" height=\"900\" fill=\"{light2}\"/><rect x=\"1240\" y=\"110\" width=\"360\" height=\"520\" fill=\"{accent1}\"/><rect x=\"1130\" y=\"440\" width=\"300\" height=\"320\" fill=\"{accent2}\" opacity=\"0.92\"/><rect x=\"1390\" y=\"690\" width=\"210\" height=\"210\" fill=\"{accent4}\"/></svg>"
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit",
+      "kind": "background",
+      "appearance": "dark",
+      "description": "Thin rings with a few small planets, set to the right.",
+      "tags": [
+        "circles",
+        "space",
+        "cover"
+      ],
+      "width": 1600,
+      "height": 900,
+      "license": "CC0-1.0",
+      "file": {
+        "key": "graphics/orbit.1caf7fdc8db6.svg",
+        "bytes": 914
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1600 900\" width=\"1600\" height=\"900\"><rect x=\"0\" y=\"0\" width=\"1600\" height=\"900\" fill=\"{dark2}\"/><circle cx=\"1240\" cy=\"450\" r=\"150\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.5\" opacity=\"0.32\"/><circle cx=\"1240\" cy=\"450\" r=\"270\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.5\" opacity=\"0.32\"/><circle cx=\"1240\" cy=\"450\" r=\"400\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.5\" opacity=\"0.32\"/><circle cx=\"1240\" cy=\"450\" r=\"545\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.5\" opacity=\"0.32\"/><circle cx=\"1240\" cy=\"450\" r=\"705\" fill=\"none\" stroke=\"{light2}\" stroke-width=\"1.5\" opacity=\"0.32\"/><circle cx=\"1240\" cy=\"450\" r=\"62\" fill=\"{accent2}\"/><circle cx=\"1055.2\" cy=\"253.2\" r=\"20\" fill=\"{accent1}\"/><circle cx=\"1577.7\" cy=\"664.3\" r=\"30\" fill=\"{accent4}\"/><circle cx=\"721.7\" cy=\"281.6\" r=\"16\" fill=\"{light2}\"/><circle cx=\"622.2\" cy=\"789.6\" r=\"24\" fill=\"{accent2}\"/></svg>"
+    }
+  ]
+}
