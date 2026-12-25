@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import fs from "node:fs/promises";
 import { createRequire } from "node:module";
 import path from "node:path";
+import { Resvg } from "@resvg/resvg-js";
 
 const root = path.resolve(import.meta.dirname, "..");
 const svgDir = path.join(root, "public/chart-previews");
@@ -11,9 +12,8 @@ const manifestPath = path.join(root, "media/manifest.json");
 const overlayPath = path.join(root, "data/catalog-display.json");
 const checking = process.argv.includes("--check");
 const rendererPackage = import.meta.resolve("@openpresentation/opf-render/package.json");
-// Use the converter and font files shipped with the installed OPF renderer.
+// Use the font files shipped with the installed OPF renderer.
 const rendererRequire = createRequire(rendererPackage);
-const { Resvg } = rendererRequire("@resvg/resvg-js");
 const fontDir = path.join(path.dirname(rendererRequire.resolve("@openpresentation/opf-render/package.json")), "fonts/intos");
 const fontFiles = ["Regular", "Italic", "Bold", "BoldItalic"].map((style) => path.join(fontDir, `Intos-${style}.ttf`));
 const charts = JSON.parse(await fs.readFile(path.join(svgDir, "manifest.json"), "utf8")).charts;

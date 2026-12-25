@@ -8,16 +8,12 @@ import { buildImageTreatmentOpfObject } from "@/lib/image-treatment-snippets";
 import { imageTreatmentItems } from "@/lib/reference-data";
 
 // OPF 0.15 (FA-24): the 15 image treatments are image backgrounds and image blocks, drawn by the renderer and written
-// natively by the PPTX exporter. opf-pptx replaced jszip with @node-projects/jszip (same API), so resolve whichever the
-// installed engine depends on.
+// natively by the PPTX exporter. The tests read the package with the zip library the installed opf-pptx depends on (fflate).
 const pptxRequire = createRequire(require.resolve("@openpresentation/opf-pptx"));
-const JSZip = (() => {
-  try {
-    return pptxRequire("@node-projects/jszip").default;
-  } catch {
-    return pptxRequire("jszip");
-  }
-})();
+const { strFromU8, unzipSync } = pptxRequire("fflate") as {
+  strFromU8: (bytes: Uint8Array) => string;
+  unzipSync: (bytes: Uint8Array) => Record<string, Uint8Array>;
+};
 type Payload = Record<string, any>;
 const options = { catalogs: [galleryCatalog] };
 
@@ -42,11 +38,11 @@ describe("image treatments on the engines", () => {
     const document = docs.find(([slug]) => slug === "watermark")![1];
     expect(document.slides[0].blocks[0]).toMatchObject({ opacity: 0.1, recolor: "grayscale", fit: "contain" });
     const bytes = await toPptx(document, options);
-    const zip = await JSZip.loadAsync(bytes);
-    const slide: string = await zip.file("ppt/slides/slide1.xml").async("string");
+    const files = unzipSync(bytes);
+    const slide: string = strFromU8(files["ppt/slides/slide1.xml"]);
     expect(slide).toContain('alphaModFix amt="10000"');
     expect(slide).toContain("<a:grayscl/>");
-    expect(Object.keys(zip.files).filter((name) => /^ppt\/media\/[^/]+\.\w+$/.test(name))).toHaveLength(1);
+    expect(Object.keys(files).filter((name) => /^ppt\/media\/[^/]+\.\w+$/.test(name))).toHaveLength(1);
     const imported = (await fromPptx(bytes)) as { slides: Payload[] };
     const block = (imported.slides[0].blocks ?? []).find((entry: Payload) => entry.image !== undefined) ?? imported.slides[0];
     expect(block.opacity).toBe(0.1);
@@ -55,8 +51,8 @@ describe("image treatments on the engines", () => {
 
   it("writes the duotone background as a native duotone picture fill", async () => {
     const document = docs.find(([slug]) => slug === "duotone")![1];
-    const zip = await JSZip.loadAsync(await toPptx(document, options));
-    const slide: string = await zip.file("ppt/slides/slide1.xml").async("string");
+    const files = unzipSync(await toPptx(document, options));
+    const slide: string = strFromU8(files["ppt/slides/slide1.xml"]);
     expect(slide).toContain("<a:duotone>");
   });
 });

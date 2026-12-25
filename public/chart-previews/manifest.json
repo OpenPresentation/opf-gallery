@@ -2,7 +2,7 @@
   "contract": "opf-gallery-chart-previews/v1",
   "renderer": {
     "name": "@openpresentation/opf-render",
-    "version": "0.38.0"
+    "version": "0.38.4"
   },
   "padding": 24,
   "charts": {
@@ -23,12 +23,12 @@
     },
     "area": {
       "opf": "d3871bc3f86653ddc175a0b4b22ee67796d2d35c53150cef071873570be67b02",
-      "svg": "c3e98dfd37c6f36fbd8dee07145bca5d9ecce148d0dadcade6e9e94c1666cd5c",
+      "svg": "f013582bf1045993241af299bbdb709163440941f9ff557646e35d3fc0a6659d",
       "diagnostics": {}
     },
     "bar": {
       "opf": "c912910877e7f44278c6ef3db1f657ff30534ea09026623edb1b25ac46dde636",
-      "svg": "f17bbacb02cda4480fedb5f537af1274319615dc9994b2e7d0bbeaa2463c6f0f",
+      "svg": "049e011910bb0beadcfad312af3859322b388ac8de316a6113fc9c93e663eb22",
       "diagnostics": {}
     },
     "box-and-whisker": {
@@ -48,12 +48,12 @@
     },
     "column": {
       "opf": "6e1bfcb2b814f9aad11120711383ad8030e07021f025b612352bd999a2385287",
-      "svg": "6e8536d2a3e5d3eec260abfd252d8587a1115cfcc1c31ad27a2952cc4312978f",
+      "svg": "8f15cf01fd9bc903020d0e5bc5202bfc6365ef422bbf6ba8b68a2ba2dbfe961e",
       "diagnostics": {}
     },
     "combo": {
       "opf": "0fa26cf3aa4f4f1332b56a55819abba5800c88a29b13b603381f92408c7c341c",
-      "svg": "53876528a7655bc05f8690d1c10fbc1f1b070f52ccdbebc7aeb69a76f9f7ebef",
+      "svg": "dd68618877e5a021d3453b6bcaa6a45b148f78115d2decbfae8c29a77ffdaeea",
       "diagnostics": {}
     },
     "doughnut": {
@@ -63,7 +63,7 @@
     },
     "filled-radar": {
       "opf": "79bac24a8b068226cdc37b11c4011564d929f30b37fcb375e743a58b1749effb",
-      "svg": "92566cf1da041d12db4a9ec8c7b2645d6277191cdcd0cdb027abac9e5591f237",
+      "svg": "afc670b4346147f08d408cd2418f28d7b1723c9ade387cc6078ea46a63356012",
       "diagnostics": {}
     },
     "funnel": {
@@ -78,12 +78,12 @@
     },
     "line": {
       "opf": "cdf56c2a5172a80d499ac15a1caa00d78415e334eb96a09ddf32d9c3f6f92c50",
-      "svg": "cca02abac03c708b13d2e1b17534263f174e5f0e51e2bd81c53f1dbc0771d2c4",
+      "svg": "6f894d776de62e60b57bcd0cdcc9d5f6634c73966742e15b9d68eae681885c42",
       "diagnostics": {}
     },
     "line-with-markers": {
       "opf": "78f37b565264dec0e43873a58f4ceb2c218252e7a21478575253ae7891b4e4a0",
-      "svg": "3a678d42888d5aedd370adabaea59dbca9e7f86e87d6db819dc082e324cb7720",
+      "svg": "f95e3078eca1758c7ce63c922f3e97fa41c84f20eaec95594ba1bb07bd02bfdc",
       "diagnostics": {}
     },
     "pareto": {
@@ -128,7 +128,7 @@
     },
     "stacked-bar": {
       "opf": "f58677ad78a47d7d6990e1733a0a67ba8e5f6395dba5924a661a408d9376307c",
-      "svg": "aed17235a8f6b28d25b4814e9324842630efc4b328d482dc1134f4b11715bc35",
+      "svg": "f2322926802015c7816e5244908af2e963a39bd990d9a0333f1799751b46810a",
       "diagnostics": {}
     },
     "stacked-column": {
@@ -138,17 +138,17 @@
     },
     "stacked-line": {
       "opf": "28af47257a85632fb059010acdda7c1245277618f3762109ebedfc766d737d7a",
-      "svg": "1e8cdbc49270d5ef91e036547c6cd43ac987f61b2904459edb1ac24316c3eea4",
+      "svg": "da7457350d09cabb3748992ad0b9ee4336884431c86971a234fc0cfad766e70c",
       "diagnostics": {}
     },
     "stacked-line-with-markers": {
       "opf": "be7833649445ee776acf3b9f248a1ed1541b77c83105fe89ddd67803da958ed0",
-      "svg": "015c4b6316a8b4b925a7bf9829068d368fa828b790be4fde8a89cbecec285b55",
+      "svg": "7697e807036ec228f78a629ac9ece6d147d46eb3a436a5ebca83c9575135e05b",
       "diagnostics": {}
     },
     "stock": {
       "opf": "3e5eed45c2b195ff861446e467e7cc0317eab57a4c6bb37ed757f9efbf0676e4",
-      "svg": "6f66e16c45ffa899ba3fe2e4dbea0bec3de83e52060b4fb057897505db5d2961",
+      "svg": "8feb001c038a4e30258162ac835d9d10fbadf1a25198cb2321f2b607b2f19a8b",
       "diagnostics": {}
     },
     "sunburst": {
@@ -168,7 +168,7 @@
     },
     "world": {
       "opf": "6519b2fc0310fd58d0f770861de83457dcdad6ce5c4a6e6151e8ac9e70ca7dec",
-      "svg": "c6cdca4a7feac95a84a589b0b1e74115bc4da79be1cdb8602dd4c96a089dc5d3",
+      "svg": "76c9a5881dbfec3124c4113ae9535a696c5ed2eb76dea3cc53c566cb9c8981f5",
       "diagnostics": {}
     }
   }

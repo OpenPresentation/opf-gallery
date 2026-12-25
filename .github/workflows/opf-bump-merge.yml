@@ -48,9 +48,17 @@ jobs:
     if: ${{ vars.OPF_GALLERY_PRODUCTION_ENABLED == 'true' && github.repository == 'OpenPresentation/opf-gallery' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && ((github.event.workflow_run.event == 'pull_request' && startsWith(github.event.workflow_run.head_branch, 'bot/opf-v')) || github.event.workflow_run.path == '.github/workflows/cf-native-preview.yml') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    env:
+      # Without the owner's App and its two secrets this workflow can merge nothing: it says so and stops, instead of failing on every run.
+      HAS_APP: ${{ secrets.ECOSYSTEM_APP_ID != '' && secrets.ECOSYSTEM_APP_PRIVATE_KEY != '' }}
     steps:
+      - name: The GitHub App is not set up
+        if: ${{ env.HAS_APP != 'true' }}
+        run: echo "::notice title=OPF bump::ECOSYSTEM_APP_ID or ECOSYSTEM_APP_PRIVATE_KEY is not set (owner steps O4 and O8); bump pull requests are merged by hand"
+
       - name: GitHub App token
         id: app
+        if: ${{ env.HAS_APP == 'true' }}
         uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
         with:
           app-id: ${{ secrets.ECOSYSTEM_APP_ID }}
@@ -59,6 +67,7 @@ jobs:
           permission-pull-requests: write
 
       - name: Merge a green patch bump
+        if: ${{ env.HAS_APP == 'true' }}
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
           REPO: ${{ github.repository }}

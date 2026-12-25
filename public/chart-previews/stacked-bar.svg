@@ -1,11 +1,11 @@
 <svg aria-label="Stacked Bar" aria-roledescription="slide" height="720" role="group" viewBox="33.6 87.308 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
 <rect aria-hidden="true" fill="#F8F5EF" height="682.2" opacity="1" width="1212.8" x="33.6" y="87.308"/>
-<g><rect fill="#097D65" height="12" width="12" x="67.6" y="213.416"/>
-<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="87.6" xml:space="preserve" y="227.216">Value 1</text></g>
-<rect fill="#599B72" height="12" width="12" x="166.54" y="213.416"/>
-<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="186.54" xml:space="preserve" y="227.216">Value 2</text></g>
-<rect fill="#48767E" height="12" width="12" x="268.4" y="213.416"/>
-<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="288.4" xml:space="preserve" y="227.216">Value 3</text></g>
+<g><rect fill="#097D65" height="12" width="12" x="57.6" y="213.416"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="77.6" xml:space="preserve" y="227.216">Value 1</text></g>
+<rect fill="#599B72" height="12" width="12" x="156.54" y="213.416"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="176.54" xml:space="preserve" y="227.216">Value 2</text></g>
+<rect fill="#48767E" height="12" width="12" x="258.4" y="213.416"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="278.4" xml:space="preserve" y="227.216">Value 3</text></g>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="158.16" xml:space="preserve" y="297.465">Q1 2024</text></g>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="158.16" xml:space="preserve" y="357.962">Q2 2024</text></g>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="158.16" xml:space="preserve" y="418.459">Q3 2024</text></g>
