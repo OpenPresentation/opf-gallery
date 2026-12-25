@@ -35,3 +35,6 @@ overrides:
   # refreshed. Dev build tooling only (nothing ships in the site); same major, so the owners' ranges already allow the patched
   # release. Drop once the lockfile resolves it without the override.
   "undici@>=7.18.0 <7.30.1": "7.30.1"
+  # GHSA-42h4-gpjh-8xhf and GHSA-67qx-9g9r-35qr (domutils <= 4.0.2, high) via astro > svgo > css-select 6, which asks for
+  # ^3.x. Build tooling only, and this site does not call svgo. Drop once svgo moves to a css-select that asks for >=4.1.0.
+  "domutils@<4.1.0": "4.1.0"
