@@ -24,7 +24,7 @@
 // knows what a bump of THIS repository touches. It is idempotent: a second run with the same version changes nothing. Hand-written prose
 // (docs, AGENTS.md) is not touched; a release that needs a code or content change fails this repository's CI instead.
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 
@@ -134,6 +134,13 @@ export function main(argv = process.argv.slice(2)) {
     writeFileSync(manifestPath, pinFontPackages(pinManifest(readFileSync(manifestPath, 'utf8'), version), renderer));
     run('pnpm', ['install', '--no-frozen-lockfile', '--ignore-scripts'], { stdio: 'inherit' });
     step('package.json set (packages and script-font pins), lockfile refreshed');
+
+    // The icon-set records are not in git: the release's own script writes them from its pinned icon packages.
+    if (!existsSync(path.join(checkout, 'packages', 'gallery', 'catalog', 'icon-sets', 'lucide.json'))) {
+      run('pnpm', ['install', '--frozen-lockfile', '--ignore-scripts', '--filter', '@openpresentation/gallery'], { cwd: checkout, stdio: 'inherit' });
+      run('node', ['packages/gallery/scripts/build-icon-sets.mjs', '--restore'], { cwd: checkout, stdio: 'inherit' });
+      step('icon-set records of the release restored in the checkout');
+    }
 
     const fill = (args) => args.map((arg) => arg.replace('{core}', checkout).replace('{ref}', commit));
     for (const [command, args] of GENERATORS) {

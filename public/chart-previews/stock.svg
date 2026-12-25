@@ -17,15 +17,15 @@
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="95.84" xml:space="preserve" y="308.31">40</text></g>
 <line stroke="#CFD8DE" stroke-width="1.333" x1="102.84" x2="1202.4" y1="220.038" y2="220.038"/>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="95.84" xml:space="preserve" y="227.838">50</text></g>
-<line stroke="#BABBB9" stroke-width="1.333" x1="212.796" x2="212.796" y1="308.558" y2="380.983"/>
+<line stroke="#1B3948" stroke-width="2" x1="212.796" x2="212.796" y1="308.558" y2="380.983"/>
 <rect fill="#15803D" height="32.189" width="129.36" x="148.116" y="332.699"/>
-<line stroke="#BABBB9" stroke-width="1.333" x1="432.708" x2="432.708" y1="324.652" y2="372.936"/>
+<line stroke="#1B3948" stroke-width="2" x1="432.708" x2="432.708" y1="324.652" y2="372.936"/>
 <rect fill="#B91C1C" height="24.142" width="129.36" x="368.028" y="332.699"/>
-<line stroke="#BABBB9" stroke-width="1.333" x1="652.62" x2="652.62" y1="284.416" y2="364.888"/>
+<line stroke="#1B3948" stroke-width="2" x1="652.62" x2="652.62" y1="284.416" y2="364.888"/>
 <rect fill="#15803D" height="56.331" width="129.36" x="587.94" y="300.51"/>
-<line stroke="#BABBB9" stroke-width="1.333" x1="872.532" x2="872.532" y1="268.321" y2="324.652"/>
+<line stroke="#1B3948" stroke-width="2" x1="872.532" x2="872.532" y1="268.321" y2="324.652"/>
 <rect fill="#B91C1C" height="8.047" width="129.36" x="807.852" y="300.51"/>
-<line stroke="#BABBB9" stroke-width="1.333" x1="1092.444" x2="1092.444" y1="244.18" y2="316.605"/>
+<line stroke="#1B3948" stroke-width="2" x1="1092.444" x2="1092.444" y1="244.18" y2="316.605"/>
 <rect fill="#15803D" height="48.283" width="129.36" x="1027.764" y="260.274"/>
 <line stroke="#B8C5CE" stroke-width="1.333" x1="102.84" x2="102.84" y1="220.038" y2="622.4"/>
 <line stroke="#B8C5CE" stroke-width="1.333" x1="102.84" x2="1202.4" y1="622.4" y2="622.4"/></g>

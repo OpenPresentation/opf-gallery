@@ -75,8 +75,8 @@
       "Keep category labels readable"
     ],
     "pagePreview": {
-      "src": "https://opf.gallery/media/chart-previews/bar.9b76a8e8cc9e.png",
-      "vectorSrc": "https://opf.gallery/media/chart-previews/bar.f17bbacb02cd.svg"
+      "src": "https://opf.gallery/media/chart-previews/bar.da26e9138c12.png",
+      "vectorSrc": "https://opf.gallery/media/chart-previews/bar.049e011910bb.svg"
     },
     "pageDescription": "Bar is an OPF bar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
   }

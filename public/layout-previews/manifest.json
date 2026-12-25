@@ -12,18 +12,18 @@
       "url": "https://www.pptx.gallery/layout-previews/agenda-beside.svg"
     },
     "chart": {
-      "svg": "f20e8399aba0378efd968a4e8156d40836939ae0a43a8c53a52d1c49c65dcdaa",
-      "bytes": 5484,
+      "svg": "3203f1845c0fd75527b052df79bf69abbb460d0ce45eb5ef6bec740ed1b78ade",
+      "bytes": 5478,
       "url": "https://www.pptx.gallery/layout-previews/chart.svg"
     },
     "chart-beside": {
-      "svg": "e8dc0a68797f4ecbc9a77e12519ed2b9b217653568924e799a63ea6d3dbb244b",
-      "bytes": 4454,
+      "svg": "bc86374d01cc8b7a8a31955feefdb74c203de61a8bba9a98105bffbd73ae6cc6",
+      "bytes": 4459,
       "url": "https://www.pptx.gallery/layout-previews/chart-beside.svg"
     },
     "chart-under-title": {
-      "svg": "ebd55701f52ee61789e05adf3b4f2860b3c04f5e1e31f1447ae5104f47415663",
-      "bytes": 5578,
+      "svg": "75a95e3ea26c5a118553699a5675a8ae1bca316b7be0e7fd1959d6db85b1a301",
+      "bytes": 5577,
       "url": "https://www.pptx.gallery/layout-previews/chart-under-title.svg"
     },
     "chevrons": {
@@ -37,12 +37,12 @@
       "url": "https://www.pptx.gallery/layout-previews/closing.svg"
     },
     "code": {
-      "svg": "c37602ed052493c7c4626629852913d1cad6e935c4eeb5fd40c8ce707d80373e",
+      "svg": "5237211203c2d65334d5f4eafc97485cbdbd9e0fcbc39efece72eeda08881c12",
       "bytes": 3516,
       "url": "https://www.pptx.gallery/layout-previews/code.svg"
     },
     "comparison": {
-      "svg": "60b3fe59fc4bcec8bac8078928872aa4bedef41dd12cb5c809ce25ea8546b6ac",
+      "svg": "95469337de5d016844a07c7d137337aa084d5c194fbb416a567e002d543a061d",
       "bytes": 2539,
       "url": "https://www.pptx.gallery/layout-previews/comparison.svg"
     },
@@ -67,12 +67,12 @@
       "url": "https://www.pptx.gallery/layout-previews/cover-top.svg"
     },
     "cycle": {
-      "svg": "1aa23214560271316a955680c7cefe10b8b29b7875c2ff02d4dd6a69d6ad8ad1",
+      "svg": "e2affb62c039408d303d29ab6b25ddb5c5cffd1887bf3adc949e403233c82fa9",
       "bytes": 2723,
       "url": "https://www.pptx.gallery/layout-previews/cycle.svg"
     },
     "dashboard": {
-      "svg": "01140055dd609f720929f5e492a0b0cee9d57522f78e8ce06949d2e9144a3c3d",
+      "svg": "149182705e443275fc9620b84e11d5a1fe57ef002d6e70706d2a2c053df26db9",
       "bytes": 10740,
       "url": "https://www.pptx.gallery/layout-previews/dashboard.svg"
     },
@@ -87,7 +87,7 @@
       "url": "https://www.pptx.gallery/layout-previews/gallery.svg"
     },
     "hero": {
-      "svg": "d199911afc8e9a2b791d0078a5ba0f268b28be50540844ad3fc64ea723034da7",
+      "svg": "61af974bc04cd726d8e1b1cc6b188759e5165e25b02ee4ebb988331e2ce8be2c",
       "bytes": 30241,
       "url": "https://www.pptx.gallery/layout-previews/hero.svg"
     },
@@ -102,7 +102,7 @@
       "url": "https://www.pptx.gallery/layout-previews/image.svg"
     },
     "image-beside": {
-      "svg": "c0ed655cd77db705394f30efe952d4d6850beb332756bc6fcfa9d1fce24dd059",
+      "svg": "d32980a1a4c1462211583aebcdb7b265de4cd6270eb27095e25b1195ba67f234",
       "bytes": 33943,
       "url": "https://www.pptx.gallery/layout-previews/image-beside.svg"
     },
@@ -152,8 +152,8 @@
       "url": "https://www.pptx.gallery/layout-previews/org-chart.svg"
     },
     "pillars": {
-      "svg": "d199ef0bfa80cb443e79277df0a199e71b51c07f1dc8bb3e1126682f4ec049bb",
-      "bytes": 6010,
+      "svg": "9b6d93dff92aefff479a5f07d3002874d73e31b016e73f447bc82c4c46d1c22c",
+      "bytes": 5308,
       "url": "https://www.pptx.gallery/layout-previews/pillars.svg"
     },
     "process": {
@@ -202,8 +202,8 @@
       "url": "https://www.pptx.gallery/layout-previews/table.svg"
     },
     "table-beside": {
-      "svg": "21d5bee93683bc8e5c80cf06dedc9d8421a673c052b72f36a951d0cfc27491b6",
-      "bytes": 6264,
+      "svg": "086a669be64712d3fb259f124d1f94667412cc13c81006054ac2123862c1708f",
+      "bytes": 6537,
       "url": "https://www.pptx.gallery/layout-previews/table-beside.svg"
     },
     "team": {
@@ -237,7 +237,7 @@
       "url": "https://www.pptx.gallery/layout-previews/venn.svg"
     },
     "vertical-process": {
-      "svg": "bc10797e0868670f69e4508c31244e056e6a8f1de3d524b9287353d35360ff67",
+      "svg": "9f9440386ba5812259f417e3e27d4207eb9af948b769e4d6329e3ad2aa109e04",
       "bytes": 2347,
       "url": "https://www.pptx.gallery/layout-previews/vertical-process.svg"
     }

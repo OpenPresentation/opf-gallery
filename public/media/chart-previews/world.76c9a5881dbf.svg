@@ -1,6 +1,6 @@
 <svg aria-label="Map" aria-roledescription="slide" height="720" role="group" viewBox="33.6 87.308 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
 <rect aria-hidden="true" fill="#F8F5EF" height="682.2" opacity="1" width="1212.8" x="33.6" y="87.308"/>
-<g><g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="700" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="67.6" xml:space="preserve" y="227.216">Value by country</text></g>
+<g><g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="700" style="white-space:pre" text-anchor="start" text-rendering="geometricPrecision" x="57.6" xml:space="preserve" y="227.216">Value by country</text></g>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="117.771" xml:space="preserve" y="645.2">Cat 1</text></g>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="198.114" xml:space="preserve" y="645.2">Cat 2</text></g>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="278.457" xml:space="preserve" y="645.2">Cat 3</text></g>
@@ -15,20 +15,20 @@
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="1001.543" xml:space="preserve" y="645.2">Cat 12</text></g>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="1081.886" xml:space="preserve" y="645.2">Cat 13</text></g>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="1162.229" xml:space="preserve" y="645.2">Cat 14</text></g>
-<rect fill="#097D65" height="280.614" width="32.137" x="101.703" y="341.786"/>
-<rect fill="#097D65" height="229.217" width="32.137" x="182.046" y="393.183"/>
-<rect fill="#097D65" height="86.018" width="32.137" x="262.389" y="536.382"/>
-<rect fill="#097D65" height="268.38" width="32.137" x="342.731" y="354.02"/>
-<rect fill="#097D65" height="95.294" width="32.137" x="423.074" y="527.106"/>
-<rect fill="#097D65" height="167.203" width="32.137" x="503.417" y="455.197"/>
-<rect fill="#097D65" height="267.837" width="32.137" x="583.76" y="354.563"/>
-<rect fill="#097D65" height="347.984" width="32.137" x="664.103" y="274.416"/>
-<rect fill="#097D65" height="249.409" width="32.137" x="744.446" y="372.991"/>
-<rect fill="#097D65" height="314.025" width="32.137" x="824.789" y="308.375"/>
-<rect fill="#097D65" height="81.057" width="32.137" x="905.131" y="541.343"/>
-<rect fill="#097D65" height="246.958" width="32.137" x="985.474" y="375.442"/>
-<rect fill="#097D65" height="202.235" width="32.137" x="1065.817" y="420.165"/>
-<rect fill="#097D65" height="217.53" width="32.137" x="1146.16" y="404.87"/>
+<rect fill="#097D65" height="280.614" width="44.635" x="95.454" y="341.786"/>
+<rect fill="#097D65" height="229.217" width="44.635" x="175.797" y="393.183"/>
+<rect fill="#097D65" height="86.018" width="44.635" x="256.14" y="536.382"/>
+<rect fill="#097D65" height="268.38" width="44.635" x="336.483" y="354.02"/>
+<rect fill="#097D65" height="95.294" width="44.635" x="416.825" y="527.106"/>
+<rect fill="#097D65" height="167.203" width="44.635" x="497.168" y="455.197"/>
+<rect fill="#097D65" height="267.837" width="44.635" x="577.511" y="354.563"/>
+<rect fill="#097D65" height="347.984" width="44.635" x="657.854" y="274.416"/>
+<rect fill="#097D65" height="249.409" width="44.635" x="738.197" y="372.991"/>
+<rect fill="#097D65" height="314.025" width="44.635" x="818.54" y="308.375"/>
+<rect fill="#097D65" height="81.057" width="44.635" x="898.883" y="541.343"/>
+<rect fill="#097D65" height="246.958" width="44.635" x="979.225" y="375.442"/>
+<rect fill="#097D65" height="202.235" width="44.635" x="1059.568" y="420.165"/>
+<rect fill="#097D65" height="217.53" width="44.635" x="1139.911" y="404.87"/>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="117.771" xml:space="preserve" y="334.586">70,305</text></g>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="198.114" xml:space="preserve" y="385.983">57,428</text></g>
 <g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="middle" text-rendering="geometricPrecision" x="278.457" xml:space="preserve" y="529.182">21,551</text></g>

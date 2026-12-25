@@ -475,13 +475,13 @@
         "Reserve heavy fills for high-level stories"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/area.1f51169fb886.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/area.c3e98dfd37c6.svg"
+        "src": "https://opf.gallery/media/chart-previews/area.1691a46313d3.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/area.f013582bf104.svg"
       },
       "pageDescription": "Area is an OPF area chart preset with canonical workbook metadata, sample data, and engine chart type mapping.",
       "preview": {
-        "src": "https://opf.gallery/media/chart-previews/area.1f51169fb886.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/area.c3e98dfd37c6.svg"
+        "src": "https://opf.gallery/media/chart-previews/area.1691a46313d3.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/area.f013582bf104.svg"
       },
       "description": "Area is an OPF area chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -560,13 +560,13 @@
         "Keep category labels readable"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/bar.9b76a8e8cc9e.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/bar.f17bbacb02cd.svg"
+        "src": "https://opf.gallery/media/chart-previews/bar.da26e9138c12.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/bar.049e011910bb.svg"
       },
       "pageDescription": "Bar is an OPF bar chart preset with canonical workbook metadata, sample data, and engine chart type mapping.",
       "preview": {
-        "src": "https://opf.gallery/media/chart-previews/bar.9b76a8e8cc9e.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/bar.f17bbacb02cd.svg"
+        "src": "https://opf.gallery/media/chart-previews/bar.da26e9138c12.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/bar.049e011910bb.svg"
       },
       "description": "Bar is an OPF bar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1077,13 +1077,13 @@
         "Label important values directly"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/column.58b6c132d0b1.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/column.6e8536d2a3e5.svg"
+        "src": "https://opf.gallery/media/chart-previews/column.02f1e87c4702.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/column.8f15cf01fd9b.svg"
       },
       "pageDescription": "Column is an OPF column chart preset with canonical workbook metadata, sample data, and engine chart type mapping.",
       "preview": {
-        "src": "https://opf.gallery/media/chart-previews/column.58b6c132d0b1.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/column.6e8536d2a3e5.svg"
+        "src": "https://opf.gallery/media/chart-previews/column.02f1e87c4702.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/column.8f15cf01fd9b.svg"
       },
       "description": "Column is an OPF column chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1198,13 +1198,13 @@
         "Keep one or two line series"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/combo.db04a4934aed.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/combo.53876528a765.svg"
+        "src": "https://opf.gallery/media/chart-previews/combo.212ad95444f2.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/combo.dd68618877e5.svg"
       },
       "pageDescription": "Combo: Column and Line is an OPF combo chart preset: clustered columns with a line series, the line on a secondary value axis in its own number format.",
       "preview": {
-        "src": "https://opf.gallery/media/chart-previews/combo.db04a4934aed.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/combo.53876528a765.svg"
+        "src": "https://opf.gallery/media/chart-previews/combo.212ad95444f2.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/combo.dd68618877e5.svg"
       },
       "description": "Combo: Column and Line is an OPF combo chart preset: clustered columns with a line series, the line on a secondary value axis in its own number format."
     },
@@ -1361,13 +1361,13 @@
         "Explain what a larger shape means"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/filled-radar.c4ff495c379a.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/filled-radar.92566cf1da04.svg"
+        "src": "https://opf.gallery/media/chart-previews/filled-radar.2743df8bfb26.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/filled-radar.afc670b43461.svg"
       },
       "pageDescription": "Filled Radar is an OPF radar chart preset with canonical workbook metadata, sample data, and engine chart type mapping.",
       "preview": {
-        "src": "https://opf.gallery/media/chart-previews/filled-radar.c4ff495c379a.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/filled-radar.92566cf1da04.svg"
+        "src": "https://opf.gallery/media/chart-previews/filled-radar.2743df8bfb26.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/filled-radar.afc670b43461.svg"
       },
       "description": "Filled Radar is an OPF radar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1723,13 +1723,13 @@
         "Use markers only when individual points matter"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/line.f52fa746fae0.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/line.cca02abac03c.svg"
+        "src": "https://opf.gallery/media/chart-previews/line.3f2f1454d5e2.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/line.6f894d776de6.svg"
       },
       "pageDescription": "Line is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping.",
       "preview": {
-        "src": "https://opf.gallery/media/chart-previews/line.f52fa746fae0.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/line.cca02abac03c.svg"
+        "src": "https://opf.gallery/media/chart-previews/line.3f2f1454d5e2.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/line.6f894d776de6.svg"
       },
       "description": "Line is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -1819,13 +1819,13 @@
         "Use markers only when individual points matter"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/line-with-markers.3e44e006ebb7.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/line-with-markers.3a678d42888d.svg"
+        "src": "https://opf.gallery/media/chart-previews/line-with-markers.7224c9bb311e.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/line-with-markers.f95e3078eca1.svg"
       },
       "pageDescription": "Line with Markers is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping.",
       "preview": {
-        "src": "https://opf.gallery/media/chart-previews/line-with-markers.3e44e006ebb7.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/line-with-markers.3a678d42888d.svg"
+        "src": "https://opf.gallery/media/chart-previews/line-with-markers.7224c9bb311e.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/line-with-markers.f95e3078eca1.svg"
       },
       "description": "Line with Markers is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -2741,13 +2741,13 @@
         "Keep category labels readable"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-bar.dcbdc8219f92.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-bar.aed17235a8f6.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-bar.a00b287920ee.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-bar.f23229268020.svg"
       },
       "pageDescription": "Stacked Bar is an OPF bar chart preset with canonical workbook metadata, sample data, and engine chart type mapping.",
       "preview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-bar.dcbdc8219f92.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-bar.aed17235a8f6.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-bar.a00b287920ee.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-bar.f23229268020.svg"
       },
       "description": "Stacked Bar is an OPF bar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -3006,13 +3006,13 @@
         "Use markers only when individual points matter"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-line.078147c5b922.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line.1e8cdbc49270.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-line.e9a0b23e7181.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line.da7457350d09.svg"
       },
       "pageDescription": "Stacked Line is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping.",
       "preview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-line.078147c5b922.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line.1e8cdbc49270.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-line.e9a0b23e7181.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line.da7457350d09.svg"
       },
       "description": "Stacked Line is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -3147,13 +3147,13 @@
         "Use markers only when individual points matter"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.0e281338e1e8.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.015c4b6316a8.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.35826f080180.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.7697e807036e.svg"
       },
       "pageDescription": "Stacked Line with Markers is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping.",
       "preview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.0e281338e1e8.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.015c4b6316a8.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.35826f080180.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-line-with-markers.7697e807036e.svg"
       },
       "description": "Stacked Line with Markers is an OPF line chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -3273,13 +3273,13 @@
         "Use one time interval throughout."
       ],
       "pagePreview": {
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stock.6f66e16c45ff.svg",
-        "src": "https://opf.gallery/media/chart-previews/stock.b8026df38de3.png"
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stock.8feb001c038a.svg",
+        "src": "https://opf.gallery/media/chart-previews/stock.f1d760b31c77.png"
       },
       "pageDescription": "Compare opening and closing prices with the daily highs and lows.",
       "preview": {
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stock.6f66e16c45ff.svg",
-        "src": "https://opf.gallery/media/chart-previews/stock.b8026df38de3.png"
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stock.8feb001c038a.svg",
+        "src": "https://opf.gallery/media/chart-previews/stock.f1d760b31c77.png"
       },
       "description": "Compare opening and closing prices with the daily highs and lows."
     },
@@ -3656,13 +3656,13 @@
         "Call out the business implication of the geography"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/world.9cdb0bed4a71.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/world.c6cdca4a7fea.svg"
+        "src": "https://opf.gallery/media/chart-previews/world.7ed0f48fea65.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/world.76c9a5881dbf.svg"
       },
       "pageDescription": "Map is an OPF map chart preset with canonical workbook metadata, sample data, and engine chart type mapping.",
       "preview": {
-        "src": "https://opf.gallery/media/chart-previews/world.9cdb0bed4a71.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/world.c6cdca4a7fea.svg"
+        "src": "https://opf.gallery/media/chart-previews/world.7ed0f48fea65.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/world.76c9a5881dbf.svg"
       },
       "description": "Map is an OPF map chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     }

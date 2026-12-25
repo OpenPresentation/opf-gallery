@@ -2,7 +2,7 @@
   "contract": "opf-gallery-diagram-previews/v1",
   "renderer": {
     "name": "@openpresentation/opf-render",
-    "version": "0.38.0"
+    "version": "0.38.4"
   },
   "padding": 32,
   "diagrams": {
