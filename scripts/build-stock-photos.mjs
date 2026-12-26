@@ -22,6 +22,12 @@ const digest = (bytes) => createHash("sha256").update(bytes).digest("hex");
 /** A record id as a short title: "sea-and-sky" is "Sea and sky". */
 const label = (id) => id.charAt(0).toUpperCase() + id.slice(1).replaceAll("-", " ");
 
+/** Photos of the set that do not suit a professional presentation, such as derelict rooms and museum displays. */
+const LEFT_OUT = new Set([
+  "chisel-marks", "clay-jar", "coffee-beans-dark", "empty-studio", "field-after-harvest", "hand-planes",
+  "old-laboratory", "stove-embers", "stubble-close-up", "warp-weighted-loom", "wharf-shed", "yellow-leaf",
+]);
+
 const source = JSON.parse(await fs.readFile(path.join(from, "photos.manifest.json"), "utf8"));
 await fs.rm(outDir, { recursive: true, force: true });
 await fs.mkdir(outDir, { recursive: true });
@@ -52,7 +58,7 @@ async function prepare(photo, at) {
 }
 
 // AVIF encoding is slow, so several photos are prepared at a time.
-const queue = [...source.photos.entries()];
+const queue = [...source.photos.filter((photo) => !LEFT_OUT.has(photo.id)).entries()];
 await Promise.all(Array.from({ length: availableParallelism() }, async () => {
   for (let next = queue.shift(); next; next = queue.shift()) await prepare(next[1], next[0]);
 }));

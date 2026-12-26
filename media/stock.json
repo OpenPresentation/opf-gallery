@@ -12,12 +12,6 @@
     "sha256": "955004a779285bfd70e8422e0a8f1628565eb4d63f2daeb859d507dea660786c"
   },
   {
-    "key": "graphics/bridge.f345b1cf1574.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 2923,
-    "sha256": "f345b1cf15741123020e4e473d909f38678d0688303601f24072d18204affbe0"
-  },
-  {
     "key": "graphics/contour-map.7bd2c3587aaa.svg",
     "contentType": "image/svg+xml",
     "bytes": 6794,
@@ -72,12 +66,6 @@
     "sha256": "ef3648a613a6c74fb043475381b8f1f1942f4ceead8b85129d4f67903c9511b0"
   },
   {
-    "key": "graphics/mosaic-edge.34d35f8d20a9.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 5781,
-    "sha256": "34d35f8d20a9ad5f9ece282e91214d5e9cc0b46474e5a154cdd0bb5fad20c80c"
-  },
-  {
     "key": "graphics/night-glow.89818eab120b.svg",
     "contentType": "image/svg+xml",
     "bytes": 715,
@@ -90,28 +78,10 @@
     "sha256": "1caf7fdc8db6c3b49990c403ad0e654bc05e6428f6ac16e5e6c5b4c8586a2093"
   },
   {
-    "key": "graphics/paper-blocks.74c36a87486b.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 424,
-    "sha256": "74c36a87486b9beb40fd10e197a0ce40f7f74a3bf38f68963c8865725d2190a1"
-  },
-  {
-    "key": "graphics/ribbon-divider.445591ff43e7.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 1081,
-    "sha256": "445591ff43e788a1d3f36ca4c7de95bbc72204ab00385c3701428fa0492aa55b"
-  },
-  {
     "key": "graphics/slant-lines.d574babcfa86.svg",
     "contentType": "image/svg+xml",
     "bytes": 2190,
     "sha256": "d574babcfa861d1f662af7dfd222ba68797d3c162da495a6acd987965a83830a"
-  },
-  {
-    "key": "graphics/soft-blob.9f920fdf1345.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 736,
-    "sha256": "9f920fdf134521e7ef968ae9be5b4ad54f8231fe046609ee8e5d5f4cd27243f9"
   },
   {
     "key": "graphics/soft-light.664c68e55e2f.svg",
@@ -216,24 +186,6 @@
     "sha256": "6826b43967fee0693040d8e03d3c38c8a239edc44fda1024b6a77cc14fec625f"
   },
   {
-    "key": "photos/chisel-marks-640.8ef5ca12f1dc.avif",
-    "contentType": "image/avif",
-    "bytes": 17225,
-    "sha256": "8ef5ca12f1dc6d73f9b11fe49af3d94a1abb8fde41c7a7f976bb2059ee018819"
-  },
-  {
-    "key": "photos/chisel-marks.357e3d3a07a7.avif",
-    "contentType": "image/avif",
-    "bytes": 74287,
-    "sha256": "357e3d3a07a7e9c5e41e43cc51c160482a4024ea7bd47e82535e2b4bd40fec73"
-  },
-  {
-    "key": "photos/chisel-marks.4ceb74310a43.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 145108,
-    "sha256": "4ceb74310a430bb3475dbb4669d453fb8aeef7e8f8313e61a4d12a0c08358092"
-  },
-  {
     "key": "photos/city-bay-haze-640.16da1027d4b5.avif",
     "contentType": "image/avif",
     "bytes": 18581,
@@ -288,24 +240,6 @@
     "sha256": "759a464ac61102e37bfd6d1927cd977a7cbd187eeaea50b61b0c77d2d79375c8"
   },
   {
-    "key": "photos/clay-jar-640.c1c5dea9d6eb.avif",
-    "contentType": "image/avif",
-    "bytes": 8318,
-    "sha256": "c1c5dea9d6eb746a0849103331b4a52a31a56c375ef646e02a5d8a786541ce92"
-  },
-  {
-    "key": "photos/clay-jar.0259c5e418ba.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 107086,
-    "sha256": "0259c5e418ba26590a00425acd4d99097c1bbc5225f33da64c55aa2f644eda21"
-  },
-  {
-    "key": "photos/clay-jar.6127f4e474d3.avif",
-    "contentType": "image/avif",
-    "bytes": 65438,
-    "sha256": "6127f4e474d34e03fd662a74960147ebaac12477743c9a1c1e2ed3341465d01e"
-  },
-  {
     "key": "photos/cloud-break-640.119afbbafaf4.avif",
     "contentType": "image/avif",
     "bytes": 10725,
@@ -358,24 +292,6 @@
     "contentType": "image/avif",
     "bytes": 123754,
     "sha256": "c131fc42a1c61461528bccf51ceedc4f5d576f4e2de699231bca50891569572c"
-  },
-  {
-    "key": "photos/coffee-beans-dark-640.d51205179877.avif",
-    "contentType": "image/avif",
-    "bytes": 30451,
-    "sha256": "d51205179877737fa012862070415bae6137d10671ef85a7b48e5321e2bb7a17"
-  },
-  {
-    "key": "photos/coffee-beans-dark.147063976777.avif",
-    "contentType": "image/avif",
-    "bytes": 119301,
-    "sha256": "1470639767772e3726067e4895e18404bb7e9603166f818815333cd99d943478"
-  },
-  {
-    "key": "photos/coffee-beans-dark.beff180c6f0a.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 237331,
-    "sha256": "beff180c6f0a2aa067fb550aaa2c8b8f056ab7d72531c4293a945502c60dba6f"
   },
   {
     "key": "photos/coffee-beans-on-white-640.bbcf4d691154.avif",
@@ -486,24 +402,6 @@
     "sha256": "bdda94e86e7eb2be9927060d79aa08dcfc7f2614bb5b8b1e6ae1952b338450e6"
   },
   {
-    "key": "photos/empty-studio-640.7ca0c7133db0.avif",
-    "contentType": "image/avif",
-    "bytes": 11500,
-    "sha256": "7ca0c7133db0adf10804cc05c2658f874ea623db2d54b0b83890dd7fedfe6d50"
-  },
-  {
-    "key": "photos/empty-studio.341ba04a5fc7.avif",
-    "contentType": "image/avif",
-    "bytes": 67992,
-    "sha256": "341ba04a5fc74bfcebe08f090361c29cbdf33eafaa1d55a3321696fcc62edca5"
-  },
-  {
-    "key": "photos/empty-studio.bf4fe61694d6.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 127200,
-    "sha256": "bf4fe61694d6e42cc007944879c2e1abe08e1d0a85b87df89b0f311c79ad8ece"
-  },
-  {
     "key": "photos/fallen-leaves-640.004428bb9664.avif",
     "contentType": "image/avif",
     "bytes": 44447,
@@ -520,24 +418,6 @@
     "contentType": "image/avif",
     "bytes": 232867,
     "sha256": "8661ba59ed84fb1e1d02af417cd43072c5a8db0ce2e55038e64c375e602a03e5"
-  },
-  {
-    "key": "photos/field-after-harvest-640.bf764947afce.avif",
-    "contentType": "image/avif",
-    "bytes": 20026,
-    "sha256": "bf764947afce8dde650a2c3c431796bbfe14513a7585ada9aaf720ef310ae715"
-  },
-  {
-    "key": "photos/field-after-harvest.19cfb3fa326d.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 242587,
-    "sha256": "19cfb3fa326d6d984aea382238024976b08d20dcc4fb5ab9a61dbe6508cf046e"
-  },
-  {
-    "key": "photos/field-after-harvest.3f1d1e6b1fab.avif",
-    "contentType": "image/avif",
-    "bytes": 150030,
-    "sha256": "3f1d1e6b1fab2483b73ff4dc36d19e60be5fa11944c7f92f7765f667d2536bd8"
   },
   {
     "key": "photos/flower-on-dark-640.eaba6b172556.avif",
@@ -628,24 +508,6 @@
     "contentType": "image/avif",
     "bytes": 70900,
     "sha256": "6478fa523390540a895fc46bdc51ed2e3cabf05bd088c8e1963760e86c5653be"
-  },
-  {
-    "key": "photos/hand-planes-640.fb795a14781a.avif",
-    "contentType": "image/avif",
-    "bytes": 18144,
-    "sha256": "fb795a14781a4cfc58293866e75e4d1475d93340d906d0589b7e340ca41b828f"
-  },
-  {
-    "key": "photos/hand-planes.c4759fb45e49.avif",
-    "contentType": "image/avif",
-    "bytes": 113643,
-    "sha256": "c4759fb45e4922ef94a0a6d7489ba7cb4aef878480f007cf2a216c02d397d777"
-  },
-  {
-    "key": "photos/hand-planes.ceb9780128e5.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 214687,
-    "sha256": "ceb9780128e54d54869662ed4b5659a28dbec1f59cb9239f54137d76058985a4"
   },
   {
     "key": "photos/harbor-town-aerial-640.7310ebb5c218.avif",
@@ -808,24 +670,6 @@
     "contentType": "image/jpeg",
     "bytes": 369871,
     "sha256": "96ccb5d142e63985340c9c91606492f727e01265667c0e3a0ec8c5350304c750"
-  },
-  {
-    "key": "photos/old-laboratory-640.5551f646f568.avif",
-    "contentType": "image/avif",
-    "bytes": 18211,
-    "sha256": "5551f646f5682685a31416e156cec7ad1d837ccf1955dbd52f49a73c06849f19"
-  },
-  {
-    "key": "photos/old-laboratory.49cf31529f2d.avif",
-    "contentType": "image/avif",
-    "bytes": 88440,
-    "sha256": "49cf31529f2d9aa1c760167222b7fd02c711b44fa146ab00d56ae159dd5be6d7"
-  },
-  {
-    "key": "photos/old-laboratory.58ce3864069e.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 173342,
-    "sha256": "58ce3864069ecc43bafb91aeb382906393dc1cf78716e82ee5607c26f40acf38"
   },
   {
     "key": "photos/optics-assembly-640.8991045cc713.avif",
@@ -1080,42 +924,6 @@
     "sha256": "cd86e953b2f29bb985d194e02720a9124faa8d810d27bdaed49d5f619f23507e"
   },
   {
-    "key": "photos/stove-embers-640.b739c8b28ae1.avif",
-    "contentType": "image/avif",
-    "bytes": 14038,
-    "sha256": "b739c8b28ae1c253dcb04e8a7d6b138fe83c884102f27f4405ff87e928c65558"
-  },
-  {
-    "key": "photos/stove-embers.129e4253e357.avif",
-    "contentType": "image/avif",
-    "bytes": 59937,
-    "sha256": "129e4253e35757d8cb2abce9c74487366c10f5bb35eed64abe56ed72979f9be5"
-  },
-  {
-    "key": "photos/stove-embers.7afa350a155e.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 123463,
-    "sha256": "7afa350a155e1e382bd6d6cf5997e16f1c0efa9bb8ffb065a0711c0de9ebcd0d"
-  },
-  {
-    "key": "photos/stubble-close-up-640.b478125f2925.avif",
-    "contentType": "image/avif",
-    "bytes": 22893,
-    "sha256": "b478125f2925727a06eb347dcddb23c96073259913a25532ee388a37a6e3d730"
-  },
-  {
-    "key": "photos/stubble-close-up.4d83d7190fc7.avif",
-    "contentType": "image/avif",
-    "bytes": 91007,
-    "sha256": "4d83d7190fc78e6dee3a0b8872ee49ecd4f89b960939a13a6de827930ab5f675"
-  },
-  {
-    "key": "photos/stubble-close-up.f45f229c49fd.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 207130,
-    "sha256": "f45f229c49fd7dbd064a1fd08395322ef426b7caae3f529737c4b5fc97fb9250"
-  },
-  {
     "key": "photos/suburb-waterways-aerial-640.2180b0e87972.avif",
     "contentType": "image/avif",
     "bytes": 30158,
@@ -1170,42 +978,6 @@
     "sha256": "7d9d1ba25dc48dfbe8a3406bdbcc5fbb571c912136633e19f4887e03d21195bb"
   },
   {
-    "key": "photos/warp-weighted-loom-640.4ee9464a19ec.avif",
-    "contentType": "image/avif",
-    "bytes": 18143,
-    "sha256": "4ee9464a19ecccbd176a95d8ccc582b38a920a6371085281002c84f1a8d6fbcb"
-  },
-  {
-    "key": "photos/warp-weighted-loom.9534ac27fdbc.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 240131,
-    "sha256": "9534ac27fdbc861f20fe1e761587d16a1b624b8c078155b12348ba71d2b15f91"
-  },
-  {
-    "key": "photos/warp-weighted-loom.e683a8252cd8.avif",
-    "contentType": "image/avif",
-    "bytes": 116918,
-    "sha256": "e683a8252cd8ad192024216e0a73140bf84e6dcddc8df3cb097d587c356dda4a"
-  },
-  {
-    "key": "photos/wharf-shed-640.eadc31966075.avif",
-    "contentType": "image/avif",
-    "bytes": 20784,
-    "sha256": "eadc31966075e735359b72cca39e21f418f6f5d8fe2e0d12406f9c4b309a2467"
-  },
-  {
-    "key": "photos/wharf-shed.1125a41cd4ba.avif",
-    "contentType": "image/avif",
-    "bytes": 120779,
-    "sha256": "1125a41cd4ba1ebaa029f458b2690983925a982e9a5fac7ff7ce00ec05f3a6af"
-  },
-  {
-    "key": "photos/wharf-shed.51e68afbf2cf.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 258891,
-    "sha256": "51e68afbf2cffb834aa3b692cd8a8ff309fd7ecb3cff418ac7ed3c629f5bd56d"
-  },
-  {
     "key": "photos/wheat-hills-640.a83ddad8db0d.avif",
     "contentType": "image/avif",
     "bytes": 34443,
@@ -1258,23 +1030,5 @@
     "contentType": "image/avif",
     "bytes": 40750,
     "sha256": "67b308d38763ac0c95a2fcecf6a7fa8127aee11c58f4ae3322500f5df9da83ad"
-  },
-  {
-    "key": "photos/yellow-leaf-640.666cfce224d9.avif",
-    "contentType": "image/avif",
-    "bytes": 21732,
-    "sha256": "666cfce224d9199b563acfdc65d2d8d6dc292972bc4be35daaaf306b43a48f93"
-  },
-  {
-    "key": "photos/yellow-leaf.31e9ea68dc64.avif",
-    "contentType": "image/avif",
-    "bytes": 104694,
-    "sha256": "31e9ea68dc646180fcba8acc81ab6b5d3fcc1732706f8fb825e8ec848b1a32bd"
-  },
-  {
-    "key": "photos/yellow-leaf.ecf9255eaca8.jpg",
-    "contentType": "image/jpeg",
-    "bytes": 191338,
-    "sha256": "ecf9255eaca8afecfbbccd3af7900f4fe05e428f60f5e4d72c5fe2ef02b5bbda"
   }
 ]

@@ -59,17 +59,6 @@ const backgrounds = [
     range(11).map((i) => line(contour(1290, 420, 60 + i * 74, 0.7 + i * 0.09), i % 4 === 0 ? "{accent2}" : "{light2}", i % 4 === 0 ? 2.5 : 1.4, opacity(n(i % 4 === 0 ? 0.75 : 0.3)))).join("")),
   background("big-arcs", "Big arcs", "light", "Broad quarter circles in the lower right corner.", ["circles", "geometric", "bold"],
     [[620, "{accent1}", 1], [480, "{accent2}", 1], [340, "{light1}", 1], [200, "{accent4}", 1]].map(([r, fill]) => circle(W, H, r, fill)).join("")),
-  background("mosaic-edge", "Mosaic edge", "light", "Triangles in the deck's colors that thin out toward the text.", ["triangles", "geometric", "pattern"],
-    range(8).flatMap((column) => range(9).flatMap((row) => [0, 1].map((half) => {
-      const chance = ((column * 37 + row * 61 + half * 23 + column * row * 13) % 100) / 100;
-      if (chance > (column + 0.6) / 7.2) return "";
-      const [x, y] = [800 + column * 100, row * 100];
-      const flip = (column + row) % 2;
-      const d = half ? (flip ? `M${x + 100} ${y}V${y + 100}H${x}Z` : `M${x} ${y}L${x + 100} ${y + 100}H${x}Z`) : flip ? `M${x} ${y}H${x + 100}L${x} ${y + 100}Z` : `M${x} ${y}H${x + 100}V${y + 100}Z`;
-      return path(d, ["{accent1}", "{accent2}", "{accent3}", "{light2}"][(column + row * 2 + half) % 4], opacity(n(0.35 + 0.08 * column)));
-    }))).join("")),
-  background("paper-blocks", "Paper blocks", "light", "Overlapping sheets of color on the right third.", ["blocks", "geometric", "editorial"],
-    rect(1080, 0, 520, H, "{light2}") + rect(1240, 110, 360, 520, "{accent1}") + rect(1130, 440, 300, 320, "{accent2}", opacity(0.92)) + rect(1390, 690, 210, 210, "{accent4}")),
   background("orbit", "Orbit", "dark", "Thin rings with a few small planets, set to the right.", ["circles", "space", "cover"],
     [150, 270, 400, 545, 705].map((r) => ring(1240, 450, r, "{light2}", 1.5, opacity(0.32))).join("") + circle(1240, 450, 62, "{accent2}") +
       [[270, 0.63, 20, "{accent1}"], [400, 0.09, 30, "{accent4}"], [545, 0.55, 16, "{light2}"], [705, 0.42, 24, "{accent2}"]].map(([r, turn, size, fill]) => circle(...polar(1240, 450, r, turn), size, fill)).join("")),
@@ -86,11 +75,6 @@ const graphics = [
     line(curve(wave(960, 48, 24, 6, 0)), "{accent1}", 6, ' stroke-linecap="round"') + line(curve(wave(960, 48, 24, 6, 0.5)), "{accent2}", 6, ' stroke-linecap="round" opacity="0.7"')),
   graphic("dot-divider", "Dot divider", "divider", 960, 96, "A row of dots that swells in the middle.", ["dots", "line"],
     range(25).map((i) => circle(36 + i * 37, 48, 3 + 13 * Math.sin((i / 24) * Math.PI) ** 2, i % 3 === 0 ? "{accent2}" : "{accent1}")).join("")),
-  graphic("ribbon-divider", "Ribbon divider", "divider", 960, 96, "Slanted bands of color in a strip.", ["bands", "bold"],
-    range(20).map((i) => path(`M${i * 48 + 24} 24H${i * 48 + 48}L${i * 48 + 24} 72H${i * 48}Z`, ["{accent1}", "{accent2}", "{accent1}", "{accent4}"][i % 4])).join("")),
-  graphic("soft-blob", "Soft blob", "accent", 480, 480, "A rounded shape to sit behind a photo, an icon or a number.", ["organic", "shape"],
-    path(curve(range(8).map((i) => polar(246, 246, [214, 176, 206, 190, 218, 172, 200, 186][i], i / 8 + 0.03)), true), "{accent2}", opacity(0.35)) +
-      path(curve(range(8).map((i) => polar(236, 232, [182, 168, 196, 158, 176, 188, 160, 184][i], i / 8 + 0.08)), true), "{accent1}")),
   graphic("dot-burst", "Dot burst", "accent", 480, 480, "Dots in a spiral, larger toward the rim.", ["dots", "spiral"],
     range(130).map((i) => { const r = 19 * Math.sqrt(i + 0.5); return circle(...polar(240, 240, r, i * 0.381966), 2.2 + r * 0.034, i % 5 === 0 ? "{accent2}" : "{accent1}"); }).join("")),
   graphic("sunburst", "Sunburst", "accent", 480, 480, "Rays around a disc, to announce a launch or a win.", ["rays", "celebrate"],
@@ -104,12 +88,6 @@ const graphics = [
       const stem = line(`M${x} 430V${top}`, "{dark1}", 7, ' stroke-linecap="round"');
       return stem + leaf(top + 6, 1) + leaf(top + 6, -1) + (s > 0.7 ? leaf(top + 100 * s, 1) + leaf(top + 130 * s, -1) : "");
     }).join("") + rect(20, 428, 600, 8, "{dark1}", ' rx="4"')),
-  graphic("bridge", "Bridge", "picture", 640, 480, "A cable bridge from shore to shore. For partnerships and change.", ["bridge", "partnership", "transition"],
-    circle(320, 190, 96, "{accent4}", opacity(0.45)) + path("M0 330H96V440H0ZM544 330H640V440H544Z", "{accent2}") +
-      line("M20 318Q110 290 190 118Q320 372 450 118Q530 290 620 318", "{accent1}", 9) +
-      range(11).map((i) => { const x = 210 + i * 22; const t = (x - 190) / 260; const y = (1 - t) ** 2 * 118 + 2 * t * (1 - t) * 372 + t * t * 118; return line(`M${x} ${n(y)}V322`, "{accent1}", 4); }).join("") +
-      rect(182, 104, 16, 336, "{dark1}") + rect(442, 104, 16, 336, "{dark1}") + rect(0, 318, 640, 16, "{dark1}") +
-      line(curve(wave(640, 452, 8, 6, 0)), "{accent2}", 6, ' stroke-linecap="round"')),
 ];
 
 /** Every drawing with its complete SVG text; colors are still tokens. */
