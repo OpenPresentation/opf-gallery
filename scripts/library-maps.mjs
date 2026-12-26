@@ -1,7 +1,7 @@
 // Draws the maps of /maps from public-domain map data: Natural Earth (world-atlas) and the US Census Bureau (us-atlas).
 // Every map is one color, so one replacement recolors it. Borders between areas are gaps, drawn as white lines.
 import { createRequire } from "node:module";
-import { geoAlbersUsa, geoArea, geoAzimuthalEqualArea, geoCentroid, geoContains, geoDistance, geoNaturalEarth1, geoPath } from "d3-geo";
+import { geoAlbersUsa, geoArea, geoAzimuthalEqualArea, geoCentroid, geoDistance, geoNaturalEarth1, geoPath } from "d3-geo";
 import { feature, merge, mesh } from "topojson-client";
 import { presimplify, simplify } from "topojson-simplify";
 
@@ -13,15 +13,17 @@ export const MAP_COLOR = "#2f5d8c";
 export const slugOf = (name) => name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, "and").replace(/[’'.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 // ISO 3166-1 alpha-2 codes by continent, as the United Nations groups them (Russia with Europe, Turkey and Cyprus with Asia).
+// Somaliland and Northern Cyprus have no code: the maps show who controls an area, as Natural Earth draws it.
 const CONTINENTS = {
-  Africa: "DZ AO BJ BW BF BI CV CM CF TD KM CG CD CI DJ EG GQ ER SZ ET GA GM GH GN GW KE LS LR LY MG MW ML MR MU MA MZ NA NE NG RW ST SN SC SL SO ZA SS SD TZ TG TN UG EH ZM ZW SH",
-  Asia: "AF AM AZ BH BD BT BN KH CN CY GE HK IN ID IR IQ IL JP JO KZ KW KG LA LB MO MY MV MN MM NP KP OM PK PS PH QA SA SG KR LK SY TW TJ TH TL TR TM AE UZ VN YE",
+  Africa: "DZ AO BJ BW BF BI CV CM CF TD KM CG CD CI DJ EG GQ ER SZ ET GA GM GH GN GW KE LS LR LY MG MW ML MR MU MA MZ NA NE NG RW ST SN SC SL SO ZA SS SD TZ TG TN UG EH ZM ZW SH SOMALILAND",
+  Asia: "AF AM AZ BH BD BT BN KH CN CY GE HK IN ID IR IQ IL JP JO KZ KW KG LA LB MO MY MV MN MM NP KP OM PK PS PH QA SA SG KR LK SY TW TJ TH TL TR TM AE UZ VN YE NCYPRUS",
   Europe: "AL AD AT BY BE BA BG HR CZ DK EE FO FI FR DE GR GG HU IS IE IM IT JE LV LI LT LU MT MD MC ME NL MK NO PL PT RO RU SM RS SK SI ES SE CH UA GB VA XK AX",
   "North America": "AI AG AW BS BB BZ BM CA KY CR CU CW DM DO SV GL GD GT HT HN JM MX MS NI PA PR BL KN LC MF PM VC SX TT TC US VG VI",
   "South America": "AR BO BR CL CO EC FK GY PY PE SR UY VE",
   Oceania: "AS AU CK FJ PF GU KI MH FM NR NC NZ NU NF MP PW PG PN WS SB TO VU WF",
 };
 const SPECIAL = {
+  Somaliland: "SOMALILAND", "N. Cyprus": "NCYPRUS",
   "Bosnia and Herz.": "BA", "Central African Rep.": "CF", Congo: "CG", "Dem. Rep. Congo": "CD", "Côte d'Ivoire": "CI", Czechia: "CZ", "Dominican Rep.": "DO",
   "Eq. Guinea": "GQ", eSwatini: "SZ", "Falkland Is.": "FK", Kosovo: "XK", Macedonia: "MK", Myanmar: "MM", Palestine: "PS", "S. Sudan": "SS", "Solomon Is.": "SB",
   "W. Sahara": "EH", "Antigua and Barb.": "AG", "Br. Virgin Is.": "VG", "Cayman Is.": "KY", "Cook Is.": "CK", "Faeroe Is.": "FO", "Fr. Polynesia": "PF", "Hong Kong": "HK",
@@ -30,28 +32,15 @@ const SPECIAL = {
   "U.S. Virgin Is.": "VI", "Wallis and Futuna Is.": "WF", Åland: "AX", Turkey: "TR", "United States of America": "US", Vatican: "VA", "Cabo Verde": "CV", "British Virgin Is.": "VG", "Saint Kitts and Nevis": "KN",
 };
 const display = new Intl.DisplayNames(["en"], { type: "region" });
-const byDisplay = new Map(Object.values(CONTINENTS).flatMap((codes) => codes.split(" ")).map((code) => [display.of(code), code]));
-const countryName = (code) => ({ HK: "Hong Kong", MO: "Macao", CD: "Democratic Republic of the Congo", CG: "Republic of the Congo", PS: "Palestine", MM: "Myanmar", TR: "Türkiye" })[code] ?? display.of(code);
-
-const parts = (geometry) => (geometry.type === "Polygon" ? [geometry.arcs] : geometry.arcs);
+const byDisplay = new Map(Object.values(CONTINENTS).flatMap((codes) => codes.split(" ")).filter((code) => code.length === 2).map((code) => [display.of(code), code]));
+const countryName = (code) => ({ HK: "Hong Kong", MO: "Macao", CD: "Democratic Republic of the Congo", CG: "Republic of the Congo", PS: "Palestine", MM: "Myanmar", TR: "Türkiye", SOMALILAND: "Somaliland", NCYPRUS: "Northern Cyprus" })[code] ?? display.of(code);
 
 /** The countries of one Natural Earth file by ISO code, each with every piece that belongs to it. */
 function countriesOf(world) {
   const objects = world.objects.countries.geometries;
-  const named = (name) => objects.find((item) => item.properties.name === name);
-  // Natural Earth draws who controls an area. These follow the borders the United Nations recognizes:
-  // Crimea is part of Ukraine, Somaliland of Somalia and northern Cyprus of Cyprus.
-  const russia = named("Russia");
-  const at = parts(russia).findIndex((arcs) => geoContains(feature(world, { type: "Polygon", arcs }), [34.3, 45.3]));
-  if (at < 0) throw new Error("Crimea is no longer a part of its own in the map data");
-  const owners = new Map([[named("Somaliland"), "Somalia"], [named("N. Cyprus"), "Cyprus"]]);
-  const crimea = { type: "Polygon", arcs: russia.arcs[at], properties: {} };
-  russia.arcs = russia.arcs.filter((_, index) => index !== at);
-  objects.push(crimea);
-  owners.set(crimea, "Ukraine");
   const groups = new Map();
   for (const geometry of objects) {
-    const name = owners.get(geometry) ?? geometry.properties.name;
+    const { name } = geometry.properties;
     const code = SPECIAL[name] ?? byDisplay.get(name);
     if (code) groups.set(code, [...(groups.get(code) ?? []), geometry]);
   }
@@ -132,13 +121,12 @@ export function libraryMaps() {
   }
   for (const code of [...groups.keys()].sort((a, b) => countryName(a).localeCompare(countryName(b), "en"))) {
     if (SPECKS.has(code)) continue;
-    // A small country comes from the detailed file: at 1:50 million it has only a few corners.
-    // Cyprus stays with the other one, where the buffer zone is no hole.
-    const source = code !== "CY" && geoArea(shape(code)) < 0.0016 ? detailed : outlines;
+    // A small country comes from the detailed file: at 1:50 million it has only a few corners, and Somalia's coast is rough.
+    const source = ["SO", "SOMALILAND"].includes(code) || geoArea(shape(code)) < 0.0016 ? detailed : outlines;
     const outline = code === "US" ? nation : near(source.shape(code));
     const continent = Object.entries(CONTINENTS).find(([, codes]) => codes.split(" ").includes(code))?.[0];
     if (!continent) continue;
-    add(slugOf(countryName(code)), countryName(code), "Countries", ["country", "outline", continent.toLowerCase(), code.toLowerCase()], draw(code === "US" ? geoAlbersUsa() : centered(outline), outline, [{ geometry: outline }]));
+    add(slugOf(countryName(code)), countryName(code), "Countries", ["country", "outline", continent.toLowerCase(), ...(code.length === 2 ? [code.toLowerCase()] : [])], draw(code === "US" ? geoAlbersUsa() : centered(outline), outline, [{ geometry: outline }]));
   }
   return maps;
 }

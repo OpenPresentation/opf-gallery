@@ -33,8 +33,8 @@ describe("picture libraries", () => {
 
   it("draws the borders the note on the page describes", () => {
     const maps = ids("opf-maps");
-    for (const id of ["world", "world-countries", "europe", "us-states", "us-counties", "us-texas", "us-georgia", "georgia", "ukraine", "france"]) expect(maps, id).toContain(id);
-    for (const id of ["somaliland", "northern-cyprus", "maldives"]) expect(maps, id).not.toContain(id);
+    for (const id of ["world", "world-countries", "europe", "us-states", "us-counties", "us-texas", "us-georgia", "georgia", "ukraine", "france", "somaliland", "northern-cyprus"]) expect(maps, id).toContain(id);
+    for (const id of ["maldives"]) expect(maps, id).not.toContain(id);
     expect(items("opf-maps").filter(({ group }) => group === "US states")).toHaveLength(51);
     expect(read(picturePath("opf-maps", "us-states")).match(/<path id=/g)).toHaveLength(51);
     expect(read(picturePath("opf-maps", "world"))).toContain("https://opf.gallery/maps");

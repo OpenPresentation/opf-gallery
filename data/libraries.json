@@ -58,7 +58,7 @@
     {
       "id": "opf-maps",
       "name": "OPF Maps",
-      "count": 273,
+      "count": 275,
       "summary": "Our own maps, drawn from Natural Earth and US Census data.",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -67,7 +67,7 @@
       "version": "1",
       "recolor": "#2f5d8c",
       "credit": "Map: opf.gallery (https://opf.gallery/maps)",
-      "note": "Borders follow Natural Earth, which draws who controls an area, except that Crimea is drawn with Ukraine, Somaliland with Somalia and northern Cyprus with Cyprus. A border on a map is not a legal statement. Europe's map leaves out most of Russia, and very small islands have no outline of their own."
+      "note": "Borders show who controls an area, as Natural Earth draws it, and countries disagree about some of them. A border on a map is not a legal statement. Europe's map leaves out most of Russia, and very small islands have no outline of their own."
     },
     {
       "id": "circle-flags",
