@@ -5,6 +5,7 @@ import {
 } from "@/lib/reference-data";
 import { iconSets, totalIconCount, shapeReferenceItems } from "@/lib/browser-reference-data";
 
+import { librariesOf, pictureGalleries } from "@/lib/libraries";
 import { stockGraphics, stockPhotos } from "@/lib/stock-items";
 
 type Cell = {
@@ -35,4 +36,5 @@ export const catalogLinks: Cell[] = [
   { count: `${shapeReferenceItems.length} presets`, title: "Shapes", desc: "Choose an editable PowerPoint shape.", href: "/shapes" },
   { count: `${stockPhotos.length} photos`, title: "Photos", desc: "Download a free photo for your slide.", href: "/photos" },
   { count: `${stockGraphics.filter((item) => item.kind !== "background").length} designs`, title: "Graphics", desc: "Add a free SVG in your deck’s colors.", href: "/graphics" },
+  ...pictureGalleries.map((gallery) => ({ count: `${librariesOf(gallery).reduce((sum, library) => sum + library.count, 0).toLocaleString("en-US")} ${gallery.noun}s`, title: gallery.name, desc: gallery.intro.split(". ")[0] + (gallery.intro.includes(". ") ? "." : ""), href: `/${gallery.slug}` })),
 ];

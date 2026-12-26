@@ -1,0 +1,12 @@
+---
+import LibraryPage from "@/src/components/LibraryPage.astro";
+import { pictureGalleries, type PictureGallery } from "@/lib/libraries";
+
+export const prerender = true;
+export function getStaticPaths() {
+  return pictureGalleries.map((gallery) => ({ params: { gallery: gallery.slug }, props: { gallery } }));
+}
+const { gallery } = Astro.props as { gallery: PictureGallery };
+---
+
+<LibraryPage gallery={gallery} />

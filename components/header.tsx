@@ -14,6 +14,7 @@ const groups = {
   ],
   Stock: [
     ["Photos", "/photos"], ["Graphics", "/graphics"], ["Backgrounds", "/backgrounds"],
+    ["Illustrations", "/illustrations"], ["Stickers", "/stickers"], ["Maps", "/maps"], ["Flags", "/flags"], ["Logos", "/logos"],
   ],
   Tools: [
     ["Editor", "/editor"], ["OPF Spec", "/spec"], ["Docs", "/docs"],

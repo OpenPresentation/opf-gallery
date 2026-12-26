@@ -29,7 +29,7 @@ export const stockGraphicsScheme = graphicsData.colorScheme;
 export const graphicPath = ({ id, kind }: Pick<StockGraphic, "id" | "kind">) => `/${kind === "background" ? "backgrounds" : "graphics"}/${id}`;
 
 export const mediaPath = (file: StockFile) => `/media/${file.key}`;
-export const fileSize = (bytes: number) => (bytes < 1024 * 1024 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${(bytes / 1024 / 1024).toFixed(1)} MB`);
+export { fileSize } from "@/lib/file-size";
 export const focalPosition = ({ x, y }: { x: number; y: number }) => `${Math.round(x * 100)}% ${Math.round(y * 100)}%`;
 export const photoLicenseLabel = (license: string) => (license === "public-domain" ? "Public domain (US government work)" : "CC0 1.0");
 
