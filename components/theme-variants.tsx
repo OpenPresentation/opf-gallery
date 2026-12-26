@@ -8,7 +8,7 @@ export function ThemeVariants({ themeName, variants, scheme }: { themeName: stri
       <h2 id="theme-variants-heading" className="font-display text-2xl text-foreground">
         Variants
       </h2>
-      <div className="mt-2 max-w-3xl space-y-2 text-sm leading-relaxed text-muted-foreground">
+      <div className="mt-2 space-y-2 text-sm leading-relaxed text-muted-foreground">
         <p>
           {themeName} offers {variants.length} variants. Each uses the theme&apos;s color scheme and sets a background slot.
           Some variants also reorder the six accents. Copy a value into <code className="font-mono text-foreground">design.variant</code>{" "}

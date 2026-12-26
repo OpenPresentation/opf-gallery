@@ -38,7 +38,7 @@ export function PhotoBrowser({ photos }: { photos: PhotoTile[] }) {
   return (
     <div data-photos-ready={ready ? "true" : undefined}>
       <div className="mb-4 flex flex-wrap items-end gap-3">
-        <label className="relative block w-full max-w-xs">
+        <label className="relative block w-full sm:w-auto sm:min-w-64 sm:flex-1">
           <span className="sr-only">Search photos</span>
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
           <input type="search" ref={search} value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search: sea, desk, forest"

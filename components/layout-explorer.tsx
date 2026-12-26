@@ -161,7 +161,7 @@ export function LayoutExplorer({
       className="border-t border-border pt-8"
       aria-labelledby="layout-explorer-heading"
     >
-      <div className="mb-6 max-w-3xl">
+      <div className="mb-6">
         <p className="text-xs uppercase tracking-widest text-accent">
           Preview + source
         </p>

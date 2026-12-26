@@ -27,7 +27,7 @@ const metadata: PageMetadata = {
   <main class="py-8">
     <div class="wrap">
       <Breadcrumb parent={background ? { href: "/backgrounds", label: "Backgrounds" } : { href: "/graphics", label: "Graphics" }} current={graphic.name} />
-      <div class="mx-auto max-w-4xl">
+      <div>
         <header class="mb-8">
           <p class="mb-2 text-sm uppercase tracking-widest text-accent">{graphicKindLabels[graphic.kind]}</p>
           <h1 class="mb-4 text-balance font-display text-4xl text-foreground md:text-5xl">{graphic.name}</h1>

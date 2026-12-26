@@ -59,7 +59,7 @@ const jsonLd = {
         <div class="wrap">
           <Breadcrumb parent={{ href: "/icons", label: "Icons" }} current={set.name} />
           <header class="mb-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_360px] lg:items-start">
-            <div class="max-w-3xl">
+            <div>
               <h1 class="mb-4 text-balance font-display text-4xl text-foreground md:text-5xl">{set.name}</h1>
               <p class="mb-4 text-lg leading-relaxed text-muted-foreground">{set.summary}</p>
               <p class="text-sm leading-relaxed text-muted-foreground">
@@ -106,7 +106,7 @@ const jsonLd = {
               </h2>
               <CopySnippetButton client:load snippet={sample} dimension="icons" slug={set.id} />
             </div>
-            <p class="mb-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+            <p class="mb-4 text-sm leading-relaxed text-muted-foreground">
               A list of three entries with {set.name} icons. The deck embeds the three icons it draws (with the set&apos;s license)
               under <code class="font-mono">catalogs.default.iconSets</code>, so it renders without the icon sets registered.
             </p>

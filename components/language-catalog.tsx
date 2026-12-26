@@ -70,7 +70,7 @@ export function LanguageCatalog({ languages }: LanguageCatalogProps) {
     <>
       <section className="sticky top-[65px] z-40 -mx-[var(--gutter)] mb-8 border-b border-border bg-background px-[var(--gutter)] py-4">
         <div className="space-y-4">
-          <div className="max-w-xl">
+          <div>
             <label className="sr-only" htmlFor="language-search">
               Search languages
             </label>

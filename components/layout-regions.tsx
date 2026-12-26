@@ -271,7 +271,7 @@ export function LayoutRegions({ tree }: { tree: RegionTree }) {
       className="mt-10 border-t border-border pt-8"
       aria-labelledby="layout-regions-heading"
     >
-      <div className="mb-6 max-w-3xl">
+      <div className="mb-6">
         <h3
           id="layout-regions-heading"
           className="scroll-mt-24 font-display text-xl text-foreground"

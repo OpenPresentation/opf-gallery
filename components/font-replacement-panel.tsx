@@ -178,7 +178,7 @@ export function FontReplacementPanel({ scheme }: { scheme: { heading: string; bo
       <h2 id="font-replacements-heading" className="font-display text-2xl text-foreground">
         Open replacement and PowerPoint fonts
       </h2>
-      <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
         For each role: the font this scheme names, the open replacement OPF&apos;s font policy identifies for it, and the
         font a PowerPoint export writes. Previews use the selected font if it is installed, otherwise the open replacement.
         See the <ExternalLink href={CORE_FONT_POLICY_URL}>OPF font policy</ExternalLink>.
@@ -227,7 +227,7 @@ export function FontReplacementOverview() {
       <h2 id="font-replacements-heading" className="font-display text-2xl text-foreground">
         Open replacement fonts
       </h2>
-      <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
         {countsSentence()} Each card shows what its previews draw; each scheme page also shows, per role, the selected
         font, its open replacement and the font a PowerPoint export writes{exportCaveat()}, following the{" "}
         <ExternalLink href={CORE_FONT_POLICY_URL}>OPF font policy</ExternalLink>.
