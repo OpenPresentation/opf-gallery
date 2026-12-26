@@ -8,7 +8,7 @@ export function NarrativesBrowser() {
     <main className="py-8">
       <div className="wrap">
         <h1 className="catalog-title">Narratives</h1>
-        <p className="max-w-2xl text-lg text-muted-foreground leading-relaxed">
+        <p className="text-lg text-muted-foreground leading-relaxed">
           Choose from {narrativeItems.length} story outlines. Open one to see what goes on each slide.
         </p>
         <div className="mt-10 border-t border-border">
@@ -20,7 +20,7 @@ export function NarrativesBrowser() {
                   <span className="block font-display text-xl font-semibold tracking-tight group-hover:text-accent md:text-2xl">
                     {story.name}
                   </span>
-                  <span className="mt-1 block max-w-3xl text-sm leading-relaxed text-muted-foreground">
+                  <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">
                     {story.bestFor ?? story.summary}
                   </span>
                 </span>

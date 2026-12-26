@@ -1,5 +1,5 @@
 import { galleryBrand as site } from "./gallery-site.mjs";
-import { referenceDimensions } from "@/lib/reference-dimensions";
+import { getReferenceItemPath, referenceDimensions } from "@/lib/reference-dimensions";
 import {
   getCatalogItemRouteSlug,
   CATALOG_API_VERSION,
@@ -78,7 +78,7 @@ export function buildSearchIndex(): SearchIndex {
 
       records.push({
         title: titleForItem(candidate),
-        href: `${dimension.pagePath}/${getCatalogItemRouteSlug(candidate)}`,
+        href: getReferenceItemPath(dimension, candidate),
         group: dimension.name,
         description: truncate(candidate.summary ?? candidate.description),
         keywords: keywordsForItem(candidate),

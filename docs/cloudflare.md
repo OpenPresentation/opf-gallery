@@ -16,7 +16,7 @@ pnpm exec wrangler deploy --dry-run
 pnpm test:e2e
 ```
 
-The Worker serves `/media/<key>` from its own static assets. The bytes in `public/media/chart-previews` are verified against `media/manifest.json`. Preview and production share the same media handling, including ETags, GET/HEAD, content-addressed caching and SVG security headers. The production registry analytics dataset is `opf_gallery_registry_hits`. Previews omit that binding.
+The Worker serves `/media/<key>` from its own static assets. The bytes in `public/media/chart-previews` are verified against `media/manifest.json`; the photos and SVG graphics in `public/media/photos` and `public/media/graphics` are verified against `media/stock.json`. Preview and production share the same media handling, including ETags, GET/HEAD, content-addressed caching and SVG security headers. The production registry analytics dataset is `opf_gallery_registry_hits`. Previews omit that binding.
 
 ## Connecting the new site
 

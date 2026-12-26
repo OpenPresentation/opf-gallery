@@ -1,0 +1,108 @@
+---
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import Footer from "@/src/components/Footer.astro";
+import { Download } from "lucide-react";
+import { CopySnippetButton } from "@/components/copy-snippet-button";
+import { Header } from "@/components/header";
+import { MEDIA_BASE_URL } from "@/lib/media";
+import { SITE_URL } from "@/lib/reference-data";
+import { getPhotoSnippet } from "@/lib/stock";
+import { fileSize, focalPosition, mediaPath, photoLicenseLabel, photoUseLabels, stockPhotos, type StockPhoto } from "@/lib/stock-items";
+
+export function getStaticPaths() {
+  return stockPhotos.map((photo) => ({ params: { id: photo.id }, props: { photo } }));
+}
+
+const { photo } = Astro.props as { photo: StockPhoto };
+const metadata: PageMetadata = {
+  title: `${photo.name} | Free Slide Photo`,
+  description: `${photo.description} Free to use (${photoLicenseLabel(photo.license)}).`,
+  alternates: { canonical: `/photos/${photo.id}` },
+  openGraph: { title: `${photo.name} | Free Slide Photo`, description: photo.description, url: `${SITE_URL}/photos/${photo.id}`, type: "website" },
+};
+const snippet = getPhotoSnippet(photo);
+const crops = [["Full slide", "landscape", "aspect-video"], ["Square", "square", "aspect-square"], ["Portrait", "portrait", "aspect-[3/4]"]] as const;
+const facts = [
+  ["License", photoLicenseLabel(photo.license)],
+  ["Author", photo.author],
+  ["Size", `${photo.width} × ${photo.height} px`],
+  ["Works as", photo.uses.map((use) => photoUseLabels[use] ?? use).join(", ")],
+  ["Room for a title", photo.titleSpace ? "Yes" : "No"],
+];
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ImageObject",
+  name: photo.name,
+  description: photo.description,
+  contentUrl: `${MEDIA_BASE_URL}${photo.files.jpeg.key}`,
+  thumbnailUrl: `${MEDIA_BASE_URL}${photo.files.thumbnail.key}`,
+  width: photo.width,
+  height: photo.height,
+  creditText: photo.author,
+  creator: { "@type": "Person", name: photo.author },
+  license: photo.license === "CC0-1.0" ? "https://creativecommons.org/publicdomain/zero/1.0/" : photo.evidence,
+  acquireLicensePage: `${SITE_URL}/photos/${photo.id}`,
+};
+---
+
+<Base metadata={metadata}>
+  <Header client:load />
+  <main class="py-8">
+    <div class="wrap">
+      <Breadcrumb parent={{ href: "/photos", label: "Photos" }} current={photo.name} />
+      <div class="mb-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px]">
+        <picture>
+          <source type="image/avif" srcset={mediaPath(photo.files.avif)} />
+          <img src={mediaPath(photo.files.jpeg)} alt={photo.description} width={photo.width} height={photo.height} class="h-auto max-h-[75vh] w-full rounded-lg object-contain object-left-top" />
+        </picture>
+        <div>
+          <h1 class="mb-4 text-balance font-display text-4xl text-foreground">{photo.name}</h1>
+          <p class="mb-6 leading-relaxed text-muted-foreground">{photo.description}</p>
+          <div class="mb-6 flex flex-wrap gap-3">
+            <a href={mediaPath(photo.files.jpeg)} download={`${photo.id}.jpg`} data-photo-download class="inline-flex min-h-11 items-center gap-2 rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background hover:bg-foreground/90">
+              <Download className="h-4 w-4" aria-hidden="true" /> JPEG ({fileSize(photo.files.jpeg.bytes)})
+            </a>
+            <a href={mediaPath(photo.files.avif)} download={`${photo.id}.avif`} class="inline-flex min-h-11 items-center gap-2 rounded-md border border-border bg-background px-4 py-2 text-sm font-medium text-foreground hover:bg-muted/40">
+              AVIF for the web ({fileSize(photo.files.avif.bytes)})
+            </a>
+          </div>
+          <dl class="divide-y divide-border border-y border-border text-sm">
+            {facts.map(([term, detail]) => (
+              <div class="flex justify-between gap-4 py-3"><dt class="shrink-0 text-muted-foreground">{term}</dt><dd class="min-w-0 text-right text-foreground [overflow-wrap:anywhere]">{detail}</dd></div>
+            ))}
+          </dl>
+          <p class="mt-4 text-sm text-muted-foreground">
+            From <a href={photo.sourcePage} class="text-accent underline-offset-4 hover:underline">{photo.sourceName}</a>. No credit needed.
+          </p>
+        </div>
+      </div>
+
+      <section class="mb-12" aria-labelledby="photo-crops-heading">
+        <h2 id="photo-crops-heading" class="mb-4 font-display text-2xl text-foreground">How It Crops</h2>
+        <div class="flex flex-wrap items-end gap-6">
+          {crops.map(([label, shape, aspect]) => (
+            <figure>
+              <img src={mediaPath(photo.files.thumbnail)} alt="" loading="lazy" class={`h-44 w-auto rounded-md object-cover sm:h-52 ${aspect}`} style={`object-position: ${focalPosition(photo.focal[shape])}`} />
+              <figcaption class="mt-2 text-xs text-muted-foreground">{label}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
+      <section class="border-t border-border pt-8" aria-labelledby="photo-opf-heading">
+        <div class="mb-4 flex flex-wrap items-baseline justify-between gap-4">
+          <h2 id="photo-opf-heading" class="font-display text-2xl text-foreground">OPF Config</h2>
+          <CopySnippetButton client:load snippet={snippet} dimension="photos" slug={photo.id} />
+        </div>
+        <pre class="max-h-[28rem] overflow-auto rounded-lg border border-border bg-card p-4 font-mono text-xs text-foreground"><code>{snippet}</code></pre>
+        <p class="mt-3 text-sm text-muted-foreground">
+          Exporting to PowerPoint? Download the JPEG, put it beside your deck and write <code class="font-mono">{`"src": "./${photo.id}.jpg"`}</code>. The export does not fetch pictures from the web.
+        </p>
+      </section>
+    </div>
+  </main>
+  <Footer />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />
+</Base>

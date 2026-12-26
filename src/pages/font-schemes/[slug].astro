@@ -88,7 +88,7 @@ const languages = scheme.languages.length
               <h1 class="font-display text-4xl text-foreground md:text-5xl">
                 {scheme.name}
               </h1>
-              <p class="max-w-3xl text-lg leading-relaxed text-muted-foreground">
+              <p class="text-lg leading-relaxed text-muted-foreground">
                 {scheme.description}
               </p>
             </header>
@@ -111,7 +111,7 @@ const languages = scheme.languages.length
                     Body Font
                   </p>
                   <p
-                    class="max-w-3xl text-lg leading-relaxed text-muted-foreground"
+                    class="text-lg leading-relaxed text-muted-foreground"
                     style={fontStyle(scheme.bodyStack, scheme.bodyWeight)}
                   >
                     {scheme.body}: {previewText}

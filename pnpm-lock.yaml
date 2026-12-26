@@ -363,7 +363,7 @@ importers:
         version: 0.38.4(@openpresentation/opf-render@0.38.4)(@types/node@24.13.4)
       '@openpresentation/opf-render':
         specifier: 0.38.4
-        version: 0.38.4(8b48ae922d05830986c206a31ed58775)
+        version: 0.38.4(b98520bc00b6fc74e101ba9d874685db)
       '@playwright/test':
         specifier: 1.63.0
         version: 1.63.0
@@ -388,6 +388,9 @@ importers:
       esbuild:
         specifier: 0.28.2
         version: 0.28.2
+      sharp:
+        specifier: 0.35.5
+        version: 0.35.5(@types/node@24.13.4)
       tailwindcss:
         specifier: 4.3.4
         version: 4.3.4
@@ -4844,11 +4847,11 @@ snapshots:
       fflate: 0.8.3
       sharp: 0.35.6(@types/node@24.13.4)
     optionalDependencies:
-      '@openpresentation/opf-render': 0.38.4(8b48ae922d05830986c206a31ed58775)
+      '@openpresentation/opf-render': 0.38.4(b98520bc00b6fc74e101ba9d874685db)
     transitivePeerDependencies:
       - '@types/node'
 
-  '@openpresentation/opf-render@0.38.4(8b48ae922d05830986c206a31ed58775)':
+  '@openpresentation/opf-render@0.38.4(b98520bc00b6fc74e101ba9d874685db)':
     dependencies:
       '@openpresentation/opf': 0.38.4(@openpresentation/opf-pptx@0.38.4)(@openpresentation/opf-render@0.38.4)
       bidi-js: 1.1.0
@@ -4901,7 +4904,7 @@ snapshots:
       '@expo-google-fonts/stix-two-math': 0.4.0
       '@expo-google-fonts/tinos': 0.4.2
       pdf-lib: 1.17.1
-      sharp: 0.35.6(@types/node@24.13.4)
+      sharp: 0.35.5(@types/node@24.13.4)
     transitivePeerDependencies:
       - '@openpresentation/opf-pptx'
 
@@ -4914,7 +4917,7 @@ snapshots:
       yaml: 2.9.1
     optionalDependencies:
       '@openpresentation/opf-pptx': 0.38.4(@openpresentation/opf-render@0.38.4)(@types/node@24.13.4)
-      '@openpresentation/opf-render': 0.38.4(8b48ae922d05830986c206a31ed58775)
+      '@openpresentation/opf-render': 0.38.4(b98520bc00b6fc74e101ba9d874685db)
 
   '@oslojs/encoding@1.1.0': {}
 

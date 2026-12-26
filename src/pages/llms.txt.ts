@@ -1,6 +1,6 @@
 import { galleryBrand as site } from "@/lib/gallery-site.mjs";
 // Ported from app/llms.txt/route.ts (D-59). Prerendered; the Worker serves it with these headers (cloudflare/route-headers.ts).
-import { referenceDimensions } from "@/lib/reference-dimensions";
+import { getReferenceItemPath, referenceDimensions } from "@/lib/reference-dimensions";
 import {
   getCatalogItemRouteSlug,
   OPF_SCHEMA_URL,
@@ -54,7 +54,7 @@ function linesForDimensionItems(dimension: (typeof referenceDimensions)[number])
       const registryUrl = registryCategory ? buildRegistryUrl(registryCategory, routeSlug) : undefined;
 
       return [
-        `- [${nameForItem(item)}](${SITE_URL}${dimension.pagePath}/${routeSlug})`,
+        `- [${nameForItem(item)}](${SITE_URL}${getReferenceItemPath(dimension, item)})`,
         `- id: \`${routeSlug}\``,
         registryUrl ? `registry: [descriptor](${registryUrl})` : "",
       ].filter(Boolean).join(" ");

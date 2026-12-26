@@ -38,7 +38,7 @@
   max-height: calc(100dvh - 65px); overflow-y: auto; overscroll-behavior: contain;
   box-shadow: 0 16px 24px -20px rgb(19 19 42 / .25);
 }
-.browse-menu .wrap { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; padding-block: 24px; }
+.browse-menu .wrap { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; padding-block: 24px; }
 .browse-menu .compact-collection { display: none; }
 .browse-menu strong { display: block; margin-bottom: 6px; font-size: 14px; color: var(--ink-600); }
 .header-right { margin-left: auto; flex: none; }
@@ -134,7 +134,7 @@
 .gallery-home :is(#themes, #type, #narratives, #agents) { background: var(--ink-50); }
 .gallery-home h2 { font-size: clamp(36px,4.2vw,58px); }
 .section-head { display: flex; flex-wrap: wrap; gap: 10px 32px; align-items: end; justify-content: space-between; margin-bottom: 32px; }
-.section-head p, .agents p { margin-top: 12px; font-size: 17px; color: var(--ink-600); line-height: 1.55; max-width: 58ch; }
+.section-head p, .agents p { margin-top: 12px; font-size: 17px; color: var(--ink-600); line-height: 1.55; }
 .section-head a, .theme-row .open, .story > a { color: hsl(var(--accent)); font-weight: 550; }
 .themes-stack { display: grid; gap: 44px; }
 .theme-row { display: grid; grid-template-columns: 215px minmax(0,1fr); gap: 26px; align-items: center; }

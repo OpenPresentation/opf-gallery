@@ -80,7 +80,7 @@ export function LayoutsGrid({ layouts, previews = {} }: Props) {
   return (
     <div>
       <div className="mb-8 space-y-4">
-        <label className="block max-w-xl text-sm font-medium">
+        <label className="block text-sm font-medium">
           Find a layout
           <input ref={search} type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Search by name, content, or purpose…" className="mt-2 block w-full rounded-lg border border-border bg-background px-4 py-3 text-base font-normal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent" />
         </label>

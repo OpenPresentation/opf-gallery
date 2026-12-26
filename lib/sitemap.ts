@@ -2,8 +2,7 @@ import { galleryBrand as site } from "./gallery-site.mjs";
 // The sitemap (was app/sitemap.ts, a Next.js metadata route). `sitemap()` returns the entries in the same shape and order;
 // `renderSitemap()` writes the XML exactly as Next.js did. Served at /sitemap.xml by src/pages/sitemap.xml.ts.
 import { getAllArticles } from "@/lib/articles";
-import { getCatalogItemRouteSlug } from "@/lib/reference-data";
-import { referenceDimensions } from "@/lib/reference-dimensions";
+import { getReferenceItemPath, referenceDimensions } from "@/lib/reference-dimensions";
 
 const BASE = site.origin;
 
@@ -31,7 +30,7 @@ export default function sitemap(): SitemapEntry[] {
     return [
       { url: `${BASE}${dimension.pagePath}`, changeFrequency: "weekly" as const, priority: 0.8 },
       ...items.map((item) => ({
-        url: `${BASE}${dimension.pagePath}/${getCatalogItemRouteSlug(item)}`,
+        url: `${BASE}${getReferenceItemPath(dimension, item)}`,
         changeFrequency: "monthly" as const,
         priority: 0.7,
       })),

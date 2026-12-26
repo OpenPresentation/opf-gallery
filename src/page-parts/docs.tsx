@@ -5,6 +5,8 @@ import {
 } from "@/lib/reference-data";
 import { iconSets, totalIconCount, shapeReferenceItems } from "@/lib/browser-reference-data";
 
+import { stockGraphics, stockPhotos } from "@/lib/stock-items";
+
 type Cell = {
   count: string;
   title: string;
@@ -31,4 +33,6 @@ export const catalogLinks: Cell[] = [
   { count: `${diagramItems.length} families`, title: "Diagrams", desc: "Draw a process in your deck’s colors.", href: "/diagrams" },
   { count: `${totalIconCount.toLocaleString("en-US")} icons · ${iconSets.length} sets`, title: "Icons", desc: "Find an icon and copy its name.", href: "/icons" },
   { count: `${shapeReferenceItems.length} presets`, title: "Shapes", desc: "Choose an editable PowerPoint shape.", href: "/shapes" },
+  { count: `${stockPhotos.length} photos`, title: "Photos", desc: "Download a free photo for your slide.", href: "/photos" },
+  { count: `${stockGraphics.filter((item) => item.kind !== "background").length} designs`, title: "Graphics", desc: "Add a free SVG in your deck’s colors.", href: "/graphics" },
 ];
