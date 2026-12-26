@@ -1,0 +1,81 @@
+---
+import { readFileSync } from "node:fs";
+import Base from "@/src/layouts/Base.astro";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { LibraryBrowser, type PictureTile } from "@/components/library-browser";
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+import { librariesOf, libraryIndexPath, libraryLicenseLabel, officialLogos, type PictureGallery, type PictureLibrary } from "@/lib/libraries";
+import { PICTURE_NAME, PICTURE_SOURCE, pictureSnippet } from "@/lib/library-snippet";
+import type { PageMetadata } from "@/lib/metadata";
+import { SITE_URL } from "@/lib/reference-data";
+
+interface Props { gallery: PictureGallery; library?: PictureLibrary }
+const { gallery, library } = Astro.props;
+const all = librariesOf(gallery);
+const libraries = library ? [library] : all;
+const count = libraries.reduce((sum, item) => sum + item.count, 0).toLocaleString("en-US");
+const path = library ? `/${gallery.slug}/${library.id}` : `/${gallery.slug}`;
+const title = library ? `${library.name} | ${gallery.name} for Slides` : `${gallery.name} | Free ${gallery.name} for Slides`;
+const description = library ? `${library.summary} ${count} ${gallery.noun}s to search, download as SVG or copy into an OPF deck.` : `${gallery.description} ${count} to search, download or copy into an OPF deck.`;
+const metadata: PageMetadata = {
+  title, description,
+  keywords: [`free ${gallery.noun}s`, `${gallery.noun} SVG`, `${gallery.noun}s for PowerPoint`, `${gallery.noun}s for slides`],
+  alternates: { canonical: path },
+  openGraph: { title, description, url: `${SITE_URL}${path}`, type: "website" },
+};
+const first: PictureTile[] = libraries.flatMap(({ id }) =>
+  (JSON.parse(readFileSync(`public${libraryIndexPath(id)}`, "utf8")).items as PictureTile[]).slice(0, 24).map((item) => ({ ...item, library: id })));
+const trademarks = libraries.some((item) => item.trademarks);
+---
+
+<Base metadata={metadata}>
+  <Header client:load />
+  <main class="py-8">
+    <div class="wrap">
+      {library && <Breadcrumb parent={{ href: `/${gallery.slug}`, label: gallery.name }} current={library.name} />}
+      <div class="mb-8">
+        <h1 class="catalog-title">{library ? library.name : gallery.name}</h1>
+        <p class="text-lg leading-relaxed text-muted-foreground">{library ? library.summary : gallery.intro}</p>
+      </div>
+      {!library && all.length > 1 && (
+        <ul class="mb-8 grid gap-4 md:grid-cols-2">
+          {all.map((item) => (
+            <li>
+              <a href={`/${gallery.slug}/${item.id}`} data-library={item.id} class="block h-full rounded-lg border border-border bg-card p-5 transition-colors hover:border-accent/40">
+                <p class="mb-1 font-medium text-foreground">{item.name}</p>
+                <p class="mb-3 text-sm leading-relaxed text-muted-foreground">{item.summary}</p>
+                <p class="text-xs text-muted-foreground">{item.count.toLocaleString("en-US")} {gallery.noun}s · {libraryLicenseLabel(item)}</p>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+      <LibraryBrowser client:load gallery={gallery.slug} noun={gallery.noun} libraries={libraries} initial={first} origin={site.origin}
+        snippet={pictureSnippet(gallery.slug)} source={PICTURE_SOURCE} nameToken={PICTURE_NAME} />
+      {trademarks && (
+        <section class="mt-12 border-t border-border pt-8" aria-labelledby="official-logos">
+          <h2 id="official-logos" class="mb-3 font-display text-2xl text-foreground">Looking for one of these?</h2>
+          <p class="mb-4 text-muted-foreground">We left these out because of their owners' rules. Get the logo from the company's own page.</p>
+          <ul class="flex flex-wrap gap-3">
+            {officialLogos.map((logo) => (
+              <li><a href={logo.url} rel="noopener noreferrer" class="inline-flex min-h-11 items-center rounded-md border border-border bg-card px-4 text-sm text-foreground hover:border-accent/50">{logo.name}</a></li>
+            ))}
+          </ul>
+          <p class="mt-6 text-sm text-muted-foreground">Every logo belongs to its owner. If you own one and want it taken down, <a href="https://github.com/OpenPresentation/opf-gallery/issues" class="text-accent underline-offset-4 hover:underline">tell us</a> and we will remove it.</p>
+        </section>
+      )}
+      <section class="mt-12 border-t border-border pt-8" aria-labelledby="library-license">
+        <h2 id="library-license" class="mb-4 font-display text-2xl text-foreground">Where they come from</h2>
+        {libraries.map((item) => (
+          <p class="mb-3 text-sm leading-relaxed text-muted-foreground">
+            <a href={item.source} class="text-accent underline-offset-4 hover:underline" rel="noopener noreferrer">{item.name}</a> by {item.author}, {/^\d/.test(item.version) ? `version ${item.version}` : item.version}.{" "}
+            <a href={item.licenseUrl} class="text-accent underline-offset-4 hover:underline" rel="noopener noreferrer">{libraryLicenseLabel(item)}</a>. {item.note}
+          </p>
+        ))}
+      </section>
+    </div>
+  </main>
+  <Footer />
+</Base>

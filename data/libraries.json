@@ -1,0 +1,183 @@
+{
+  "galleries": [
+    {
+      "slug": "maps",
+      "name": "Maps",
+      "noun": "map",
+      "description": "Free maps for slides: the world, the continents, countries, US states and US counties as SVG in one color.",
+      "intro": "Free maps for slides, in any color you pick. Free to use. A link to opf.gallery is appreciated.",
+      "libraries": [
+        "opf-maps"
+      ]
+    },
+    {
+      "slug": "flags",
+      "name": "Flags",
+      "noun": "flag",
+      "description": "Free country flags for slides as SVG, round or rectangular.",
+      "intro": "Country flags for slides, round or rectangular.",
+      "libraries": [
+        "circle-flags",
+        "flag-icons"
+      ]
+    },
+    {
+      "slug": "logos",
+      "name": "Logos",
+      "noun": "logo",
+      "description": "Company and product logos for slides as SVG, in full color or one color.",
+      "intro": "Company and product logos for slides, in full color or one color.",
+      "libraries": [
+        "svg-logos",
+        "simple-icons"
+      ]
+    },
+    {
+      "slug": "illustrations",
+      "name": "Illustrations",
+      "noun": "illustration",
+      "description": "Free hand-drawn people for slides as SVG.",
+      "intro": "Hand-drawn people to make a slide friendlier. Free to use, no credit needed.",
+      "libraries": [
+        "open-peeps",
+        "open-doodles"
+      ]
+    },
+    {
+      "slug": "stickers",
+      "name": "Stickers",
+      "noun": "sticker",
+      "description": "Free flat color stickers for slides as SVG: objects, animals, food, places and faces.",
+      "intro": "Small color pictures to mark a point or lighten a slide.",
+      "libraries": [
+        "fluent-emoji"
+      ]
+    }
+  ],
+  "libraries": [
+    {
+      "id": "opf-maps",
+      "name": "OPF Maps",
+      "count": 275,
+      "summary": "Our own maps, drawn from Natural Earth and US Census data.",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "opf.gallery",
+      "source": "https://github.com/OpenPresentation/opf-gallery/blob/main/scripts/library-maps.mjs",
+      "version": "1",
+      "recolor": "#2f5d8c",
+      "credit": "Map: opf.gallery (https://opf.gallery/maps)",
+      "note": "Borders show who controls an area, as Natural Earth draws it, and countries disagree about some of them. A border on a map is not a legal statement. Europe's map leaves out most of Russia, and very small islands have no outline of their own."
+    },
+    {
+      "id": "circle-flags",
+      "name": "Circle Flags",
+      "count": 248,
+      "summary": "Round country flags that sit neatly beside a name or a number.",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/HatScripts/circle-flags/blob/gh-pages/LICENSE",
+      "author": "HatScripts",
+      "source": "https://github.com/HatScripts/circle-flags",
+      "package": "@iconify-json/circle-flags",
+      "version": "1.2.15"
+    },
+    {
+      "id": "flag-icons",
+      "name": "Flag Icons",
+      "count": 259,
+      "summary": "Rectangular country flags with the official details.",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/lipis/flag-icons/blob/main/LICENSE",
+      "author": "Panayiotis Lipiridis",
+      "source": "https://github.com/lipis/flag-icons",
+      "package": "@iconify-json/flag",
+      "version": "1.2.18"
+    },
+    {
+      "id": "svg-logos",
+      "name": "SVG Logos",
+      "count": 1997,
+      "summary": "Full-color logos, many with the company's name.",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
+      "author": "Gil Barbara",
+      "source": "https://github.com/gilbarbara/logos",
+      "package": "@iconify-json/logos",
+      "trademarks": true,
+      "version": "1.2.21"
+    },
+    {
+      "id": "simple-icons",
+      "name": "Simple Icons",
+      "count": 3447,
+      "summary": "One-color brand symbols in each brand's color.",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md",
+      "author": "Simple Icons contributors",
+      "source": "https://github.com/simple-icons/simple-icons",
+      "package": "simple-icons",
+      "trademarks": true,
+      "version": "16.31.0"
+    },
+    {
+      "id": "open-peeps",
+      "name": "Open Peeps",
+      "count": 49,
+      "summary": "Black and white people, standing, sitting and from the waist up.",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Pablo Stanley",
+      "source": "https://www.openpeeps.com",
+      "version": "selection of 2026-12-26"
+    },
+    {
+      "id": "open-doodles",
+      "name": "Open Doodles",
+      "count": 29,
+      "summary": "Lively sketches of people reading, running, resting and working.",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Pablo Stanley",
+      "source": "https://www.opendoodles.com",
+      "version": "selection of 2026-12-26"
+    },
+    {
+      "id": "fluent-emoji",
+      "name": "Fluent Emoji",
+      "count": 1575,
+      "summary": "Flat color emoji by Microsoft, from rockets and charts to food and animals.",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+      "author": "Microsoft",
+      "source": "https://github.com/microsoft/fluentui-emoji",
+      "package": "@iconify-json/fluent-emoji-flat",
+      "version": "1.2.6"
+    }
+  ],
+  "officialLogos": [
+    {
+      "name": "Adobe",
+      "url": "https://www.adobe.com/legal/permissions/trademarks.html"
+    },
+    {
+      "name": "Amazon Web Services",
+      "url": "https://aws.amazon.com/architecture/icons/"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://brand.linkedin.com/downloads"
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks"
+    },
+    {
+      "name": "Oracle",
+      "url": "https://www.oracle.com/legal/trademarks/"
+    },
+    {
+      "name": "Salesforce",
+      "url": "https://brand.salesforce.com/"
+    }
+  ]
+}

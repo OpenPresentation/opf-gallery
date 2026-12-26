@@ -2,6 +2,7 @@
 // Keep this separate from reference-data, which client components import without catalog loaders.
 import { catalogDimensions, getCatalogItemRouteSlug, OPF_SCHEMA_URL } from "@/lib/reference-data";
 import { graphicPath, stockGraphics, stockPhotos, type StockGraphic } from "@/lib/stock-items";
+import { librariesOf, libraryIndexPath, pictureGalleries } from "@/lib/libraries";
 import { iconSets, iconSetsDescription, shapeReferenceItems } from "@/lib/browser-reference-data";
 
 export const referenceDimensions = [
@@ -34,6 +35,14 @@ export const referenceDimensions = [
     opfSchemaName: "image", opfSchemaUrl: `${OPF_SCHEMA_URL}#/$defs/ImagePayload`,
     category: "graphics", items: stockGraphics,
   },
+  ...pictureGalleries.map((gallery) => ({
+    slug: gallery.slug as "maps" | "flags" | "logos" | "illustrations" | "stickers", name: gallery.name,
+    description: `${gallery.description} Each item is a library: \`file\` lists its pictures, and a picture is served at /libraries/<library>/<id>.svg.`,
+    pagePath: `/${gallery.slug}`, apiPath: `/api/${gallery.slug}.json`,
+    opfSchemaName: "image", opfSchemaUrl: `${OPF_SCHEMA_URL}#/$defs/ImagePayload`,
+    category: gallery.slug,
+    items: librariesOf(gallery).map((library) => ({ ...library, description: library.summary, file: libraryIndexPath(library.id), tags: [gallery.noun, library.author] })),
+  })),
 ] as const;
 
 export type ReferenceDimension = (typeof referenceDimensions)[number];
