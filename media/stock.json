@@ -168,6 +168,24 @@
     "sha256": "576a1e27b05a2fe1dff39f845a874ded74896ed76f348dc45f6078f19541cfc0"
   },
   {
+    "key": "photos/bright-meeting-room-640.15f86da93c18.avif",
+    "contentType": "image/avif",
+    "bytes": 16722,
+    "sha256": "15f86da93c1823934615eaf9bbdf60cf8b69ba085a43417b6befc0cfe13f3d47"
+  },
+  {
+    "key": "photos/bright-meeting-room.1faf9ea4ce1f.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 189240,
+    "sha256": "1faf9ea4ce1f81d3ff4407f4f41e7584c6c0b6b4f99225a9ae9030727d3b62b7"
+  },
+  {
+    "key": "photos/bright-meeting-room.596373d10e4a.avif",
+    "contentType": "image/avif",
+    "bytes": 85728,
+    "sha256": "596373d10e4a5cb53211877b0ba7361abdc86a4aaf25b6af23ef8571b0771164"
+  },
+  {
     "key": "photos/cherries-640.f32242e6b297.avif",
     "contentType": "image/avif",
     "bytes": 12298,
@@ -294,6 +312,42 @@
     "sha256": "c131fc42a1c61461528bccf51ceedc4f5d576f4e2de699231bca50891569572c"
   },
   {
+    "key": "photos/code-in-close-up-640.4b94f89cfca1.avif",
+    "contentType": "image/avif",
+    "bytes": 25951,
+    "sha256": "4b94f89cfca10e03e63f7d53362ce1f4f8ca58fa634fc115d8e65d15e4583e13"
+  },
+  {
+    "key": "photos/code-in-close-up.628a0f012034.avif",
+    "contentType": "image/avif",
+    "bytes": 119312,
+    "sha256": "628a0f0120345225757d1f5cb011cc2243d837d57b9531fbe2ef0cf1bc7c0070"
+  },
+  {
+    "key": "photos/code-in-close-up.88829491f877.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 230395,
+    "sha256": "88829491f8772f4d61ea2b81599d3132cc80c40fb9dff36b55e1b35afa79ea21"
+  },
+  {
+    "key": "photos/code-on-a-laptop-640.c5a73de64678.avif",
+    "contentType": "image/avif",
+    "bytes": 11452,
+    "sha256": "c5a73de64678bbc2e6b755bb3d0fad58fef5d120d54c79f628b1df5796b7197f"
+  },
+  {
+    "key": "photos/code-on-a-laptop.7b3dfbade5d2.avif",
+    "contentType": "image/avif",
+    "bytes": 49023,
+    "sha256": "7b3dfbade5d22c43a3b6c4346ed2df92bc3b2c85f4addc1bfb2ce4c1c14587fb"
+  },
+  {
+    "key": "photos/code-on-a-laptop.bd1c69fbe6b3.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 101104,
+    "sha256": "bd1c69fbe6b3172000627a9f856fd2b84def1e9e7e76eacb3356307d76409d48"
+  },
+  {
     "key": "photos/coffee-beans-on-white-640.bbcf4d691154.avif",
     "contentType": "image/avif",
     "bytes": 7179,
@@ -310,6 +364,78 @@
     "contentType": "image/jpeg",
     "bytes": 69828,
     "sha256": "ff803eaa9a89bf9ec8e41e62f02f86630f9b9b57a9db2ea904a3358c32756248"
+  },
+  {
+    "key": "photos/coffee-meeting-640.a53b120ba1ba.avif",
+    "contentType": "image/avif",
+    "bytes": 12595,
+    "sha256": "a53b120ba1ba2edaf759b2f2bdf71627c827513416bc4fd340b9f4d4dca18c52"
+  },
+  {
+    "key": "photos/coffee-meeting.42dadbc6d659.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 119373,
+    "sha256": "42dadbc6d6598acad0fa27ba343552f2939297ee5802b8bf9c194ad4793ac04c"
+  },
+  {
+    "key": "photos/coffee-meeting.b4e807c2812c.avif",
+    "contentType": "image/avif",
+    "bytes": 47036,
+    "sha256": "b4e807c2812c61d71e108f9c113e39866a7bdfce7e2b4bf48ea995e8653c22cf"
+  },
+  {
+    "key": "photos/commuters-in-silhouette-640.9ea5ed56de84.avif",
+    "contentType": "image/avif",
+    "bytes": 18453,
+    "sha256": "9ea5ed56de84f451c226351a405c6da12400470953a136dcc922e202d8ee10eb"
+  },
+  {
+    "key": "photos/commuters-in-silhouette.007e83d34c59.avif",
+    "contentType": "image/avif",
+    "bytes": 100170,
+    "sha256": "007e83d34c59468140a7928f478674b29446982f2b960760cc1c2837d575faff"
+  },
+  {
+    "key": "photos/commuters-in-silhouette.556b790716c9.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 203617,
+    "sha256": "556b790716c9af62c132363803809ae45f7eb32d72f99657b7043c86cd954f8a"
+  },
+  {
+    "key": "photos/dark-conference-table-640.961a0c75276e.avif",
+    "contentType": "image/avif",
+    "bytes": 11290,
+    "sha256": "961a0c75276ec7b5bd43b036dda31bed2094e416068dd12bc39cf483e98729df"
+  },
+  {
+    "key": "photos/dark-conference-table.0ceca73d918a.avif",
+    "contentType": "image/avif",
+    "bytes": 87901,
+    "sha256": "0ceca73d918af3cd62e4e433290cd94ab21d0a8c8251fa6fcd750e9b4aee5164"
+  },
+  {
+    "key": "photos/dark-conference-table.70819432a36f.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 159745,
+    "sha256": "70819432a36f903875fae4b17ec6c15ea03b58a89f1bb48f3e8373206164d402"
+  },
+  {
+    "key": "photos/dashboard-on-a-laptop-640.f964ed6df42d.avif",
+    "contentType": "image/avif",
+    "bytes": 10964,
+    "sha256": "f964ed6df42d737cc8d44831e5ef0f19370c696ebfd26e40a5302f31fc664799"
+  },
+  {
+    "key": "photos/dashboard-on-a-laptop.29e309aee083.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 115397,
+    "sha256": "29e309aee083b994e89f8f8141733b1cb9a021435661f1fdd213c3eafa422dbc"
+  },
+  {
+    "key": "photos/dashboard-on-a-laptop.998a15d476ac.avif",
+    "contentType": "image/avif",
+    "bytes": 47959,
+    "sha256": "998a15d476acfc4c414adf8d80fc155004ba40459c080b0b7a66fc3123d90348"
   },
   {
     "key": "photos/driftwood-grain-640.2ada00bb05e9.avif",
@@ -400,6 +526,60 @@
     "contentType": "image/jpeg",
     "bytes": 168471,
     "sha256": "bdda94e86e7eb2be9927060d79aa08dcfc7f2614bb5b8b1e6ae1952b338450e6"
+  },
+  {
+    "key": "photos/empty-white-desk-640.f0ee3a8e82be.avif",
+    "contentType": "image/avif",
+    "bytes": 2804,
+    "sha256": "f0ee3a8e82be54846d9b49acb638086eff5c9661f6b782bb127c7282920edb54"
+  },
+  {
+    "key": "photos/empty-white-desk.13928bb88236.avif",
+    "contentType": "image/avif",
+    "bytes": 13085,
+    "sha256": "13928bb88236e49e8f8cd0db4bf36af933aa790670a72d9c2619d6e2863ac62d"
+  },
+  {
+    "key": "photos/empty-white-desk.75ad84f7ba9a.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 41825,
+    "sha256": "75ad84f7ba9affedeec9182ec528637b8341082c506e77aa7fa920590196984b"
+  },
+  {
+    "key": "photos/evening-at-the-screen-640.85832220a753.avif",
+    "contentType": "image/avif",
+    "bytes": 9384,
+    "sha256": "85832220a7532982dd4ae9d58fb3dba94bd291cb4bf90cdbe15e4c4c96bb0273"
+  },
+  {
+    "key": "photos/evening-at-the-screen.7ca654a037d5.avif",
+    "contentType": "image/avif",
+    "bytes": 31208,
+    "sha256": "7ca654a037d59616204b59e8530dfd4480bba5cbe7f88c24ebee5490d14b2437"
+  },
+  {
+    "key": "photos/evening-at-the-screen.e63cabb1cc0f.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 77514,
+    "sha256": "e63cabb1cc0fc0e2f234d05302118be9b7a165e410c54cf7af0d8f8fcac3570b"
+  },
+  {
+    "key": "photos/facade-workers-640.6b0c653ef382.avif",
+    "contentType": "image/avif",
+    "bytes": 15987,
+    "sha256": "6b0c653ef382fce74ddbb9627f9ee0aa426d42bc86dcccc9427abab97ae17e65"
+  },
+  {
+    "key": "photos/facade-workers.50eada7cf81c.avif",
+    "contentType": "image/avif",
+    "bytes": 141987,
+    "sha256": "50eada7cf81c881e74cab031c50a1d176d36a39075b92e09cea3fe40d742bbf8"
+  },
+  {
+    "key": "photos/facade-workers.c5b7dcebc3bf.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 273949,
+    "sha256": "c5b7dcebc3bff41817b0efd811f8783e7e59a391c3b8b6ef3be9f1d7c9e9b483"
   },
   {
     "key": "photos/fallen-leaves-640.004428bb9664.avif",
@@ -508,6 +688,42 @@
     "contentType": "image/avif",
     "bytes": 70900,
     "sha256": "6478fa523390540a895fc46bdc51ed2e3cabf05bd088c8e1963760e86c5653be"
+  },
+  {
+    "key": "photos/graduates-at-dusk-640.0340e110f62f.avif",
+    "contentType": "image/avif",
+    "bytes": 4722,
+    "sha256": "0340e110f62f174adec28dad428f0227cb966750a19d954830cb77b05eb6abad"
+  },
+  {
+    "key": "photos/graduates-at-dusk.8a15d50a1b9d.avif",
+    "contentType": "image/avif",
+    "bytes": 21603,
+    "sha256": "8a15d50a1b9de0c7a8e834d45702f0e1ee56b3acf49a23bf4e96b697312b5bc5"
+  },
+  {
+    "key": "photos/graduates-at-dusk.d3e3d5b004f1.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 47547,
+    "sha256": "d3e3d5b004f16858998378276b8a9f6a9ae0604d54d3c859fb67fc64cc32df98"
+  },
+  {
+    "key": "photos/hands-on-a-keyboard-640.bb6604bc45df.avif",
+    "contentType": "image/avif",
+    "bytes": 7168,
+    "sha256": "bb6604bc45df01d38766de975f74f5039b01d9e58a3375719e830883cf716251"
+  },
+  {
+    "key": "photos/hands-on-a-keyboard.629446833caa.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 71967,
+    "sha256": "629446833caae126b66821658c5a98658e1d3fa1a84ce7fe439257e7890b6d6c"
+  },
+  {
+    "key": "photos/hands-on-a-keyboard.748341a133b6.avif",
+    "contentType": "image/avif",
+    "bytes": 26536,
+    "sha256": "748341a133b6b9c18db9fd0e09779a33b7e6edead4eaa0f5679fdc4af2d66098"
   },
   {
     "key": "photos/harbor-town-aerial-640.7310ebb5c218.avif",
@@ -636,6 +852,24 @@
     "sha256": "9fbd3b21c9c082e2287811eb049afa389c1cace2c59aada811deba7de6c79588"
   },
   {
+    "key": "photos/long-meeting-table-640.9340c3f6d5e2.avif",
+    "contentType": "image/avif",
+    "bytes": 11229,
+    "sha256": "9340c3f6d5e2a2cf4fef2515d01e68cc40ffb611a4dd1eef5718f05cec598e57"
+  },
+  {
+    "key": "photos/long-meeting-table.5f69f51a9e0e.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 136860,
+    "sha256": "5f69f51a9e0e5c83ebcdce205efba9adefad67634fffe9e0c153723b13fbb3f7"
+  },
+  {
+    "key": "photos/long-meeting-table.9be8e630a9c0.avif",
+    "contentType": "image/avif",
+    "bytes": 53689,
+    "sha256": "9be8e630a9c0a5e40c2caea0035c4f91edad3f30060d2772fb6fdf3d6087c0e6"
+  },
+  {
     "key": "photos/mangrove-coast-aerial-640.57c4585cec81.avif",
     "contentType": "image/avif",
     "bytes": 31488,
@@ -654,6 +888,24 @@
     "sha256": "629ec1418b22a0ae6374f51d9d992805a8288c06cb7c27a85e66c5a1b2883c72"
   },
   {
+    "key": "photos/meeting-room-pink-wall-640.86db7ecde46b.avif",
+    "contentType": "image/avif",
+    "bytes": 11807,
+    "sha256": "86db7ecde46bd2dcc582065c330a75e709825bd3020a8d973d93ed9c1d52b5d5"
+  },
+  {
+    "key": "photos/meeting-room-pink-wall.7f21cfcc9fc6.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 153858,
+    "sha256": "7f21cfcc9fc6f7189d36999c078004413863a35d6c533a8ce9bdf55724b21369"
+  },
+  {
+    "key": "photos/meeting-room-pink-wall.cfd0da1c8505.avif",
+    "contentType": "image/avif",
+    "bytes": 82090,
+    "sha256": "cfd0da1c85050391e47f44ab7e1019f1f87c4cc7df3c0c916ded0fa37d74a93f"
+  },
+  {
     "key": "photos/mown-rows-640.50d9c98c608b.avif",
     "contentType": "image/avif",
     "bytes": 33766,
@@ -670,6 +922,42 @@
     "contentType": "image/jpeg",
     "bytes": 369871,
     "sha256": "96ccb5d142e63985340c9c91606492f727e01265667c0e3a0ec8c5350304c750"
+  },
+  {
+    "key": "photos/notes-beside-a-laptop-640.701e55faa7fa.avif",
+    "contentType": "image/avif",
+    "bytes": 10955,
+    "sha256": "701e55faa7faba11be7d823e9b95d8b2cb3c1e68e802f8e8910d115cbddd3e33"
+  },
+  {
+    "key": "photos/notes-beside-a-laptop.23eb2f63086a.avif",
+    "contentType": "image/avif",
+    "bytes": 47537,
+    "sha256": "23eb2f63086a619752cfa0df5a7bf6bd7a3d17b8ccbc1b615de1e793de5c457e"
+  },
+  {
+    "key": "photos/notes-beside-a-laptop.813a12aab8de.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 100209,
+    "sha256": "813a12aab8de724eb356e5f9da95fd53af269ea4f3dd29885c79c6adc35a2af9"
+  },
+  {
+    "key": "photos/open-office-arches-640.541e7654605d.avif",
+    "contentType": "image/avif",
+    "bytes": 21838,
+    "sha256": "541e7654605d2f58db25accf0490bbadd5fdcf1793f49a25ab813913b34f2ae9"
+  },
+  {
+    "key": "photos/open-office-arches.6f4993f005bc.avif",
+    "contentType": "image/avif",
+    "bytes": 129440,
+    "sha256": "6f4993f005bc9c42f2d2fe7c7dbd0265276fedd54562e982d3b5d40838448391"
+  },
+  {
+    "key": "photos/open-office-arches.e141526985f7.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 241102,
+    "sha256": "e141526985f7326ee127f7068ce7df055af5c206dc470843a2f4fb529900cd71"
   },
   {
     "key": "photos/optics-assembly-640.8991045cc713.avif",
@@ -726,6 +1014,42 @@
     "sha256": "a7387c884ee9dcb2f08c9a330a162d2ea7e103ebaf51b8e74df5605e90f5e831"
   },
   {
+    "key": "photos/planning-with-a-map-640.0238e899e40b.avif",
+    "contentType": "image/avif",
+    "bytes": 31429,
+    "sha256": "0238e899e40b07c5c1857e37a4148d93c5dcc3c9ceb2a9ddd906a716087a90b7"
+  },
+  {
+    "key": "photos/planning-with-a-map.1158c725b310.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 359715,
+    "sha256": "1158c725b310d0bdf81828de63a8d4db65c1aeb17925847dab78100ebff0380b"
+  },
+  {
+    "key": "photos/planning-with-a-map.5e3a57c4153a.avif",
+    "contentType": "image/avif",
+    "bytes": 214537,
+    "sha256": "5e3a57c4153a38d17a25868264f6cd81e60286e05153f75ef59fbb46f1333835"
+  },
+  {
+    "key": "photos/programmer-at-a-large-screen-640.fa5b4c70b5b5.avif",
+    "contentType": "image/avif",
+    "bytes": 6690,
+    "sha256": "fa5b4c70b5b51425a65857da834f420153d8164264d22e7ee686cd9823de878e"
+  },
+  {
+    "key": "photos/programmer-at-a-large-screen.26d1ab91f193.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 58433,
+    "sha256": "26d1ab91f193a207383da6c6d7a6f1bc25324bc29d2f2bb3aaa9389ded4f463a"
+  },
+  {
+    "key": "photos/programmer-at-a-large-screen.eb42b03d2e70.avif",
+    "contentType": "image/avif",
+    "bytes": 30956,
+    "sha256": "eb42b03d2e701ca0f3c0b3c2a749ab0ebf39cb47971a194b1f6519e09cdcef93"
+  },
+  {
     "key": "photos/pylons-in-fog-640.12e25a7aa830.avif",
     "contentType": "image/avif",
     "bytes": 5366,
@@ -742,6 +1066,42 @@
     "contentType": "image/jpeg",
     "bytes": 51521,
     "sha256": "9d0bb0e4e01a8c05ba32805aa21605f7975096989f0829c412a760a30cc12b6c"
+  },
+  {
+    "key": "photos/railway-workshop-640.76420fd57ca0.avif",
+    "contentType": "image/avif",
+    "bytes": 27612,
+    "sha256": "76420fd57ca0678c59ac51cfaa9dd024b2edcb43b47c24e7058b792af5a4ff94"
+  },
+  {
+    "key": "photos/railway-workshop.2849be5a6923.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 305439,
+    "sha256": "2849be5a692305f858dcc34b44ebce6034c25ebdb9fcf9a1d48f0e35ac395dc3"
+  },
+  {
+    "key": "photos/railway-workshop.ac7f0974c2e9.avif",
+    "contentType": "image/avif",
+    "bytes": 152383,
+    "sha256": "ac7f0974c2e963854ab9a54172ce0dbbc1fa8bb0fa47c686c8bd8b71dad19b44"
+  },
+  {
+    "key": "photos/reading-by-the-window-640.9ca4f707e4fc.avif",
+    "contentType": "image/avif",
+    "bytes": 7392,
+    "sha256": "9ca4f707e4fc71bd5dceacbb4ca6acc3f7db37959457ba5fcc266b248e0f2262"
+  },
+  {
+    "key": "photos/reading-by-the-window.0020634fddac.avif",
+    "contentType": "image/avif",
+    "bytes": 29731,
+    "sha256": "0020634fddacc7819a66c1b28ba4fba10f084b55b350abf3ce45013c2841c6dd"
+  },
+  {
+    "key": "photos/reading-by-the-window.29987cafd21f.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 79171,
+    "sha256": "29987cafd21fbce746d466424c557af227333860e4a4bd21683c1f59ef6a462c"
   },
   {
     "key": "photos/reading-room-640.d7022729458a.avif",
@@ -778,6 +1138,24 @@
     "contentType": "image/avif",
     "bytes": 76790,
     "sha256": "e2fe07c49736ac8a234b5304b4bcaa098f587c7c0e10a2425641b8fbcf32c854"
+  },
+  {
+    "key": "photos/reviewing-a-plan-640.6e4e051b7152.avif",
+    "contentType": "image/avif",
+    "bytes": 13586,
+    "sha256": "6e4e051b715206dba99808624d51f511e43ed96de6b68f286a1a7d882ee8225d"
+  },
+  {
+    "key": "photos/reviewing-a-plan.8353ffa68519.avif",
+    "contentType": "image/avif",
+    "bytes": 83293,
+    "sha256": "8353ffa68519f9a9fa52c5ea447ad632f7e06943705d9097002f1f72bf858f6d"
+  },
+  {
+    "key": "photos/reviewing-a-plan.90f1045acd87.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 165511,
+    "sha256": "90f1045acd87a4ae425353f4137069f910ff90b9a1bd7081b3ad402ab603e33a"
   },
   {
     "key": "photos/river-lights-from-orbit-640.b32484c5c950.avif",
@@ -834,6 +1212,24 @@
     "sha256": "47de7f3ea84737941452ff9960fa5a03d922e3bae6973f75cf53661c5371a313"
   },
   {
+    "key": "photos/server-in-black-and-white-640.c886c4ab3a11.avif",
+    "contentType": "image/avif",
+    "bytes": 23076,
+    "sha256": "c886c4ab3a11b081db6672a8124766a5fe9380ce89fcc45f6bb35feb50c70133"
+  },
+  {
+    "key": "photos/server-in-black-and-white.05930daf4053.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 302330,
+    "sha256": "05930daf4053b1f9ed0c2a128fa6886d90ed72919cfee78e61171f3853bf8420"
+  },
+  {
+    "key": "photos/server-in-black-and-white.8a168e5de3f1.avif",
+    "contentType": "image/avif",
+    "bytes": 170307,
+    "sha256": "8a168e5de3f1957d2390a0a40cf49fd8509f4326872482183859bca5f46e2f4b"
+  },
+  {
     "key": "photos/shore-in-fog-640.e27d8dd8e726.avif",
     "contentType": "image/avif",
     "bytes": 13914,
@@ -850,6 +1246,42 @@
     "contentType": "image/jpeg",
     "bytes": 196526,
     "sha256": "874a2e2054e9d0e2ef67f46a8c0f69e956e7b26b7d9517d18c92e003cdea4eef"
+  },
+  {
+    "key": "photos/small-meeting-table-640.9a98047d239b.avif",
+    "contentType": "image/avif",
+    "bytes": 14293,
+    "sha256": "9a98047d239bc1679ef7eb0f8fd7d118dc4cbdd5873a20474cf4991f78ce2420"
+  },
+  {
+    "key": "photos/small-meeting-table.5562dceeba0a.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 160564,
+    "sha256": "5562dceeba0a80a97dd50da9b8042ad851b21fd7c9a5f2e535319e5712a86282"
+  },
+  {
+    "key": "photos/small-meeting-table.f481c49550ef.avif",
+    "contentType": "image/avif",
+    "bytes": 73997,
+    "sha256": "f481c49550eff8f0c23bc3ecdb212be01b329a334e84c71f22884e0c4779cfe7"
+  },
+  {
+    "key": "photos/smartwatch-640.2da2f18a840f.avif",
+    "contentType": "image/avif",
+    "bytes": 8472,
+    "sha256": "2da2f18a840fa8e76f98dd2f9d8374c70af6e37af7e254bbb8bce057edff42c5"
+  },
+  {
+    "key": "photos/smartwatch.944babe2a510.avif",
+    "contentType": "image/avif",
+    "bytes": 49205,
+    "sha256": "944babe2a510b0286e77200a3c8aa7c0755048493dbb908cd94b3e75ff4b77cb"
+  },
+  {
+    "key": "photos/smartwatch.e97c8231bb76.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 110483,
+    "sha256": "e97c8231bb7619b5887120deb202f1a4d8c7cd44bc429c5b2bf62445fc4523b8"
   },
   {
     "key": "photos/snow-and-spruce-640.b1b2cecc96aa.avif",
@@ -978,6 +1410,60 @@
     "sha256": "7d9d1ba25dc48dfbe8a3406bdbcc5fbb571c912136633e19f4887e03d21195bb"
   },
   {
+    "key": "photos/twisted-tower-at-night-640.e3c77ac8fbb8.avif",
+    "contentType": "image/avif",
+    "bytes": 10921,
+    "sha256": "e3c77ac8fbb87c91f370766e6a41e14f7f37387b5dbcf20754bdd389a8cb756f"
+  },
+  {
+    "key": "photos/twisted-tower-at-night.44e62bbd5d03.avif",
+    "contentType": "image/avif",
+    "bytes": 52580,
+    "sha256": "44e62bbd5d035ab44f02b435381093dd80d41f60e0a42ca7606ee9c31358f030"
+  },
+  {
+    "key": "photos/twisted-tower-at-night.81a9bc02b26f.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 117987,
+    "sha256": "81a9bc02b26fe6efcee7b9d76e01055e9580e0aa48bb1d198d39d3454003e6fc"
+  },
+  {
+    "key": "photos/typing-at-a-white-desk-640.5615997be15d.avif",
+    "contentType": "image/avif",
+    "bytes": 5538,
+    "sha256": "5615997be15dcab7efdc3620f088bdb5b907d892cc928f72ca09d79a6f150041"
+  },
+  {
+    "key": "photos/typing-at-a-white-desk.ee6f0bbf6196.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 52862,
+    "sha256": "ee6f0bbf61965ab0d9a181eafba2b730877c11295dcecc7b6a9e67868de7e052"
+  },
+  {
+    "key": "photos/typing-at-a-white-desk.f352245e8715.avif",
+    "contentType": "image/avif",
+    "bytes": 20070,
+    "sha256": "f352245e8715fe49473340dbd81b6dc76b4fdcb13110ffbd1291849003f3af55"
+  },
+  {
+    "key": "photos/typing-in-soft-light-640.45c7ae97d81a.avif",
+    "contentType": "image/avif",
+    "bytes": 6999,
+    "sha256": "45c7ae97d81afc82073af3d3cd60d1ee41bad8b5a164333955565abb4f23585f"
+  },
+  {
+    "key": "photos/typing-in-soft-light.655d562361b7.avif",
+    "contentType": "image/avif",
+    "bytes": 25853,
+    "sha256": "655d562361b7e78d45a4a9a64b514435efb697e5db75221654e189fbaadb28c3"
+  },
+  {
+    "key": "photos/typing-in-soft-light.818feafdb5ea.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 64656,
+    "sha256": "818feafdb5ea96b02c15d6789df862cbe08f4ab196fd16d1b785d6108ca16478"
+  },
+  {
     "key": "photos/wheat-hills-640.a83ddad8db0d.avif",
     "contentType": "image/avif",
     "bytes": 34443,
@@ -1030,5 +1516,23 @@
     "contentType": "image/avif",
     "bytes": 40750,
     "sha256": "67b308d38763ac0c95a2fcecf6a7fa8127aee11c58f4ae3322500f5df9da83ad"
+  },
+  {
+    "key": "photos/writing-at-a-counter-640.3c4b74ff3c40.avif",
+    "contentType": "image/avif",
+    "bytes": 9887,
+    "sha256": "3c4b74ff3c4098b5c9714dd6a69192b479eae1897122f983e8a6fd110f1e0e6e"
+  },
+  {
+    "key": "photos/writing-at-a-counter.1f8a2e47c37f.avif",
+    "contentType": "image/avif",
+    "bytes": 33886,
+    "sha256": "1f8a2e47c37f93d3f4a31272a55555bf63c75f041fcb69475248b700d68dda5b"
+  },
+  {
+    "key": "photos/writing-at-a-counter.e77e348d8b74.jpg",
+    "contentType": "image/jpeg",
+    "bytes": 77362,
+    "sha256": "e77e348d8b7426724f7ea9331964de8d4411e8eab91c00719ecbecf34e8f65bd"
   }
 ]

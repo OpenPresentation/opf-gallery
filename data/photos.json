@@ -1,7 +1,1702 @@
 {
   "category": "photos",
-  "source": "packages/photos of OpenPresentation/opf",
   "items": [
+    {
+      "id": "coffee-meeting",
+      "name": "Coffee meeting",
+      "description": "Two people talk across a wooden table with a notebook, a tablet and coffee.",
+      "tags": [
+        "people",
+        "warm",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "warm",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.55
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.55
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.55
+        }
+      },
+      "width": 1600,
+      "height": 1072,
+      "files": {
+        "jpeg": {
+          "key": "photos/coffee-meeting.42dadbc6d659.jpg",
+          "bytes": 119373
+        },
+        "avif": {
+          "key": "photos/coffee-meeting.b4e807c2812c.avif",
+          "bytes": 47036
+        },
+        "thumbnail": {
+          "key": "photos/coffee-meeting-640.a53b120ba1ba.avif",
+          "bytes": 12595
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Two_people_meeting_with_iphone_and_ipad_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Alejandro Escamilla",
+      "sourceTitle": "Two people meeting with iphone and ipad",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Two_people_meeting_with_iphone_and_ipad_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "reviewing-a-plan",
+      "name": "Reviewing a plan",
+      "description": "Two people work through a handwritten plan beside their laptops.",
+      "tags": [
+        "people",
+        "neutral",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "neutral",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.7,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.7,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1068,
+      "files": {
+        "jpeg": {
+          "key": "photos/reviewing-a-plan.90f1045acd87.jpg",
+          "bytes": 165511
+        },
+        "avif": {
+          "key": "photos/reviewing-a-plan.8353ffa68519.avif",
+          "bytes": 83293
+        },
+        "thumbnail": {
+          "key": "photos/reviewing-a-plan-640.6e4e051b7152.avif",
+          "bytes": 13586
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Brainstorming_over_paper_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Helloquence",
+      "sourceTitle": "Brainstorming over paper",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Brainstorming_over_paper_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "writing-at-a-counter",
+      "name": "Writing at a counter",
+      "description": "A person stands at a wooden table and writes on a sheet of paper.",
+      "tags": [
+        "people",
+        "bright",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.65,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.65,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.65,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 800,
+      "files": {
+        "jpeg": {
+          "key": "photos/writing-at-a-counter.e77e348d8b74.jpg",
+          "bytes": 77362
+        },
+        "avif": {
+          "key": "photos/writing-at-a-counter.1f8a2e47c37f.avif",
+          "bytes": 33886
+        },
+        "thumbnail": {
+          "key": "photos/writing-at-a-counter-640.3c4b74ff3c40.avif",
+          "bytes": 9887
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Man_writing_while_standing_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "rawpixel.com",
+      "sourceTitle": "Man writing while standing",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Man_writing_while_standing_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "notes-beside-a-laptop",
+      "name": "Notes beside a laptop",
+      "description": "Hands with a pencil over an open notebook beside a laptop on a white desk.",
+      "tags": [
+        "people",
+        "bright",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.4,
+          "y": 0.4
+        },
+        "portrait": {
+          "x": 0.4,
+          "y": 0.4
+        },
+        "square": {
+          "x": 0.4,
+          "y": 0.4
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/notes-beside-a-laptop.813a12aab8de.jpg",
+          "bytes": 100209
+        },
+        "avif": {
+          "key": "photos/notes-beside-a-laptop.23eb2f63086a.avif",
+          "bytes": 47537
+        },
+        "thumbnail": {
+          "key": "photos/notes-beside-a-laptop-640.701e55faa7fa.avif",
+          "bytes": 10955
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Businessman_working_and_writing_notes_in_office_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "JESHOOTS.COM",
+      "sourceTitle": "Businessman working and writing notes in office",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Businessman_working_and_writing_notes_in_office_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "typing-at-a-white-desk",
+      "name": "Typing at a white desk",
+      "description": "Hands type on a laptop on a white desk with a plant, below an empty wall.",
+      "tags": [
+        "people",
+        "bright",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.4,
+          "y": 0.75
+        },
+        "portrait": {
+          "x": 0.4,
+          "y": 0.75
+        },
+        "square": {
+          "x": 0.4,
+          "y": 0.75
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/typing-at-a-white-desk.ee6f0bbf6196.jpg",
+          "bytes": 52862
+        },
+        "avif": {
+          "key": "photos/typing-at-a-white-desk.f352245e8715.avif",
+          "bytes": 20070
+        },
+        "thumbnail": {
+          "key": "photos/typing-at-a-white-desk-640.5615997be15d.avif",
+          "bytes": 5538
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Work_space_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "NordWood Themes",
+      "sourceTitle": "Work space",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Work_space_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "typing-in-soft-light",
+      "name": "Typing in soft light",
+      "description": "Hands on a laptop on a wooden table in soft, pale light.",
+      "tags": [
+        "people",
+        "bright",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.45,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.45,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.45,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1159,
+      "files": {
+        "jpeg": {
+          "key": "photos/typing-in-soft-light.818feafdb5ea.jpg",
+          "bytes": 64656
+        },
+        "avif": {
+          "key": "photos/typing-in-soft-light.655d562361b7.avif",
+          "bytes": 25853
+        },
+        "thumbnail": {
+          "key": "photos/typing-in-soft-light-640.45c7ae97d81a.avif",
+          "bytes": 6999
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Programmer_at_work_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Crew",
+      "sourceTitle": "Programmer at work",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Programmer_at_work_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "hands-on-a-keyboard",
+      "name": "Hands on a keyboard",
+      "description": "A person in a red sweater types on a laptop with a dark screen.",
+      "tags": [
+        "people",
+        "dark",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "dark",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.45,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.45,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.45,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/hands-on-a-keyboard.629446833caa.jpg",
+          "bytes": 71967
+        },
+        "avif": {
+          "key": "photos/hands-on-a-keyboard.748341a133b6.avif",
+          "bytes": 26536
+        },
+        "thumbnail": {
+          "key": "photos/hands-on-a-keyboard-640.bb6604bc45df.avif",
+          "bytes": 7168
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Simon Hattinga Verschure",
+      "sourceTitle": "Typing on a laptop",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "planning-with-a-map",
+      "name": "Planning with a map",
+      "description": "Two people plan a route on a large map, seen from above, with a laptop, a notebook and coffee.",
+      "tags": [
+        "people",
+        "dark",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1045,
+      "files": {
+        "jpeg": {
+          "key": "photos/planning-with-a-map.1158c725b310.jpg",
+          "bytes": 359715
+        },
+        "avif": {
+          "key": "photos/planning-with-a-map.5e3a57c4153a.avif",
+          "bytes": 214537
+        },
+        "thumbnail": {
+          "key": "photos/planning-with-a-map-640.0238e899e40b.avif",
+          "bytes": 31429
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Planning_a_trip_over_coffee_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "rawpixel.com",
+      "sourceTitle": "Planning a trip over coffee",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Planning_a_trip_over_coffee_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "reading-by-the-window",
+      "name": "Reading by the window",
+      "description": "A person seen from behind reads at a table in front of a tall, sunlit window.",
+      "tags": [
+        "people",
+        "bright",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.7
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/reading-by-the-window.29987cafd21f.jpg",
+          "bytes": 79171
+        },
+        "avif": {
+          "key": "photos/reading-by-the-window.0020634fddac.avif",
+          "bytes": 29731
+        },
+        "thumbnail": {
+          "key": "photos/reading-by-the-window-640.9ca4f707e4fc.avif",
+          "bytes": 7392
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Man_reading_in_office_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Bethany Legg",
+      "sourceTitle": "Man reading in office",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Man_reading_in_office_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "evening-at-the-screen",
+      "name": "Evening at the screen",
+      "description": "A person with headphones, seen from behind, works at a large screen near a window.",
+      "tags": [
+        "people",
+        "dark",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "dark",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.65,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.65,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.65,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1065,
+      "files": {
+        "jpeg": {
+          "key": "photos/evening-at-the-screen.e63cabb1cc0f.jpg",
+          "bytes": 77514
+        },
+        "avif": {
+          "key": "photos/evening-at-the-screen.7ca654a037d5.avif",
+          "bytes": 31208
+        },
+        "thumbnail": {
+          "key": "photos/evening-at-the-screen-640.85832220a753.avif",
+          "bytes": 9384
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Workday_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Glenn Carstens-Peters",
+      "sourceTitle": "Workday",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Workday_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "smartwatch",
+      "name": "Smartwatch",
+      "description": "A smartwatch on the wrist of a person at a wooden table.",
+      "tags": [
+        "technology",
+        "dark",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "technology",
+      "mood": "dark",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.6,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.6,
+          "y": 0.45
+        },
+        "square": {
+          "x": 0.6,
+          "y": 0.45
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/smartwatch.e97c8231bb76.jpg",
+          "bytes": 110483
+        },
+        "avif": {
+          "key": "photos/smartwatch.944babe2a510.avif",
+          "bytes": 49205
+        },
+        "thumbnail": {
+          "key": "photos/smartwatch-640.2da2f18a840f.avif",
+          "bytes": 8472
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Crew_2015-06-14_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Crew",
+      "sourceTitle": "Crew 2015-06-14",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Crew_2015-06-14_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "commuters-in-silhouette",
+      "name": "Commuters in silhouette",
+      "description": "People walk through a station hall as silhouettes in front of a glass wall and city towers.",
+      "tags": [
+        "people",
+        "dark",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.55,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.55,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/commuters-in-silhouette.556b790716c9.jpg",
+          "bytes": 203617
+        },
+        "avif": {
+          "key": "photos/commuters-in-silhouette.007e83d34c59.avif",
+          "bytes": 100170
+        },
+        "thumbnail": {
+          "key": "photos/commuters-in-silhouette-640.9ea5ed56de84.avif",
+          "bytes": 18453
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Silhouettes_Rotterdam_station_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Rowan Heuvel",
+      "sourceTitle": "Silhouettes Rotterdam station",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Silhouettes_Rotterdam_station_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "graduates-at-dusk",
+      "name": "Graduates at dusk",
+      "description": "Graduates on a hill throw their caps into a purple evening sky.",
+      "tags": [
+        "people",
+        "dark",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.55,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.55,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1064,
+      "files": {
+        "jpeg": {
+          "key": "photos/graduates-at-dusk.d3e3d5b004f1.jpg",
+          "bytes": 47547
+        },
+        "avif": {
+          "key": "photos/graduates-at-dusk.8a15d50a1b9d.avif",
+          "bytes": 21603
+        },
+        "thumbnail": {
+          "key": "photos/graduates-at-dusk-640.0340e110f62f.avif",
+          "bytes": 4722
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Malacca_graduates_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Baim Hanif",
+      "sourceTitle": "Malacca graduates",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Malacca_graduates_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "facade-workers",
+      "name": "Facade workers",
+      "description": "Three workers in orange hang on ropes in front of an office building.",
+      "tags": [
+        "people",
+        "neutral",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "people",
+      "mood": "neutral",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.35,
+          "y": 0.3
+        },
+        "portrait": {
+          "x": 0.35,
+          "y": 0.3
+        },
+        "square": {
+          "x": 0.35,
+          "y": 0.3
+        }
+      },
+      "width": 1600,
+      "height": 1200,
+      "files": {
+        "jpeg": {
+          "key": "photos/facade-workers.c5b7dcebc3bf.jpg",
+          "bytes": 273949
+        },
+        "avif": {
+          "key": "photos/facade-workers.50eada7cf81c.avif",
+          "bytes": 141987
+        },
+        "thumbnail": {
+          "key": "photos/facade-workers-640.6b0c653ef382.avif",
+          "bytes": 15987
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Window_cleaners_in_lisboa_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Nuno Silva",
+      "sourceTitle": "Window cleaners in lisboa",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Window_cleaners_in_lisboa_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "long-meeting-table",
+      "name": "Long meeting table",
+      "description": "A long white meeting table with black chairs in front of large windows.",
+      "tags": [
+        "work",
+        "bright",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/long-meeting-table.5f69f51a9e0e.jpg",
+          "bytes": 136860
+        },
+        "avif": {
+          "key": "photos/long-meeting-table.9be8e630a9c0.avif",
+          "bytes": 53689
+        },
+        "thumbnail": {
+          "key": "photos/long-meeting-table-640.9340c3f6d5e2.avif",
+          "bytes": 11229
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Breather",
+      "sourceTitle": "Minimalist meeting room",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "meeting-room-pink-wall",
+      "name": "Meeting room pink wall",
+      "description": "A meeting room with a pale table, gray chairs, a screen and a wall painted gray and pink.",
+      "tags": [
+        "work",
+        "neutral",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "neutral",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/meeting-room-pink-wall.7f21cfcc9fc6.jpg",
+          "bytes": 153858
+        },
+        "avif": {
+          "key": "photos/meeting-room-pink-wall.cfd0da1c8505.avif",
+          "bytes": 82090
+        },
+        "thumbnail": {
+          "key": "photos/meeting-room-pink-wall-640.86db7ecde46b.avif",
+          "bytes": 11807
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Quiet_meeting_room_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Breather",
+      "sourceTitle": "Quiet meeting room",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Quiet_meeting_room_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "dark-conference-table",
+      "name": "Dark conference table",
+      "description": "A long dark conference table with gray chairs in front of an empty white wall.",
+      "tags": [
+        "work",
+        "bright",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.7
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/dark-conference-table.70819432a36f.jpg",
+          "bytes": 159745
+        },
+        "avif": {
+          "key": "photos/dark-conference-table.0ceca73d918a.avif",
+          "bytes": 87901
+        },
+        "thumbnail": {
+          "key": "photos/dark-conference-table-640.961a0c75276e.avif",
+          "bytes": 11290
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Conference_room_table_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Breather",
+      "sourceTitle": "Conference room table",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Conference_room_table_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "bright-meeting-room",
+      "name": "Bright meeting room",
+      "description": "A bright meeting room with a white table, gray chairs, a herringbone floor and black window frames.",
+      "tags": [
+        "work",
+        "bright",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.7
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/bright-meeting-room.1faf9ea4ce1f.jpg",
+          "bytes": 189240
+        },
+        "avif": {
+          "key": "photos/bright-meeting-room.596373d10e4a.avif",
+          "bytes": 85728
+        },
+        "thumbnail": {
+          "key": "photos/bright-meeting-room-640.15f86da93c18.avif",
+          "bytes": 16722
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Neat_conference_room_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Breather",
+      "sourceTitle": "Neat conference room",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Neat_conference_room_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "small-meeting-table",
+      "name": "Small meeting table",
+      "description": "White chairs around a wooden table in the corner of a warm, sunlit room.",
+      "tags": [
+        "work",
+        "warm",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "warm",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.6,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.6,
+          "y": 0.45
+        },
+        "square": {
+          "x": 0.6,
+          "y": 0.45
+        }
+      },
+      "width": 1600,
+      "height": 1068,
+      "files": {
+        "jpeg": {
+          "key": "photos/small-meeting-table.5562dceeba0a.jpg",
+          "bytes": 160564
+        },
+        "avif": {
+          "key": "photos/small-meeting-table.f481c49550ef.avif",
+          "bytes": 73997
+        },
+        "thumbnail": {
+          "key": "photos/small-meeting-table-640.9a98047d239b.avif",
+          "bytes": 14293
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Chairs_in_a_meeting_room_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Breather",
+      "sourceTitle": "Chairs in a meeting room",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Chairs_in_a_meeting_room_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "empty-white-desk",
+      "name": "Empty white desk",
+      "description": "A white desk with one chair and a small plant in front of an empty white wall.",
+      "tags": [
+        "work",
+        "bright",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "bright",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.75
+        },
+        "portrait": {
+          "x": 0.55,
+          "y": 0.75
+        },
+        "square": {
+          "x": 0.55,
+          "y": 0.75
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/empty-white-desk.75ad84f7ba9a.jpg",
+          "bytes": 41825
+        },
+        "avif": {
+          "key": "photos/empty-white-desk.13928bb88236.avif",
+          "bytes": 13085
+        },
+        "thumbnail": {
+          "key": "photos/empty-white-desk-640.f0ee3a8e82be.avif",
+          "bytes": 2804
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Bench_Accounting_2015-12-04_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Bench Accounting",
+      "sourceTitle": "Bench Accounting 2015-12-04",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bench_Accounting_2015-12-04_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "open-office-arches",
+      "name": "Open office arches",
+      "description": "A row of wooden desks in an open office under a painted vaulted ceiling.",
+      "tags": [
+        "work",
+        "neutral",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "neutral",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.45,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.45,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.45,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1065,
+      "files": {
+        "jpeg": {
+          "key": "photos/open-office-arches.e141526985f7.jpg",
+          "bytes": 241102
+        },
+        "avif": {
+          "key": "photos/open-office-arches.6f4993f005bc.avif",
+          "bytes": 129440
+        },
+        "thumbnail": {
+          "key": "photos/open-office-arches-640.541e7654605d.avif",
+          "bytes": 21838
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Desks_and_cubicles_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Crew",
+      "sourceTitle": "Desks and cubicles",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Desks_and_cubicles_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "railway-workshop",
+      "name": "Railway workshop",
+      "description": "A long railway workshop with tracks over a lit service pit, tools and shelves.",
+      "tags": [
+        "work",
+        "neutral",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "work",
+      "mood": "neutral",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.6
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.6
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.6
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/railway-workshop.2849be5a6923.jpg",
+          "bytes": 305439
+        },
+        "avif": {
+          "key": "photos/railway-workshop.ac7f0974c2e9.avif",
+          "bytes": 152383
+        },
+        "thumbnail": {
+          "key": "photos/railway-workshop-640.76420fd57ca0.avif",
+          "bytes": 27612
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Assembly_Line_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Samuel Zeller",
+      "sourceTitle": "Assembly Line",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Assembly_Line_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "dashboard-on-a-laptop",
+      "name": "Dashboard on a laptop",
+      "description": "A laptop on a glossy table shows a dashboard with an area chart, bars and a ring chart.",
+      "tags": [
+        "technology",
+        "neutral",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "technology",
+      "mood": "neutral",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.35,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.35,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.35,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1038,
+      "files": {
+        "jpeg": {
+          "key": "photos/dashboard-on-a-laptop.29e309aee083.jpg",
+          "bytes": 115397
+        },
+        "avif": {
+          "key": "photos/dashboard-on-a-laptop.998a15d476ac.avif",
+          "bytes": 47959
+        },
+        "thumbnail": {
+          "key": "photos/dashboard-on-a-laptop-640.f964ed6df42d.avif",
+          "bytes": 10964
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Statistics_on_a_laptop_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Carlos Muza",
+      "sourceTitle": "Statistics on a laptop",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Statistics_on_a_laptop_(Unsplash).jpg",
+      "edits": [
+        "Cropped from the left and the top: removes the name of the dashboard software and a profile picture on the screen."
+      ]
+    },
+    {
+      "id": "code-in-close-up",
+      "name": "Code in close up",
+      "description": "Lines of colored code on a dark screen, blurred toward the edges.",
+      "tags": [
+        "technology",
+        "dark",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "technology",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.6,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.6,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.6,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1067,
+      "files": {
+        "jpeg": {
+          "key": "photos/code-in-close-up.88829491f877.jpg",
+          "bytes": 230395
+        },
+        "avif": {
+          "key": "photos/code-in-close-up.628a0f012034.avif",
+          "bytes": 119312
+        },
+        "thumbnail": {
+          "key": "photos/code-in-close-up-640.4b94f89cfca1.avif",
+          "bytes": 25951
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Markus Spiske",
+      "sourceTitle": "Code on computer monitor",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "code-on-a-laptop",
+      "name": "Code on a laptop",
+      "description": "Colored code on the dark screen of a laptop.",
+      "tags": [
+        "technology",
+        "neutral",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "technology",
+      "mood": "neutral",
+      "uses": [
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.55,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.55,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 800,
+      "files": {
+        "jpeg": {
+          "key": "photos/code-on-a-laptop.bd1c69fbe6b3.jpg",
+          "bytes": 101104
+        },
+        "avif": {
+          "key": "photos/code-on-a-laptop.7b3dfbade5d2.avif",
+          "bytes": 49023
+        },
+        "thumbnail": {
+          "key": "photos/code-on-a-laptop-640.c5a73de64678.avif",
+          "bytes": 11452
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Macro_laptop_coding_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Marc Mueller",
+      "sourceTitle": "Macro laptop coding",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Macro_laptop_coding_(Unsplash).jpg",
+      "edits": [
+        "Cropped 25% from the top: removes the menu bar with the name of the software and a logo."
+      ]
+    },
+    {
+      "id": "programmer-at-a-large-screen",
+      "name": "Programmer at a large screen",
+      "description": "A person in blue, seen from behind, in front of a large screen full of code.",
+      "tags": [
+        "technology",
+        "neutral",
+        "band",
+        "tile"
+      ],
+      "group": "technology",
+      "mood": "neutral",
+      "uses": [
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.55,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.55,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.55,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 641,
+      "files": {
+        "jpeg": {
+          "key": "photos/programmer-at-a-large-screen.26d1ab91f193.jpg",
+          "bytes": 58433
+        },
+        "avif": {
+          "key": "photos/programmer-at-a-large-screen.eb42b03d2e70.avif",
+          "bytes": 30956
+        },
+        "thumbnail": {
+          "key": "photos/programmer-at-a-large-screen-640.fa5b4c70b5b5.avif",
+          "bytes": 6690
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Developer_working_on_an_iMac_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Lee Campbell",
+      "sourceTitle": "Developer working on an iMac",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Developer_working_on_an_iMac_(Unsplash).jpg",
+      "edits": [
+        "Cropped from the top and the bottom: removes the maker's logo below the screen."
+      ]
+    },
+    {
+      "id": "server-in-black-and-white",
+      "name": "Server in black and white",
+      "description": "The back of a server with fans and cables, in black and white.",
+      "tags": [
+        "technology",
+        "dark",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "technology",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": false,
+      "focal": {
+        "landscape": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "portrait": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "square": {
+          "x": 0.5,
+          "y": 0.45
+        }
+      },
+      "width": 1600,
+      "height": 1068,
+      "files": {
+        "jpeg": {
+          "key": "photos/server-in-black-and-white.05930daf4053.jpg",
+          "bytes": 302330
+        },
+        "avif": {
+          "key": "photos/server-in-black-and-white.8a168e5de3f1.avif",
+          "bytes": 170307
+        },
+        "thumbnail": {
+          "key": "photos/server-in-black-and-white-640.c886c4ab3a11.avif",
+          "bytes": 23076
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Beautiful_technology_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Thomas Kvistholt",
+      "sourceTitle": "Beautiful technology",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Beautiful_technology_(Unsplash).jpg",
+      "edits": []
+    },
+    {
+      "id": "twisted-tower-at-night",
+      "name": "Twisted tower at night",
+      "description": "A twisted office tower and its neighbors with lit windows against a black sky.",
+      "tags": [
+        "places",
+        "dark",
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "group": "places",
+      "mood": "dark",
+      "uses": [
+        "full-bleed",
+        "half",
+        "band",
+        "tile"
+      ],
+      "titleSpace": true,
+      "focal": {
+        "landscape": {
+          "x": 0.35,
+          "y": 0.5
+        },
+        "portrait": {
+          "x": 0.35,
+          "y": 0.5
+        },
+        "square": {
+          "x": 0.35,
+          "y": 0.5
+        }
+      },
+      "width": 1600,
+      "height": 1060,
+      "files": {
+        "jpeg": {
+          "key": "photos/twisted-tower-at-night.81a9bc02b26f.jpg",
+          "bytes": 117987
+        },
+        "avif": {
+          "key": "photos/twisted-tower-at-night.44e62bbd5d03.avif",
+          "bytes": 52580
+        },
+        "thumbnail": {
+          "key": "photos/twisted-tower-at-night-640.e3c77ac8fbb8.avif",
+          "bytes": 10921
+        }
+      },
+      "license": "CC0-1.0",
+      "licenseBasis": "CC0 1.0 Universal: published on Unsplash before 5 June 2017, when every photo there was under CC0",
+      "evidence": "https://commons.wikimedia.org/wiki/File:Twisting_building_facade_(Unsplash).jpg",
+      "checked": "2026-12-26",
+      "author": "Pavel Fertikh",
+      "sourceTitle": "Twisting building facade",
+      "sourceName": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Twisting_building_facade_(Unsplash).jpg",
+      "edits": []
+    },
     {
       "id": "reading-room",
       "name": "Reading room",

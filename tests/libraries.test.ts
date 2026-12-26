@@ -1,0 +1,72 @@
+import { execFileSync } from "node:child_process";
+import fs from "node:fs";
+import { beforeAll, describe, expect, it } from "vitest";
+import { validate } from "@openpresentation/opf";
+import { toPptx } from "@openpresentation/opf-pptx";
+import { prerenderedHeaders } from "@/cloudflare/route-headers";
+import { librariesOf, libraryIndexPath, pictureGalleries, pictureLibraries, picturePath, type LibraryPicture } from "@/lib/libraries";
+import { PICTURE_NAME, PICTURE_SOURCE, pictureSnippet } from "@/lib/library-snippet";
+
+const read = (path: string) => fs.readFileSync(`public${path}`, "utf8");
+const items = (library: string) => (JSON.parse(read(libraryIndexPath(library))) as { items: LibraryPicture[] }).items;
+const ids = (library: string) => new Set(items(library).map(({ id }) => id));
+
+describe("picture libraries", () => {
+  beforeAll(() => { execFileSync(process.execPath, ["scripts/prepare-libraries.mjs"]); }, 60_000);
+
+  it("puts every library in one gallery, with a license that lets us hand its pictures on", () => {
+    expect(pictureGalleries.flatMap((gallery) => gallery.libraries).sort()).toEqual(pictureLibraries.map(({ id }) => id).sort());
+    for (const library of pictureLibraries) {
+      expect(["CC0-1.0", "MIT"], library.id).toContain(library.license);
+      expect(items(library.id), library.id).toHaveLength(library.count);
+    }
+  });
+
+  it("writes a drawing for every picture, without scripts or outside links", () => {
+    for (const { id: library } of pictureLibraries) {
+      for (const { id, name, width, height } of items(library)) {
+        const svg = read(picturePath(library, id));
+        if (!name || !(width > 0) || !(height > 0) || !/^<svg [^>]*viewBox=/.test(svg) || /<script|<foreignObject|href="https?:/i.test(svg)) throw new Error(`${library}/${id}`);
+      }
+    }
+  });
+
+  it("draws the borders the note on the page describes", () => {
+    const maps = ids("opf-maps");
+    for (const id of ["world", "world-countries", "europe", "us-states", "us-counties", "us-texas", "us-georgia", "georgia", "ukraine", "france", "somaliland", "northern-cyprus"]) expect(maps, id).toContain(id);
+    for (const id of ["maldives"]) expect(maps, id).not.toContain(id);
+    expect(items("opf-maps").filter(({ group }) => group === "US states")).toHaveLength(51);
+    expect(read(picturePath("opf-maps", "us-states")).match(/<path id=/g)).toHaveLength(51);
+    expect(read(picturePath("opf-maps", "world"))).toContain("https://opf.gallery/maps");
+  });
+
+  it("leaves out logos their owners or licenses keep back, language flags and skin-tone copies", () => {
+    for (const id of ids("svg-logos")) expect(id).not.toMatch(/^(adobe|amazon|aws|linkedin|microsoft|oracle|salesforce)(-|$)/);
+    expect(ids("svg-logos")).toContain("figma");
+    for (const library of ["circle-flags", "flag-icons"]) {
+      expect(ids(library)).toContain("ca");
+      for (const { name, id } of items(library)) expect(name.toLowerCase(), id).not.toBe(id);
+    }
+    for (const id of ids("fluent-emoji")) expect(id).not.toMatch(/skin-tone|-(light|medium|dark)$/);
+  });
+
+  it("copies a valid deck that exports with the picture", async () => {
+    for (const gallery of pictureGalleries) {
+      const [library] = librariesOf(gallery);
+      const [picture] = items(library!.id);
+      const svg = read(picturePath(library!.id, picture!.id));
+      const deck = JSON.parse(pictureSnippet(gallery.slug).replaceAll(PICTURE_NAME, picture!.name).replace(PICTURE_SOURCE, `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`));
+      const result = validate(deck);
+      expect(result.valid, JSON.stringify(result.findings)).toBe(true);
+      expect((await toPptx(deck)).byteLength).toBeGreaterThan(10_000);
+    }
+  });
+
+  it("serves a picture to any site, as a drawing that can run nothing", () => {
+    const headers = prerenderedHeaders("/libraries/circle-flags/ca.svg")!;
+    expect(headers["Access-Control-Allow-Origin"]).toBe("*");
+    expect(headers["Content-Type"]).toBe("image/svg+xml");
+    expect(headers["Content-Security-Policy"]).toContain("default-src 'none'");
+    expect(prerenderedHeaders("/libraries/circle-flags/index.json")!["Content-Type"]).toBe("application/json");
+  });
+});

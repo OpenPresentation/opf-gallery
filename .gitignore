@@ -34,6 +34,10 @@ r2-upload/
 # (scripts/prepare-icon-sets.mjs, run by predev and prebuild) and checked against the package index's content hash.
 /public/icon-sets/
 
+# The picture libraries are written from pinned npm packages, data/illustrations/ and scripts/library-maps.mjs at build time
+# (scripts/prepare-libraries.mjs, run by predev and prebuild).
+/public/libraries/
+
 # Working files of the trusted Preview and production stages (scripts/cf-native-preview.mjs)
 .cf-preview-bundle/
 .cf-preview-entry/

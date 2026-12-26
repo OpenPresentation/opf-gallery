@@ -6,6 +6,7 @@ import { SITE_NAME } from "../lib/gallery-site.mjs";
 // every endpoint answers with the headers the Next.js route handlers sent (Content-Type, Cache-Control, CORS, nosniff,
 // Link). The endpoints import the same constants, so `astro dev` answers identically. Kept free of the catalog data:
 // the two path tables are checked against lib/ by tests/worker-routing.test.ts.
+import { SVG_CONTENT_SECURITY_POLICY } from "../lib/media";
 import { OPF_CATALOG_KINDS, SITE_URL } from "../lib/opf-catalog.mjs";
 
 export const API_HEADERS = {
@@ -42,6 +43,14 @@ export const OPF_SPEC_HEADERS = {
   "Cache-Control": "public, max-age=3600",
 } as const;
 
+/** The picture libraries (public/libraries/): decks and other sites load them, and a library update may replace a file. */
+export const LIBRARY_HEADERS = {
+  "Access-Control-Allow-Origin": "*",
+  "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800",
+  "Cross-Origin-Resource-Policy": "cross-origin",
+  "X-Content-Type-Options": "nosniff",
+} as const;
+
 /** Next.js metadata routes (robots.ts, sitemap.ts) were served with these. */
 export const METADATA_ROUTE_CACHE = "public, max-age=0, must-revalidate";
 
@@ -67,6 +76,11 @@ export const API_DIMENSION_PAGES: Record<string, string> = {
   shapes: "/shapes",
   photos: "/photos",
   graphics: "/graphics",
+  maps: "/maps",
+  flags: "/flags",
+  logos: "/logos",
+  illustrations: "/illustrations",
+  stickers: "/stickers",
 };
 
 /** Registry categories (lib/registry.ts) -> the HTML page of their dimension. */
@@ -96,6 +110,9 @@ export function prerenderedHeaders(pathname: string): Record<string, string> | u
   if (pathname === "/robots.txt") return { "Content-Type": "text/plain", "Cache-Control": METADATA_ROUTE_CACHE };
   if (pathname === "/sitemap.xml") return { "Content-Type": "application/xml", "Cache-Control": METADATA_ROUTE_CACHE };
   if (pathname === "/registry.json") return { ...REGISTRY_HEADERS };
+  if (pathname.startsWith("/libraries/")) {
+    return pathname.endsWith(".svg") ? { ...LIBRARY_HEADERS, "Content-Type": "image/svg+xml", "Content-Security-Policy": SVG_CONTENT_SECURITY_POLICY } : { ...JSON_TYPE, ...LIBRARY_HEADERS };
+  }
   const registry = /^\/registry\/([^/]+)\/([^/]+)\.json$/.exec(pathname);
   if (registry && REGISTRY_CATEGORY_PAGES[registry[1]]) {
     return { ...REGISTRY_HEADERS, Link: `<${SITE_URL}${REGISTRY_CATEGORY_PAGES[registry[1]]}/${registry[2]}>; rel="canonical"` };

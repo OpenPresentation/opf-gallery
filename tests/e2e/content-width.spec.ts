@@ -8,7 +8,7 @@ const pages = [
   "/how-to", "/how-to/use-icons-and-shapes-in-opf", "/icons", "/icons/lucide", "/image-treatments", "/image-treatments/full-bleed",
   "/languages", "/languages/afrikaans", "/layouts", "/layouts/cover", "/narratives", "/narratives/problem-solution", "/photos",
   "/purposes", "/purposes/inform", "/shapes", "/shapes/line", "/socials", "/socials/linkedin", "/spec", "/themes", "/themes/studio",
-  "/tones", "/tones/formal",
+  "/tones", "/tones/formal", "/maps", "/maps/opf-maps", "/flags", "/flags/circle-flags", "/logos", "/illustrations", "/stickers",
 ];
 
 for (const width of [1440, 390]) {
