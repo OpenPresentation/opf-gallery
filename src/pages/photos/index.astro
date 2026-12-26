@@ -5,7 +5,7 @@ import Footer from "@/src/components/Footer.astro";
 import { Header } from "@/components/header";
 import { PhotoBrowser } from "@/components/photo-browser";
 import { SITE_URL } from "@/lib/reference-data";
-import { stockPhotos } from "@/lib/stock-items";
+import { photoLibrary, stockPhotos } from "@/lib/stock-items";
 
 const metadata: PageMetadata = {
   title: "Photos | Free Stock Photos for Slides",
@@ -14,7 +14,7 @@ const metadata: PageMetadata = {
   alternates: { canonical: "/photos" },
   openGraph: { title: "Photos | Free Stock Photos for Slides", description: "Free photos chosen for slides, ready to download.", url: `${SITE_URL}/photos`, type: "website" },
 };
-const tiles = stockPhotos.map(({ id, name, description, tags, group, mood, uses, titleSpace, focal, files }) => ({ id, name, description, tags, group, mood, uses, titleSpace, focal, files }));
+const tiles = stockPhotos.map(({ id, name, description, tags, group, mood, uses, titleSpace, focal, files, license, licenseBasis }) => ({ id, name, description, tags, group, mood, uses, titleSpace, focal, files, library: photoLibrary({ license, licenseBasis }) }));
 ---
 
 <Base metadata={metadata}>

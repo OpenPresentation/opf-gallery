@@ -40,6 +40,24 @@ test("a graphic takes the picked color scheme in its preview, download and OPF",
   expect(Buffer.from(deck.assets.summit.src.split(",")[1], "base64").toString()).toBe(svg);
 });
 
+test("graphics and backgrounds can be searched, and a graphic gives its credit line", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto("/graphics");
+  await expect(page.locator("[data-graphics-ready]")).toBeVisible();
+  await page.locator("[data-graphic-search]").fill("award");
+  await expect(page.locator('[data-graphic="laurel-wreath"]')).toBeVisible();
+  await expect(page.locator('[data-graphic="summit"]')).toHaveCount(0);
+  await page.goto("/backgrounds");
+  await page.locator("[data-graphic-ground]").scrollIntoViewIfNeeded();
+  await expect(page.locator("[data-graphics-ready]")).toBeVisible();
+  await page.locator("[data-graphic-ground]").selectOption("dark");
+  await expect(page.locator("[data-graphic-count]")).toHaveText("25 backgrounds");
+  await page.goto("/graphics/laurel-wreath");
+  await expect(page.locator("[data-graphics-ready]")).toBeVisible();
+  await page.getByRole("button", { name: "Copy credit" }).click();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("Laurel wreath, from OPF Graphics: https://opf.gallery/graphics/laurel-wreath");
+});
+
 test("a ready-made background opens under /backgrounds", async ({ page }) => {
   await page.goto("/backgrounds");
   await page.locator('[data-graphic="far-hills"] a').first().click();

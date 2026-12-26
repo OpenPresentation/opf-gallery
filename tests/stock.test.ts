@@ -9,7 +9,7 @@ import { getGraphicSnippet, getPhotoSnippet, GRAPHIC_SOURCE } from "@/lib/stock"
 import { backgroundItems } from "@/lib/reference-data";
 import { buildSearchIndex } from "@/lib/search-index";
 import sitemapEntries from "@/lib/sitemap";
-import { stockGraphics, stockPhotos } from "@/lib/stock-items";
+import { graphicKindLabels, graphicPath, photoLibrary, stockGraphics, stockPhotos } from "@/lib/stock-items";
 import { artworkSchemes } from "@/src/page-parts/graphics";
 
 const stock = JSON.parse(fs.readFileSync("media/stock.json", "utf8")) as { key: string; bytes: number }[];
@@ -24,6 +24,11 @@ describe("stock photos", () => {
       expect(["CC0-1.0", "public-domain"], photo.id).toContain(photo.license);
       for (const value of [photo.licenseBasis, photo.evidence, photo.checked, photo.author, photo.sourcePage, photo.description]) expect(value, photo.id).toBeTruthy();
     }
+  });
+
+  it("puts every photo in one library", () => {
+    const count = (library: string) => stockPhotos.filter((photo) => photoLibrary(photo) === library).length;
+    expect([count("unsplash"), count("us-government"), count("open-collections")]).toEqual([28, 16, 35]);
   });
 
   it("publishes every file it names, with an AVIF smaller than the JPEG", () => {
@@ -44,6 +49,22 @@ describe("stock photos", () => {
 });
 
 describe("stock graphics", () => {
+  it("holds 60 graphics and 50 backgrounds, with room for light and dark slides", () => {
+    const grounds = stockGraphics.filter((graphic) => graphic.kind === "background");
+    expect(new Set(stockGraphics.map((graphic) => graphic.id)).size).toBe(stockGraphics.length);
+    expect([stockGraphics.length - grounds.length, grounds.length]).toEqual([60, 50]);
+    expect(grounds.filter((graphic) => graphic.appearance === "dark")).toHaveLength(25);
+    for (const { kind, name, description, tags } of stockGraphics) {
+      expect(graphicKindLabels[kind], name).toBeTruthy();
+      expect(description, name).toMatch(/\.$/);
+      expect(tags.length, name).toBeGreaterThan(1);
+    }
+  });
+
+  it("names the picture and its page inside every file", () => {
+    for (const graphic of stockGraphics) expect(graphic.svg).toContain(`<metadata>${graphic.name}, from OPF ${graphic.kind === "background" ? "Backgrounds" : "Graphics"}: https://opf.gallery${graphicPath(graphic)} `);
+  });
+
   it("matches the drawings in scripts/stock-artwork.mjs and publishes each file", () => {
     expect(stockGraphics.map(({ id, svg }) => ({ id, svg }))).toEqual(artwork.map(({ id, svg }) => ({ id, svg })));
     for (const { file } of stockGraphics) expect(published.get(file.key), file.key).toBe(file.bytes);

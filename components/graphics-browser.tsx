@@ -1,11 +1,13 @@
-import { useEffect, useMemo, useState } from "react";
-import { Download } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Download, Search } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
+import { useEarlyInput } from "@/components/use-early-input";
+import { artworkCredit, CREDIT_ASK } from "@/lib/stock-credit.mjs";
 import { colorArtwork } from "@/lib/artwork-colors.mjs";
 import { fileSize, graphicKindLabels, graphicPath, type StockGraphic } from "@/lib/stock-items";
 
 export interface ArtworkScheme { id: string; name: string; [slot: string]: string }
-export type GraphicTile = Pick<StockGraphic, "id" | "name" | "description" | "kind" | "width" | "height" | "appearance" | "svg">;
+export type GraphicTile = Pick<StockGraphic, "id" | "name" | "description" | "kind" | "tags" | "width" | "height" | "appearance" | "svg">;
 
 const svgSource = (svg: string) => `data:image/svg+xml;base64,${btoa(svg)}`;
 
@@ -52,17 +54,49 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
   const [schemeId, setSchemeId] = useState(initialScheme);
   const ready = useReady();
   const scheme = byId(schemes, schemeId);
-  const kinds = [...new Set(graphics.map((graphic) => graphic.kind))];
+  const [query, setQuery] = useState("");
+  const [ground, setGround] = useState("");
+  const search = useRef<HTMLInputElement>(null);
+  useEarlyInput(search, query, (value) => setQuery(String(value)));
+  const hasGrounds = graphics.some((graphic) => graphic.appearance);
+  const shown = useMemo(() => {
+    const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    return graphics.filter((graphic) => {
+      const text = `${graphic.name} ${graphic.description} ${graphic.tags.join(" ")}`.toLowerCase();
+      return (!ground || graphic.appearance === ground) && terms.every((term) => text.includes(term));
+    });
+  }, [graphics, query, ground]);
+  const kinds = [...new Set(shown.map((graphic) => graphic.kind))];
   return (
     <div data-graphics-ready={ready}>
-      <div className="mb-8 rounded-lg border border-border bg-card p-4">
+      <div className="mb-4 flex flex-wrap items-center gap-x-6 gap-y-3 rounded-lg border border-border bg-card p-4">
         <SchemePicker schemes={schemes} value={schemeId} onChange={setSchemeId} />
+        {hasGrounds ? (
+          <label className="flex items-center gap-3 text-sm text-foreground">
+            Light or dark
+            <select value={ground} onChange={(event) => setGround(event.target.value)} data-graphic-ground
+              className="h-11 rounded-md border border-border bg-background px-3 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <option value="">Both</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </label>
+        ) : null}
+        <label className="relative block w-full sm:w-auto sm:min-w-64 sm:flex-1">
+          <span className="sr-only">Search {hasGrounds ? "backgrounds" : "graphics"}</span>
+          <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
+          <input type="search" ref={search} value={query} onChange={(event) => setQuery(event.target.value)} placeholder={hasGrounds ? "Search: waves, city, calm" : "Search: growth, arrow, award"} data-graphic-search
+            className="h-11 w-full rounded-md border border-border bg-background px-3 pl-9 text-sm text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent" />
+        </label>
       </div>
+      <p className="mb-6 text-sm text-muted-foreground" aria-live="polite" data-graphic-count>
+        {shown.length} {hasGrounds ? "background" : "graphic"}{shown.length === 1 ? "" : "s"}
+      </p>
       {kinds.map((kind) => (
         <section key={kind} className="mb-12" aria-label={graphicKindLabels[kind]}>
-          {kinds.length > 1 ? <h2 className="mb-4 font-display text-2xl text-foreground">{graphicKindLabels[kind]}</h2> : null}
+          {!hasGrounds ? <h2 className="mb-4 font-display text-2xl text-foreground">{graphicKindLabels[kind]}</h2> : null}
           <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {graphics.filter((graphic) => graphic.kind === kind).map((graphic) => {
+            {shown.filter((graphic) => graphic.kind === kind).map((graphic) => {
               const svg = colorArtwork(graphic.svg, scheme);
               return (
                 <li key={graphic.id} data-graphic={graphic.id}>
@@ -80,6 +114,7 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
           </ul>
         </section>
       ))}
+      {shown.length === 0 ? <p className="mb-12 text-sm text-muted-foreground">Nothing matches. Try another word.</p> : null}
     </div>
   );
 }
@@ -99,6 +134,10 @@ export function GraphicDetail({ graphic, schemes, initialScheme, snippet, source
           className="inline-flex min-h-11 items-center gap-2 rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background hover:bg-foreground/90">
           <Download className="h-4 w-4" aria-hidden="true" /> Download SVG ({fileSize(svg.length)})
         </a>
+      </div>
+      <div className="mb-8 flex flex-wrap items-center gap-3 text-sm text-muted-foreground" data-graphic-credit>
+        <span>{CREDIT_ASK}</span>
+        <CopySnippetButton snippet={artworkCredit(graphic)} dimension="credit" slug={graphic.id} label="Copy credit" text="Copy credit" />
       </div>
       <section className="border-t border-border pt-8" aria-labelledby="graphic-opf-heading">
         <div className="mb-4 flex flex-wrap items-baseline justify-between gap-4">

@@ -9,9 +9,11 @@ interface CopySnippetButtonProps {
   slug?: string;
   /** Accessible name of the button; defaults to the OPF config snippet. */
   label?: string;
+  /** The word on the button. */
+  text?: string;
 }
 
-export function CopySnippetButton({ snippet, dimension, slug, label = "Copy OPF config snippet to clipboard" }: CopySnippetButtonProps) {
+export function CopySnippetButton({ snippet, dimension, slug, label = "Copy OPF config snippet to clipboard", text = "Copy" }: CopySnippetButtonProps) {
   const [copied, setCopied] = useState(false);
   // True once the island has hydrated and the button has its click handler; exposed as data-copy-ready, so a test (or an
   // agent) can wait for it instead of clicking server HTML that does nothing yet. The server HTML is unchanged.
@@ -57,7 +59,7 @@ export function CopySnippetButton({ snippet, dimension, slug, label = "Copy OPF 
       ) : (
         <>
           <Copy className="h-3.5 w-3.5" aria-hidden="true" />
-          <span>Copy</span>
+          <span>{text}</span>
         </>
       )}
     </button>
