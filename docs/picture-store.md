@@ -1,11 +1,11 @@
 # The public picture store
 
-The picture libraries have two halves. The **records** (names, descriptions, licenses, file names) ship in our packages. The **files** sit in one public Cloudflare R2 bucket that every site and tool reads. The bucket does not exist yet; creating it is the owner's decision.
+The picture libraries have two halves. The **records** (names, descriptions, licenses, file names) ship in our packages. The **files** sit in one public Cloudflare R2 bucket that every site and tool reads. The bucket and its address have been live since 2026-12-26; pictures go in once the owner has approved them.
 
 | | |
 |---|---|
-| Bucket | `opf-gallery-media` (planned) |
-| Address | `https://media.opf.gallery/<library>/<picture>.<hash>.<ext>` (planned) |
+| Bucket | `opf-gallery-media` |
+| Address | `https://media.opf.gallery/<library>/<picture>.<hash>.<ext>` |
 | Example | `https://media.opf.gallery/opf-photos/team-walking.3f9a1c0be274.jpg` |
 
 - **Libraries:** `opf-photos`, `opf-graphics`, `opf-backgrounds` and `opf-maps`. An outside library uses its own name.
@@ -28,9 +28,12 @@ The picture libraries have two halves. The **records** (names, descriptions, lic
 }
 ```
 
-## Setting it up, after the owner's yes
+## How it is set up
 
-1. Create the bucket and connect `media.opf.gallery` to it. Leave `r2.dev` access off.
-2. Allow `GET` and `HEAD` from any origin (CORS).
-3. Upload with `Cache-Control: public, max-age=31536000, immutable`, skipping names that exist.
-4. Read every file back and compare its hash with the record before a page or package names it.
+- The bucket has one public address, `media.opf.gallery`, with TLS 1.2 or later. `r2.dev` access is off.
+- `GET` and `HEAD` are allowed from any origin (CORS).
+
+## Adding pictures, after the owner's yes
+
+1. Upload with `Cache-Control: public, max-age=31536000, immutable`, skipping names that exist.
+2. Read every file back and compare its hash with the record before a page or package names it.

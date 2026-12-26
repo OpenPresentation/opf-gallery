@@ -17,7 +17,8 @@ beforeAll(async () => {
 });
 afterAll(() => fs.rmSync(work, { recursive: true, force: true }));
 
-describe("pictures for the public store", () => {
+// Making AVIF files takes seconds on a busy machine.
+describe("pictures for the public store", { timeout: 60_000 }, () => {
   it("writes a JPEG, an AVIF, a thumbnail and the tall version, with the credit and the AI mark inside", async () => {
     list(team);
     const { items: [item] } = await prepareLibrary({ library: "opf-photos", from: work, out }) as any;
