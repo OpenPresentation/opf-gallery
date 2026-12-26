@@ -191,7 +191,7 @@
     "esbuild": "0.28.2",
     "sharp": "0.35.5",
     "tailwindcss": "4.3.4",
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "vitest": "5.0.5",
     "wrangler": "4.157.0"
   },
