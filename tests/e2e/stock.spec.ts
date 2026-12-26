@@ -5,12 +5,12 @@ import { validate } from "@openpresentation/opf";
 test("photos filter, open and download", async ({ page }) => {
   await page.goto("/photos");
   await expect(page.locator("[data-photos-ready]")).toBeVisible();
-  await expect(page.locator("[data-photo]")).toHaveCount(51);
+  await expect(page.locator("[data-photo]")).toHaveCount(79);
   await page.getByLabel("Subject").selectOption("nature");
   await page.getByLabel("Room for a title").check();
   const count = await page.locator("[data-photo]").count();
   expect(count).toBeGreaterThan(0);
-  expect(count).toBeLessThan(51);
+  expect(count).toBeLessThan(79);
   await expect(page.locator("[data-photo-count]")).toHaveText(new RegExp(`^${count} photo`));
   await page.locator("[data-photo] a").first().click();
   await expect(page).toHaveURL(/\/photos\/.+/);

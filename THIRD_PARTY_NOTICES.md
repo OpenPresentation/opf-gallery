@@ -19,7 +19,7 @@ The build materializes the editor's HarfBuzz WebAssembly binaries from the versi
 
 ## Stock photos and graphics
 
-- The photos of `/photos` come from the photo set of OpenPresentation/opf. They are not under this project's MIT license: each is dedicated to the public domain with CC0 1.0 or is a work of the United States federal government. `data/photos.json` records the author, source page, license evidence and edits of each one. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [Photo records](data/photos.json)
+- The photos of `/photos` come from the photo set of OpenPresentation/opf and from Wikimedia Commons. They are not under this project's MIT license: each is dedicated to the public domain with CC0 1.0 or is a work of the United States federal government. `data/photos.json` records the author, source page, license evidence and edits of each one. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [Photo records](data/photos.json)
 - The SVG graphics and backgrounds are original drawings of this project, dedicated to CC0 1.0. [Drawing source](scripts/stock-artwork.mjs)
 
 ## Site assets and runtime

@@ -1,4 +1,5 @@
-// Prepare the stock photos of /photos from the photo set of OpenPresentation/opf (packages/photos).
+// Add photos to /photos from a folder with a photos.manifest.json and its JPEG files, laid out as packages/photos of
+// OpenPresentation/opf. A photo with a known id is replaced, a new one goes to the front, and every other photo stays.
 //
 //   node scripts/build-stock-photos.mjs --from ../opf/packages/photos
 //
@@ -14,7 +15,7 @@ import { writeStockEntries } from "./stock-media.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const at = process.argv.indexOf("--from");
-if (at < 0 || !process.argv[at + 1]) throw new Error("Usage: node scripts/build-stock-photos.mjs --from <packages/photos of OpenPresentation/opf>");
+if (at < 0 || !process.argv[at + 1]) throw new Error("Usage: node scripts/build-stock-photos.mjs --from <folder with photos.manifest.json>");
 const from = path.resolve(process.argv[at + 1]);
 const outDir = path.join(root, "public/media/photos");
 const digest = (bytes) => createHash("sha256").update(bytes).digest("hex");
@@ -29,9 +30,15 @@ const LEFT_OUT = new Set([
 ]);
 
 const source = JSON.parse(await fs.readFile(path.join(from, "photos.manifest.json"), "utf8"));
-await fs.rm(outDir, { recursive: true, force: true });
+const photos = source.photos.filter((photo) => !LEFT_OUT.has(photo.id));
+const added = new Set(photos.map((photo) => photo.id));
+const dataPath = path.join(root, "data/photos.json");
+const current = JSON.parse(await fs.readFile(dataPath, "utf8")).items;
+const kept = current.filter((item) => !added.has(item.id));
+const keptKeys = new Set(kept.flatMap((item) => Object.values(item.files).map((file) => file.key)));
 await fs.mkdir(outDir, { recursive: true });
-const entries = [];
+for (const name of await fs.readdir(outDir)) if (!keptKeys.has(`photos/${name}`)) await fs.rm(path.join(outDir, name));
+const entries = JSON.parse(await fs.readFile(path.join(root, "media/stock.json"), "utf8")).filter((entry) => keptKeys.has(entry.key));
 const items = [];
 
 async function prepare(photo, at) {
@@ -58,11 +65,15 @@ async function prepare(photo, at) {
 }
 
 // AVIF encoding is slow, so several photos are prepared at a time.
-const queue = [...source.photos.filter((photo) => !LEFT_OUT.has(photo.id)).entries()];
+const queue = [...photos.entries()];
 await Promise.all(Array.from({ length: availableParallelism() }, async () => {
   for (let next = queue.shift(); next; next = queue.shift()) await prepare(next[1], next[0]);
 }));
 
 await writeStockEntries("photos", entries);
-await fs.writeFile(path.join(root, "data/photos.json"), `${JSON.stringify({ category: "photos", source: "packages/photos of OpenPresentation/opf", items }, null, 2)}\n`);
-console.log(`Prepared ${items.length} photos in ${entries.length} files.`);
+// A replaced photo keeps its place.
+const replaced = new Map(items.map((item) => [item.id, item]));
+const known = new Set(current.map((item) => item.id));
+const all = [...items.filter((item) => !known.has(item.id)), ...current.map((item) => replaced.get(item.id) ?? item)];
+await fs.writeFile(dataPath, `${JSON.stringify({ category: "photos", items: all }, null, 2)}\n`);
+console.log(`Prepared ${items.length} photos; the gallery has ${all.length} in ${entries.length} files.`);
