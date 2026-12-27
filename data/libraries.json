@@ -4,7 +4,7 @@
       "slug": "maps",
       "name": "Maps",
       "noun": "map",
-      "description": "Free maps for slides: the world, the continents, countries, US states and US counties as SVG in one color.",
+      "description": "Free maps for slides: the world, the continents, countries, their states and provinces, and US counties as SVG in one color.",
       "intro": "Free maps for slides, in any color you pick. Free to use. A link to opf.gallery is appreciated.",
       "libraries": [
         "opf-maps"
@@ -18,7 +18,8 @@
       "intro": "Country flags for slides, round or rectangular.",
       "libraries": [
         "circle-flags",
-        "flag-icons"
+        "flag-icons",
+        "flagpack"
       ]
     },
     {
@@ -29,7 +30,8 @@
       "intro": "Company and product logos for slides, in full color or one color.",
       "libraries": [
         "svg-logos",
-        "simple-icons"
+        "simple-icons",
+        "devicon"
       ]
     },
     {
@@ -47,10 +49,13 @@
       "slug": "stickers",
       "name": "Stickers",
       "noun": "sticker",
-      "description": "Free flat color stickers for slides as SVG: objects, animals, food, places and faces.",
+      "description": "Free color stickers for slides: objects, animals, food, places, faces and weather, flat or 3D.",
       "intro": "Small color pictures to mark a point or lighten a slide.",
       "libraries": [
-        "fluent-emoji"
+        "fluent-emoji",
+        "fluent-emoji-3d",
+        "noto-emoji",
+        "meteocons"
       ]
     }
   ],
@@ -58,7 +63,7 @@
     {
       "id": "opf-maps",
       "name": "OPF Maps",
-      "count": 275,
+      "count": 467,
       "summary": "Our own maps, drawn from Natural Earth and US Census data.",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -67,7 +72,7 @@
       "version": "1",
       "recolor": "#2f5d8c",
       "credit": "Map: opf.gallery (https://opf.gallery/maps)",
-      "note": "Borders show who controls an area, as Natural Earth draws it, and countries disagree about some of them. A border on a map is not a legal statement. Europe's map leaves out most of Russia, and very small islands have no outline of their own."
+      "note": "Borders show who controls an area, as Natural Earth draws it. Countries disagree about some of them, so a map where that shows has a menu with the borders as 31 countries see them. Gray land is land that a view leaves open. A border on a map is not a legal statement. Country maps leave out far-off islands, Europe's map leaves out most of Russia, very small islands have no outline of their own, and regions can lag behind recent reforms."
     },
     {
       "id": "circle-flags",
@@ -94,6 +99,18 @@
       "version": "1.2.18"
     },
     {
+      "id": "flagpack",
+      "name": "Flagpack",
+      "count": 250,
+      "summary": "Simple rectangular country flags that stay clear at a small size.",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Yummygum/flagpack-core/blob/main/LICENSE",
+      "author": "Yummygum",
+      "source": "https://flagpack.xyz",
+      "package": "@iconify-json/flagpack",
+      "version": "1.2.10"
+    },
+    {
       "id": "svg-logos",
       "name": "SVG Logos",
       "count": 1997,
@@ -118,6 +135,19 @@
       "package": "simple-icons",
       "trademarks": true,
       "version": "16.31.0"
+    },
+    {
+      "id": "devicon",
+      "name": "Devicon",
+      "count": 745,
+      "summary": "Logos of programming languages, databases and developer tools.",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/devicons/devicon/blob/master/LICENSE",
+      "author": "konpa and contributors",
+      "source": "https://devicon.dev",
+      "package": "@iconify-json/devicon",
+      "trademarks": true,
+      "version": "1.2.95"
     },
     {
       "id": "open-peeps",
@@ -152,6 +182,46 @@
       "source": "https://github.com/microsoft/fluentui-emoji",
       "package": "@iconify-json/fluent-emoji-flat",
       "version": "1.2.6"
+    },
+    {
+      "id": "fluent-emoji-3d",
+      "name": "Fluent Emoji 3D",
+      "count": 1562,
+      "summary": "The 3D emoji by Microsoft, soft and rounded.",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+      "author": "Microsoft",
+      "source": "https://github.com/microsoft/fluentui-emoji",
+      "package": "@lobehub/fluent-emoji-3d",
+      "format": "webp",
+      "version": "1.1.0",
+      "note": "These are 256-pixel pictures, not drawings, so keep them under about 2.5 inches wide on a slide."
+    },
+    {
+      "id": "noto-emoji",
+      "name": "Noto Emoji",
+      "count": 1679,
+      "summary": "Google's emoji, as seen on Android phones.",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/googlefonts/noto-emoji/blob/main/LICENSE",
+      "author": "Google",
+      "source": "https://github.com/googlefonts/noto-emoji",
+      "package": "@iconify-json/noto",
+      "version": "1.2.10"
+    },
+    {
+      "id": "meteocons",
+      "name": "Meteocons",
+      "count": 519,
+      "summary": "Weather in color: sun, clouds, rain, snow, wind and the moon.",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/basmilius/meteocons/blob/main/LICENSE",
+      "author": "Bas Milius",
+      "source": "https://meteocons.com",
+      "package": "@meteocons/svg-static",
+      "grayTile": true,
+      "version": "0.1.0",
+      "note": "The clouds are pale and some signs are dark, so these look best on a colored slide."
     }
   ],
   "officialLogos": [
