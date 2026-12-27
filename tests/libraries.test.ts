@@ -18,7 +18,7 @@ describe("picture libraries", () => {
     expect(pictureGalleries.flatMap((gallery) => gallery.libraries).sort()).toEqual(pictureLibraries.map(({ id }) => id).sort());
     for (const library of pictureLibraries) {
       expect(["Apache-2.0", "CC0-1.0", "MIT"], library.id).toContain(library.license);
-      expect(items(library.id), library.id).toHaveLength(library.count);
+      expect(items(library.id).filter(({ of }) => !of), library.id).toHaveLength(library.count);
     }
   });
 
@@ -42,6 +42,25 @@ describe("picture libraries", () => {
     expect(items("opf-maps").filter(({ group }) => group === "US states")).toHaveLength(51);
     expect(read(picturePath("opf-maps", "us-states")).match(/<path id=/g)).toHaveLength(51);
     expect(read(picturePath("opf-maps", "world"))).toContain("https://opf.gallery/maps");
+  });
+
+  it("draws the regions of countries, and the borders as other countries see them", () => {
+    const maps = items("opf-maps");
+    const areas = (id: string) => new Set([...read(picturePath("opf-maps", id)).matchAll(/<path id="([^"]+)"/g)].map(([, area]) => area));
+    expect(areas("germany-regions").size).toBe(16);
+    expect(areas("italy-regions").size).toBe(20);
+    expect([...areas("united-kingdom-regions")].sort()).toEqual(["england", "northern-ireland", "scotland", "wales"]);
+    const crimea = "autonomous-republic-of-crimea";
+    expect(areas("ukraine-regions")).not.toContain(crimea);
+    expect(areas("ukraine-regions-view-ukr")).toContain(crimea);
+    expect(areas("russia-regions")).toContain(crimea);
+    expect(areas("russia-regions-view-usa")).not.toContain(crimea);
+    expect(areas("world-countries-view-chn")).not.toContain("taiwan");
+    expect(areas("world-countries-view-usa")).toContain("taiwan");
+    expect(areas("africa-view-usa")).toContain("western-sahara");
+    expect(areas("africa-view-usa")).not.toContain("somaliland");
+    for (const { id, of, view } of maps) if (of && (!view || !maps.some((map) => map.id === of && !map.of))) throw new Error(id);
+    expect(maps.filter(({ of }) => of === "world-countries")).toHaveLength(31);
   });
 
   it("leaves out logos their owners or licenses keep back, language flags and skin-tone copies", () => {

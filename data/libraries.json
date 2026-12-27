@@ -4,7 +4,7 @@
       "slug": "maps",
       "name": "Maps",
       "noun": "map",
-      "description": "Free maps for slides: the world, the continents, countries, US states and US counties as SVG in one color.",
+      "description": "Free maps for slides: the world, the continents, countries, their states and provinces, and US counties as SVG in one color.",
       "intro": "Free maps for slides, in any color you pick. Free to use. A link to opf.gallery is appreciated.",
       "libraries": [
         "opf-maps"
@@ -63,7 +63,7 @@
     {
       "id": "opf-maps",
       "name": "OPF Maps",
-      "count": 275,
+      "count": 467,
       "summary": "Our own maps, drawn from Natural Earth and US Census data.",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -72,7 +72,7 @@
       "version": "1",
       "recolor": "#2f5d8c",
       "credit": "Map: opf.gallery (https://opf.gallery/maps)",
-      "note": "Borders show who controls an area, as Natural Earth draws it, and countries disagree about some of them. A border on a map is not a legal statement. Europe's map leaves out most of Russia, and very small islands have no outline of their own."
+      "note": "Borders show who controls an area, as Natural Earth draws it. Countries disagree about some of them, so a map where that shows has a menu with the borders as 31 countries see them. Gray land is land that a view leaves open. A border on a map is not a legal statement. Country maps leave out far-off islands, Europe's map leaves out most of Russia, very small islands have no outline of their own, and regions can lag behind recent reforms."
     },
     {
       "id": "circle-flags",

@@ -17,7 +17,9 @@ export interface PictureLibrary {
   note?: string;
 }
 export interface PictureGallery { slug: string; name: string; noun: string; description: string; intro: string; libraries: string[] }
-export interface LibraryPicture { id: string; name: string; group?: string; tags?: string[]; width: number; height: number; bytes: number }
+export interface LibraryPicture { id: string; name: string; group?: string; tags?: string[]; width: number; height: number; bytes: number;
+  /** A map as the country `view` sees it: another version of the picture `of`. */
+  of?: string; view?: string }
 
 export const pictureLibraries = data.libraries as PictureLibrary[];
 export const pictureGalleries = data.galleries as PictureGallery[];

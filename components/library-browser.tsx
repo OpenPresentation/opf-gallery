@@ -39,20 +39,21 @@ async function downloadPng(path: string, name: string) {
   link.click();
 }
 
-function PictureDialog({ picture, library, origin, snippet, source, nameToken, gallery, onClose }: {
-  picture: PictureTile; library: PictureLibrary; origin: string; snippet: string; source: string; nameToken: string; gallery: string; onClose: () => void;
+function PictureDialog({ picture, library, origin, snippet, source, nameToken, gallery, versions, onVersion, onClose }: {
+  versions: PictureTile[]; onVersion: (picture: PictureTile) => void; picture: PictureTile; library: PictureLibrary; origin: string; snippet: string; source: string; nameToken: string; gallery: string; onClose: () => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [color, setColor] = useState(library.recolor ?? "");
-  const [svg, setSvg] = useState<string | null>(null);
+  const [drawing, setDrawing] = useState<{ path: string; svg: string } | null>(null);
   const path = picturePath(library.id, picture.id);
   useEffect(() => { dialog.current?.showModal(); }, []);
   useEffect(() => {
     if (!library.recolor) return;
     let current = true;
-    fetch(path).then((response) => (response.ok ? response.text() : null)).then((text) => { if (current) setSvg(text); }).catch(() => {});
+    fetch(path).then((response) => (response.ok ? response.text() : null)).then((svg) => { if (current && svg) setDrawing({ path, svg }); }).catch(() => {});
     return () => { current = false; };
   }, [library.recolor, path]);
+  const svg = drawing?.path === path ? drawing.svg : null;
   const recolored = library.recolor && svg && color !== library.recolor ? svgSource(svg.replaceAll(library.recolor, color)) : null;
   const shown = recolored ?? path;
   const escaped = (value: string) => JSON.stringify(value).slice(1, -1);
@@ -76,6 +77,16 @@ function PictureDialog({ picture, library, origin, snippet, source, nameToken, g
             <label className="flex items-center gap-3 text-sm">
               Color
               <input type="color" value={color} onChange={(event) => setColor(event.target.value)} data-picture-color className="h-11 w-14 cursor-pointer rounded-md border border-border bg-background p-1" />
+            </label>
+          ) : null}
+          {versions.length > 1 ? (
+            <label className="flex w-full flex-wrap items-center gap-3 text-sm">
+              Borders as seen by
+              <select value={picture.id} data-picture-view onChange={(event) => onVersion(versions.find(({ id }) => id === event.target.value)!)}
+                className="h-11 rounded-md border border-border bg-background px-3 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                {versions.map(({ id, view }) => <option key={id} value={id}>{view ?? "Who controls each area (default)"}</option>)}
+              </select>
+              <span className="text-muted-foreground">Countries not listed see it the same way or have no such map.</span>
             </label>
           ) : null}
           {library.format ? (
@@ -143,8 +154,9 @@ export function LibraryBrowser({ gallery, noun, libraries, initial, origin, snip
   const all = pictures ?? initial;
   const onGray = useMemo(() => new Set(libraries.filter((library) => library.grayTile).map(({ id }) => id)), [libraries]);
   const terms = useMemo(() => query.toLowerCase().trim().split(/\s+/).filter(Boolean), [query]);
+  const versionsOf = useMemo(() => Map.groupBy(all, (picture) => `${picture.library}/${picture.of ?? picture.id}`), [all]);
   const groups = useMemo(() => [...new Set(all.flatMap((picture) => picture.group ?? []))], [all]);
-  const results = useMemo(() => all.filter((picture) => (!only || picture.library === only) && (!group || picture.group === group) && matches(terms, picture)), [all, only, group, terms]);
+  const results = useMemo(() => all.filter((picture) => !picture.of && (!only || picture.library === only) && (!group || picture.group === group) && matches(terms, picture)), [all, only, group, terms]);
   const plural = results.length === 1 ? noun : `${noun}s`;
   const field = "h-11 rounded-md border border-border bg-background px-3 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent";
   return (
@@ -195,7 +207,7 @@ export function LibraryBrowser({ gallery, noun, libraries, initial, origin, snip
         </button>
       ) : null}
       {open ? (
-        <PictureDialog key={`${open.library}/${open.id}`} picture={open} library={libraries.find(({ id }) => id === open.library)!} origin={origin} snippet={snippet} source={source} nameToken={nameToken} gallery={gallery} onClose={() => show(null)} />
+        <PictureDialog key={`${open.library}/${open.of ?? open.id}`} picture={open} versions={versionsOf.get(`${open.library}/${open.of ?? open.id}`) ?? []} onVersion={show} library={libraries.find(({ id }) => id === open.library)!} origin={origin} snippet={snippet} source={source} nameToken={nameToken} gallery={gallery} onClose={() => show(null)} />
       ) : null}
     </div>
   );

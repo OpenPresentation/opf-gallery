@@ -146,10 +146,12 @@ for (const library of data.libraries) {
   }
   const sorted = library.id === "opf-maps" ? items : items.sort((a, b) => a.name.localeCompare(b.name, "en"));
   const list = sorted.map(({ svg, file, ...item }) => ({ ...item, bytes: file ? fs.statSync(file).size : Buffer.byteLength(svg) }));
+  // The other versions of a picture (a map as another country sees it) are not pictures of their own.
+  const own = list.filter((item) => !item.of).length;
   if (write) {
-    library.count = list.length;
+    library.count = own;
     if (library.package) library.version = JSON.parse(fs.readFileSync(path.join(root, "node_modules", library.package, "package.json"), "utf8")).version;
-  } else if (library.count !== list.length) throw new Error(`${library.id}: ${list.length} pictures, data/libraries.json says ${library.count}. Run with --counts and check what changed.`);
+  } else if (library.count !== own) throw new Error(`${library.id}: ${own} pictures, data/libraries.json says ${library.count}. Run with --counts and check what changed.`);
   const { id, name, license, licenseUrl, author, source, version } = library;
   fs.writeFileSync(path.join(dir, "index.json"), `${JSON.stringify({ id, name, license, licenseUrl, author, source, version, items: list })}\n`);
   total += list.length;

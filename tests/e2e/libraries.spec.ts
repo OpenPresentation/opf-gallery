@@ -40,6 +40,19 @@ test("a map takes the picked color in its download", async ({ page }) => {
   expect(svg).not.toContain("#2f5d8c");
 });
 
+test("a map switches to the borders another country sees", async ({ page }) => {
+  await page.goto("/maps#opf-maps/india");
+  const dialog = page.locator("[data-picture-dialog]");
+  await dialog.locator("[data-picture-view]").selectOption({ label: "Pakistan" });
+  await expect(page).toHaveURL(/#opf-maps\/india-view-pak$/);
+  await expect(dialog.getByRole("heading")).toHaveText("India, as seen by Pakistan");
+  await expect(dialog.locator("img")).toHaveAttribute("src", /india-view-pak\.svg$/);
+  await dialog.getByRole("button", { name: "Close" }).click();
+  await page.locator("[data-library-search]").fill("india");
+  // India, India with regions and Indiana: the versions are not maps of their own in the list.
+  await expect(page.locator("[data-library-count]")).toHaveText(/^3 maps/);
+});
+
 test("a 3D sticker downloads as a PNG", async ({ page }) => {
   await page.goto("/stickers/fluent-emoji-3d#fluent-emoji-3d/rocket");
   const dialog = page.locator("[data-picture-dialog]");
