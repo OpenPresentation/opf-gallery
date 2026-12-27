@@ -13,14 +13,14 @@
   },
   "backgrounds": {
     "soft-light": "soft-folds",
-    "night-glow": "soft-folds-dark",
+    "night-glow": "soft-folds",
     "low-waves": "low-folds",
-    "far-hills": "low-folds-dark",
+    "far-hills": "low-folds",
     "dot-fade": "dot-rise",
-    "blueprint": "rising-lines-dark",
+    "blueprint": "rising-lines",
     "slant-lines": "rising-lines",
-    "contour-map": "large-line-peak-dark",
+    "contour-map": "large-line-peak",
     "big-arcs": "large-disc-globe",
-    "orbit": "large-line-globe-dark"
+    "orbit": "large-line-globe"
   }
 }

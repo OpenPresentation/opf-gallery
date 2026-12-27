@@ -1,4 +1,5 @@
-// The small graphics: corners, dividers, frames and forms, each drawn once in sheets, once in lines and once in dots.
+// The small graphics: corners, dividers, frames and forms, each drawn once in sheets, once in lines and once in dots,
+// for light and for dark slides.
 import * as forms from "./stock-forms.mjs";
 import { along, between, curve, pen, polygon, range } from "./stock-draw.mjs";
 import { RISE } from "./stock-surfaces.mjs";
@@ -8,9 +9,9 @@ const madeOf = { sheet: "thin sheets", line: "fine lines", dot: "small dots" };
 /** One drawing for each mark. `text` gets the words for the mark. */
 function family({ id, name, kind = "form", width = 800, height = 800, sheet = "Disc", text, tags, draw, size }) {
   return MARKS.map(([mark, word]) => {
-    const p = pen({ width, height }), first = mark === "sheet" ? sheet : word;
-    draw(p, mark);
-    return { id: `${first.toLowerCase()}-${id}`, name: `${first} ${name}`, kind, description: text(madeOf[mark]), tags: [`${mark}s`, ...tags], width, height, body: p.done(size) };
+    const first = mark === "sheet" ? sheet : word;
+    const body = (dark) => { const p = pen({ width, height, dark }); draw(p, mark); return p.done(size); };
+    return { id: `${first.toLowerCase()}-${id}`, name: `${first} ${name}`, kind, description: text(madeOf[mark]), tags: [`${mark}s`, ...tags], width, height, body };
   });
 }
 const form = (id, name, draw, text, tags, { sheet, cy = 400, scale = 350 } = {}) => family({ id, name, sheet, text, tags, draw: (p, mark) => draw(p, mark, 400, cy, scale) });

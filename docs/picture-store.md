@@ -9,7 +9,7 @@ The picture libraries have two halves. The **records** (names, descriptions, lic
 | Example | `https://media.opf.gallery/opf-photos/team-walking.3f9a1c0be274.jpg` |
 
 - **Libraries:** `opf-photos`, `opf-graphics`, `opf-backgrounds` and `opf-maps`. An outside library uses its own name.
-- **Files of one picture share one hash.** A photo, background or map scene has `.jpg` (what PowerPoint reads), `.avif` (web pages) and `-640.avif` (thumbnail). A graphic with a transparent ground has `.png` in place of `.jpg`. A drawing has `.svg` and a 2,000 px `.png`, because our web export cannot turn an SVG into a picture.
+- **Files of one picture share one hash.** A photo, background or map scene has `.jpg` (what PowerPoint reads), `.avif` (web pages) and `-640.avif` (thumbnail). A graphic with a transparent ground has `.png` in place of `.jpg`. A drawing has `.svg` and a 2,000 px `.png`, for light slides and as `<id>-dark` for dark ones, because our web export cannot turn an SVG into a picture.
 - **A file never changes.** Its name holds the start of its hash, so it is cached for a year. A better picture gets a new name, and the old file stays for the decks that use it.
 - **Limits:** 8 MB a file, the largest that the web export reads. Pictures are at most 2,560 px long.
 - **Access:** anyone may read over https from any site; only the owner's upload may write. The bucket's own `r2.dev` address stays off.

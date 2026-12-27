@@ -47,8 +47,9 @@ describe("pictures for the public store", { timeout: 60_000 }, () => {
     await expect(prepareLibrary({ library: "opf-graphics", from: work, out })).rejects.toThrow("already has this id");
   });
 
-  it("puts a 2,000 px PNG beside each drawing's SVG", async () => {
+  it("puts a 2,000 px PNG beside each drawing's SVG, for light and for dark slides", async () => {
     const [{ items: [item] }] = await prepareDrawn({ out, only: ["disc-peak"] }) as any;
+    expect(item.dark.files.svg.key).toMatch(/^opf-graphics\/disc-peak-dark\./);
     expect(item.files.png.key).toBe(item.files.svg.key.replace(".svg", ".png"));
     expect((await sharp(path.join(out, item.files.png.key)).metadata()).width).toBe(2000);
   });

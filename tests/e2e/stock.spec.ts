@@ -28,15 +28,17 @@ test("a graphic takes the picked color scheme in its preview, download and OPF",
   await page.goto("/graphics/disc-peak");
   await expect(page.locator("[data-graphics-ready]")).toBeVisible();
   await page.locator("[data-artwork-scheme]").selectOption("cool-horizon");
+  await page.getByText("Dark 1", { exact: true }).click();
   const download = page.waitForEvent("download");
   await page.locator("[data-graphic-download]").click();
   const file = await download;
-  expect(file.suggestedFilename()).toBe("disc-peak-cool-horizon.svg");
+  expect(file.suggestedFilename()).toBe("disc-peak-cool-horizon-dark1.svg");
   const svg = await readFile(await file.path(), "utf8");
   expect(svg).toContain("#36567E");
   await page.getByRole("button", { name: "Copy OPF config snippet to clipboard" }).click();
   const deck = JSON.parse(await page.evaluate(() => navigator.clipboard.readText()));
   expect(validate(deck).valid).toBe(true);
+  expect(deck.design).toMatchObject({ colorScheme: "cool-horizon", variant: "dark1" });
   expect(Buffer.from(deck.assets["disc-peak"].src.split(",")[1], "base64").toString()).toBe(svg);
 });
 
@@ -48,9 +50,11 @@ test("graphics and backgrounds can be searched, and a graphic gives its credit l
   await expect(page.locator('[data-graphic="disc-hourglass"]')).toBeVisible();
   await expect(page.locator('[data-graphic="disc-peak"]')).toHaveCount(0);
   await page.goto("/backgrounds");
-  await page.locator("[data-graphic-ground]").scrollIntoViewIfNeeded();
+  await page.locator("[data-artwork-ground]").scrollIntoViewIfNeeded();
   await expect(page.locator("[data-graphics-ready]")).toBeVisible();
-  await page.locator("[data-graphic-ground]").selectOption("dark");
+  const picture = page.locator('[data-graphic="wave-lines"] img'), light = await picture.getAttribute("src");
+  await page.getByText("Dark 2", { exact: true }).click();
+  await expect(picture).not.toHaveAttribute("src", light!);
   await expect(page.locator("[data-graphic-count]")).toHaveText("24 backgrounds");
   await page.goto("/graphics/disc-hourglass");
   await expect(page.locator("[data-graphics-ready]")).toBeVisible();
@@ -75,7 +79,7 @@ test("the page of a replaced drawing leads to the new one", async ({ request }) 
 
 test("stock pages fit a phone", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  for (const path of ["/photos", "/photos/sea-and-sky", "/graphics", "/graphics/disc-peak", "/backgrounds/soft-folds-dark", "/backgrounds"]) {
+  for (const path of ["/photos", "/photos/sea-and-sky", "/graphics", "/graphics/disc-peak", "/backgrounds/soft-folds", "/backgrounds"]) {
     await page.goto(path);
     expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(390);
   }

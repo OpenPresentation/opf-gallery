@@ -1,4 +1,5 @@
-// The ready-made backgrounds, each for light and for dark slides. The form comes in from the right or from below, because the
+// The ready-made backgrounds. Each is drawn for light and for dark slides (lib/artwork-colors.mjs puts it on one of the deck's four
+// background colors). The form comes in from the right or from below, because the
 // title and the text stand on the left.
 import * as forms from "./stock-forms.mjs";
 import { low, rise } from "./stock-surfaces.mjs";
@@ -17,13 +18,13 @@ const SETS = [
   { names: ["Large disc peak", "Large line peak", "Large dot peak"], draw: form(forms.cone, 1270, 730, 640, 1.5), text: (m) => `A large peak of ${m} at the lower right.`, tags: ["peak", "goal", "record"] },
 ];
 
-export const backgrounds = SETS.flatMap(({ names, draw, text, tags }) => ["sheet", "line", "dot"].flatMap((mark, at) => ["light", "dark"].map((appearance) => {
-  const dark = appearance === "dark", p = pen({ dark });
-  if (dark) p.glow();
-  draw(p, mark);
-  return {
-    id: `${names[at].toLowerCase().replaceAll(" ", "-")}${dark ? "-dark" : ""}`, name: `${names[at]}${dark ? ", dark" : ""}`, kind: "background", appearance,
-    description: `${text(madeOf[mark])} For ${appearance} slides.`, tags: [`${mark}s`, ...tags], width: W, height: H,
-    body: `<rect width="${W}" height="${H}" fill="${dark ? "{dark2}" : "{light1}"}"/>${p.done(names[at].startsWith("Dot ") ? 9 : 12.5)}`,
-  };
+export const backgrounds = SETS.flatMap(({ names, draw, text, tags }) => ["sheet", "line", "dot"].map((mark, at) => ({
+  id: names[at].toLowerCase().replaceAll(" ", "-"), name: names[at], kind: "background",
+  description: text(madeOf[mark]), tags: [`${mark}s`, ...tags], width: W, height: H,
+  body: (dark) => {
+    const p = pen({ dark });
+    if (dark) p.glow();
+    draw(p, mark);
+    return `<rect width="${W}" height="${H}" fill="${dark ? "{dark2}" : "{light1}"}"/>${p.done(names[at].startsWith("Dot ") ? 9 : 12.5)}`;
+  },
 })));

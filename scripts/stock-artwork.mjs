@@ -4,7 +4,8 @@ import { backgrounds } from "./stock-backgrounds.mjs";
 import { graphics } from "./stock-graphics.mjs";
 import { artworkCredit } from "../lib/stock-credit.mjs";
 
-/** Every drawing with its complete SVG text; colors are still tokens. */
-export const artwork = [...graphics, ...backgrounds].map(({ body, ...item }) => ({
-  ...item, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${item.width} ${item.height}" width="${item.width}" height="${item.height}"><metadata>${artworkCredit(item)} Free to use, CC0 1.0.</metadata>${body}</svg>`,
-}));
+/** Every drawing as SVG text, for light slides (`svg`) and for dark ones (`darkSvg`); colors are still tokens. */
+export const artwork = [...graphics, ...backgrounds].map(({ body, ...item }) => {
+  const text = (dark) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${item.width} ${item.height}" width="${item.width}" height="${item.height}"><metadata>${artworkCredit(item)} Free to use, CC0 1.0.</metadata>${body(dark)}</svg>`;
+  return { ...item, svg: text(false), darkSvg: text(true) };
+});

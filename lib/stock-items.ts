@@ -14,10 +14,12 @@ export interface StockPhoto {
 }
 export interface StockGraphic {
   id: string; name: string; kind: string; description: string; tags: string[];
-  width: number; height: number; appearance?: "dark" | "light";
-  license: string; file: StockFile;
+  width: number; height: number;
+  license: string; file: StockFile; darkFile: StockFile;
   /** The drawing with color tokens ("{accent1}"); lib/artwork-colors.mjs puts the colors in. */
   svg: string;
+  /** The same drawing for dark slides. */
+  darkSvg: string;
 }
 
 export const stockPhotos = photosData.items as StockPhoto[];
@@ -41,4 +43,12 @@ export function photoLibrary({ license, licenseBasis }: Pick<StockPhoto, "licens
 }
 
 export const photoUseLabels: Record<string, string> = { "full-bleed": "Full slide", half: "Half slide", band: "Wide band", tile: "Small tile" };
+/** The copied deck of a graphic (lib/stock.ts) with the drawing and the picked colors in it. */
+export function fillGraphicSnippet(snippet: string, { source, colorScheme, variant }: { source: string; colorScheme: string; variant: string }): string {
+  const deck = JSON.parse(snippet) as { design?: object; assets: Record<string, { src: string }> };
+  const [asset] = Object.values(deck.assets);
+  asset!.src = source;
+  deck.design = { ...deck.design, colorScheme, variant };
+  return JSON.stringify(deck, null, 2);
+}
 export const graphicKindLabels: Record<string, string> = { form: "Forms", corner: "Corners", divider: "Dividers", frame: "Frames", background: "Backgrounds" };

@@ -30,7 +30,7 @@ export const referenceDimensions = [
   },
   {
     slug: "graphics", name: "Graphics",
-    description: "Free SVG designs and slide backgrounds (CC0). In `svg`, a color is a token such as {accent1}: replace it with that color of the deck's color scheme. An item of kind `background` has its page under /backgrounds.",
+    description: "Free SVG designs and slide backgrounds (CC0). `svg` is drawn for light slides and `darkSvg` for dark ones. In both, a color is a token such as {accent1}: replace it with that color of the deck's color scheme. The first shape of a background holds the slide's background color. An item of kind `background` has its page under /backgrounds.",
     pagePath: "/graphics", apiPath: "/api/graphics.json",
     opfSchemaName: "image", opfSchemaUrl: `${OPF_SCHEMA_URL}#/$defs/ImagePayload`,
     category: "graphics", items: stockGraphics,

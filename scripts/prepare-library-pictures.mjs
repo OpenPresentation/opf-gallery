@@ -117,7 +117,7 @@ export async function prepareLibrary({ library, from, out }) {
   return finish(out, library, items);
 }
 
-/** The drawings as SVG, each with a 2,000 px PNG beside it for tools that cannot read SVG, such as our web export. */
+/** The drawings as SVG, each for light and for dark slides and with a 2,000 px PNG beside it for tools that cannot read SVG, such as our web export. */
 export async function prepareDrawn({ out, only }) {
   const data = path.resolve(import.meta.dirname, "../data/color-schemes.json");
   const scheme = JSON.parse(await fs.readFile(data, "utf8")).items.find(({ id }) => id === "studio");
@@ -125,12 +125,15 @@ export async function prepareDrawn({ out, only }) {
   for (const library of ["opf-graphics", "opf-backgrounds"]) {
     await fs.mkdir(path.join(out, library), { recursive: true });
     const mine = artwork.filter(({ id, kind }) => (library === "opf-backgrounds") === (kind === "background") && (!only || only.includes(id)));
-    const items = await eachInParallel(mine, async ({ id, name, description: alt, kind: group, tags, width, height, svg }) => {
-      const colored = colorArtwork(svg, scheme);
-      const png = new Resvg(colored, { fitTo: width >= height ? { mode: "width", value: 2000 } : { mode: "height", value: 2000 } }).render().asPng();
+    const items = await eachInParallel(mine, async ({ id, name, description: alt, kind: group, tags, width, height, svg, darkSvg }) => {
       const about = { name, library: LIBRARIES[library].name, url: `https://opf.gallery/${LIBRARIES[library].page}/${id}`, ai: false };
-      const files = { svg: Buffer.from(colored), png: await sharp(png).png({ compressionLevel: 9 }).withXmp(xmp(about)).toBuffer() };
-      return { id, name, alt, group, tags, license: "CC0-1.0", madeWithAI: false, width, height, files: await write(out, library, `${id}.${digest(files.svg).slice(0, 12)}`, files) };
+      const store = async (stem, drawing) => {
+        const colored = colorArtwork(drawing, scheme);
+        const png = new Resvg(colored, { fitTo: width >= height ? { mode: "width", value: 2000 } : { mode: "height", value: 2000 } }).render().asPng();
+        const files = { svg: Buffer.from(colored), png: await sharp(png).png({ compressionLevel: 9 }).withXmp(xmp(about)).toBuffer() };
+        return write(out, library, `${stem}.${digest(files.svg).slice(0, 12)}`, files);
+      };
+      return { id, name, alt, group, tags, license: "CC0-1.0", madeWithAI: false, width, height, files: await store(id, svg), dark: { files: await store(`${id}-dark`, darkSvg) } };
     });
     results.push(await finish(out, library, items));
   }
@@ -149,7 +152,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   if (!out || (!process.argv.includes("--drawn") && !(option("library") && option("from")))) throw new Error("Usage: --library <id> --from <folder> --out <folder>, or --drawn --out <folder>");
   const records = process.argv.includes("--drawn") ? await prepareDrawn({ out }) : [await prepareLibrary({ library: option("library"), from: option("from"), out })];
   for (const { library, items } of records) {
-    const bytes = items.flatMap((item) => [item, item.tall ?? { files: {} }]).flatMap(({ files }) => Object.values(files)).reduce((sum, file) => sum + file.bytes, 0);
+    const bytes = items.flatMap((item) => [item, item.tall ?? { files: {} }, item.dark ?? { files: {} }]).flatMap(({ files }) => Object.values(files)).reduce((sum, file) => sum + file.bytes, 0);
     console.log(`${library}: ${items.length} pictures, ${(bytes / 1024 / 1024).toFixed(1)} MB in ${path.join(out, library)}`);
   }
 }
