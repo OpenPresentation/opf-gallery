@@ -1,663 +1,651 @@
 [
   {
-    "key": "graphics/arch-frame.409624cfc8f0.svg",
+    "key": "graphics/disc-dome.c1935a433446.svg",
     "contentType": "image/svg+xml",
-    "bytes": 750,
-    "sha256": "409624cfc8f0d902966d20cb22f0fe8f4df276b7b685f738616d1706e92eafc8"
+    "bytes": 8705,
+    "sha256": "c1935a433446753e56682ae4ef36c6c64ef4295f1814371e4f26aa066127fb2e"
   },
   {
-    "key": "graphics/aurora.722b43bbb29a.svg",
+    "key": "graphics/disc-drum.eef60ae77199.svg",
     "contentType": "image/svg+xml",
-    "bytes": 7651,
-    "sha256": "722b43bbb29a54c1a53e4ceb9181be33780da3bd7fed53d21742fb90cf08ff87"
+    "bytes": 3522,
+    "sha256": "eef60ae7719994792c1caf7171e1b19a409f85715099b2747e283abc617bc421"
   },
   {
-    "key": "graphics/big-arcs.b7d76d9683d7.svg",
+    "key": "graphics/disc-funnel.591c5ee01655.svg",
     "contentType": "image/svg+xml",
-    "bytes": 474,
-    "sha256": "b7d76d9683d7e609d9c0ede2b67c7844207f605442519aed499f2f80c7ddae95"
+    "bytes": 11279,
+    "sha256": "591c5ee01655f8f514dcad918524f3e3dd664630caf86eca4c18a137dc2870d4"
   },
   {
-    "key": "graphics/blueprint.2d57efd4043c.svg",
+    "key": "graphics/disc-globe-corner.a0759c0e24a4.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1239,
-    "sha256": "2d57efd4043c58fff3bc73a8e0ce8e77a756785e820117755d3cd0b0f9401e89"
+    "bytes": 8824,
+    "sha256": "a0759c0e24a45e8a7f28af8277f6ef2bbdb39c41dbc17b5e413abc103a49174c"
   },
   {
-    "key": "graphics/bold-arrow.be74f15b207e.svg",
+    "key": "graphics/disc-globe.693faa0b5572.svg",
     "contentType": "image/svg+xml",
-    "bytes": 464,
-    "sha256": "be74f15b207e68a074597b8eb718262c045be7a286c2575e5cfb2fd574308cce"
+    "bytes": 8704,
+    "sha256": "693faa0b557201dd589ae555effd62c1c6d23e3f14145aa9c7f782cdc2d7025b"
   },
   {
-    "key": "graphics/bottom-bands.2c6b81ce0acf.svg",
+    "key": "graphics/disc-horizon-dark.e32e77050c5f.svg",
     "contentType": "image/svg+xml",
-    "bytes": 521,
-    "sha256": "2c6b81ce0acf7e7d27f290edd4a008e7c6730cbce1a0c00b4d13f47d154ac233"
+    "bytes": 13684,
+    "sha256": "e32e77050c5f3a7360f63b63ccec4fa1d01eb478a0fbda6243676efd99133cf4"
   },
   {
-    "key": "graphics/bracket-frame.62cf7e2cd5e0.svg",
+    "key": "graphics/disc-horizon.ad6c0c934e01.svg",
     "contentType": "image/svg+xml",
-    "bytes": 484,
-    "sha256": "62cf7e2cd5e0954822e1004edba1ef330b575ac0f452dd1595740c49e83d076f"
+    "bytes": 7568,
+    "sha256": "ad6c0c934e015c869917129648ec9f72766fc0e8fd4723195563c83df8c10bec"
   },
   {
-    "key": "graphics/browser-window.4cdae0688b06.svg",
+    "key": "graphics/disc-hourglass.f23b3a5b37ef.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1217,
-    "sha256": "4cdae0688b0601a023a44e183d2eb25f9c074e98a3d2fd7e49f396bce2da60c9"
+    "bytes": 15323,
+    "sha256": "f23b3a5b37ef884782c997bf07ba4997a2efd99ecc804d340fed1f802723a8bd"
   },
   {
-    "key": "graphics/chevron-divider.cbf5c8f87fca.svg",
+    "key": "graphics/disc-peak.0100962f2337.svg",
     "contentType": "image/svg+xml",
-    "bytes": 3005,
-    "sha256": "cbf5c8f87fcaabec274e1990df15d6ea30b30910669046d1d52e93c573253da3"
+    "bytes": 4108,
+    "sha256": "0100962f2337a305ca919b70aaada2ed672f4cf9589d8ba5145db92fdedc0f3c"
   },
   {
-    "key": "graphics/circuit-lines.538a98b30510.svg",
+    "key": "graphics/disc-ring.40c4002f3c3a.svg",
     "contentType": "image/svg+xml",
-    "bytes": 2992,
-    "sha256": "538a98b3051024580239f81d8b9ffe69902cd1c65d9a2e5704e1bb1b5ce93e53"
+    "bytes": 6632,
+    "sha256": "40c4002f3c3a06c97721082e8b97de82345217bc624e2b10b04502213671f9b3"
   },
   {
-    "key": "graphics/color-blocks.90507ec692de.svg",
+    "key": "graphics/disc-ripple.ab409352fae3.svg",
     "contentType": "image/svg+xml",
-    "bytes": 911,
-    "sha256": "90507ec692def0d47b4a0c219833c46568a68305e116ec6f5d0971244ed96408"
+    "bytes": 4055,
+    "sha256": "ab409352fae34101d79f61a538e4e151c9d23890a5618d0747c3865c37a6ae1c"
   },
   {
-    "key": "graphics/color-mesh.17620fac3d3b.svg",
+    "key": "graphics/dot-beam-divider.a4cad7a41b04.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1105,
-    "sha256": "17620fac3d3b7b5f28e688cb27e82c4cd24278f2e05bbea22c3c6553ca80fd79"
+    "bytes": 5791,
+    "sha256": "a4cad7a41b040bf92a15646526a74b31a2aff05fff9f5e151257152939fda640"
   },
   {
-    "key": "graphics/compass.f5b969af6709.svg",
+    "key": "graphics/dot-billow.39a4c11b4504.svg",
     "contentType": "image/svg+xml",
-    "bytes": 3483,
-    "sha256": "f5b969af67096f16050d247ea1ea2412454fadb64e57d78f606041d231094f9a"
+    "bytes": 9867,
+    "sha256": "39a4c11b4504ce7cddad5743504b6e7aef865095cba6191bf008783539d307d1"
   },
   {
-    "key": "graphics/confetti.59be0e477a3b.svg",
+    "key": "graphics/dot-dome.b6a30169c42e.svg",
     "contentType": "image/svg+xml",
-    "bytes": 7730,
-    "sha256": "59be0e477a3bc034b9e1f8ebf7d5dd22686d70b09daa61219a8aea993af5e80b"
+    "bytes": 6454,
+    "sha256": "b6a30169c42e3cd563b0434596802730851b4e0cc68ee89123ff101d05cb31fc"
   },
   {
-    "key": "graphics/connected-points.45d73cf9a6c6.svg",
+    "key": "graphics/dot-drum.df839f56900e.svg",
     "contentType": "image/svg+xml",
-    "bytes": 4125,
-    "sha256": "45d73cf9a6c6dc5525d7b0626e9614b86f5a415faa3ee0ecb29dd83ff10696bb"
+    "bytes": 7045,
+    "sha256": "df839f56900e8e41f1cbea884c999260ef1aaa237ac45a6f43f926ac515362c7"
   },
   {
-    "key": "graphics/contour-map.5b7000cf0803.svg",
+    "key": "graphics/dot-fold-corner.4c9bd4aaf7f6.svg",
     "contentType": "image/svg+xml",
-    "bytes": 6915,
-    "sha256": "5b7000cf0803cb6e2e6d694b2c7d277c7bd1a1ef8db879414167d43cb9154fd3"
+    "bytes": 15500,
+    "sha256": "4c9bd4aaf7f6c6c5446a91a5e47e448e7b9cf2f62f8492a210b3c5c431d3bf32"
   },
   {
-    "key": "graphics/corner-dots.315b57178c75.svg",
+    "key": "graphics/dot-frame.4efb174181de.svg",
     "contentType": "image/svg+xml",
-    "bytes": 4793,
-    "sha256": "315b57178c75cb068ba07f5c0efae2609b4cb4a61e2dacabbbcfae96fde46479"
+    "bytes": 11969,
+    "sha256": "4efb174181de670d172c3d070aa6544bfb62d262bb46407d636818b0f4af5f0b"
   },
   {
-    "key": "graphics/corner-leaves.058f32ab43b0.svg",
+    "key": "graphics/dot-funnel.467e27bdae41.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1461,
-    "sha256": "058f32ab43b077e439908655bb035fa3d660dc5802df6a2f70387391856d63da"
+    "bytes": 5347,
+    "sha256": "467e27bdae4183b4f9ca05474723392b6f71946855189192f9de0a39e223eec9"
   },
   {
-    "key": "graphics/corner-ribbons.c0112d828e3a.svg",
+    "key": "graphics/dot-globe-corner.57aad311290a.svg",
     "contentType": "image/svg+xml",
-    "bytes": 840,
-    "sha256": "c0112d828e3aefd8c6753ea17c32e9910ff6f761962feb49b5f84a31cfecfdde"
+    "bytes": 16740,
+    "sha256": "57aad311290a58adb4731976c57fb6d5dc3b1239ce6b0cc4916dafe140288d83"
   },
   {
-    "key": "graphics/corner-rings.b880d28904fe.svg",
+    "key": "graphics/dot-globe.9f35c1398d2c.svg",
     "contentType": "image/svg+xml",
-    "bytes": 528,
-    "sha256": "b880d28904fe70227d6c9cd86592be22507e8246dd17c5bf9ae32835be2685ab"
+    "bytes": 9914,
+    "sha256": "9f35c1398d2cb12352116c7569a222b95eeea80da67795506061ac409034abc3"
   },
   {
-    "key": "graphics/corner-steps.186aaeebca63.svg",
+    "key": "graphics/dot-horizon-dark.579346eb9a9f.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1777,
-    "sha256": "186aaeebca638660b677507981248fcc9eab171398f10f84d072069675907cfe"
+    "bytes": 33346,
+    "sha256": "579346eb9a9f1a58b66443b59e0fd49704584a8cdc48954fc8a46a29c6da93ff"
   },
   {
-    "key": "graphics/corner-stripes.29fb2fbb8a16.svg",
+    "key": "graphics/dot-horizon.f36d7445d6eb.svg",
     "contentType": "image/svg+xml",
-    "bytes": 553,
-    "sha256": "29fb2fbb8a16a03eb7bbf26fbdcad5fbe3603fe798e9f953f54570b8e44f68c3"
+    "bytes": 32869,
+    "sha256": "f36d7445d6eb4b3f1f7895ba2619dd1332c32020e6ed10991c0403994dd79804"
   },
   {
-    "key": "graphics/corner-sun.d70cfd8afa9b.svg",
+    "key": "graphics/dot-hourglass.bd319d544c00.svg",
     "contentType": "image/svg+xml",
-    "bytes": 819,
-    "sha256": "d70cfd8afa9b86888bb4253de29057ed750b1ceca471fc19669162aa4fa40d83"
+    "bytes": 5746,
+    "sha256": "bd319d544c0019bcda06902209e52114e122823af5dfc48505057ba8f2150490"
   },
   {
-    "key": "graphics/corner-tiles.0bd403807cb1.svg",
+    "key": "graphics/dot-layers-corner.5187732ea55b.svg",
     "contentType": "image/svg+xml",
-    "bytes": 952,
-    "sha256": "0bd403807cb1cb9bb33876f9b2cf8f9c9f083ceefbda8a5f3213283d10bc8f1a"
+    "bytes": 14886,
+    "sha256": "5187732ea55b6a47d8e6f9277c7509571e97887be55248aad571819da5df5185"
   },
   {
-    "key": "graphics/corner-triangles.6ee50bff6f83.svg",
+    "key": "graphics/dot-layers.d153f908ff71.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1130,
-    "sha256": "6ee50bff6f83ae3f57b44bd877e460c13864f8abec755e37b8c3c98c4f3f8964"
+    "bytes": 7491,
+    "sha256": "d153f908ff710a3ccceadd47f0ab050eed426283c6fa5b845f29887ddd229c7e"
   },
   {
-    "key": "graphics/corner-wave.e0efaa3b0b4b.svg",
+    "key": "graphics/dot-peak.a47c730bffed.svg",
     "contentType": "image/svg+xml",
-    "bytes": 497,
-    "sha256": "e0efaa3b0b4b5d3964e4ebb1818713118d4738b8be1f6f5e5b61dc434fe93d5b"
+    "bytes": 6723,
+    "sha256": "a47c730bffed094ac64ae3da75cb306a458fdc8d8472823bf402a92a641ebd5b"
   },
   {
-    "key": "graphics/curved-arrow.b7ccb52ee5ba.svg",
+    "key": "graphics/dot-pyramid.2a9a4028f4e3.svg",
     "contentType": "image/svg+xml",
-    "bytes": 475,
-    "sha256": "b7ccb52ee5ba938096b109b51c9cfd0e4b6c01ea9e6048c2b8cb99a5a4bcc3c1"
+    "bytes": 8108,
+    "sha256": "2a9a4028f4e3768245eb0433b92ef195febd22ee639993bf464954f08430d5a7"
   },
   {
-    "key": "graphics/cut-layers.037a570a8a73.svg",
+    "key": "graphics/dot-ridge.83a437417535.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1821,
-    "sha256": "037a570a8a738b5829e0cda74e2a3b72ab026d0cc643f18aec6c82287f2d5659"
+    "bytes": 9879,
+    "sha256": "83a4374175356064794040ddf4c688b7e17a8071934929b70c6afcdfe651d954"
   },
   {
-    "key": "graphics/cycle-arrows.eefe0d798b31.svg",
+    "key": "graphics/dot-ring.3625df6beda1.svg",
     "contentType": "image/svg+xml",
-    "bytes": 682,
-    "sha256": "eefe0d798b3125ee811d8cc8af5280f8e18139675c3bad55d87913817d7b1676"
+    "bytes": 8858,
+    "sha256": "3625df6beda110fae0901a39cf14b6dc3ff3fea00b99acaebbdd7ad6cf81f0fa"
   },
   {
-    "key": "graphics/dash-divider.6e997f0c1489.svg",
+    "key": "graphics/dot-ripple.4310096ec02c.svg",
     "contentType": "image/svg+xml",
-    "bytes": 890,
-    "sha256": "6e997f0c1489a5aeaafa330bdc3affb4dba6b95cd3c8a93c9439e924e040b9b8"
+    "bytes": 9855,
+    "sha256": "4310096ec02cd6efcf4c753b48c4a9a60e0600f1987d6635812496a2325f55ee"
   },
   {
-    "key": "graphics/deep-waves.dd3fe609f146.svg",
+    "key": "graphics/dot-rise-dark.393e710dc629.svg",
     "contentType": "image/svg+xml",
-    "bytes": 2256,
-    "sha256": "dd3fe609f1468086cd17d84eea7b307058e0d9dd5f7da9cdabf0a923c142641b"
+    "bytes": 21187,
+    "sha256": "393e710dc629757582cf0967e187a43b8966347a9f7addb9b0d984d1f17b7939"
   },
   {
-    "key": "graphics/diamond-divider.60eb2079e1ee.svg",
+    "key": "graphics/dot-rise.0acea9e03b21.svg",
     "contentType": "image/svg+xml",
-    "bytes": 508,
-    "sha256": "60eb2079e1ee35c6ee2f0bc663de297c41c14a4f6a2148aa29f7678a794011e6"
+    "bytes": 20711,
+    "sha256": "0acea9e03b21be1d0d1be3e3553a03fc2cee6aceac1a7ca0ff16a1f5746cfae7"
   },
   {
-    "key": "graphics/document-stack.7a599691204d.svg",
+    "key": "graphics/dot-steps.8ac3008183d3.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1277,
-    "sha256": "7a599691204d03251ec674e248ce45b636f29198fe41e4c59dc31e86870fb644"
+    "bytes": 13361,
+    "sha256": "8ac3008183d3966528cd44036bb8f05b5877e3c72bbf88c580389bd23d2abcbe"
   },
   {
-    "key": "graphics/dot-burst.2887c87583c4.svg",
+    "key": "graphics/dot-tide-dark.34a27933b3a6.svg",
     "contentType": "image/svg+xml",
-    "bytes": 7104,
-    "sha256": "2887c87583c420498b568b572f46cd326bca0e6b780b797f78067f218183c303"
+    "bytes": 26482,
+    "sha256": "34a27933b3a6e741ae9d38b3500b2142268e958d3e2da63894abf696d994bc07"
   },
   {
-    "key": "graphics/dot-divider.11cbf0db9315.svg",
+    "key": "graphics/dot-tide.1fe765657109.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1434,
-    "sha256": "11cbf0db9315fbf359ca0846ac97719e74f60254805318710ce1883981c5521a"
+    "bytes": 26005,
+    "sha256": "1fe7656571091c3663881520d627526d22befdb83e89ddcef3640915be8aa97b"
   },
   {
-    "key": "graphics/dot-fade.fb7888965d13.svg",
+    "key": "graphics/dot-twist.86ddda833877.svg",
     "contentType": "image/svg+xml",
-    "bytes": 4622,
-    "sha256": "fb7888965d13b32fdcc8fc7d8407aafeb82a67d4bb6da9a7958b57aabe825453"
+    "bytes": 5905,
+    "sha256": "86ddda833877286b647b0799b448168e4d63fead5c2a89e31b2c88bf6079f90c"
   },
   {
-    "key": "graphics/evening-city.73343077f147.svg",
+    "key": "graphics/dot-wave-divider.7740c058dad6.svg",
     "contentType": "image/svg+xml",
-    "bytes": 3050,
-    "sha256": "73343077f147b7911d0f37650cccf3f5c8d3763bd30de3544749122f8e69db64"
+    "bytes": 7274,
+    "sha256": "7740c058dad6f9f76b8f75ecd352776d390c288de1e8e78bca1a2dcf26b5825b"
   },
   {
-    "key": "graphics/facets.2c6c2eaacfed.svg",
+    "key": "graphics/glass-layers-corner.427f6b5d4eda.svg",
     "contentType": "image/svg+xml",
-    "bytes": 3401,
-    "sha256": "2c6c2eaacfedcb18d2946565595452cf28acce338f3d2328a38cb85cd98bb59b"
+    "bytes": 2730,
+    "sha256": "427f6b5d4eda907cbf32c7812be546892d9573790d589fe8b363ea84fb1db7ef"
   },
   {
-    "key": "graphics/far-hills.b42946e0c7f5.svg",
+    "key": "graphics/glass-layers.f1b56b7bd57c.svg",
     "contentType": "image/svg+xml",
-    "bytes": 2767,
-    "sha256": "b42946e0c7f5a0554c1717773c1c8db39bf38158f6998af40c6640866da80452"
+    "bytes": 2695,
+    "sha256": "f1b56b7bd57c00217dd70eea923ed9d0ae6ef77855f3bcac13579f0d39d1c0c5"
   },
   {
-    "key": "graphics/fern-side.8f58ea397527.svg",
+    "key": "graphics/glass-pyramid.211f373d5594.svg",
     "contentType": "image/svg+xml",
-    "bytes": 6523,
-    "sha256": "8f58ea3975279540e20eda12a0473fb1dbe2588900e2acdf4e597cb68cdf7887"
+    "bytes": 3938,
+    "sha256": "211f373d5594e1a4b1df562bd5525d0fcf547f4707376fa01dd75681b237e097"
   },
   {
-    "key": "graphics/funnel.03843f81c0a3.svg",
+    "key": "graphics/glass-steps.92111a0fa036.svg",
     "contentType": "image/svg+xml",
-    "bytes": 727,
-    "sha256": "03843f81c0a3b6c2b025da039fdfdbf53898f48b64fb064078c1345b48c95896"
+    "bytes": 6322,
+    "sha256": "92111a0fa0363f67a1fa8f6bf2650047a75f0708b2c2f67d8e34039b3e8c6fc1"
   },
   {
-    "key": "graphics/growth-bars.5d1dcaaeda00.svg",
+    "key": "graphics/glass-twist.d61c2f23b863.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1150,
-    "sha256": "5d1dcaaeda006d35bef19298da9ac08a273b02fd108806821ce22143ef23d991"
+    "bytes": 7112,
+    "sha256": "d61c2f23b863088a49e73f295855ee8cf5d06b1d9914973b8c672566669278fc"
   },
   {
-    "key": "graphics/hand-drawn-ring.00094c7b7995.svg",
+    "key": "graphics/large-disc-globe-dark.b0af117aff18.svg",
     "contentType": "image/svg+xml",
-    "bytes": 567,
-    "sha256": "00094c7b7995466264cd0bda9b13c0858d68507ebd8de0d8c318c6081668a716"
+    "bytes": 15910,
+    "sha256": "b0af117aff18dad9a70350cf74fffba24c125eda07b49085723a24844a630dc9"
   },
   {
-    "key": "graphics/hexagon-glow.c48dfc469f02.svg",
+    "key": "graphics/large-disc-globe.24afc2ffcc32.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1580,
-    "sha256": "c48dfc469f0282698d1e6d3a91020360beccf8df6bd5a60398b39dd303a9f2d6"
+    "bytes": 8823,
+    "sha256": "24afc2ffcc32a702c2bbf491f73a2a4b64a0e96a11ddbd6db73db673a214458f"
   },
   {
-    "key": "graphics/honeycomb.8509687b8f4a.svg",
+    "key": "graphics/large-disc-peak-dark.d059c5bb4492.svg",
     "contentType": "image/svg+xml",
-    "bytes": 8971,
-    "sha256": "8509687b8f4a3ef31c97698c80f1e4e6837584a4921404026d7e128d8785f035"
+    "bytes": 7735,
+    "sha256": "d059c5bb4492da5256dd944f6cd66c86e19e837a344855bff43717211e39539c"
   },
   {
-    "key": "graphics/horizon-grid.f3edaa57c830.svg",
+    "key": "graphics/large-disc-peak.1bc47618aa60.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1542,
-    "sha256": "f3edaa57c830b02918cf88542096d4f00d899906b8b1eeca85905753c329d6a6"
+    "bytes": 4212,
+    "sha256": "1bc47618aa607e537a561bc77f5a7d0919418d259caddd729c30b18b82c42b79"
   },
   {
-    "key": "graphics/hot-air-balloon.c016be52fe7e.svg",
+    "key": "graphics/large-disc-ring-dark.39317bf30188.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1181,
-    "sha256": "c016be52fe7e0e9f148716e193f544fe387dada66f59559190663c210cfd371b"
+    "bytes": 11991,
+    "sha256": "39317bf3018848e2296c26d9bc6bcd0058498380afdeddebcde01c6341b2a79e"
   },
   {
-    "key": "graphics/hub-and-spokes.5774fba4b23d.svg",
+    "key": "graphics/large-disc-ring.e2ac1266942e.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1499,
-    "sha256": "5774fba4b23d0d3449bebfcd62e71b2e84c9f74aa6bc5645d8eaca87c7a550be"
+    "bytes": 6752,
+    "sha256": "e2ac1266942ea83214e2bce89bf8675cc9adad117fcf9ccf9910e5fe98bf444d"
   },
   {
-    "key": "graphics/iceberg.f84352f1fb00.svg",
+    "key": "graphics/large-dot-globe-dark.94a7bf6693d7.svg",
     "contentType": "image/svg+xml",
-    "bytes": 2385,
-    "sha256": "f84352f1fb00fa9b757495eb375c8f281e387fc2b3a2f8c1cf5bb989cba2165f"
+    "bytes": 16069,
+    "sha256": "94a7bf6693d78f0a8e180faa85c2573edbac2e929f2f8a22372357c896db178a"
   },
   {
-    "key": "graphics/inset-frame.f4c393b84cce.svg",
+    "key": "graphics/large-dot-globe.36613dfe9319.svg",
     "contentType": "image/svg+xml",
-    "bytes": 457,
-    "sha256": "f4c393b84cce333ff91bbb707d58292c1312e210dd1e89990da5aab69f6d6dd3"
+    "bytes": 15594,
+    "sha256": "36613dfe9319e6b3b6802b18cf8b6594fbae708dc4314f808d8ec21158dcbbf0"
   },
   {
-    "key": "graphics/laurel-wreath.c3bc60650cc0.svg",
+    "key": "graphics/large-dot-layers-dark.afb2fbcf80d8.svg",
     "contentType": "image/svg+xml",
-    "bytes": 3719,
-    "sha256": "c3bc60650cc0c5b1d761ffb12324ff81a3cf36479135c69e9d78049bca0e16df"
+    "bytes": 11243,
+    "sha256": "afb2fbcf80d8efb97dd031965475d353a2cc9fe0f3442bae3d1b2724959de441"
   },
   {
-    "key": "graphics/leaf-divider.26ad0a1d5c5d.svg",
+    "key": "graphics/large-dot-layers.c51721ffff78.svg",
     "contentType": "image/svg+xml",
-    "bytes": 2913,
-    "sha256": "26ad0a1d5c5d70311010b5dca1dcb10d43d54e5385f5b2f3cce92122435a2066"
+    "bytes": 10768,
+    "sha256": "c51721ffff787fd989c6582ada29aace7197cd8929af9ea512fee81ebbf29114"
   },
   {
-    "key": "graphics/link-divider.fa19652d6d3a.svg",
+    "key": "graphics/large-dot-peak-dark.83400ff2e3e5.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1550,
-    "sha256": "fa19652d6d3a84add7a60455bde3eea31cf8a9e7bb9f7d64fe057b40dc9bb4d6"
+    "bytes": 10769,
+    "sha256": "83400ff2e3e59d301c52c2ac44471081ffbe7bbe3ed6181041119a7f92a32471"
   },
   {
-    "key": "graphics/long-ribbon.948ba7eb45f1.svg",
+    "key": "graphics/large-dot-peak.a43f0382aa71.svg",
     "contentType": "image/svg+xml",
-    "bytes": 666,
-    "sha256": "948ba7eb45f167c01078c3def115587dfe41028a12208d79918c218af13de40b"
+    "bytes": 10294,
+    "sha256": "a43f0382aa715ce6f0b54e7df9981e5908accd102452badcd0067a3b5edd8b93"
   },
   {
-    "key": "graphics/loop-arrow.a87db59d85b5.svg",
+    "key": "graphics/large-dot-ring-dark.a248dffb5005.svg",
     "contentType": "image/svg+xml",
-    "bytes": 567,
-    "sha256": "a87db59d85b58f6e8208c7af274c7e8aa812889a8742f4d7221d1834cec2f4b6"
+    "bytes": 9985,
+    "sha256": "a248dffb500536133efd17aecf376799be7bb518ff76ff14efb1fba588a2a0ef"
   },
   {
-    "key": "graphics/low-dawn.255a9b70bc85.svg",
+    "key": "graphics/large-dot-ring.da253b7a2014.svg",
     "contentType": "image/svg+xml",
-    "bytes": 833,
-    "sha256": "255a9b70bc8529d58a4ba95acca4a72e8f5aa3b8945344da25040aeb2dcca711"
+    "bytes": 9510,
+    "sha256": "da253b7a201410e119fa1dab1d429a2b8484004fb00ef4ce011a6fc3fb2e057c"
   },
   {
-    "key": "graphics/low-waves.8e99f07f6f2e.svg",
+    "key": "graphics/large-dot-steps-dark.c6ffcfab44cb.svg",
     "contentType": "image/svg+xml",
-    "bytes": 2119,
-    "sha256": "8e99f07f6f2e187d22c1b52ad96a42a4e09b7649c1274fc1cf0dd65d95204e2d"
+    "bytes": 15871,
+    "sha256": "c6ffcfab44cbfb339bdce2226839f4e16f7ebc2fc9a8fc63fced384f56685130"
   },
   {
-    "key": "graphics/marker-underline.1c500ad4954f.svg",
+    "key": "graphics/large-dot-steps.59caf3da657b.svg",
     "contentType": "image/svg+xml",
-    "bytes": 460,
-    "sha256": "1c500ad4954f76fe221b9f6262fe6bf3d2032b5a3c117ea0771851c8d563de25"
+    "bytes": 15396,
+    "sha256": "59caf3da657bbdb5e555abdfa2c6fae13e8492e1dd35f667e30c362a9f78531a"
   },
   {
-    "key": "graphics/milestone-path.2f4c8736d4d2.svg",
+    "key": "graphics/large-glass-layers-dark.6c598bf50545.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1102,
-    "sha256": "2f4c8736d4d210a723658461c0149fb2064cca6da397f3e38e6671656bdb5ed0"
+    "bytes": 5253,
+    "sha256": "6c598bf50545136ee5259e32043cf8b9711b7532db22944c9c4293237c70dbf6"
   },
   {
-    "key": "graphics/moon-over-water.2a1e1427fa66.svg",
+    "key": "graphics/large-glass-layers.9b49335b3cd0.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1206,
-    "sha256": "2a1e1427fa6684a10f3e5bafe63d2fcb25a9efe211c547dd2208c277b8c3b8db"
+    "bytes": 2794,
+    "sha256": "9b49335b3cd0126785c54ef10370becfcd225e643b22874cd563431bb290cbce"
   },
   {
-    "key": "graphics/night-chevrons.e4ae1966fbd9.svg",
+    "key": "graphics/large-glass-steps-dark.fc384dc43ce6.svg",
     "contentType": "image/svg+xml",
-    "bytes": 736,
-    "sha256": "e4ae1966fbd9e19939ec4a1429dc37ccb1a7b25b46df04522a52fc4205dbca94"
+    "bytes": 11852,
+    "sha256": "fc384dc43ce6c16e4df8d53ab75d9dc265b19feb5331aec280ebb092ff26bfaf"
   },
   {
-    "key": "graphics/night-glow.8234413fc977.svg",
+    "key": "graphics/large-glass-steps.8b849c50297b.svg",
     "contentType": "image/svg+xml",
-    "bytes": 834,
-    "sha256": "8234413fc97702afce1c09f1662e18b94820adbb8bdbee0a478704cdbdf0581b"
+    "bytes": 6473,
+    "sha256": "8b849c50297b1ecb9060595055756691366322b0eb75e1b9dd37e4a3afffadb8"
   },
   {
-    "key": "graphics/offset-frame.373bf51126e6.svg",
+    "key": "graphics/large-line-globe-dark.a7972101b6fb.svg",
     "contentType": "image/svg+xml",
-    "bytes": 394,
-    "sha256": "373bf51126e69bf853d8dfcf1a0892f2e6cdeaa0f93ec6ce159b968bae5fb900"
+    "bytes": 3433,
+    "sha256": "a7972101b6fb3e4ce8ec9b88e95e5855c3a779488c047548da7d8765296f6303"
   },
   {
-    "key": "graphics/open-envelope.a55fcca47c9b.svg",
+    "key": "graphics/large-line-globe.6a84e810ff66.svg",
     "contentType": "image/svg+xml",
-    "bytes": 870,
-    "sha256": "a55fcca47c9b98cbe5a2d6e7e8d8a1d417a6302197a4c9405f86ec8d7ea7ab58"
+    "bytes": 2958,
+    "sha256": "6a84e810ff660f05c3419073ec96eae5ef6700b6ce13d687e759545cba49bdd8"
   },
   {
-    "key": "graphics/orbit.aa272d4698be.svg",
+    "key": "graphics/large-line-layers-dark.bb810909a105.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1023,
-    "sha256": "aa272d4698be804e4abbaf6f4e4543268b276fa1ef28129626cc0a18fe47bb0c"
+    "bytes": 3446,
+    "sha256": "bb810909a105ecb97924eee8c2744950010b087006c255cef18138ab6bcb2d4c"
   },
   {
-    "key": "graphics/pinstripes.78e8e9cf6668.svg",
+    "key": "graphics/large-line-layers.1bc2a471fcc1.svg",
     "contentType": "image/svg+xml",
-    "bytes": 2808,
-    "sha256": "78e8e9cf6668cb53936d9587c1dbf6e2e0ff796c0ea24b615f344882453913e4"
+    "bytes": 2971,
+    "sha256": "1bc2a471fcc12bc8746c216a17be24968da24580eed6790f5bade034b4758893"
   },
   {
-    "key": "graphics/planet-edge.7ef30aa108cc.svg",
+    "key": "graphics/large-line-peak-dark.2ce88149c679.svg",
     "contentType": "image/svg+xml",
-    "bytes": 778,
-    "sha256": "7ef30aa108cc5122f9ed3ec576b24dd9f9f29f6d5a2fe2290cd79648c870e9d3"
+    "bytes": 3493,
+    "sha256": "2ce88149c6796e0d913d1158a4c307f90651f962b27453291c2a96c544ffefa7"
   },
   {
-    "key": "graphics/plus-signs.4af65d2ff1be.svg",
+    "key": "graphics/large-line-peak.2463e1d1d48f.svg",
     "contentType": "image/svg+xml",
-    "bytes": 4497,
-    "sha256": "4af65d2ff1bee9a0142629f3b1d5f3d0af5fe3a5b6e5b9111cd0b5412c7fd6bd"
+    "bytes": 3018,
+    "sha256": "2463e1d1d48fc4c955468a8cc7b65e3d23329ce8c545fadeefaafdc4f8239f22"
   },
   {
-    "key": "graphics/pulse-divider.0ea98858119c.svg",
+    "key": "graphics/large-line-ring-dark.824bf7b39fef.svg",
     "contentType": "image/svg+xml",
-    "bytes": 486,
-    "sha256": "0ea98858119c8616718a665d66a6bb0cd56430c8b014825e731f0b706afe3165"
+    "bytes": 3653,
+    "sha256": "824bf7b39fefd1d44c0f6a4147960b6d102ff286b932dda18bce39d678d2b1d3"
   },
   {
-    "key": "graphics/pyramid-layers.9bb562fa0e22.svg",
+    "key": "graphics/large-line-ring.756136a8ad60.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 3178,
+    "sha256": "756136a8ad608932e84c2dcefada24befcbd346cfcf6347bfbfdead635d7d0aa"
+  },
+  {
+    "key": "graphics/large-line-steps-dark.b30091d95ab3.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2793,
+    "sha256": "b30091d95ab386aeef4648651812848a206dce4c1e869f56b5a46cbdba6b9616"
+  },
+  {
+    "key": "graphics/large-line-steps.3ed428ac40e5.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2318,
+    "sha256": "3ed428ac40e547f508431f890a06bae455f9d2f9f02e9470d5a967e1a59034fd"
+  },
+  {
+    "key": "graphics/line-beam-divider.b5c1c567c675.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 6350,
+    "sha256": "b5c1c567c6758f7cd29bc4a0685f8a535ffd6b604a9afbcb6f699e604e6e0d71"
+  },
+  {
+    "key": "graphics/line-billow.90901079bbfc.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 13844,
+    "sha256": "90901079bbfc40a79ef0f9644174b83f927d08e4490a382fef262fc8164ebd42"
+  },
+  {
+    "key": "graphics/line-dome.1ab5e917fe02.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2406,
+    "sha256": "1ab5e917fe024ea5bca4008340e53439d38861af1bf94eadba3d6e3ab9736244"
+  },
+  {
+    "key": "graphics/line-drum.8d264368fa6f.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2302,
+    "sha256": "8d264368fa6feb7ab28d8c4ca4f72fbcd7e65fdb3a120bb46d3dae1fe3e92c7e"
+  },
+  {
+    "key": "graphics/line-fold-corner.4706f9f33677.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 5376,
+    "sha256": "4706f9f3367779d16daa98e1fde0e9f9a532e95fd1ba840b6ae840a51638da1e"
+  },
+  {
+    "key": "graphics/line-frame.63afcbf45756.svg",
     "contentType": "image/svg+xml",
     "bytes": 779,
-    "sha256": "9bb562fa0e228dc1bb6a0b3f850533a3844d65276aa60e575f890b82a5e9286b"
+    "sha256": "63afcbf457569d3791b3efe9b18430be2cc2ff6536cc83c7303fccdf6895a2ba"
   },
   {
-    "key": "graphics/quote-marks.2efc154a62c2.svg",
+    "key": "graphics/line-funnel.ca110495b508.svg",
     "contentType": "image/svg+xml",
-    "bytes": 412,
-    "sha256": "2efc154a62c287c4b4e77207280028cdcd49015b1bc4c575769556b735054e52"
+    "bytes": 2848,
+    "sha256": "ca110495b508f46a654d4ae3edb4629cc19dc5ca5fafd6f00ebd4d05ce8dbf97"
   },
   {
-    "key": "graphics/radar.97c3f865a8c0.svg",
+    "key": "graphics/line-globe-corner.0a828fd0ae10.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1488,
-    "sha256": "97c3f865a8c00113522d8889b51c13a51d5fd8a66f3ba0a31cef374fd3516985"
+    "bytes": 2862,
+    "sha256": "0a828fd0ae10efc459beabc84fdbb1abbc5bab04692658975d1d9cf6b3fabfe8"
   },
   {
-    "key": "graphics/ring-chart.7de935a43ae2.svg",
+    "key": "graphics/line-globe.d38440bfdaa1.svg",
     "contentType": "image/svg+xml",
-    "bytes": 614,
-    "sha256": "7de935a43ae2dd4efc8f6de150a68f2560d7e8e6cc892d350216cdf69ef3d729"
+    "bytes": 2790,
+    "sha256": "d38440bfdaa1ac8bd932b8aceae9244df91475b324f41d9e86e0cb43118d7d28"
   },
   {
-    "key": "graphics/ring-frame.d75c73fdf806.svg",
+    "key": "graphics/line-horizon-dark.d8bdc71a1677.svg",
     "contentType": "image/svg+xml",
-    "bytes": 773,
-    "sha256": "d75c73fdf806087b5bff4c7bc5fa34127ee81dce8aecf341ca24a3a06d232675"
+    "bytes": 4077,
+    "sha256": "d8bdc71a1677cbfeada23faf6616f0443a950350b887076ed2560144c4f3c5f1"
   },
   {
-    "key": "graphics/ripples.5a8193794064.svg",
+    "key": "graphics/line-horizon.bd2662b76020.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1291,
-    "sha256": "5a81937940646ecf5b2e361246b9e8b288ca4c7058d346088e8316f4d84be02f"
+    "bytes": 3600,
+    "sha256": "bd2662b76020ab286c8f8476f2290bd6c7c40ae31c8e3bfd2beed688a262710e"
   },
   {
-    "key": "graphics/rising-arrow.4552b8d25481.svg",
+    "key": "graphics/line-hourglass.a6d57f48a12e.svg",
     "contentType": "image/svg+xml",
-    "bytes": 773,
-    "sha256": "4552b8d25481cdf58b3f926e9652213c22eaa8657199ca48565b6291202fa939"
+    "bytes": 3388,
+    "sha256": "a6d57f48a12eb8b852c30740fa5d631ac7b049907f80b08ad263d27d4045b736"
   },
   {
-    "key": "graphics/rising-columns.f6beaaf4fc27.svg",
+    "key": "graphics/line-layers-corner.a8bd654f8701.svg",
     "contentType": "image/svg+xml",
-    "bytes": 961,
-    "sha256": "f6beaaf4fc272a285c108a6261ec9bde260cf5d81a478523dbdea409778bfd99"
+    "bytes": 3297,
+    "sha256": "a8bd654f870103febff0035041882c8433548e9c9f1081d884e530f72451685f"
   },
   {
-    "key": "graphics/rising-sun.e3d889845d19.svg",
+    "key": "graphics/line-layers.0fd6edd2d257.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1405,
-    "sha256": "e3d889845d1984b04afec7d2247483ce31ac218daadbd0ada2b060c8ad6950c0"
+    "bytes": 2357,
+    "sha256": "0fd6edd2d25737198e846bd680b26a924acc63172ebec0daca3f664490affd0b"
   },
   {
-    "key": "graphics/ruler-divider.e9319895174c.svg",
+    "key": "graphics/line-peak.51cdba0887ed.svg",
     "contentType": "image/svg+xml",
-    "bytes": 4598,
-    "sha256": "e9319895174c84751b3f4a2a4af26007cd8b8f6616cd5fa27ddfa16245390772"
+    "bytes": 2804,
+    "sha256": "51cdba0887ed48eb3998895cb62d3c6ab25618c83f525ea29bd4cc895d6dd6e7"
   },
   {
-    "key": "graphics/sailboat.34788402c921.svg",
+    "key": "graphics/line-pyramid.f72da2f2dce3.svg",
     "contentType": "image/svg+xml",
-    "bytes": 2881,
-    "sha256": "34788402c92143809bac085caca7917ae10cd3b802bfd165ebcc629638fce960"
+    "bytes": 2866,
+    "sha256": "f72da2f2dce3469e2240528a1c328aa6a63b18ff22cdee4f3378f19b9a1a2198"
   },
   {
-    "key": "graphics/scattered-shapes.65bca872c09f.svg",
+    "key": "graphics/line-ridge.a71647d1af7c.svg",
     "contentType": "image/svg+xml",
-    "bytes": 2567,
-    "sha256": "65bca872c09f54d8e77f3135d02c67fd101583e22d64c5f47a05a47b0056f4b3"
+    "bytes": 13756,
+    "sha256": "a71647d1af7c1cdc5b123bb61b32004b237687b6bd465c14bb1423ecee6512ec"
   },
   {
-    "key": "graphics/seal.e5cf3a9af837.svg",
+    "key": "graphics/line-ring.30ad10d2bb63.svg",
     "contentType": "image/svg+xml",
-    "bytes": 3597,
-    "sha256": "e5cf3a9af837bb64e677474e949bb62cc99ff085213423d49f84f749e387c13d"
+    "bytes": 3058,
+    "sha256": "30ad10d2bb6310a7298bd013973308c3d7b32b940f271696b3a0409c99e2932d"
   },
   {
-    "key": "graphics/sharp-peaks.4e889cd0c27f.svg",
+    "key": "graphics/line-ripple.37c94a42b7e6.svg",
     "contentType": "image/svg+xml",
-    "bytes": 730,
-    "sha256": "4e889cd0c27f6e37ada2d1ba2a84d0904b7037ce736d2870ab615282891854d1"
+    "bytes": 13814,
+    "sha256": "37c94a42b7e6bb81762b795f6da1cb2d467a4dc0321cb27ab7be1a5e4d28f68c"
   },
   {
-    "key": "graphics/side-glow.87a734b28936.svg",
+    "key": "graphics/line-steps.290491424a39.svg",
     "contentType": "image/svg+xml",
-    "bytes": 836,
-    "sha256": "87a734b2893624977b95caf39c3f054840467a59a2e8ba5c7e2a367eaa6b9df1"
+    "bytes": 1916,
+    "sha256": "290491424a3919710f56dfcc66e57320b65b05ca133ba8756883834b5071e7b5"
   },
   {
-    "key": "graphics/side-panel.7e076249925d.svg",
+    "key": "graphics/line-twist.f7a74196cf21.svg",
     "contentType": "image/svg+xml",
-    "bytes": 475,
-    "sha256": "7e076249925d22a5973f7114efbaa00a98b247bfb747a28aaae6d4c958fdf39a"
+    "bytes": 5075,
+    "sha256": "f7a74196cf211051554a729f2b56fc4714ca774ccb437256d868b1f7af45fb77"
   },
   {
-    "key": "graphics/skyline.c5108e0fdc9b.svg",
+    "key": "graphics/line-wave-divider.2412d7afcb14.svg",
     "contentType": "image/svg+xml",
-    "bytes": 5086,
-    "sha256": "c5108e0fdc9b23dc0f46de7b813f7c10829f8c30bd9a001d99fe50206707e60f"
+    "bytes": 13007,
+    "sha256": "2412d7afcb148e4cd284c1e7d88d89b541ba20794279423fca112abecafcd9a1"
   },
   {
-    "key": "graphics/slant-beams.33622b6901c8.svg",
+    "key": "graphics/low-folds-dark.4c76ff5be493.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1431,
-    "sha256": "33622b6901c8c7a8626959b4c137121fa8d261ca039a5825334816661e6b670e"
+    "bytes": 6477,
+    "sha256": "4c76ff5be493710d200a5251d262045a11928122bc94e3184f23940b8da50006"
   },
   {
-    "key": "graphics/slant-lines.a436196d4fd6.svg",
+    "key": "graphics/low-folds.5e7178fb5bd5.svg",
     "contentType": "image/svg+xml",
-    "bytes": 2311,
-    "sha256": "a436196d4fd6509416a765e166bd3e472801e33b28ac3214a350403470a209cf"
+    "bytes": 3612,
+    "sha256": "5e7178fb5bd5d02ba6b382aa9f8f5c68da2aa8c4fc8245bcdf50a48e3f5f042a"
   },
   {
-    "key": "graphics/slant-split.70ced0c2c0b6.svg",
+    "key": "graphics/rising-lines-dark.d96931023ce9.svg",
     "contentType": "image/svg+xml",
-    "bytes": 465,
-    "sha256": "70ced0c2c0b63b9ee81a37d843fa12ff5d52e1b5c0b9f1167f7232b3d2575cd7"
+    "bytes": 6538,
+    "sha256": "d96931023ce93c48dccb62cae762b334dbf532a415b80f09b33ee290db517411"
   },
   {
-    "key": "graphics/small-stars.6c72ab0a8e4c.svg",
+    "key": "graphics/rising-lines.683b2420bb1e.svg",
     "contentType": "image/svg+xml",
-    "bytes": 9352,
-    "sha256": "6c72ab0a8e4cc31a9e31784ff0663b4955dfe95a830a9235190534415c8ca7db"
+    "bytes": 6062,
+    "sha256": "683b2420bb1e84eddd4e65a703e92416e25943010f7d7a2d3751e2702e54aa81"
   },
   {
-    "key": "graphics/soft-circles.490e7f180926.svg",
+    "key": "graphics/sheet-beam-divider.c5f1f25f9804.svg",
     "contentType": "image/svg+xml",
-    "bytes": 541,
-    "sha256": "490e7f1809266571ac4f9a173a6f8a0dc7d3af5b2c3e8c7b1388e8d3089bcf83"
+    "bytes": 8508,
+    "sha256": "c5f1f25f9804a8c7a4a84e9f070663b4fa6a2b10a1a53e5dd96fa97d875efb47"
   },
   {
-    "key": "graphics/soft-light.ff87f2ceb32c.svg",
+    "key": "graphics/sheet-billow.cd4120f89ef3.svg",
     "contentType": "image/svg+xml",
-    "bytes": 832,
-    "sha256": "ff87f2ceb32c4b207005a6752e4c548b82723fc387dc3e86d05e056573c7d261"
+    "bytes": 12533,
+    "sha256": "cd4120f89ef39f46660d8ff6e791910cda86c2624a313130f5aa13a264f17397"
   },
   {
-    "key": "graphics/soft-shape.4cf638436fd5.svg",
+    "key": "graphics/sheet-fold-corner.4ef9538e8fde.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1097,
-    "sha256": "4cf638436fd5543c5cd9d9e6c3acd9c13c0205c12b832d397bf29add3950f32b"
+    "bytes": 3689,
+    "sha256": "4ef9538e8fde25f63d4631e40bfc46f3804458bf20e5cb1ff9672e25d756eaeb"
   },
   {
-    "key": "graphics/sound-bars.e65030e38f69.svg",
+    "key": "graphics/sheet-frame.3c353046886b.svg",
     "contentType": "image/svg+xml",
-    "bytes": 2413,
-    "sha256": "e65030e38f691337ce825516c606bbb538308a3ea77930e4bf37f36acf5078c5"
+    "bytes": 2874,
+    "sha256": "3c353046886b84006c6eab4258892d0abbeb99708c01a1f3c532f0c8b91e0e5f"
   },
   {
-    "key": "graphics/sparkles.0d0e0ebd7d91.svg",
+    "key": "graphics/sheet-ridge.521ed52b7afd.svg",
     "contentType": "image/svg+xml",
-    "bytes": 627,
-    "sha256": "0d0e0ebd7d913175ce14c76b7294be38d02320a82e91c372f71cbe15091996c2"
+    "bytes": 11172,
+    "sha256": "521ed52b7afd365daac66c0664195e62210efe8f936175e95f41040e6e914cea"
   },
   {
-    "key": "graphics/spiral-dots.c76831fc3bd4.svg",
+    "key": "graphics/sheet-wave-divider.82284a995291.svg",
     "contentType": "image/svg+xml",
-    "bytes": 12133,
-    "sha256": "c76831fc3bd403924529d0cc97176c14a7f469d02f97e0eb6cd47fc16f8ee52d"
+    "bytes": 11102,
+    "sha256": "82284a9952912beecf9a2149bb977da2802cf987e7c0a9616bd40ca68cf67814"
   },
   {
-    "key": "graphics/split-arrow.63f0d4440849.svg",
+    "key": "graphics/soft-folds-dark.7637e4f4d71a.svg",
     "contentType": "image/svg+xml",
-    "bytes": 590,
-    "sha256": "63f0d444084969fb05a163c91c0b3035a48fffdb6776ae859193165e94fb128f"
+    "bytes": 6492,
+    "sha256": "7637e4f4d71a0e293ef5abd9cf4cb066993f8985dec38eeacf8e2a535ba36363"
   },
   {
-    "key": "graphics/sprout.a975b97511ee.svg",
+    "key": "graphics/soft-folds.ea80172e9766.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1524,
-    "sha256": "a975b97511eef20954ce4cd3aa4237a330c097b603cc0c3cd888aabcea3ee59a"
+    "bytes": 3623,
+    "sha256": "ea80172e9766f56f9a85fb86a957d1b8bd06c5c52b0698dd88ccbbbcaea7a161"
   },
   {
-    "key": "graphics/squared-paper.e98a0b66df38.svg",
+    "key": "graphics/wave-lines-dark.9b0dea4f3b6e.svg",
     "contentType": "image/svg+xml",
-    "bytes": 1306,
-    "sha256": "e98a0b66df385dcb9492dd3f8fac7fd3fb8d4925fbda5a90f8e3a031654618e7"
+    "bytes": 9391,
+    "sha256": "9b0dea4f3b6e5a81d7c08fbabcb0463e37837024cf7978a2602329148f1a9794"
   },
   {
-    "key": "graphics/summit.ded57536cf74.svg",
+    "key": "graphics/wave-lines.ed938a8031ca.svg",
     "contentType": "image/svg+xml",
-    "bytes": 678,
-    "sha256": "ded57536cf747ffc60697296c1ee62bf4557bb9e06ae88281a6b3950ed6f52b1"
-  },
-  {
-    "key": "graphics/sunburst.c011e8eda189.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 2689,
-    "sha256": "c011e8eda18910beb4bf44670127f5f31fdc566b8dd582b3d08fc36df84c982f"
-  },
-  {
-    "key": "graphics/tangle-to-line.715a1b9881de.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 697,
-    "sha256": "715a1b9881de62364f20e81c39e3974071e31e2e21d42faf30dd3ca3395096bf"
-  },
-  {
-    "key": "graphics/team-tree.ee57952ed303.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 978,
-    "sha256": "ee57952ed3036db53ea75b56183ac1601a25e4bca97d280138cc4d4556a836d6"
-  },
-  {
-    "key": "graphics/three-circles.d32b05c6faf8.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 456,
-    "sha256": "d32b05c6faf8ec28ff60501fe2b142059e62b412e89825b696263c2d95a19814"
-  },
-  {
-    "key": "graphics/ticket-frame.b44f02b0644c.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 575,
-    "sha256": "b44f02b0644c3caf18a6103873daf56d872dacfd22625abfe42450daaf865cb9"
-  },
-  {
-    "key": "graphics/tile-mosaic.ecb4532b643e.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 2324,
-    "sha256": "ecb4532b643e5bfc055c82905e872804cf47b16b48c7a66f9d90872009afad3b"
-  },
-  {
-    "key": "graphics/wave-divider.5f2b0125f6ac.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 2860,
-    "sha256": "5f2b0125f6ac71dee98c027a7753873755e93dfa9af15ea69628ccd28cfb6ffb"
-  },
-  {
-    "key": "graphics/wave-lines.c058255a39f2.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 7924,
-    "sha256": "c058255a39f2ded5dd717642053f27ae17ea0a82d9e9173b566bb72eb0de32e7"
-  },
-  {
-    "key": "graphics/wire-globe.b1c904430ef0.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 1835,
-    "sha256": "b1c904430ef086a964e6e469a1057e8035132785d4799ebeba02a35f36933b41"
-  },
-  {
-    "key": "graphics/zigzag-divider.301607c250e7.svg",
-    "contentType": "image/svg+xml",
-    "bytes": 820,
-    "sha256": "301607c250e723426f6964b039ff0cb709dd66cb3dbb34d4f16f22bd3922c18f"
+    "bytes": 8914,
+    "sha256": "ed938a8031ca2698ceb236e280d3a76348b3c25863d3d1e2fd447d7e06c42405"
   },
   {
     "key": "photos/agave-leaves-640.bc4f438c22ef.avif",

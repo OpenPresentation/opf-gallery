@@ -6,6 +6,7 @@ import { Resvg } from "@resvg/resvg-js";
 import { artwork } from "../scripts/stock-artwork.mjs";
 import { ARTWORK_SLOTS, colorArtwork } from "@/lib/artwork-colors.mjs";
 import { getGraphicSnippet, getPhotoSnippet, GRAPHIC_SOURCE } from "@/lib/stock";
+import { graphicRedirects } from "@/lib/graphic-redirects";
 import { backgroundItems } from "@/lib/reference-data";
 import { buildSearchIndex } from "@/lib/search-index";
 import sitemapEntries from "@/lib/sitemap";
@@ -49,11 +50,13 @@ describe("stock photos", () => {
 });
 
 describe("stock graphics", () => {
-  it("holds 60 graphics and 50 backgrounds, with room for light and dark slides", () => {
+  it("holds 60 graphics in three marks, and 48 backgrounds that each exist for light and dark slides", () => {
     const grounds = stockGraphics.filter((graphic) => graphic.kind === "background");
     expect(new Set(stockGraphics.map((graphic) => graphic.id)).size).toBe(stockGraphics.length);
-    expect([stockGraphics.length - grounds.length, grounds.length]).toEqual([60, 50]);
-    expect(grounds.filter((graphic) => graphic.appearance === "dark")).toHaveLength(25);
+    expect([stockGraphics.length - grounds.length, grounds.length]).toEqual([60, 48]);
+    const ids = new Set(grounds.map((graphic) => graphic.id));
+    for (const { id, appearance } of grounds) expect(ids, id).toContain(appearance === "dark" ? id.replace(/-dark$/, "") : `${id}-dark`);
+    for (const mark of ["sheets", "lines", "dots"]) expect(stockGraphics.filter((graphic) => graphic.tags.includes(mark))).toHaveLength(36);
     for (const { kind, name, description, tags } of stockGraphics) {
       expect(graphicKindLabels[kind], name).toBeTruthy();
       expect(description, name).toMatch(/\.$/);
@@ -79,6 +82,19 @@ describe("stock graphics", () => {
     expect(() => colorArtwork("{accent1}", { accent1: '"/><script>' })).toThrow();
   });
 
+  it("draws in the deck's main color only", () => {
+    for (const { id, svg } of stockGraphics) for (const [, slot] of svg.matchAll(/\{(\w+)\}/g)) expect(["accent1", "light1", "dark2"], id).toContain(slot);
+  });
+
+  it("leads the page of every replaced drawing to a page that exists", () => {
+    const pages = new Set(["/graphics", "/backgrounds", ...stockGraphics.map(graphicPath)]);
+    expect(graphicRedirects()).toHaveLength(19);
+    for (const { source, destination } of graphicRedirects()) {
+      expect(pages, source).not.toContain(source);
+      expect(pages, source).toContain(destination);
+    }
+  });
+
   it("copies a valid deck", () => {
     for (const graphic of stockGraphics) {
       const result = validate(portable(graphic));
@@ -101,7 +117,7 @@ describe("stock graphics", () => {
   });
 
   it("exports a design and a background to PowerPoint with the picture inside", async () => {
-    for (const id of ["summit", "night-glow"]) {
+    for (const id of ["glass-steps", "dot-tide-dark"]) {
       const problems: string[] = [];
       const file = await toPptx(portable(stockGraphics.find((graphic) => graphic.id === id)!), {
         onDiagnostic: (item: { code: string }) => problems.push(item.code),

@@ -41,4 +41,4 @@ export function photoLibrary({ license, licenseBasis }: Pick<StockPhoto, "licens
 }
 
 export const photoUseLabels: Record<string, string> = { "full-bleed": "Full slide", half: "Half slide", band: "Wide band", tile: "Small tile" };
-export const graphicKindLabels: Record<string, string> = { corner: "Corners", divider: "Dividers", accent: "Accents", picture: "Pictures", arrow: "Arrows", frame: "Frames", background: "Backgrounds" };
+export const graphicKindLabels: Record<string, string> = { form: "Forms", corner: "Corners", divider: "Dividers", frame: "Frames", background: "Backgrounds" };

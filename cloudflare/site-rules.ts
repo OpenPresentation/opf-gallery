@@ -2,6 +2,7 @@
 // redirects that Next.js pages and route handlers performed (the /color-schemes, /typography and /social-platforms
 // aliases and the renamed /api endpoints). cloudflare/worker.ts applies them; tests/worker-routing.test.ts pins them.
 import { chartRedirects } from "../lib/chart-redirects";
+import { graphicRedirects } from "../lib/graphic-redirects";
 import { layoutRedirects } from "../lib/layout-redirects";
 import { opfCatalogHeaders, opfCatalogRedirects } from "../lib/opf-catalog-routes";
 import { indexRedirects, type HeaderRule, type RedirectRule } from "./next-rules";
@@ -16,6 +17,8 @@ export const configRedirects: RedirectRule[] = [
   ...chartRedirects(),
   // FA-16: layout pages removed with the deprecated aliases point at their replacement.
   ...layoutRedirects(),
+  // The first drawings point at the ones that replaced them.
+  ...graphicRedirects(),
   ...opfCatalogRedirects(),
 ];
 

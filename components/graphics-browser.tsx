@@ -28,7 +28,7 @@ function SchemePicker({ schemes, value, onChange }: { schemes: ArtworkScheme[]; 
         {schemes.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
       </select>
       <span className="flex gap-1" aria-hidden="true">
-        {["accent1", "accent2", "accent3", "accent4", "dark2", "light2"].map((slot) => (
+        {["accent1", "light1", "dark2"].map((slot) => (
           <span key={slot} className="h-6 w-6 rounded-full border border-border" style={{ backgroundColor: scheme[slot] }} />
         ))}
       </span>
@@ -85,7 +85,7 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
         <label className="relative block w-full sm:w-auto sm:min-w-64 sm:flex-1">
           <span className="sr-only">Search {hasGrounds ? "backgrounds" : "graphics"}</span>
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
-          <input type="search" ref={search} value={query} onChange={(event) => setQuery(event.target.value)} placeholder={hasGrounds ? "Search: waves, city, calm" : "Search: growth, arrow, award"} data-graphic-search
+          <input type="search" ref={search} value={query} onChange={(event) => setQuery(event.target.value)} placeholder={hasGrounds ? "Search: waves, globe, calm" : "Search: growth, globe, dots"} data-graphic-search
             className="h-11 w-full rounded-md border border-border bg-background px-3 pl-9 text-sm text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent" />
         </label>
       </div>
