@@ -8,7 +8,7 @@ const madeOf = { sheet: "thin sheets", line: "fine lines", dot: "small dots" };
 /** One drawing for each mark. `text` gets the words for the mark. */
 function family({ id, name, kind = "form", width = 800, height = 800, sheet = "Disc", text, tags, draw, size }) {
   return MARKS.map(([mark, word]) => {
-    const p = pen(), first = mark === "sheet" ? sheet : word;
+    const p = pen({ width, height }), first = mark === "sheet" ? sheet : word;
     draw(p, mark);
     return { id: `${first.toLowerCase()}-${id}`, name: `${first} ${name}`, kind, description: text(madeOf[mark]), tags: [`${mark}s`, ...tags], width, height, body: p.done(size) };
   });
@@ -36,7 +36,7 @@ const corner = RISE.map((points) => points.map(([x, y]) => [(x - 250) * 0.565, y
 const corners = [
   family({ id: "fold-corner", name: "fold corner", kind: "corner", sheet: "Sheet", tags: ["corner", "folds", "lower right"], text: (m) => `Slow folds of ${m} for the lower right corner of a slide.`,
     draw: (p, mark) => {
-      if (mark === "sheet") corner.forEach((points, i) => p.sheet(`${curve(points)}L830 840L${points[0][0].toFixed(1)} 840Z`, 0.04 + 0.27 * i, [860, 60 + i * 130, 200, 840]));
+      if (mark === "sheet") corner.forEach((points, i) => p.sheet(`${curve(points)}L830 840L${points[0][0].toFixed(1)} 840Z`, 0.04 + 0.27 * i, "right"));
       if (mark === "line") for (const i of range(30)) p.line(curve(between(corner, i / 29)), 0.1 + (0.8 * i) / 29);
       if (mark === "dot") for (const i of range(22)) for (const point of along(between(corner, i / 21), 52)) if (point[0] > 2 && point[0] < 806 && point[1] < 806) p.dot(point, 0.12 + (0.8 * i) / 21);
     } }),
@@ -66,7 +66,7 @@ const inset = (d) => polygon([[d, d], [1200 - d, d], [1200 - d, 675 - d], [d, 67
 const frames = [
   family({ id: "frame", name: "frame", kind: "frame", width: 1200, height: 675, sheet: "Sheet", size: 9, tags: ["frame", "border"], text: (m) => `A border of ${m} with a clear middle, for a quote, a photo or a certificate.`,
     draw: (p, mark) => {
-      if (mark === "sheet") for (const i of range(4)) p.sheet(`${inset(8 + i * 13)}${inset(60)}`, 0.05 + 0.24 * i, [0, 0, 1200, 675], "evenodd");
+      if (mark === "sheet") for (const i of range(4)) p.sheet(`${inset(8 + i * 13)}${inset(60)}`, 0.05 + 0.24 * i, "left", "evenodd");
       if (mark === "line") for (const i of range(7)) p.line(inset(8 + i * 8), 0.12 + 0.14 * i);
       if (mark === "dot") for (const i of range(4)) { const d = 12 + i * 15, [across, down] = [Math.round((1200 - 2 * d) / 15), Math.round((675 - 2 * d) / 15)]; for (const k of range(across + 1)) for (const y of [d, 675 - d]) p.dot([d + (k / across) * (1200 - 2 * d), y], 0.2 + 0.26 * i); for (const k of range(down - 1)) for (const x of [d, 1200 - d]) p.dot([x, d + ((k + 1) / down) * (675 - 2 * d)], 0.2 + 0.26 * i); }
     } }),

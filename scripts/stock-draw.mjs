@@ -1,5 +1,7 @@
 // The drawing kit of the gallery's own graphics and backgrounds. docs/drawing-style.md holds the principles; the code keeps
 // them: three marks (sheet, line, dot), one viewpoint, one color, one scale of tones and one line width.
+import { trimmer } from "./stock-trim.mjs";
+
 export const range = (count) => Array.from({ length: count }, (_, at) => at);
 export const TAU = Math.PI * 2;
 export const W = 1600;
@@ -37,28 +39,33 @@ export function between(curves, t) {
 export const view = (cx, cy, scale) => ([x, y, z = 0]) => [cx + scale * x, cy + scale * (y * 0.5 - z * 0.866)];
 export const nearness = ([, y, z]) => clamp((y * 0.866 + z * 0.5 + 1) / 2);
 
-const box = (d) => {
-  const v = d.match(/-?[\d.]+/g).map(Number), [x, y] = [v.filter((_, i) => i % 2 === 0), v.filter((_, i) => i % 2)];
-  return [Math.min(...x), Math.min(...y), Math.max(...x), Math.max(...y)];
-};
-/** A sheet of paper-thin glass to draw on. `t` is the tone: 0 is the farthest and lightest, 1 the nearest and strongest. */
-export function pen(dark = false) {
+/**
+ * A sheet of paper-thin glass to draw on. `t` is the tone: 0 is the farthest and lightest, 1 the nearest and strongest.
+ *
+ * PowerPoint can turn a picture into shapes, and these rules keep the look: nothing reaches past the drawing's edge, there
+ * is no round gradient, and every gradient runs from corner to corner of its own shape's box. Measured in PowerPoint 16.
+ */
+export function pen({ dark = false, width = W, height = H } = {}) {
   let ids = 0;
-  const ink = dark ? "{light1}" : "{accent1}", sheets = [], tones = { line: new Map(), dot: new Map() };
-  const stops = (color, from, to) => range(5).map((i) => `<stop offset="${i / 4}" stop-color="${color}" stop-opacity="${clamp(from + (to - from) * ease(i / 4)).toFixed(2)}"/>`).join("");
-  const gradient = (id, [x1, y1, x2, y2], color, from, to) => `<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${n(x1)}" y1="${n(y1)}" x2="${n(x2)}" y2="${n(y2)}">${stops(color, from, to)}</linearGradient>`;
+  const ink = dark ? "{light1}" : "{accent1}", sheets = [], tones = { line: new Map(), dot: new Map() }, trim = trimmer(width, height);
+  const share = (value) => String(Math.round(value * 1000) / 1000);
+  const gradient = (id, [x1, y1, x2, y2], color, stops) => `<linearGradient id="${id}" x1="${share(x1)}" y1="${share(y1)}" x2="${share(x2)}" y2="${share(y2)}">${stops.map(([offset, opacity]) => `<stop offset="${share(offset)}" stop-color="${color}" stop-opacity="${clamp(opacity).toFixed(2)}"/>`).join("")}</linearGradient>`;
+  const fade = (from, to) => range(5).map((i) => [i / 4, from + (to - from) * ease(i / 4)]);
   // Lines and dots of one tone share one path, which keeps the files small.
   const collect = (kind, tone, d) => { const key = Math.round(clamp(tone) * 14); tones[kind].set(key, (tones[kind].get(key) ?? "") + d); };
   return {
-    /** A soft light behind a dark background's form. */
-    glow(x, y, r) { const id = `g${ids++}`; sheets.push(`<defs><radialGradient id="${id}" gradientUnits="userSpaceOnUse" cx="${x}" cy="${y}" r="${r}">${stops("{accent1}", 0.85, 0)}</radialGradient></defs><rect width="${W}" height="${H}" fill="url(#${id})"/>`); },
-    /** `bounds` (left, top, right, bottom) is where its shade runs; without it, the sheet's own box. */
-    sheet(d, t, bounds = box(d), rule = "") {
-      const id = `s${ids++}`, tone = 0.14 + 0.78 * t ** 1.35 + (dark ? 0.12 : 0), fill = rule && ' fill-rule="evenodd"';
-      sheets.push(`<defs>${gradient(id, bounds, "{accent1}", tone, tone * 0.68)}${dark ? gradient(`${id}v`, bounds, "{light1}", 0.05 + 0.3 * t, 0.03 + 0.1 * t) : ""}</defs><path d="${d}" fill="url(#${id})"${fill}/>${dark ? `<path d="${d}" fill="url(#${id}v)"${fill}/>` : ""}<path d="${d}" fill="none" stroke="${ink}" stroke-width="${LINE}" opacity="${((dark ? 0.3 : 0.35) + (dark ? 0.35 : 0.4) * t).toFixed(2)}"/>`);
+    /** A soft light over a dark background, from the lower right corner to the upper left. */
+    glow() {
+      const id = `g${ids++}`, stops = [...range(7).map((i) => [(i / 6) * 0.78, 0.85 * (1 - ease(i / 6))]), [1, 0]];
+      sheets.push(`<defs>${gradient(id, [1, 1, 0, 0], "{accent1}", stops)}</defs><rect width="${width}" height="${height}" fill="url(#${id})"/>`);
     },
-    line(d, t) { collect("line", t, d); },
-    dot(point, t) { collect("dot", t, `M${at(point)}h.1`); },
+    /** The shade runs from the upper left to the lower right, or from the upper right with `side` "right". */
+    sheet(d, t, side = "left", rule = "") {
+      const id = `s${ids++}`, tone = 0.14 + 0.78 * t ** 1.35 + (dark ? 0.12 : 0), fill = rule && ' fill-rule="evenodd"', shape = trim(d), rim = trim(d, true), run = side === "right" ? [1, 0, 0, 1] : [0, 0, 1, 1];
+      sheets.push(`<defs>${gradient(id, run, "{accent1}", fade(tone, tone * 0.68))}${dark ? gradient(`${id}v`, run, "{light1}", fade(0.05 + 0.3 * t, 0.03 + 0.1 * t)) : ""}</defs><path d="${shape}" fill="url(#${id})"${fill}/>${dark ? `<path d="${shape}" fill="url(#${id}v)"${fill}/>` : ""}<path d="${rim}" fill="none" stroke="${ink}" stroke-width="${LINE}" opacity="${((dark ? 0.3 : 0.35) + (dark ? 0.35 : 0.4) * t).toFixed(2)}"/>`);
+    },
+    line(d, t) { const inside = trim(d); if (inside) collect("line", t, inside); },
+    dot(point, t) { if (point[0] > 5 && point[0] < width - 5 && point[1] > 5 && point[1] < height - 5) collect("dot", t, `M${at(point)}h.1`); },
     /** The finished drawing. `size` is the width of the nearest dot. */
     done(size = 11) {
       const sorted = (kind) => [...tones[kind]].sort((a, b) => a[0] - b[0]).map(([key, d]) => [key / 14, d]);

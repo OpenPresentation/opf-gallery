@@ -73,6 +73,18 @@ describe("stock graphics", () => {
     for (const { file } of stockGraphics) expect(published.get(file.key), file.key).toBe(file.bytes);
   });
 
+  it("keeps its look when PowerPoint turns it into shapes: no round gradient, corner to corner, nothing past the edge", () => {
+    for (const { id, svg, width, height } of artwork) {
+      expect(svg, id).not.toMatch(/radialGradient|gradientUnits|clip-path|mask|filter/);
+      for (const [, direction] of svg.matchAll(/<linearGradient id="\w+" ([^>]+)>/g)) expect(["0 0 1 1", "1 0 0 1", "1 1 0 0"], id).toContain([...direction!.matchAll(/"(\d+)"/g)].map((match) => match[1]).join(" "));
+      for (const [, d] of svg.matchAll(/ d="([^"]+)"/g)) {
+        // Arcs hold radii and flags beside points; an arc that would leave the drawing is always cut into curves.
+        const numbers = d!.replace(/[aA][^a-zA-Z]+/g, "").replaceAll("h.1", "").match(/-?[\d.]+/g)!.map(Number);
+        numbers.forEach((value, at) => { if (value < 0 || value > (at % 2 ? height : width)) throw new Error(`${id} reaches ${value}`); });
+      }
+    }
+  });
+
   it("uses only color tokens, no script and no outside reference, and colors in every scheme", () => {
     for (const graphic of stockGraphics) {
       expect(graphic.svg, graphic.id).not.toMatch(/#[0-9a-f]{6}|<script|\son\w+=|href|<image|NaN|undefined/i);

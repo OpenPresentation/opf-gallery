@@ -13,16 +13,16 @@ const TURNING = [
   [[-60, 800], [260, 850], [620, 720], [1000, 800], [1340, 610], [1680, 640]], [[-60, 860], [260, 740], [620, 830], [1000, 660], [1340, 760], [1680, 480]],
   [[-60, 740], [260, 800], [620, 760], [1000, 830], [1340, 640], [1680, 760]],
 ];
-const surface = (curves, shade) => (pen, mark) => {
-  if (mark === "sheet") curves.forEach((points, i) => pen.sheet(`${curve(points)}L1680 960L${points[0][0]} 960Z`, 0.04 + 0.27 * i, shade(i)));
+const surface = (curves) => (pen, mark) => {
+  if (mark === "sheet") curves.forEach((points, i) => pen.sheet(`${curve(points)}L1680 960L${points[0][0]} 960Z`, 0.04 + 0.27 * i, "right"));
   if (mark === "line") for (const i of range(34)) pen.line(curve(between(curves, i / 33)), 0.12 + (0.8 * i) / 33);
   if (mark === "dot") for (const i of range(24)) {
     const t = i / 23, row = between(curves, t).map(([x, y]) => [x + (i % 2) * 11 + i * 3, y]);
     for (const [k, [x, y]] of along(row, 78).entries()) if (x > -4 && x < 1604 && y < 904) pen.dot([x, y], clamp((0.08 + 0.92 * t) * (0.25 + 0.75 * ease(k / 78))));
   }
 };
-export const rise = surface(RISE, (i) => [1640, 60 + i * 150, 900 + i * 60, 960]);
-const tide = surface(LOW, (i) => [1600, 480 + i * 100, 300, 980]);
+export const rise = surface(RISE);
+const tide = surface(LOW);
 export const low = (pen, mark) => {
   if (mark !== "line") return tide(pen, mark);
   for (const i of range(46)) { const t = i / 45; pen.line(curve(t < 0.5 ? mix(TURNING[0], TURNING[1], ease(t * 2)) : mix(TURNING[1], TURNING[2], ease(t * 2 - 1))), 0.75 * Math.sin(Math.PI * (0.06 + 0.88 * t))); }
