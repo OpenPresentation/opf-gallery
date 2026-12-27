@@ -361,15 +361,30 @@ importers:
       '@iconify-json/circle-flags':
         specifier: 1.2.15
         version: 1.2.15
+      '@iconify-json/devicon':
+        specifier: 1.2.95
+        version: 1.2.95
       '@iconify-json/flag':
         specifier: 1.2.18
         version: 1.2.18
+      '@iconify-json/flagpack':
+        specifier: 1.2.10
+        version: 1.2.10
       '@iconify-json/fluent-emoji-flat':
         specifier: 1.2.6
         version: 1.2.6
       '@iconify-json/logos':
         specifier: 1.2.21
         version: 1.2.21
+      '@iconify-json/noto':
+        specifier: 1.2.10
+        version: 1.2.10
+      '@lobehub/fluent-emoji-3d':
+        specifier: 1.1.0
+        version: 1.1.0
+      '@meteocons/svg-static':
+        specifier: 0.1.0
+        version: 0.1.0
       '@openpresentation/opf-pptx':
         specifier: 0.38.4
         version: 0.38.4(@openpresentation/opf-render@0.38.4)(@types/node@24.13.4)
@@ -403,6 +418,9 @@ importers:
       esbuild:
         specifier: 0.28.2
         version: 0.28.2
+      fluentui-emoji-js:
+        specifier: 1.2.1
+        version: 1.2.1
       sharp:
         specifier: 0.35.5
         version: 0.35.5(@types/node@24.13.4)
@@ -1224,14 +1242,23 @@ packages:
   '@iconify-json/circle-flags@1.2.15':
     resolution: {integrity: sha512-GvM4PJXNx3NPjL2FGLCe1VJR2oA07mF7FOJieqpX6XDOnjXd3si/HK1CZqdQXxsD7ibCKKWiV8ALSZlbai6V4w==}
 
+  '@iconify-json/devicon@1.2.95':
+    resolution: {integrity: sha512-W7mfYEkOCFc6NTJ1FbnBgZGSkpZc7O+JM8QSNgql+KCXj4gZ06Qzbi1qEusYAv0i/ZgtEcyAM+bLbEvdKtHMGg==}
+
   '@iconify-json/flag@1.2.18':
     resolution: {integrity: sha512-I/V2FBhr5XWueOE45eNT84ucB0raRSMY+FbRKaZAbA4xfj9FTX8dy7EtOs4pVYp0g88ZznCD6f7z5oBQP/PX7g==}
+
+  '@iconify-json/flagpack@1.2.10':
+    resolution: {integrity: sha512-Bw2jyx/bHHEiIDUKEpDXndD8ODUdoU7EAY96Fv0Yj1hW/xa5TQKV3xuXBu6CYXvQnQApKeAoV82SeIQiPk9jsw==}
 
   '@iconify-json/fluent-emoji-flat@1.2.6':
     resolution: {integrity: sha512-RY47RgPb47fYUiyrA64sIOL0+UU02s29sXpNBbIQRBUlPlfNFTKUmZDERGuxDs/7yNGWqQYvuaSYM1M4fRXlUw==}
 
   '@iconify-json/logos@1.2.21':
     resolution: {integrity: sha512-iGTg0qaVfEvrmz7Cml9zDlv8S5wSOjn9Jg4MoTml9o/GKpMDbeF/tgtbPfR7/0UhzMnBfmmiKeyG6hlR3KpaaA==}
+
+  '@iconify-json/noto@1.2.10':
+    resolution: {integrity: sha512-iULvHkFZpJvHjT7+MWhOfqc2/aDc1eU4+pwFukitJ7VmBF2XHnnj/k6XQRTqF1ByK+5C0A9I/J26Zwo8KkA9Ww==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -1574,6 +1601,12 @@ packages:
 
   '@jridgewell/trace-mapping@0.3.9':
     resolution: {integrity: sha512-3Belt6tdc8bPgAtbcmdtNJlirVoTmEb5e2gC94PnkwEW9jI6CAHUeoG85tjWP5WquqfavoMtMwiG4P926ZKKuQ==}
+
+  '@lobehub/fluent-emoji-3d@1.1.0':
+    resolution: {integrity: sha512-Wlq2lVStTnr8BDpIJ0pEnTKO4LuDxxqTEhTvRtD1DLRF0me7ogeRQjKoehDHXuVJ2Qaecgl5wRBv60lUAG3h7g==}
+
+  '@meteocons/svg-static@0.1.0':
+    resolution: {integrity: sha512-dnuXOkt1W5q+XZbyj54dzjuBcKmsC0eLv51IVaW9kzzvzwnhwv9KgNXHKgpvmdN6cX2stMo+k95iMFbcyM4x5Q==}
 
   '@napi-rs/wasm-runtime@1.2.4':
     resolution: {integrity: sha512-AJxoUD2/15ESHbvpcyjU274nsAPLuOtPHCk0vKJM5pj//Fg/B1FXNWjPnXTT9PymCYYiHo4zPj0ZomXBKhoy7g==}
@@ -2820,6 +2853,9 @@ packages:
   flattie@1.1.1:
     resolution: {integrity: sha512-9UbaD6XdAL97+k/n+N7JwX46K/M6Zc6KcFYskrYL8wbBV/Uyk0CTAMY0VT+qiK5PM7AIc9aTWYtq65U7T+aCNQ==}
     engines: {node: '>=8'}
+
+  fluentui-emoji-js@1.2.1:
+    resolution: {integrity: sha512-op+kOdVGkHXpLGAHNchIgPEUTLstV/N8rjZnGa9sk+ks5J+kLZRdUEvM/MLGUFhtxlEl1nsYMlDx6k4JNWIRKA==}
 
   fnv1a-64@0.1.2:
     resolution: {integrity: sha512-mJbcILTPybAR1jdOwt/lVv8N2cffeJFFP+gVbSAwLEx1ujXH27RpPd8Rokec/KX9c76UYIB6Co+H4lQzxPnJfA==}
@@ -4648,7 +4684,15 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
+  '@iconify-json/devicon@1.2.95':
+    dependencies:
+      '@iconify/types': 2.0.0
+
   '@iconify-json/flag@1.2.18':
+    dependencies:
+      '@iconify/types': 2.0.0
+
+  '@iconify-json/flagpack@1.2.10':
     dependencies:
       '@iconify/types': 2.0.0
 
@@ -4657,6 +4701,10 @@ snapshots:
       '@iconify/types': 2.0.0
 
   '@iconify-json/logos@1.2.21':
+    dependencies:
+      '@iconify/types': 2.0.0
+
+  '@iconify-json/noto@1.2.10':
     dependencies:
       '@iconify/types': 2.0.0
 
@@ -4895,6 +4943,10 @@ snapshots:
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
+
+  '@lobehub/fluent-emoji-3d@1.1.0': {}
+
+  '@meteocons/svg-static@0.1.0': {}
 
   '@napi-rs/wasm-runtime@1.2.4(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
     dependencies:
@@ -5894,6 +5946,8 @@ snapshots:
   fflate@0.8.4: {}
 
   flattie@1.1.1: {}
+
+  fluentui-emoji-js@1.2.1: {}
 
   fnv1a-64@0.1.2: {}
 

@@ -111,6 +111,7 @@ export function prerenderedHeaders(pathname: string): Record<string, string> | u
   if (pathname === "/sitemap.xml") return { "Content-Type": "application/xml", "Cache-Control": METADATA_ROUTE_CACHE };
   if (pathname === "/registry.json") return { ...REGISTRY_HEADERS };
   if (pathname.startsWith("/libraries/")) {
+    if (pathname.endsWith(".webp")) return { ...LIBRARY_HEADERS, "Content-Type": "image/webp" };
     return pathname.endsWith(".svg") ? { ...LIBRARY_HEADERS, "Content-Type": "image/svg+xml", "Content-Security-Policy": SVG_CONTENT_SECURITY_POLICY } : { ...JSON_TYPE, ...LIBRARY_HEADERS };
   }
   const registry = /^\/registry\/([^/]+)\/([^/]+)\.json$/.exec(pathname);
