@@ -18,7 +18,7 @@ const libraries = library ? [library] : all;
 const count = libraries.reduce((sum, item) => sum + item.count, 0).toLocaleString("en-US");
 const path = library ? `/${gallery.slug}/${library.id}` : `/${gallery.slug}`;
 const title = library ? `${library.name} | ${gallery.name} for Slides` : `${gallery.name} | Free ${gallery.name} for Slides`;
-const description = library ? `${library.summary} ${count} ${gallery.noun}s to search, download as SVG or copy into an OPF deck.` : `${gallery.description} ${count} to search, download or copy into an OPF deck.`;
+const description = library ? `${library.summary} ${count} ${gallery.noun}s to search, download as ${library.format ? "PNG" : "SVG"} or copy into an OPF deck.` : `${gallery.description} ${count} to search, download or copy into an OPF deck.`;
 const metadata: PageMetadata = {
   title, description,
   keywords: [`free ${gallery.noun}s`, `${gallery.noun} SVG`, `${gallery.noun}s for PowerPoint`, `${gallery.noun}s for slides`],

@@ -25,9 +25,9 @@ The build materializes the editor's HarfBuzz WebAssembly binaries from the versi
 ## Site assets and runtime
 
 - The site uses Lucide React for interface icons and Simple Icons for brand marks. Trademarks belong to their respective owners. [Lucide React notices](public/licenses/lucide-react.txt) · [Simple Icons notice](public/licenses/simple-icons.md)
-- The flags gallery serves Circle Flags and Flag Icons, both under the MIT License. [Circle Flags notice](public/licenses/circle-flags.txt) · [Flag Icons notice](public/licenses/flag-icons.txt)
-- The logos gallery serves SVG Logos and Simple Icons, both CC0 1.0. The logos are trademarks of their owners. [SVG Logos notice](public/licenses/svg-logos.txt) · [Simple Icons notice](public/licenses/simple-icons.md)
-- The stickers gallery serves Fluent Emoji (flat) under the MIT License. [Fluent Emoji notice](public/licenses/fluent-emoji.txt)
+- The flags gallery serves Circle Flags, Flag Icons and Flagpack, all under the MIT License. [Circle Flags notice](public/licenses/circle-flags.txt) · [Flag Icons notice](public/licenses/flag-icons.txt) · [Flagpack notice](public/licenses/flagpack.txt)
+- The logos gallery serves SVG Logos and Simple Icons, both CC0 1.0, and Devicon under the MIT License. The logos are trademarks of their owners. [SVG Logos notice](public/licenses/svg-logos.txt) · [Devicon notice](public/licenses/devicon.txt) · [Simple Icons notice](public/licenses/simple-icons.md)
+- The stickers gallery serves Fluent Emoji (flat and 3D) and Meteocons under the MIT License and Noto Emoji under the Apache License 2.0. [Fluent Emoji notice](public/licenses/fluent-emoji.txt) · [Meteocons notice](public/licenses/meteocons.txt) · [Noto Emoji license](public/licenses/noto-emoji.txt)
 - The illustrations gallery serves pictures from Open Peeps and Open Doodles by Pablo Stanley, both CC0 1.0.
 - The maps are drawn from Natural Earth and US Census Bureau data, both in the public domain, through the world-atlas and us-atlas packages. [Atlas notices](public/licenses/map-atlases.txt)
 - Astro, React, React DOM and Tailwind CSS carry their respective upstream notices. [Astro](public/licenses/astro.txt) · [React](public/licenses/react.txt) · [React DOM](public/licenses/react-dom.txt) · [Tailwind CSS](public/licenses/tailwindcss.txt)

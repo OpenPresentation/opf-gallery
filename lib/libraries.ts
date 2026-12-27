@@ -10,6 +10,10 @@ export interface PictureLibrary {
   /** The line we ask people to add, for our own pictures. */
   credit?: string;
   trademarks?: boolean;
+  /** The pictures' file type, when they are not SVG drawings. */
+  format?: "webp";
+  /** Pictures with pale and dark parts, shown on a gray tile. */
+  grayTile?: boolean;
   note?: string;
 }
 export interface PictureGallery { slug: string; name: string; noun: string; description: string; intro: string; libraries: string[] }
@@ -22,5 +26,6 @@ export const officialLogos = data.officialLogos;
 
 export const librariesOf = (gallery: PictureGallery) => gallery.libraries.map((id) => pictureLibraries.find((library) => library.id === id)!);
 export const libraryIndexPath = (library: string) => `/libraries/${library}/index.json`;
-export const picturePath = (library: string, id: string) => `/libraries/${library}/${id}.svg`;
+const formats = new Map(pictureLibraries.map(({ id, format }) => [id, format ?? "svg"]));
+export const picturePath = (library: string, id: string) => `/libraries/${library}/${id}.${formats.get(library)}`;
 export const libraryLicenseLabel = ({ license, credit }: PictureLibrary) => (license !== "CC0-1.0" ? `${license} (free, keep the notice)` : credit ? "CC0 (free)" : "CC0 (free, no credit needed)");

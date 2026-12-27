@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// The picture libraries of /maps, /flags, /logos, /illustrations and /stickers: public/libraries/<library>/<id>.svg and
-// index.json. They come from pinned npm packages, data/illustrations/ and scripts/library-maps.mjs, so they are never
+// The picture libraries of /maps, /flags, /logos, /illustrations and /stickers: public/libraries/<library>/<id>.svg (or the
+// library's own "format") and index.json. They come from pinned npm packages, data/illustrations/ and scripts/library-maps.mjs, so they are never
 // committed: `predev` and `prebuild` write them. An id is part of a public address that decks link to, so it stays the same.
 //
 //   node scripts/prepare-libraries.mjs            write the files; fails when a count differs from data/libraries.json
@@ -41,26 +41,80 @@ const flags = (items) => items
 
 // Owners who ask not to be in open logo libraries: the page links to their own logo pages instead.
 const OWNER_ONLY = /^(adobe|amazon|aws|linkedin|microsoft|oracle|salesforce)(-|$)/;
+// Devicon names the products of those owners without the company's name.
+const OWNER_ONLY_PRODUCT = /^(azure|cosmosdb|dot-?net|microsoft|msdos|powershell|visualbasic|visualstudio|vscode|windows|aftereffects|illustrator|photoshop|premierepro|xd|amazon|dynamodb|linkedin|oracle|salesforce)/;
 const LARGEST_LOGO = 150_000;
 const NOT_FOR_REUSE = /-(NC|ND)(-|$)/;
+
+const SKIN_TONE = /skin-tone/;
+const RUDE = "middle-finger";
+const groupName = (name) => name.replace("Smileys & Emotion", "Faces and Feelings").replace("People & Body", "People").replace(" & ", " and ");
+const groupsOf = (name) => new Map(Object.entries(require(`${name}/metadata.json`).categories).flatMap(([group, ids]) => ids.map((id) => [id, groupName(group)])));
+
+// Microsoft's list says which emoji it released: the package with the pictures also holds country flags and others by its own author.
+function fluent3d() {
+  const pictures = path.join(path.dirname(require.resolve("@lobehub/fluent-emoji-3d/package.json")), "assets");
+  const released = JSON.parse(fs.readFileSync(path.join(path.dirname(require.resolve("fluentui-emoji-js/package.json")), "emojiData.json"), "utf8"));
+  const groups = groupsOf("@iconify-json/fluent-emoji-flat");
+  const plain = (code) => code.replace(/-fe0f/g, "");
+  const files = new Map(fs.readdirSync(pictures).map((file) => [plain(file.replace(".webp", "")).replace(/^0+/, ""), file]));
+  const items = new Map();
+  for (const { unicode, folder, images } of released) {
+    const code = plain([...unicode.split(/[\s-]+/)].join("-").toLowerCase()).replace(/^0+/, "");
+    const file = files.get(code);
+    const id = folder.split("/")[1].normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    if (!file || !images["3D"] || /1f3f[b-f]/.test(code) || id === RUDE || items.has(id)) continue;
+    items.set(id, { id, name: sentence(id), group: groups.get(id) ?? "Symbols", width: 256, height: 256, file: path.join(pictures, file) });
+  }
+  return [...items.values()].filter(({ group }) => group !== "Flags");
+}
+
+function meteocons() {
+  const dir = path.join(path.dirname(require.resolve("@meteocons/svg-static/package.json")), "fill");
+  return fs.readdirSync(dir).filter((file) => file.endsWith(".svg")).map((file) => {
+    const svg = fs.readFileSync(path.join(dir, file), "utf8").trim();
+    const [, , width, height] = /viewBox="([^"]+)"/.exec(svg)[1].split(/[\s,]+/).map(Number);
+    const id = file.slice(0, -4);
+    return { id, name: sentence(id), group: "Weather", tags: ["weather"], width, height, svg };
+  });
+}
 
 const sources = {
   "opf-maps": () => libraryMaps().map(({ kind, ...map }) => ({ ...map, group: kind })),
   "circle-flags": () => flags(iconify("@iconify-json/circle-flags")),
   "flag-icons": () => flags(iconify("@iconify-json/flag").filter(({ id }) => id.endsWith("-4x3")).map((item) => ({ ...item, id: item.id.slice(0, -4) }))),
+  flagpack: () => flags(iconify("@iconify-json/flagpack")),
   "svg-logos": () => iconify("@iconify-json/logos").filter(({ id, svg }) => !OWNER_ONLY.test(id) && svg.length <= LARGEST_LOGO)
     .map((item) => ({ ...item, name: item.id.endsWith("-icon") ? `${sentence(item.id.slice(0, -5))} symbol` : sentence(item.id) })),
   "simple-icons": () => Object.values(simpleIcons).filter((icon) => icon?.slug && !NOT_FOR_REUSE.test(icon.license?.type ?? ""))
     .map(({ slug, title, hex, path: d }) => ({ id: slug, name: title, width: 24, height: 24, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#${hex}" d="${d}"/></svg>` })),
+  // The symbol of each tool; the version with its name written out only where there is no symbol.
+  devicon: () => {
+    const items = iconify("@iconify-json/devicon").filter(({ id }) => !OWNER_ONLY.test(id) && !OWNER_ONLY_PRODUCT.test(id));
+    const symbols = new Set(items.map(({ id }) => id));
+    // Devicon has no written names ("googlecloud"); Simple Icons spells most of them ("Google Cloud").
+    const titles = new Map(Object.values(simpleIcons).filter((icon) => icon?.slug).map(({ title }) => [title.toLowerCase().replace(/[^a-z0-9]/g, ""), title]));
+    return items.filter(({ id }) => !id.endsWith("-wordmark") || !symbols.has(id.slice(0, -9))).map((item) => {
+      const id = item.id.replace(/-wordmark$/, "");
+      return { ...item, name: titles.get(id.replace(/-/g, "")) ?? sentence(id) };
+    });
+  },
   "open-peeps": () => illustrations("open-peeps"),
   "open-doodles": () => illustrations("open-doodles"),
   "fluent-emoji": () => {
-    const { categories } = require("@iconify-json/fluent-emoji-flat/metadata.json");
-    const group = new Map(Object.entries(categories).flatMap(([name, ids]) => ids.map((id) => [id, name.replace("Smileys & Emotion", "Faces and Feelings").replace("People & Body", "People").replace(" & ", " and ")])));
+    const group = groupsOf("@iconify-json/fluent-emoji-flat");
     return iconify("@iconify-json/fluent-emoji-flat")
-      .filter(({ id }) => !/(^|-)(light|medium|dark)(-|$)|skin-tone/.test(id.replace(/^(light-bulb|dark-skin)/, "")) && id !== "middle-finger" && group.get(id) !== "Flags")
+      .filter(({ id }) => !/(^|-)(light|medium|dark)(-|$)|skin-tone/.test(id.replace(/^(light-bulb|dark-skin)/, "")) && id !== RUDE && group.get(id) !== "Flags")
       .map((item) => ({ ...item, name: sentence(item.id), group: group.get(item.id) ?? "Symbols" }));
   },
+  "fluent-emoji-3d": fluent3d,
+  "noto-emoji": () => {
+    const group = groupsOf("@iconify-json/noto");
+    return iconify("@iconify-json/noto")
+      .filter(({ id }) => !SKIN_TONE.test(id) && id !== RUDE && group.get(id) !== "Flags")
+      .map((item) => ({ ...item, name: sentence(item.id), group: group.get(item.id) ?? "Symbols" }));
+  },
+  meteocons,
 };
 function illustrations(library) {
   const dir = path.join(root, "data", "illustrations", library);
@@ -79,14 +133,19 @@ for (const library of data.libraries) {
   const dir = path.join(out, library.id);
   fs.mkdirSync(dir, { recursive: true });
   const ids = new Set();
-  for (const { id, svg } of items) {
+  const format = library.format ?? "svg";
+  for (const { id, svg, file } of items) {
     if (!/^[a-z0-9][a-z0-9_-]*$/.test(id) || ids.has(id)) throw new Error(`${library.id}: bad or repeated id ${id}`);
-    if (/<script|<foreignObject|\son\w+=|href="(?!#|data:image\/)/i.test(svg)) throw new Error(`${library.id}/${id}: the drawing holds a script or a link`);
     ids.add(id);
+    if (file) {
+      fs.copyFileSync(file, path.join(dir, `${id}.${format}`));
+      continue;
+    }
+    if (/<script|<foreignObject|\son\w+=|href="(?!#|data:image\/)/i.test(svg)) throw new Error(`${library.id}/${id}: the drawing holds a script or a link`);
     fs.writeFileSync(path.join(dir, `${id}.svg`), svg);
   }
   const sorted = library.id === "opf-maps" ? items : items.sort((a, b) => a.name.localeCompare(b.name, "en"));
-  const list = sorted.map(({ svg, ...item }) => ({ ...item, bytes: Buffer.byteLength(svg) }));
+  const list = sorted.map(({ svg, file, ...item }) => ({ ...item, bytes: file ? fs.statSync(file).size : Buffer.byteLength(svg) }));
   if (write) {
     library.count = list.length;
     if (library.package) library.version = JSON.parse(fs.readFileSync(path.join(root, "node_modules", library.package, "package.json"), "utf8")).version;

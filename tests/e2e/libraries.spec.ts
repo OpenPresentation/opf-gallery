@@ -7,7 +7,7 @@ test("a flag is found, opened, downloaded and copied into a deck", async ({ page
   await page.goto("/flags");
   await expect(page.locator("[data-library-ready]")).toBeVisible();
   await page.locator("[data-library-search]").fill("canada");
-  await expect(page.locator("[data-library-count]")).toHaveText(/^2 flags/);
+  await expect(page.locator("[data-library-count]")).toHaveText(/^3 flags/);
   await page.locator("[data-library-filter]").selectOption("circle-flags");
   await page.locator('[data-picture="circle-flags/ca"]').click();
   await expect(page).toHaveURL(/\/flags#circle-flags\/ca$/);
@@ -40,9 +40,21 @@ test("a map takes the picked color in its download", async ({ page }) => {
   expect(svg).not.toContain("#2f5d8c");
 });
 
+test("a 3D sticker downloads as a PNG", async ({ page }) => {
+  await page.goto("/stickers/fluent-emoji-3d#fluent-emoji-3d/rocket");
+  const dialog = page.locator("[data-picture-dialog]");
+  await expect(dialog.getByRole("heading")).toHaveText("Rocket");
+  const download = page.waitForEvent("download");
+  await dialog.locator("[data-picture-download]").click();
+  const file = await download;
+  expect(file.suggestedFilename()).toBe("rocket.png");
+  expect((await readFile(await file.path())).subarray(1, 4).toString()).toBe("PNG");
+});
+
 test("stickers filter by kind and a missing picture is a 404", async ({ page }) => {
   await page.goto("/stickers");
   await expect(page.locator("[data-library-ready]")).toBeVisible();
+  await page.locator("[data-library-filter]").selectOption("fluent-emoji");
   await page.locator("[data-library-group]").selectOption("Food and Drink");
   await expect(page.locator("[data-library-count]")).toHaveText(/^136 stickers/);
   expect((await page.request.get("/libraries/fluent-emoji/middle-finger.svg")).status()).toBe(404);
