@@ -36,7 +36,7 @@
         "scqa",
         "strategic-narrative"
       ],
-      "tags": [
+      "keywords": [
         "business",
         "executive",
         "formal"
@@ -71,7 +71,7 @@
         "company-intro",
         "focus"
       ],
-      "tags": [
+      "keywords": [
         "internal",
         "warm",
         "conversational"
@@ -106,7 +106,7 @@
         "venture-pitch",
         "company-intro"
       ],
-      "tags": [
+      "keywords": [
         "motivational",
         "keynote",
         "founder"
@@ -141,7 +141,7 @@
         "conference-talk",
         "status-update"
       ],
-      "tags": [
+      "keywords": [
         "technical",
         "engineering",
         "research"
@@ -177,7 +177,7 @@
         "persuasive-sales",
         "project-proposal"
       ],
-      "tags": [
+      "keywords": [
         "sales",
         "pitch",
         "argumentative"
@@ -212,7 +212,7 @@
         "conference-talk",
         "marketing-strategy"
       ],
-      "tags": [
+      "keywords": [
         "industry",
         "category",
         "analyst"
@@ -247,7 +247,7 @@
         "weekly-progress",
         "performance-review"
       ],
-      "tags": [
+      "keywords": [
         "dialog",
         "podcast",
         "discussion"

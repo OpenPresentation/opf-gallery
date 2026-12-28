@@ -80,7 +80,7 @@ curl --fail-with-body --show-error --output presentation.pptx \
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -112,7 +112,7 @@ curl --fail-with-body --show-error --output presentation.pptx \
         "text": {
           "name": "Text",
           "summary": "Prose. Several blocks sit side by side when short and stack when long.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -156,7 +156,7 @@ curl --fail-with-body --show-error --output presentation.pptx \
           "light2": "#F3F7FF",
           "hyperlink": "#0563C1",
           "followedHyperlink": "#954F72",
-          "tags": [
+          "keywords": [
             "corporate",
             "stable",
             "trustworthy",
@@ -192,7 +192,7 @@ curl --fail-with-body --show-error --output presentation.pptx \
             "min": 5,
             "max": 30
           },
-          "tags": [
+          "keywords": [
             "business",
             "sales",
             "general",

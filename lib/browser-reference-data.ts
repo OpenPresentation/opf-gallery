@@ -9,7 +9,7 @@ export interface IconSetSummary {
   license: string;
   version: string;
   iconCount: number;
-  /** The record file the browser and agents read: every icon's path data and search tags. */
+  /** The record file the browser and agents read: every icon's path data and search keywords. */
   file: string;
 }
 

@@ -10,7 +10,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Cover",
       "summary": "The opening slide: title, subtitle and an optional picture.",
-      "tags": [
+      "keywords": [
         "Openers and closers"
       ],
       "design": {
@@ -67,7 +67,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Cover top",
       "summary": "The opening slide with its title and subtitle at the top, and an optional picture.",
-      "tags": [
+      "keywords": [
         "Openers and closers"
       ],
       "design": {
@@ -124,7 +124,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Cover middle",
       "summary": "The opening slide with its title and subtitle in the middle, and an optional picture.",
-      "tags": [
+      "keywords": [
         "Openers and closers"
       ],
       "design": {
@@ -181,7 +181,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Cover split",
       "summary": "An opening slide in two parts: a picture on one side, the title in the middle of the other.",
-      "tags": [
+      "keywords": [
         "Openers and closers"
       ],
       "design": {
@@ -241,7 +241,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Section",
       "summary": "A divider between parts: the section title and an optional subtitle.",
-      "tags": [
+      "keywords": [
         "Openers and closers"
       ],
       "design": {
@@ -281,7 +281,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Section centered",
       "summary": "A divider between parts: the section title and an optional subtitle, centered in the middle of the slide.",
-      "tags": [
+      "keywords": [
         "Openers and closers"
       ],
       "design": {
@@ -321,7 +321,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Section picture",
       "summary": "A divider between parts with a picture beside the section title.",
-      "tags": [
+      "keywords": [
         "Openers and closers"
       ],
       "design": {
@@ -380,7 +380,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Agenda",
       "summary": "What the talk covers: the parts, as one list that flows into columns when long.",
-      "tags": [
+      "keywords": [
         "Openers and closers"
       ],
       "direction": "column",
@@ -428,7 +428,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Agenda beside",
       "summary": "The parts of the talk as a numbered list on a plain side, with a picture on the other.",
-      "tags": [
+      "keywords": [
         "Openers and closers"
       ],
       "design": {
@@ -505,7 +505,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Statement",
       "summary": "One message, large and alone.",
-      "tags": [
+      "keywords": [
         "Openers and closers"
       ],
       "design": {
@@ -563,7 +563,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Closing",
       "summary": "The last slide: thanks, the call to action and contact details.",
-      "tags": [
+      "keywords": [
         "Openers and closers"
       ],
       "design": {
@@ -625,7 +625,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Text",
       "summary": "Prose. Several blocks sit side by side when short and stack when long.",
-      "tags": [
+      "keywords": [
         "Text"
       ],
       "direction": "column",
@@ -674,7 +674,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "List",
       "summary": "Bulleted or numbered points; one long list flows into columns.",
-      "tags": [
+      "keywords": [
         "Text"
       ],
       "direction": "column",
@@ -719,7 +719,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "List beside",
       "summary": "A heading and one line in a start column, with a list in ruled rows beside it.",
-      "tags": [
+      "keywords": [
         "Text"
       ],
       "design": {
@@ -779,7 +779,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Quote",
       "summary": "One or more quotations with attribution and photo.",
-      "tags": [
+      "keywords": [
         "Text"
       ],
       "design": {
@@ -829,7 +829,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Two columns",
       "summary": "Two independent columns of any content.",
-      "tags": [
+      "keywords": [
         "Text"
       ],
       "design": {
@@ -931,7 +931,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Three columns",
       "summary": "Three independent columns of any content.",
-      "tags": [
+      "keywords": [
         "Text"
       ],
       "design": {
@@ -1056,7 +1056,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Pillars",
       "summary": "Related ideas arranged in equal columns.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "design": {
@@ -1114,7 +1114,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Comparison",
       "summary": "Two options side by side (before and after, pros and cons, us and them), with an optional verdict.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "direction": "column",
@@ -1206,7 +1206,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Process",
       "summary": "Steps in order, in one row.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "direction": "column",
@@ -1258,7 +1258,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Timeline",
       "summary": "Dated events or a roadmap along one axis, with optional notes.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "direction": "column",
@@ -1333,7 +1333,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "FAQ",
       "summary": "Questions with their answers.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "design": {
@@ -1383,7 +1383,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Pyramid",
       "summary": "Levels that build on each other, as a pyramid, the first at the top.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "direction": "column",
@@ -1426,7 +1426,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Inverted pyramid",
       "summary": "Levels that narrow to a point, with the widest first.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "direction": "column",
@@ -1469,7 +1469,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Matrix",
       "summary": "Four parts of a whole, as the quadrants of a square beside the title.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "design": {
@@ -1517,7 +1517,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Cycle",
       "summary": "Steps that repeat, as a loop of nodes with arrows beside the title.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "design": {
@@ -1565,7 +1565,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Chevrons",
       "summary": "Stages in order, as a row of chevrons.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "direction": "column",
@@ -1608,7 +1608,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Vertical process",
       "summary": "Steps in order, as boxes joined by arrows in a column beside the title.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "design": {
@@ -1656,7 +1656,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Organization chart",
       "summary": "A single-root team structure, with reporting lines and child depths.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "direction": "column",
@@ -1699,7 +1699,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Hierarchy",
       "summary": "A single-root hierarchy drawn as connected pairs of rounded cards.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "direction": "column",
@@ -1742,7 +1742,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Venn",
       "summary": "One to seven overlapping sets, with one short label per set.",
-      "tags": [
+      "keywords": [
         "Groups of items"
       ],
       "direction": "column",
@@ -1785,7 +1785,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Metrics",
       "summary": "One to six headline numbers, with an optional note.",
-      "tags": [
+      "keywords": [
         "Numbers"
       ],
       "design": {
@@ -1850,7 +1850,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Metrics beside",
       "summary": "A heading and one line in a start column, with two to four numbers beside it.",
-      "tags": [
+      "keywords": [
         "Numbers"
       ],
       "design": {
@@ -1905,7 +1905,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Numbers",
       "summary": "Three or four bare numbers in one row, in the middle of the space under the heading and its rule.",
-      "tags": [
+      "keywords": [
         "Numbers"
       ],
       "design": {
@@ -1958,7 +1958,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Scorecard",
       "summary": "Headline measures with their targets and status.",
-      "tags": [
+      "keywords": [
         "Numbers"
       ],
       "design": {
@@ -2012,7 +2012,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Image",
       "summary": "One picture, filling the slide or shown whole, under an optional title.",
-      "tags": [
+      "keywords": [
         "Visuals"
       ],
       "direction": "column",
@@ -2065,7 +2065,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Image beside",
       "summary": "A picture or video beside text.",
-      "tags": [
+      "keywords": [
         "Visuals"
       ],
       "direction": "column",
@@ -2147,7 +2147,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Gallery",
       "summary": "One to six framed pictures: a screenshot, a diagram, a photo set.",
-      "tags": [
+      "keywords": [
         "Visuals"
       ],
       "direction": "column",
@@ -2193,7 +2193,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Chart",
       "summary": "One to six charts, with an optional note.",
-      "tags": [
+      "keywords": [
         "Visuals"
       ],
       "direction": "column",
@@ -2252,7 +2252,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Chart beside",
       "summary": "A chart with the takeaway beside it.",
-      "tags": [
+      "keywords": [
         "Visuals"
       ],
       "direction": "column",
@@ -2326,7 +2326,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Chart under title",
       "summary": "A title over a chart in one column, with the takeaway beside both.",
-      "tags": [
+      "keywords": [
         "Visuals"
       ],
       "direction": "row",
@@ -2400,7 +2400,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Table",
       "summary": "A table across the slide, with an optional note.",
-      "tags": [
+      "keywords": [
         "Visuals"
       ],
       "direction": "column",
@@ -2456,7 +2456,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Table beside",
       "summary": "A table with commentary beside it.",
-      "tags": [
+      "keywords": [
         "Visuals"
       ],
       "direction": "column",
@@ -2524,7 +2524,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Code",
       "summary": "Source code with the explanation beside it.",
-      "tags": [
+      "keywords": [
         "Visuals"
       ],
       "direction": "column",
@@ -2591,7 +2591,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Hero",
       "summary": "A lead message and its supporting points beside a full-height picture.",
-      "tags": [
+      "keywords": [
         "Mixed"
       ],
       "direction": "row",
@@ -2679,7 +2679,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Dashboard",
       "summary": "Headline numbers over charts.",
-      "tags": [
+      "keywords": [
         "Mixed"
       ],
       "direction": "column",
@@ -2738,7 +2738,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Team",
       "summary": "People: photo, name and role cards.",
-      "tags": [
+      "keywords": [
         "Mixed"
       ],
       "design": {
@@ -2796,7 +2796,7 @@
       "$schema": "https://openpresentation.org/schema/opf-layout/v2",
       "name": "Logos",
       "summary": "Customer, partner or sponsor logos in a grid of up to 12.",
-      "tags": [
+      "keywords": [
         "Mixed"
       ],
       "direction": "column",

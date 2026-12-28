@@ -55,7 +55,7 @@ The simplest way to control backgrounds is through themes. Each theme includes a
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -157,7 +157,7 @@ The simplest way to control backgrounds is through themes. Each theme includes a
           "light2": "#F0F0F0",
           "summary": "Cool blue-green palette tuned for professional business decks.",
           "description": "A balanced cool-toned scheme with deep navy, business blues, and teal accents. It works well across strategy, finance, and technical narratives.",
-          "tags": [
+          "keywords": [
             "professional",
             "trustworthy",
             "calm",
@@ -228,7 +228,7 @@ Any layout can sit on a full-bleed background image: set the slide's (or the dec
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {

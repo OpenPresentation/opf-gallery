@@ -49,7 +49,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Why Developers Love It",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "One API Call",
               "description": "Generate a full .pptx in seconds"
@@ -57,7 +57,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Native Output",
               "description": "Real PowerPoint files, fully editable"
@@ -65,7 +65,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "No Design Needed",
               "description": "Themes handle the visual design for you"
@@ -86,7 +86,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -118,7 +118,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "list": {
           "name": "List",
           "summary": "Bulleted or numbered points; one long list flows into columns.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -214,7 +214,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           "light2": "#F0F0F0",
           "summary": "Cool blue-green palette tuned for professional business decks.",
           "description": "A balanced cool-toned scheme with deep navy, business blues, and teal accents. It works well across strategy, finance, and technical narratives.",
-          "tags": [
+          "keywords": [
             "professional",
             "trustworthy",
             "calm",

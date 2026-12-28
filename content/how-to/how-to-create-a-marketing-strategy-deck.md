@@ -42,7 +42,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
       "title": "Target Segments",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "Enterprise SaaS",
               "description": "VP/Director of Sales Ops at 500+ employee companies using Salesforce."
@@ -50,7 +50,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Mid-Market Tech",
               "description": "Marketing managers at 100-500 employee tech companies with quarterly reporting needs."
@@ -58,7 +58,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Agencies",
               "description": "Creative directors at agencies producing 20+ client decks per month."
@@ -175,7 +175,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -207,7 +207,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         "list": {
           "name": "List",
           "summary": "Bulleted or numbered points; one long list flows into columns.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -233,7 +233,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -268,7 +268,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {
@@ -322,7 +322,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
           "light2": "#FFFBF7",
           "hyperlink": "#003049",
           "followedHyperlink": "#D62828",
-          "tags": [
+          "keywords": [
             "warm",
             "energetic",
             "approachable",
@@ -357,7 +357,7 @@ Use the `marketing-strategy` narrative to guide these authored sections:
             "min": 30,
             "max": 60
           },
-          "tags": [
+          "keywords": [
             "go-to-market",
             "marketing",
             "strategy",

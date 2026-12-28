@@ -101,7 +101,7 @@ For a slide with a template layout, the engine:
         "text": {
           "name": "Text",
           "summary": "Prose. Several blocks sit side by side when short and stack when long.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -140,7 +140,7 @@ In this example:
 
 ## Multi-Item Layouts
 
-Repeated content uses a `blocks` array. Each block supplies its own payload, such as `metric`, `image`, `chart`, or a list in `items`:
+Repeated content uses a `blocks` array. Each block supplies its own payload, such as `metric`, `image`, `chart`, or a list in `list`:
 
 ```json
 {
@@ -184,7 +184,7 @@ Repeated content uses a `blocks` array. Each block supplies its own payload, suc
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {
@@ -255,7 +255,7 @@ Image content accepts a URL. The presentation host resolves that image when rend
         "image": {
           "name": "Image",
           "summary": "One picture, filling the slide or shown whole, under an optional title.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",

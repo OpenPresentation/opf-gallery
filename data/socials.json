@@ -19,7 +19,7 @@
       "handlePrefix": "",
       "handleExample": "alice-chen",
       "brandColor": "#0A66C2",
-      "tags": [
+      "keywords": [
         "professional",
         "default"
       ],
@@ -35,7 +35,7 @@
       "handlePrefix": "@",
       "handleExample": "@alicechen",
       "brandColor": "#000000",
-      "tags": [
+      "keywords": [
         "microblog",
         "news",
         "default"
@@ -53,7 +53,7 @@
       "handlePrefix": "",
       "handleExample": "alicechen",
       "brandColor": "#181717",
-      "tags": [
+      "keywords": [
         "developer",
         "code"
       ],
@@ -69,7 +69,7 @@
       "handlePrefix": "@",
       "handleExample": "@acme",
       "brandColor": "#FF0000",
-      "tags": [
+      "keywords": [
         "video",
         "creator",
         "brand"
@@ -85,7 +85,7 @@
       "handlePrefix": "@",
       "handleExample": "@acme",
       "brandColor": "#E4405F",
-      "tags": [
+      "keywords": [
         "photo",
         "video",
         "lifestyle"
@@ -102,7 +102,7 @@
       "handlePrefix": "",
       "handleExample": "acme",
       "brandColor": "#1877F2",
-      "tags": [
+      "keywords": [
         "general",
         "brand"
       ],
@@ -118,7 +118,7 @@
       "handlePrefix": "@",
       "handleExample": "@acme",
       "brandColor": "#010101",
-      "tags": [
+      "keywords": [
         "video",
         "short-form"
       ],
@@ -133,7 +133,7 @@
       "handlePrefix": "@",
       "handleExample": "@alicechen",
       "brandColor": "#000000",
-      "tags": [
+      "keywords": [
         "microblog",
         "text"
       ],
@@ -149,7 +149,7 @@
       "handlePrefix": "@",
       "handleExample": "@alice@hachyderm.io",
       "brandColor": "#6364FF",
-      "tags": [
+      "keywords": [
         "microblog",
         "decentralized",
         "fediverse"
@@ -166,7 +166,7 @@
       "handlePrefix": "",
       "handleExample": "alice.bsky.social",
       "brandColor": "#1185FE",
-      "tags": [
+      "keywords": [
         "microblog",
         "decentralized",
         "atproto"

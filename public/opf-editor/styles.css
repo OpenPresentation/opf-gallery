@@ -3894,6 +3894,154 @@ input.opf-lx-input[data-field="max"] { font-family: var(--opf-ui-mono); font-siz
 
 /* ---------------------------------------------------------------- chart options (opf-chart-*, opf-co-*) */
 
+[data-opf-object-studio] > .opf-object-editor {
+  height: clamp(490px, 68vh, 940px);
+}
+
+[data-opf-object-studio] > .opf-object-inspector pre {
+  max-height: 40vh;
+  overflow: auto;
+}
+
+.opf-object-panel {
+  padding: 12px;
+  border: 1px solid var(--opf-ui-border);
+  border-radius: 8px;
+  background: var(--opf-ui-surface);
+  color: var(--opf-ui-fg);
+  font: 14px var(--opf-ui-font);
+  min-width: 0;
+}
+
+[data-opf-object-studio] > :is(.opf-object-bar, .opf-object-inspector) > :is(span, div),
+.opf-object-panel :is(.opf-object-bar > span, details > div) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.opf-object-panel :is(.opf-object-bar, details) :is(button, select) {
+  max-width: 100%;
+  min-height: 40px;
+  border: 1px solid var(--opf-ui-border-strong);
+  border-radius: 6px;
+  padding: 6px 10px;
+  color: inherit;
+  background: var(--opf-ui-bg);
+  cursor: pointer;
+}
+
+.opf-object-panel :is(label, pre) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.opf-object-panel pre {
+  max-height: 40vh;
+  overflow: auto;
+}
+
+.opf-object-panel summary {
+  cursor: pointer;
+  padding-block: 12px;
+}
+
+.opf-track-weights {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.opf-track-weights summary {
+  cursor: pointer;
+}
+
+.opf-object-bar .opf-track-weights form {
+  display: grid;
+  width: min(100%, 32rem);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: 10px;
+  padding-block: 10px;
+}
+
+.opf-track-weights :is(small, .opf-weight-preview, input[type=range], .opf-weight-actions) {
+  grid-column: 1 / -1;
+}
+
+.opf-weight-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.opf-track-weights input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  accent-color: var(--opf-ui-accent);
+}
+
+.opf-weight-preview:not([hidden]) {
+  display: flex;
+  gap: 3px;
+  height: 10px;
+}
+
+.opf-weight-preview span {
+  flex-basis: 0;
+  border-radius: 3px;
+  background: var(--opf-ui-accent);
+}
+
+.opf-weight-preview span:nth-child(even) {
+  background: var(--opf-ui-muted-fg);
+}
+
+.opf-object-tools {
+  min-width: 0;
+  max-width: 100%;
+  margin: 8px 0;
+  padding: 12px;
+  border: 1px solid var(--opf-ui-border);
+  border-radius: 8px;
+  background: var(--opf-ui-surface);
+  color: var(--opf-ui-fg);
+  overflow: auto;
+}
+
+.opf-object-tools > button {
+  display: block;
+  margin: 0 0 4px auto;
+  padding: 5px 12px;
+  border: 1px solid var(--opf-ui-border);
+  border-radius: 6px;
+  background: var(--opf-ui-bg);
+  color: inherit;
+  cursor: pointer;
+}
+
+.opf-object-tools .opf-chart-options:not([hidden], .opf-chart-bands) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 12px 20px;
+}
+
+.opf-object-tools .opf-co-title {
+  grid-column: 1 / -1;
+}
+
+.opf-object-tools .opf-co-group {
+  min-width: 0;
+}
+
+/* The Studio toolbar already exposes the legend position. */
+.opf-object-tools [data-group="legend"] {
+  display: none;
+}
+
 .opf-chart-options {
   margin: 8px 0;
   padding: 8px 0;
@@ -4673,25 +4821,14 @@ input.opf-lx-input[data-field="max"] { font-family: var(--opf-ui-mono); font-siz
   touch-action: none;
   outline: none;
 }
-.opf-presenter[data-chrome="hidden"] { cursor: none; }
-
-.opf-presenter .opf-presenter-slide {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-/* The slide's own width and height attributes give its shape (viewBox); this makes it as large as the screen allows. */
-.opf-presenter .opf-presenter-slide svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-  max-width: 100%;
-  max-height: 100%;
-}
-.opf-presenter .opf-presenter-message {
+/* The slideshow brings its own styles (the renderer's player). This is what shows while there is no slide: the fonts load, or all are hidden. */
+.opf-presenter .opf-presenter-cover {
   position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+.opf-presenter .opf-presenter-cover .opf-presenter-message {
   margin: 0;
   max-width: 40ch;
   padding: 12px 16px;
@@ -4702,61 +4839,26 @@ input.opf-lx-input[data-field="max"] { font-family: var(--opf-ui-mono); font-siz
   text-align: center;
   font: 400 13px/1.5 var(--opf-ui-font);
 }
-.opf-presenter .opf-presenter-message[hidden] { display: none; }
-.opf-presenter .opf-presenter-live {
+.opf-presenter .opf-presenter-cover .opf-presenter-close {
   position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-  border: 0;
-}
-
-/* ---- the counter and the exit button (they appear on pointer move) ---------------------------------------------------------------------- */
-.opf-presenter .opf-presenter-counter,
-.opf-presenter .opf-presenter-close {
-  position: absolute;
-  background: var(--opf-ui-surface);
-  color: var(--opf-ui-muted-fg);
-  border: 1px solid var(--opf-ui-border);
-  opacity: 0;
-  transition: opacity var(--opf-ui-ease), color var(--opf-ui-ease), border-color var(--opf-ui-ease);
-}
-.opf-presenter[data-chrome="visible"] .opf-presenter-counter,
-.opf-presenter[data-chrome="visible"] .opf-presenter-close,
-.opf-presenter .opf-presenter-close:focus-visible { opacity: 1; }
-
-.opf-presenter .opf-presenter-counter {
-  bottom: 16px;
-  left: 0;
-  right: 0;
-  width: max-content;
-  margin: 0 auto;
-  padding: 4px 10px;
-  border-radius: var(--opf-ui-radius);
-  font: 500 11.5px/1.4 var(--opf-ui-mono);
-  letter-spacing: 0.04em;
-  pointer-events: none;
-}
-.opf-presenter .opf-presenter-close {
   top: 16px;
   right: 16px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: var(--opf-ui-control-h);
-  height: var(--opf-ui-control-h);
+  width: 44px;
+  height: 44px;
   padding: 0;
   margin: 0;
+  border: 1px solid var(--opf-ui-border);
   border-radius: var(--opf-ui-radius);
+  background: var(--opf-ui-surface);
+  color: var(--opf-ui-muted-fg);
   font: inherit;
   cursor: pointer;
 }
-.opf-presenter .opf-presenter-close:hover { color: var(--opf-ui-fg); background: var(--opf-ui-muted); }
-.opf-presenter .opf-presenter-close:focus-visible {
+.opf-presenter .opf-presenter-cover .opf-presenter-close:hover { color: var(--opf-ui-fg); background: var(--opf-ui-muted); }
+.opf-presenter .opf-presenter-cover .opf-presenter-close:focus-visible {
   outline: 2px solid var(--opf-ui-ring);
   outline-offset: 2px;
 }
@@ -4812,8 +4914,6 @@ input.opf-lx-input[data-field="max"] { font-family: var(--opf-ui-mono); font-siz
 .opf-present-button .opf-icon { flex: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  .opf-presenter .opf-presenter-counter,
-  .opf-presenter .opf-presenter-close,
   .opf-present-button { transition: none; }
 }
 
@@ -5725,6 +5825,175 @@ input.opf-lx-input[data-field="max"] { font-family: var(--opf-ui-mono); font-siz
 }
 @media (prefers-reduced-motion: reduce) {
   .cm-tooltip, .cm-tooltip * { animation: none !important; transition: none !important; }
+}
+
+/* studio-finder.css */
+.opf-finder-open,
+.opf-finder button {
+  padding: 8px 14px;
+  min-height: 44px;
+  border-radius: var(--opf-ui-radius-md);
+  border: 1px solid var(--opf-ui-border-strong);
+  background: var(--opf-ui-surface);
+  color: var(--opf-ui-fg);
+  font: 550 14px var(--opf-ui-font);
+  cursor: pointer;
+}
+
+.opf-finder-open:hover,
+.opf-finder button:hover {
+  background: var(--opf-ui-muted);
+}
+
+.opf-finder {
+  margin: auto;
+  padding: 18px;
+  width: min(920px, 94vw);
+  max-width: 94vw;
+  max-height: 85dvh;
+  border: 1px solid var(--opf-ui-border);
+  border-radius: var(--opf-ui-radius-lg);
+  color: var(--opf-ui-fg);
+  background: var(--opf-ui-surface);
+  font: 14px/1.4 var(--opf-ui-font);
+  box-sizing: border-box;
+  box-shadow: var(--opf-ui-shadow-pop);
+}
+
+.opf-finder[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.opf-finder::backdrop {
+  background: color-mix(in srgb, var(--opf-ui-fg) 36%, transparent);
+}
+
+.opf-finder > div:first-child {
+  display: flex;
+  gap: 10px;
+}
+
+.opf-finder input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  background: var(--opf-ui-bg);
+  border-radius: var(--opf-ui-radius-md);
+  border: 1px solid var(--opf-ui-border);
+  color: inherit;
+  font: 16px var(--opf-ui-font);
+}
+
+.opf-finder p {
+  margin: 14px 4px;
+  color: var(--opf-ui-muted-fg);
+}
+
+.opf-finder-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(245px, 100%), 1fr));
+  gap: 20px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 4px;
+}
+
+.opf-finder h2 {
+  font: 600 14px var(--opf-ui-font);
+  color: var(--opf-ui-muted-fg);
+  margin: 0 0 4px;
+  padding: 0 8px 8px;
+  border-bottom: 1px solid var(--opf-ui-border);
+}
+
+.opf-finder a {
+  display: grid;
+  padding: 8px;
+  border-radius: var(--opf-ui-radius-md);
+  color: inherit;
+  text-decoration: none;
+}
+
+.opf-finder a span {
+  font-size: 13px;
+  color: var(--opf-ui-muted-fg);
+}
+
+.opf-finder a:is(:hover, [aria-current], :focus-visible) {
+  background: var(--opf-ui-muted);
+}
+
+.opf-finder-open:focus-visible,
+.opf-finder :focus-visible {
+  outline: 2px solid var(--opf-ui-ring);
+  outline-offset: 2px;
+}
+
+.opf-example-gallery {
+  width: min(1080px, 94vw);
+}
+
+.opf-example-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr));
+  /* Keep room for each slide in a scrollable dialog, even with many rows. */
+  grid-auto-rows: max-content;
+  align-content: start;
+  gap: 16px;
+  padding: 4px;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.opf-example-results button {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 8px 8px 14px;
+  border-color: var(--opf-ui-border);
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.opf-example-results button:is(:hover, :focus-visible) {
+  border-color: var(--opf-ui-accent);
+}
+
+.opf-example-results span {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 5px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--opf-ui-muted);
+  color: var(--opf-ui-muted-fg);
+  font-size: 13px;
+}
+
+.opf-example-results img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.opf-example-results :is(strong, small) {
+  margin-inline: 5px;
+  max-width: 100%;
+}
+
+.opf-example-results small {
+  color: var(--opf-ui-muted-fg);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
 }
 
 /* studio.css */
@@ -7553,6 +7822,21 @@ input.opf-lx-input[data-field="max"] { font-family: var(--opf-ui-mono); font-siz
  * Tokens only, no color literals (test/styles.mjs).
  */
 @media (pointer: coarse) {
+  /* Object Studios also mount outside .opf-ui. Keep the touch minimums
+     above compact host styles even when the editor is in a cascade layer.
+     Pickers inside dialogs have their own sizing. */
+  :is(.opf-object-bar, .opf-object-inspector) :is(button, select, summary, input, textarea):not(.opf-object-bar dialog *) {
+    min-height: 44px !important;
+    min-width: 44px;
+    box-sizing: border-box;
+  }
+  .opf-object-bar :is(input, select, textarea):not(.opf-object-bar dialog *) {
+    font-size: 16px !important;
+  }
+  .opf-object-bar select:not(.opf-object-bar dialog *) {
+    height: 44px;
+  }
+
   /* ---- fields: 16px, 44px ------------------------------------------------------------------------------------------------------ */
   :is(.opf-ui, .opf-source, .opf-json, .opf-code, .opf-shortcuts, .opf-quickpick, .opf-sym)
     :is(input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"], [type="color"], [type="button"], [type="submit"], [type="reset"], [type="image"]), select, textarea):not(.opf-inline-input, .opf-rich-input) {

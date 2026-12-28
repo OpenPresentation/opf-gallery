@@ -12,7 +12,7 @@ Use an icon to identify a short list entry, metric or group. Use a shape block w
 
 ## Find and copy an icon
 
-Search [Icons](/icons) across the published [Lucide](/icons/lucide) and [Tabler](/icons/tabler) sets. Select a tile to copy its exact reference, such as `lucide:rocket`. Names and tags help you find the drawing; the copied reference identifies its set as well.
+Search [Icons](/icons) across the published [Lucide](/icons/lucide), [Tabler](/icons/tabler), [Phosphor](/icons/phosphor), [Material Symbols](/icons/material-symbols) and [Health Icons](/icons/health-icons) sets. Select a tile to copy its exact reference, such as `lucide:rocket`. Names and keywords help you find the drawing; the copied reference identifies its set as well.
 
 An item can name the icon directly:
 

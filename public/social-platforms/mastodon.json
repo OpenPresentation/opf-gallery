@@ -9,7 +9,7 @@
   "handlePrefix": "@",
   "handleExample": "@alice@hachyderm.io",
   "brandColor": "#6364FF",
-  "tags": [
+  "keywords": [
     "microblog",
     "decentralized",
     "fediverse"

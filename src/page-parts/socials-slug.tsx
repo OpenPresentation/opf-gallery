@@ -153,7 +153,7 @@ export function formatHost(value?: string) {
   return value.replace(/^https?:\/\//, "").replace(/\/$/, "");
 }
 export function getAudienceOrientation(social: SocialPlatformItem) {
-  const tags = social.tags ?? [];
+  const tags = social.keywords ?? [];
 
   if (tags.includes("developer") || tags.includes("code")) return "developer";
   if (tags.includes("professional")) return "professional";
@@ -165,7 +165,7 @@ export function orientationLabel(orientation: ReturnType<typeof getAudienceOrien
   return "Consumer";
 }
 export function getPrimaryFormat(social: SocialPlatformItem) {
-  const tags = social.tags ?? [];
+  const tags = social.keywords ?? [];
 
   if (tags.includes("video") || tags.includes("short-form")) return "video";
   if (tags.includes("photo")) return "image";

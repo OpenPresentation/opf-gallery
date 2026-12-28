@@ -81,7 +81,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -93,7 +93,7 @@
               "cover": {
                 "name": "Cover",
                 "summary": "The opening slide: title, subtitle and an optional picture.",
-                "tags": [
+                "keywords": [
                   "Openers and closers"
                 ],
                 "design": {
@@ -150,7 +150,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -170,7 +170,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -279,7 +279,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -291,7 +291,7 @@
               "cover-top": {
                 "name": "Cover top",
                 "summary": "The opening slide with its title and subtitle at the top, and an optional picture.",
-                "tags": [
+                "keywords": [
                   "Openers and closers"
                 ],
                 "design": {
@@ -348,7 +348,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -368,7 +368,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -477,7 +477,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -489,7 +489,7 @@
               "cover-middle": {
                 "name": "Cover middle",
                 "summary": "The opening slide with its title and subtitle in the middle, and an optional picture.",
-                "tags": [
+                "keywords": [
                   "Openers and closers"
                 ],
                 "design": {
@@ -546,7 +546,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -566,7 +566,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -675,7 +675,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -687,7 +687,7 @@
               "cover-split": {
                 "name": "Cover split",
                 "summary": "An opening slide in two parts: a picture on one side, the title in the middle of the other.",
-                "tags": [
+                "keywords": [
                   "Openers and closers"
                 ],
                 "design": {
@@ -747,7 +747,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -767,7 +767,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -863,7 +863,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -875,7 +875,7 @@
               "section": {
                 "name": "Section",
                 "summary": "A divider between parts: the section title and an optional subtitle.",
-                "tags": [
+                "keywords": [
                   "Openers and closers"
                 ],
                 "design": {
@@ -923,7 +923,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -943,7 +943,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -1032,7 +1032,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -1044,7 +1044,7 @@
               "section-centered": {
                 "name": "Section centered",
                 "summary": "A divider between parts: the section title and an optional subtitle, centered in the middle of the slide.",
-                "tags": [
+                "keywords": [
                   "Openers and closers"
                 ],
                 "design": {
@@ -1092,7 +1092,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -1112,7 +1112,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -1214,7 +1214,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -1226,7 +1226,7 @@
               "section-picture": {
                 "name": "Section picture",
                 "summary": "A divider between parts with a picture beside the section title.",
-                "tags": [
+                "keywords": [
                   "Openers and closers"
                 ],
                 "design": {
@@ -1285,7 +1285,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -1305,7 +1305,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -1354,7 +1354,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   "The season in numbers",
                   "What the January storms cost",
                   "Three repairs for 2027",
@@ -1411,7 +1411,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -1423,7 +1423,7 @@
               "agenda": {
                 "name": "Agenda",
                 "summary": "What the talk covers: the parts, as one list that flows into columns when long.",
-                "tags": [
+                "keywords": [
                   "Openers and closers"
                 ],
                 "direction": "column",
@@ -1471,7 +1471,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -1491,7 +1491,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -1540,7 +1540,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   "The season in numbers",
                   "What the January storms cost",
                   "Three repairs for 2027",
@@ -1608,7 +1608,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -1620,7 +1620,7 @@
               "agenda-beside": {
                 "name": "Agenda beside",
                 "summary": "The parts of the talk as a numbered list on a plain side, with a picture on the other.",
-                "tags": [
+                "keywords": [
                   "Openers and closers"
                 ],
                 "design": {
@@ -1691,7 +1691,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -1711,7 +1711,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -1819,7 +1819,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -1831,7 +1831,7 @@
               "statement": {
                 "name": "Statement",
                 "summary": "One message, large and alone.",
-                "tags": [
+                "keywords": [
                   "Openers and closers"
                 ],
                 "design": {
@@ -1888,7 +1888,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -1908,7 +1908,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -2009,7 +2009,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -2021,7 +2021,7 @@
               "closing": {
                 "name": "Closing",
                 "summary": "The last slide: thanks, the call to action and contact details.",
-                "tags": [
+                "keywords": [
                   "Openers and closers"
                 ],
                 "design": {
@@ -2082,7 +2082,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -2102,7 +2102,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -2223,7 +2223,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -2235,7 +2235,7 @@
               "text": {
                 "name": "Text",
                 "summary": "Prose. Several blocks sit side by side when short and stack when long.",
-                "tags": [
+                "keywords": [
                   "Text"
                 ],
                 "direction": "column",
@@ -2282,7 +2282,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -2302,7 +2302,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -2351,7 +2351,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Waymarks",
                     "description": "Posts standing, arrows readable.",
@@ -2424,7 +2424,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -2436,7 +2436,7 @@
               "list": {
                 "name": "List",
                 "summary": "Bulleted or numbered points; one long list flows into columns.",
-                "tags": [
+                "keywords": [
                   "Text"
                 ],
                 "direction": "column",
@@ -2481,7 +2481,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -2501,7 +2501,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -2551,7 +2551,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Mark the tide times",
                     "description": "Two fords close at high water."
@@ -2616,7 +2616,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -2628,7 +2628,7 @@
               "list-beside": {
                 "name": "List beside",
                 "summary": "A heading and one line in a start column, with a list in ruled rows beside it.",
-                "tags": [
+                "keywords": [
                   "Text"
                 ],
                 "design": {
@@ -2687,7 +2687,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -2707,7 +2707,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -2812,7 +2812,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -2824,7 +2824,7 @@
               "quote": {
                 "name": "Quote",
                 "summary": "One or more quotations with attribution and photo.",
-                "tags": [
+                "keywords": [
                   "Text"
                 ],
                 "design": {
@@ -2875,7 +2875,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -2895,7 +2895,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -2944,7 +2944,7 @@
             "blocks": [
               {
                 "region": "first",
-                "items": [
+                "list": [
                   {
                     "text": "Along the cliff top",
                     "description": "Keeps the sea in view, but needs 40 meters of fence."
@@ -2953,7 +2953,7 @@
               },
               {
                 "region": "second",
-                "items": [
+                "list": [
                   {
                     "text": "Behind the wall",
                     "description": "Sheltered in a gale, and ready next week."
@@ -3010,7 +3010,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -3022,7 +3022,7 @@
               "two-column": {
                 "name": "Two columns",
                 "summary": "Two independent columns of any content.",
-                "tags": [
+                "keywords": [
                   "Text"
                 ],
                 "design": {
@@ -3110,7 +3110,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -3130,7 +3130,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -3186,7 +3186,7 @@
             "blocks": [
               {
                 "region": "first",
-                "items": [
+                "list": [
                   {
                     "text": "Sand",
                     "description": "Moves every winter. We re-stake the dune route each March."
@@ -3195,7 +3195,7 @@
               },
               {
                 "region": "second",
-                "items": [
+                "list": [
                   {
                     "text": "Stone",
                     "description": "Lasts for centuries. Nine steps were reset this year."
@@ -3204,7 +3204,7 @@
               },
               {
                 "region": "third",
-                "items": [
+                "list": [
                   {
                     "text": "Timber",
                     "description": "Rots in fifteen years. The Kell Wood boardwalk is next."
@@ -3261,7 +3261,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -3273,7 +3273,7 @@
               "three-column": {
                 "name": "Three columns",
                 "summary": "Three independent columns of any content.",
-                "tags": [
+                "keywords": [
                   "Text"
                 ],
                 "design": {
@@ -3380,7 +3380,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -3400,7 +3400,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -3463,7 +3463,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Dry weeks only",
                     "description": "Wet ground is hurt by the boots that mend it.",
@@ -3473,7 +3473,7 @@
               },
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Six people, one lead",
                     "description": "Enough hands to carry a stile.",
@@ -3483,7 +3483,7 @@
               },
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Leave no trace",
                     "description": "Every tool and offcut goes home.",
@@ -3541,7 +3541,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -3553,7 +3553,7 @@
               "pillars": {
                 "name": "Pillars",
                 "summary": "Related ideas arranged in equal columns.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "design": {
@@ -3609,7 +3609,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -3629,7 +3629,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -3678,7 +3678,7 @@
             "blocks": [
               {
                 "region": "first",
-                "items": [
+                "list": [
                   {
                     "text": "Timber bridge",
                     "description": "Open in a spate. Nine Saturdays to build; lasts fifteen years."
@@ -3687,7 +3687,7 @@
               },
               {
                 "region": "second",
-                "items": [
+                "list": [
                   {
                     "text": "Stepping stones",
                     "description": "Closed part of each winter. Two Saturdays to set; last a lifetime."
@@ -3748,7 +3748,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -3760,7 +3760,7 @@
               "comparison": {
                 "name": "Comparison",
                 "summary": "Two options side by side (before and after, pros and cons, us and them), with an optional verdict.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "direction": "column",
@@ -3839,7 +3839,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -3859,7 +3859,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -3915,36 +3915,36 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Report",
                     "description": "A warden files what they saw, with a photograph.",
                     "start": 1
                   }
                 ],
-                "numbering": "arabic"
+                "numbering": "numbers"
               },
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Survey",
                     "description": "The path manager walks out and costs the job.",
                     "start": 2
                   }
                 ],
-                "numbering": "arabic"
+                "numbering": "numbers"
               },
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Working party",
                     "description": "Six volunteers and a dry Saturday.",
                     "start": 3
                   }
                 ],
-                "numbering": "arabic"
+                "numbering": "numbers"
               }
             ]
           }
@@ -3996,7 +3996,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -4008,7 +4008,7 @@
               "process": {
                 "name": "Process",
                 "summary": "Steps in order, in one row.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "direction": "column",
@@ -4057,7 +4057,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -4077,7 +4077,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -4201,7 +4201,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -4213,7 +4213,7 @@
               "timeline": {
                 "name": "Timeline",
                 "summary": "Dated events or a roadmap along one axis, with optional notes.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "direction": "column",
@@ -4277,7 +4277,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -4297,7 +4297,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -4353,7 +4353,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "How long does it take?",
                     "description": "Three hours a month: one walk, one report."
@@ -4362,7 +4362,7 @@
               },
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Must I know the path?",
                     "description": "No. You walk it twice with a guide."
@@ -4371,7 +4371,7 @@
               },
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "What if I find damage?",
                     "description": "Report it. The working party repairs it."
@@ -4428,7 +4428,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -4440,7 +4440,7 @@
               "faq": {
                 "name": "FAQ",
                 "summary": "Questions with their answers.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "design": {
@@ -4490,7 +4490,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -4510,7 +4510,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -4559,7 +4559,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   "An open path",
                   "Seven repairs",
                   "212 reports",
@@ -4616,7 +4616,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -4628,7 +4628,7 @@
               "pyramid": {
                 "name": "Pyramid",
                 "summary": "Levels that build on each other, as a pyramid, the first at the top.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "direction": "column",
@@ -4672,7 +4672,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -4692,7 +4692,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -4741,7 +4741,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   "212 reports",
                   "64 surveyed",
                   "19 costed",
@@ -4798,7 +4798,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -4810,7 +4810,7 @@
               "inverted-pyramid": {
                 "name": "Inverted pyramid",
                 "summary": "Levels that narrow to a point, with the widest first.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "direction": "column",
@@ -4854,7 +4854,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -4874,7 +4874,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -4923,7 +4923,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   "Unsafe and busy",
                   "Unsafe and quiet",
                   "Worn and busy",
@@ -4980,7 +4980,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -4992,7 +4992,7 @@
               "matrix": {
                 "name": "Matrix",
                 "summary": "Four parts of a whole, as the quadrants of a square beside the title.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "design": {
@@ -5041,7 +5041,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -5061,7 +5061,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -5110,7 +5110,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   "Walk",
                   "Report",
                   "Repair",
@@ -5167,7 +5167,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -5179,7 +5179,7 @@
               "cycle": {
                 "name": "Cycle",
                 "summary": "Steps that repeat, as a loop of nodes with arrows beside the title.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "design": {
@@ -5228,7 +5228,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -5248,7 +5248,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -5297,7 +5297,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   "Report",
                   "Survey",
                   "Repair",
@@ -5354,7 +5354,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -5366,7 +5366,7 @@
               "chevrons": {
                 "name": "Chevrons",
                 "summary": "Stages in order, as a row of chevrons.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "direction": "column",
@@ -5410,7 +5410,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -5430,7 +5430,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -5479,7 +5479,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   "Walk it twice with a guide",
                   "Take on the section",
                   "File a first report"
@@ -5535,7 +5535,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -5547,7 +5547,7 @@
               "vertical-process": {
                 "name": "Vertical process",
                 "summary": "Steps in order, as boxes joined by arrows in a column beside the title.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "design": {
@@ -5596,7 +5596,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -5616,7 +5616,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -5665,7 +5665,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Path manager",
                     "level": 0
@@ -5734,7 +5734,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -5746,7 +5746,7 @@
               "org-chart": {
                 "name": "Organization chart",
                 "summary": "A single-root team structure, with reporting lines and child depths.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "direction": "column",
@@ -5790,7 +5790,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -5810,7 +5810,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -5859,7 +5859,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Brindle Coast Path",
                     "level": 0
@@ -5932,7 +5932,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -5944,7 +5944,7 @@
               "hierarchy": {
                 "name": "Hierarchy",
                 "summary": "A single-root hierarchy drawn as connected pairs of rounded cards.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "direction": "column",
@@ -5988,7 +5988,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -6008,7 +6008,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -6057,7 +6057,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   "Busy",
                   "Unsafe",
                   "Fixable by hand"
@@ -6113,7 +6113,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -6125,7 +6125,7 @@
               "venn": {
                 "name": "Venn",
                 "summary": "One to seven overlapping sets, with one short label per set.",
-                "tags": [
+                "keywords": [
                   "Groups of items"
                 ],
                 "direction": "column",
@@ -6169,7 +6169,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -6189,7 +6189,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -6319,7 +6319,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -6331,7 +6331,7 @@
               "metrics": {
                 "name": "Metrics",
                 "summary": "One to six headline numbers, with an optional note.",
-                "tags": [
+                "keywords": [
                   "Numbers"
                 ],
                 "design": {
@@ -6391,7 +6391,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -6411,7 +6411,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -6534,7 +6534,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -6546,7 +6546,7 @@
               "metrics-beside": {
                 "name": "Metrics beside",
                 "summary": "A heading and one line in a start column, with two to four numbers beside it.",
-                "tags": [
+                "keywords": [
                   "Numbers"
                 ],
                 "design": {
@@ -6601,7 +6601,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -6621,7 +6621,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -6743,7 +6743,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -6755,7 +6755,7 @@
               "numbers": {
                 "name": "Numbers",
                 "summary": "Three or four bare numbers in one row, in the middle of the space under the heading and its rule.",
-                "tags": [
+                "keywords": [
                   "Numbers"
                 ],
                 "design": {
@@ -6808,7 +6808,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -6828,7 +6828,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -6949,7 +6949,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -6961,7 +6961,7 @@
               "scorecard": {
                 "name": "Scorecard",
                 "summary": "Headline measures with their targets and status.",
-                "tags": [
+                "keywords": [
                   "Numbers"
                 ],
                 "design": {
@@ -7014,7 +7014,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -7034,7 +7034,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -7143,7 +7143,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -7155,7 +7155,7 @@
               "image": {
                 "name": "Image",
                 "summary": "One picture, filling the slide or shown whole, under an optional title.",
-                "tags": [
+                "keywords": [
                   "Visuals"
                 ],
                 "direction": "column",
@@ -7207,7 +7207,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -7227,7 +7227,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -7339,7 +7339,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -7351,7 +7351,7 @@
               "image-beside": {
                 "name": "Image beside",
                 "summary": "A picture or video beside text.",
-                "tags": [
+                "keywords": [
                   "Visuals"
                 ],
                 "direction": "column",
@@ -7424,7 +7424,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -7444,7 +7444,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -7584,7 +7584,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -7596,7 +7596,7 @@
               "gallery": {
                 "name": "Gallery",
                 "summary": "One to six framed pictures: a screenshot, a diagram, a photo set.",
-                "tags": [
+                "keywords": [
                   "Visuals"
                 ],
                 "direction": "column",
@@ -7642,7 +7642,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -7662,7 +7662,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -7809,7 +7809,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -7821,7 +7821,7 @@
               "chart": {
                 "name": "Chart",
                 "summary": "One to six charts, with an optional note.",
-                "tags": [
+                "keywords": [
                   "Visuals"
                 ],
                 "direction": "column",
@@ -7875,7 +7875,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -7895,7 +7895,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -8038,7 +8038,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -8050,7 +8050,7 @@
               "chart-beside": {
                 "name": "Chart beside",
                 "summary": "A chart with the takeaway beside it.",
-                "tags": [
+                "keywords": [
                   "Visuals"
                 ],
                 "direction": "column",
@@ -8116,7 +8116,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -8136,7 +8136,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -8295,7 +8295,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -8307,7 +8307,7 @@
               "chart-under-title": {
                 "name": "Chart under title",
                 "summary": "A title over a chart in one column, with the takeaway beside both.",
-                "tags": [
+                "keywords": [
                   "Visuals"
                 ],
                 "direction": "row",
@@ -8373,7 +8373,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -8393,7 +8393,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -8536,7 +8536,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -8548,7 +8548,7 @@
               "table": {
                 "name": "Table",
                 "summary": "A table across the slide, with an optional note.",
-                "tags": [
+                "keywords": [
                   "Visuals"
                 ],
                 "direction": "column",
@@ -8600,7 +8600,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -8620,7 +8620,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -8758,7 +8758,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -8770,7 +8770,7 @@
               "table-beside": {
                 "name": "Table beside",
                 "summary": "A table with commentary beside it.",
-                "tags": [
+                "keywords": [
                   "Visuals"
                 ],
                 "direction": "column",
@@ -8831,7 +8831,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -8851,7 +8851,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -8966,7 +8966,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -8978,7 +8978,7 @@
               "code": {
                 "name": "Code",
                 "summary": "Source code with the explanation beside it.",
-                "tags": [
+                "keywords": [
                   "Visuals"
                 ],
                 "direction": "column",
@@ -9040,7 +9040,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -9060,7 +9060,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -9124,7 +9124,7 @@
               },
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Sixty fallen trees cleared",
                     "icon": "lucide:axe"
@@ -9200,7 +9200,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -9212,7 +9212,7 @@
               "hero": {
                 "name": "Hero",
                 "summary": "A lead message and its supporting points beside a full-height picture.",
-                "tags": [
+                "keywords": [
                   "Mixed"
                 ],
                 "direction": "row",
@@ -9287,7 +9287,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -9307,7 +9307,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -9515,7 +9515,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -9527,7 +9527,7 @@
               "dashboard": {
                 "name": "Dashboard",
                 "summary": "Headline numbers over charts.",
-                "tags": [
+                "keywords": [
                   "Mixed"
                 ],
                 "direction": "column",
@@ -9581,7 +9581,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -9601,7 +9601,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -9657,7 +9657,7 @@
             "blocks": [
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Ines Calder",
                     "description": "Path manager\nWalks every section once a season."
@@ -9666,7 +9666,7 @@
               },
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Tomas Reyle",
                     "description": "Lead warden, north\nKeeps the route across the dunes."
@@ -9675,7 +9675,7 @@
               },
               {
                 "region": "body",
-                "items": [
+                "list": [
                   {
                     "text": "Wren Okafor",
                     "description": "Working parties\nBrings the tools and the soup."
@@ -9732,7 +9732,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -9744,7 +9744,7 @@
               "team": {
                 "name": "Team",
                 "summary": "People: photo, name and role cards.",
-                "tags": [
+                "keywords": [
                   "Mixed"
                 ],
                 "design": {
@@ -9800,7 +9800,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -9820,7 +9820,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",
@@ -9933,7 +9933,7 @@
                     }
                   }
                 ],
-                "tags": [
+                "keywords": [
                   "default",
                   "modern",
                   "calm",
@@ -9945,7 +9945,7 @@
               "logos": {
                 "name": "Logos",
                 "summary": "Customer, partner or sponsor logos in a grid of up to 12.",
-                "tags": [
+                "keywords": [
                   "Mixed"
                 ],
                 "direction": "column",
@@ -10000,7 +10000,7 @@
                 "highlight": "primary",
                 "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
                 "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-                "tags": [
+                "keywords": [
                   "calm",
                   "neutral",
                   "professional",
@@ -10020,7 +10020,7 @@
                 "type": "sans-serif",
                 "summary": "Figtree for both headings and body text.",
                 "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-                "tags": [
+                "keywords": [
                   "latin",
                   "one-family",
                   "sans-heading",

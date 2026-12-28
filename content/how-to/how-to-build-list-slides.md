@@ -17,7 +17,7 @@ List slides organize information into scannable, structured items. OPF lists car
 | `two-column` | A list beside another list or supporting content |
 | `pillars` | Parallel points expressed as separate text or list blocks |
 
-The `items` payload holds the ordered list. Its `columns` setting can divide a long list across columns. Choose the layout by intent and use design settings for bullet style and cards; suffixes such as `-3x` or `-box` are not current layout IDs.
+The `list` payload holds the ordered list. Its `columns` setting can divide a long list across columns. Choose the layout by intent and use design settings for bullet style and cards; suffixes such as `-3x` or `-box` are not current layout IDs.
 
 ## Example: Three-Item Feature List
 
@@ -38,7 +38,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Why Teams Choose Us",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "Fast Setup",
               "description": "Get started in under 5 minutes with our API."
@@ -46,7 +46,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Brand Consistent",
               "description": "Every slide matches your color scheme and fonts."
@@ -54,7 +54,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Fully Editable",
               "description": "Output is native .pptx — edit anything in PowerPoint."
@@ -75,7 +75,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "list": {
           "name": "List",
           "summary": "Bulleted or numbered points; one long list flows into columns.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -116,7 +116,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           "light2": "#DCDCDC",
           "hyperlink": "#324472",
           "followedHyperlink": "#2693A1",
-          "tags": [
+          "keywords": [
             "bold",
             "urgent",
             "energetic",
@@ -168,7 +168,7 @@ Set `design.list.bullet` to `"image"` and supply `organization.logo.icon` to use
       "title": "Our Leadership Team",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "Jane Smith",
               "description": "CEO — 15 years in enterprise SaaS"
@@ -176,7 +176,7 @@ Set `design.list.bullet` to `"image"` and supply `organization.logo.icon` to use
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Alex Chen",
               "description": "CTO — Former engineering lead at Stripe"
@@ -184,7 +184,7 @@ Set `design.list.bullet` to `"image"` and supply `organization.logo.icon` to use
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Maria Garcia",
               "description": "CPO — Built products used by 10M+ users"
@@ -206,7 +206,7 @@ Set `design.list.bullet` to `"image"` and supply `organization.logo.icon` to use
         "list": {
           "name": "List",
           "summary": "Bulleted or numbered points; one long list flows into columns.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",

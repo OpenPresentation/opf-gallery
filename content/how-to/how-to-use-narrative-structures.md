@@ -160,7 +160,7 @@ You author the slide sequence and each slide's layout using the narrative as gui
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -207,7 +207,7 @@ You author the slide sequence and each slide's layout using the narrative as gui
             "min": 10,
             "max": 30
           },
-          "tags": [
+          "keywords": [
             "startup",
             "fundraising",
             "pitch",

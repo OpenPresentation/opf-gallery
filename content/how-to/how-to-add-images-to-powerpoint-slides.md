@@ -87,7 +87,7 @@ Use the [OPF Image Treatments catalog](/image-treatments) when you need to choos
         "gallery": {
           "name": "Gallery",
           "summary": "One to six framed pictures: a screenshot, a diagram, a photo set.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -168,7 +168,7 @@ Any layout can sit on an image background: the slide's (or the deck's) `design.b
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {

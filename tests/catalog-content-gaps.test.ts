@@ -20,10 +20,10 @@ describe("font-scheme languages", () => {
 
 describe("layouts", () => {
   it("are never bare, and each names its rendered preview", () => {
-    for (const record of layouts.items as { id: string; summary?: string; description?: string; tags?: string[]; preview?: { vectorSrc?: string } }[]) {
+    for (const record of layouts.items as { id: string; summary?: string; description?: string; keywords?: string[]; preview?: { vectorSrc?: string } }[]) {
       expect(record.summary, record.id).toBeTruthy();
       expect(record.description, record.id).toBeTruthy();
-      expect(record.tags?.length, record.id).toBeGreaterThan(0);
+      expect(record.keywords?.length, record.id).toBeGreaterThan(0);
       expect(record.preview?.vectorSrc, record.id).toBe(`https://www.pptx.gallery/layout-previews/${record.id}.svg`);
     }
   });

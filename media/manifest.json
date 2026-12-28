@@ -80,18 +80,18 @@
     "field": "src"
   },
   {
-    "key": "chart-previews/box-and-whisker.63aebaf1196d.svg",
+    "key": "chart-previews/box-and-whisker.707cfa75009d.svg",
     "contentType": "image/svg+xml",
-    "bytes": 6322,
-    "sha256": "63aebaf1196dbff2c172866ed54c7635135f31d24cce45980fd3499e8c742898",
+    "bytes": 6474,
+    "sha256": "707cfa75009d1c9d5eecbbac70a3def0bcb798beee46de7a4e74d2a3854359d4",
     "chartId": "box-and-whisker",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/box-and-whisker.3d499dc77ab6.png",
+    "key": "chart-previews/box-and-whisker.5651fc9c4216.png",
     "contentType": "image/png",
-    "bytes": 8291,
-    "sha256": "3d499dc77ab64a5413de9f67a177055ea69c580fc7e7398b3e30edceae5112c6",
+    "bytes": 8666,
+    "sha256": "5651fc9c42164d8c0bef5b92d07f1d08b784e265f2c7256e9541986b7070b5a2",
     "chartId": "box-and-whisker",
     "field": "src"
   },
@@ -144,18 +144,18 @@
     "field": "src"
   },
   {
-    "key": "chart-previews/combo.dd68618877e5.svg",
+    "key": "chart-previews/combo.c08f48af4dcd.svg",
     "contentType": "image/svg+xml",
     "bytes": 6518,
-    "sha256": "dd68618877e5a021d3453b6bcaa6a45b148f78115d2decbfae8c29a77ffdaeea",
+    "sha256": "c08f48af4dcd37e76fdfa412724ae9f4562a1371211af05ead0d1aa51083c2a6",
     "chartId": "combo",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/combo.212ad95444f2.png",
+    "key": "chart-previews/combo.cc8d7cf76da8.png",
     "contentType": "image/png",
-    "bytes": 15648,
-    "sha256": "212ad95444f2a0bba9b8ba22159bfdfc85a99b81bcbff0a113df53640cd602a9",
+    "bytes": 15654,
+    "sha256": "cc8d7cf76da8629b8b22aa3ca7cfe13253dc45d18e770a659c7953372fd8b701",
     "chartId": "combo",
     "field": "src"
   },
@@ -464,18 +464,18 @@
     "field": "src"
   },
   {
-    "key": "chart-previews/sunburst.bf4a30d090a3.svg",
+    "key": "chart-previews/sunburst.d1b1b80399b3.svg",
     "contentType": "image/svg+xml",
-    "bytes": 3728,
-    "sha256": "bf4a30d090a3dc2c730cf389e966aaaff809b01dc30d8b7c8592f6e9a23dc591",
+    "bytes": 4118,
+    "sha256": "d1b1b80399b3c1ffd7955df5dee7198dcaba671f143361d0e4bc933f1a9e2b22",
     "chartId": "sunburst",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/sunburst.538a33e23493.png",
+    "key": "chart-previews/sunburst.2aee32e80196.png",
     "contentType": "image/png",
-    "bytes": 20591,
-    "sha256": "538a33e23493fa8ea4dfa9d71913d0c0adbc5fc6c2cdfee33103145d8bc3664e",
+    "bytes": 22530,
+    "sha256": "2aee32e80196f60269c57cf661af9e284e2261246c1c42455632626ae0865b92",
     "chartId": "sunburst",
     "field": "src"
   },

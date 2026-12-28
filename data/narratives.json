@@ -15,7 +15,7 @@
         "min": 5,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "business",
         "sales",
         "general",
@@ -94,7 +94,7 @@
         "min": 5,
         "max": 20
       },
-      "tags": [
+      "keywords": [
         "executive",
         "strategy",
         "consulting",
@@ -150,7 +150,7 @@
         "min": 5,
         "max": 20
       },
-      "tags": [
+      "keywords": [
         "executive",
         "strategy",
         "deductive",
@@ -216,7 +216,7 @@
         "min": 5,
         "max": 20
       },
-      "tags": [
+      "keywords": [
         "strategy",
         "consulting",
         "minto",
@@ -291,7 +291,7 @@
         "min": 5,
         "max": 15
       },
-      "tags": [
+      "keywords": [
         "executive",
         "briefing",
         "analytical",
@@ -358,7 +358,7 @@
         "min": 10,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "strategic",
         "sales",
         "positioning",
@@ -418,7 +418,7 @@
         "min": 10,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "keynote",
         "brand",
         "mission",
@@ -467,7 +467,7 @@
         "min": 15,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "talk",
         "conference",
         "keynote",
@@ -522,7 +522,7 @@
         "min": 3,
         "max": 15
       },
-      "tags": [
+      "keywords": [
         "marketing",
         "copywriting",
         "pitch",
@@ -572,7 +572,7 @@
         "min": 10,
         "max": 20
       },
-      "tags": [
+      "keywords": [
         "startup",
         "fundraising",
         "pitch",
@@ -678,7 +678,7 @@
         "min": 10,
         "max": 20
       },
-      "tags": [
+      "keywords": [
         "startup",
         "fundraising",
         "seed",
@@ -798,7 +798,7 @@
         "min": 10,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "startup",
         "fundraising",
         "pitch",
@@ -906,7 +906,7 @@
         "min": 15,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "sales",
         "go-to-market",
         "outbound",
@@ -994,7 +994,7 @@
         "min": 3,
         "max": 15
       },
-      "tags": [
+      "keywords": [
         "contrast",
         "transformation",
         "product",
@@ -1068,7 +1068,7 @@
         "min": 10,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "overview",
         "go-to-market",
         "marketing",
@@ -1163,7 +1163,7 @@
         "min": 30,
         "max": 60
       },
-      "tags": [
+      "keywords": [
         "go-to-market",
         "marketing",
         "strategy",
@@ -1275,7 +1275,7 @@
         "min": 15,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "startup",
         "launch",
         "marketing",
@@ -1379,7 +1379,7 @@
         "min": 15,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "consulting",
         "advisory",
         "strategy",
@@ -1464,7 +1464,7 @@
         "min": 10,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "management",
         "strategy",
         "consulting",
@@ -1544,7 +1544,7 @@
         "min": 20,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "management",
         "operations",
         "review",
@@ -1653,7 +1653,7 @@
         "min": 15,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "management",
         "proposal",
         "internal",
@@ -1758,7 +1758,7 @@
         "min": 15,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "strategy",
         "roadmap",
         "planning",
@@ -1841,7 +1841,7 @@
         "min": 15,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "postmortem",
         "incident",
         "review",
@@ -1945,7 +1945,7 @@
         "min": 5,
         "max": 15
       },
-      "tags": [
+      "keywords": [
         "case-study",
         "proof",
         "results",
@@ -2019,7 +2019,7 @@
         "min": 5,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "storytelling",
         "general",
         "engagement"
@@ -2098,7 +2098,7 @@
         "min": 5,
         "max": 20
       },
-      "tags": [
+      "keywords": [
         "storytelling",
         "brand",
         "change",
@@ -2181,7 +2181,7 @@
         "min": 10,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "management",
         "storytelling",
         "internal",
@@ -2269,7 +2269,7 @@
         "min": 15,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "change-management",
         "transformation",
         "internal",
@@ -2351,7 +2351,7 @@
         "min": 5,
         "max": 20
       },
-      "tags": [
+      "keywords": [
         "storytelling",
         "founder",
         "brand",
@@ -2430,7 +2430,7 @@
         "min": 5,
         "max": 20
       },
-      "tags": [
+      "keywords": [
         "storytelling",
         "inspirational",
         "founder",
@@ -2517,7 +2517,7 @@
         "min": 10,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "storytelling",
         "inspirational",
         "founder",
@@ -2620,7 +2620,7 @@
         "min": 15,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "keynote",
         "education",
         "explainer",
@@ -2715,7 +2715,7 @@
         "min": 15,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "keynote",
         "persuasive",
         "advocacy",
@@ -2809,7 +2809,7 @@
         "min": 15,
         "max": 25
       },
-      "tags": [
+      "keywords": [
         "keynote",
         "research",
         "talk",
@@ -2897,7 +2897,7 @@
         "min": 10,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "inspirational",
         "advocacy",
         "movement",
@@ -3009,7 +3009,7 @@
         "min": 20,
         "max": 60
       },
-      "tags": [
+      "keywords": [
         "inspirational",
         "keynote",
         "launch",
@@ -3105,7 +3105,7 @@
         "min": 20,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "inspirational",
         "leadership",
         "principles",
@@ -3224,7 +3224,7 @@
         "min": 30,
         "max": 90
       },
-      "tags": [
+      "keywords": [
         "internal",
         "review",
         "operations",
@@ -3310,7 +3310,7 @@
         "min": 30,
         "max": 90
       },
-      "tags": [
+      "keywords": [
         "customer-relationship",
         "review",
         "operations"
@@ -3429,7 +3429,7 @@
         "min": 60,
         "max": 180
       },
-      "tags": [
+      "keywords": [
         "rhythm-of-business",
         "board",
         "governance",
@@ -3620,7 +3620,7 @@
         "min": 15,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "rhythm-of-business",
         "weekly",
         "internal",
@@ -3724,7 +3724,7 @@
         "min": 30,
         "max": 60
       },
-      "tags": [
+      "keywords": [
         "rhythm-of-business",
         "quarterly",
         "internal",
@@ -3846,7 +3846,7 @@
         "min": 5,
         "max": 15
       },
-      "tags": [
+      "keywords": [
         "reporting",
         "operations",
         "customer-relationship",
@@ -3917,7 +3917,7 @@
         "min": 20,
         "max": 60
       },
-      "tags": [
+      "keywords": [
         "data-driven",
         "review",
         "operations",
@@ -4029,7 +4029,7 @@
         "min": 20,
         "max": 60
       },
-      "tags": [
+      "keywords": [
         "data-driven",
         "research",
         "insights",
@@ -4132,7 +4132,7 @@
         "min": 15,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "data-driven",
         "forecasting",
         "strategy",
@@ -4213,7 +4213,7 @@
         "min": 10,
         "max": 30
       },
-      "tags": [
+      "keywords": [
         "analytics",
         "data",
         "insight",
@@ -4295,7 +4295,7 @@
         "min": 30,
         "max": 60
       },
-      "tags": [
+      "keywords": [
         "workforce",
         "hr",
         "review",
@@ -4382,7 +4382,7 @@
         "min": 30,
         "max": 60
       },
-      "tags": [
+      "keywords": [
         "workforce",
         "hr",
         "performance",
@@ -4470,7 +4470,7 @@
         "min": 20,
         "max": 45
       },
-      "tags": [
+      "keywords": [
         "workforce",
         "operations",
         "planning",

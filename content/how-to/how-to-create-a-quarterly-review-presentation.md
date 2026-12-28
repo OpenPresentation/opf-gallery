@@ -162,7 +162,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Key Risks & Mitigations",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "Churn in SMB segment",
               "description": "Mitigation: Launching self-serve onboarding in Q2 to reduce time-to-value."
@@ -170,7 +170,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Engineering hiring behind plan",
               "description": "Mitigation: Opened remote positions and partnered with two new recruiting firms."
@@ -178,7 +178,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Competitor pricing pressure",
               "description": "Mitigation: Shipping enterprise tier with custom SLAs in April."
@@ -196,7 +196,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Q2 Priorities",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "Launch Enterprise Tier",
               "description": "Custom pricing, SLAs, and SSO"
@@ -204,7 +204,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Expand Sales Team",
               "description": "Hire 3 AEs for mid-market segment"
@@ -212,7 +212,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Reduce Churn",
               "description": "Self-serve onboarding and health scoring"
@@ -233,7 +233,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -265,7 +265,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {
@@ -304,7 +304,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -339,7 +339,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "list": {
           "name": "List",
           "summary": "Bulleted or numbered points; one long list flows into columns.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -380,7 +380,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           "light2": "#F8F8F8",
           "hyperlink": "#212121",
           "followedHyperlink": "#424242",
-          "tags": [
+          "keywords": [
             "neutral",
             "minimal",
             "mature",
@@ -416,7 +416,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "min": 30,
             "max": 90
           },
-          "tags": [
+          "keywords": [
             "customer-relationship",
             "review",
             "operations"

@@ -53,7 +53,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "text": {
           "name": "Text",
           "summary": "Prose. Several blocks sit side by side when short and stack when long.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -97,7 +97,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           "light2": "#F8F8F8",
           "hyperlink": "#212121",
           "followedHyperlink": "#424242",
-          "tags": [
+          "keywords": [
             "neutral",
             "minimal",
             "mature",
@@ -152,7 +152,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "text": {
           "name": "Text",
           "summary": "Prose. Several blocks sit side by side when short and stack when long.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",

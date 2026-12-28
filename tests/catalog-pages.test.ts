@@ -40,7 +40,7 @@ describe("narrative pages", () => {
     const gallery = new Map(narrativeItems.map((item) => [item.id, item]));
     for (const record of narrativeRecords.items) {
       const item = gallery.get(record.id) as unknown as Record<string, unknown>;
-      for (const key of ["$schema", "name", "summary", "description", "audienceFit", "duration", "tags", "beats"]) {
+      for (const key of ["$schema", "name", "summary", "description", "audienceFit", "duration", "keywords", "beats"]) {
         if (key in record && item.bestFor === undefined) {
           expect(item[key], `${record.id}.${key}`).toEqual((record as Record<string, unknown>)[key]);
         }

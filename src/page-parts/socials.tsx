@@ -96,7 +96,7 @@ export function Practice({
   );
 }
 export function getAudienceOrientation(social: SocialPlatformItem) {
-  const tags = social.tags ?? [];
+  const tags = social.keywords ?? [];
 
   if (tags.includes("developer") || tags.includes("code")) return "developer";
   if (tags.includes("professional")) return "professional";

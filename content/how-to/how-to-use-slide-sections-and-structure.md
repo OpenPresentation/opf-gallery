@@ -113,7 +113,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
       "title": "Q2 Priorities",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "Enterprise SSO",
               "description": "SAML + OIDC support"
@@ -121,7 +121,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "API v2",
               "description": "Batch generation, webhooks"
@@ -129,7 +129,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Analytics Dashboard",
               "description": "Usage tracking and insights"
@@ -165,7 +165,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -197,7 +197,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {
@@ -236,7 +236,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -271,7 +271,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
         "list": {
           "name": "List",
           "summary": "Bulleted or numbered points; one long list flows into columns.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -297,7 +297,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
         "text": {
           "name": "Text",
           "summary": "Prose. Several blocks sit side by side when short and stack when long.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -341,7 +341,7 @@ Use title slide layouts as section dividers. Place a title slide before each gro
           "light2": "#F8F8F8",
           "hyperlink": "#212121",
           "followedHyperlink": "#424242",
-          "tags": [
+          "keywords": [
             "neutral",
             "minimal",
             "mature",

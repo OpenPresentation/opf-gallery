@@ -26,15 +26,15 @@ export interface IconTile {
 
 interface LoadedSet {
   icons: Record<string, IconPath>;
-  tags?: Record<string, string[]>;
+  keywords?: Record<string, string[]>;
 }
 
 const PAGE = 240;
 
-/** Every word of the query must start a word of the icon's name or one of its tags. */
-function matches(query: string[], name: string, tags: readonly string[] = []) {
+/** Every word of the query must start a word of the icon's name or one of its keywords. */
+function matches(query: string[], name: string, keywords: readonly string[] = []) {
   if (query.length === 0) return true;
-  const words = [...name.split("-"), ...tags.flatMap((tag) => tag.toLowerCase().split(/[-\s]+/))];
+  const words = [...name.split("-"), ...keywords.flatMap((word) => word.toLowerCase().split(/[-\s]+/))];
   return query.every((term) => name.includes(term) || words.some((word) => word.startsWith(term)));
 }
 
@@ -85,7 +85,7 @@ export function IconBrowser({ sets, initial, autoLoad }: { sets: IconBrowserSet[
     return sets.flatMap((set) => {
       const record = loaded[set.id];
       return Object.entries(record.icons)
-        .filter(([name]) => matches(terms, name, record.tags?.[name]))
+        .filter(([name]) => matches(terms, name, record.keywords?.[name]))
         .map(([name, path]) => ({ set: set.id, name, path }));
     });
   }, [ready, terms, initial, sets, loaded]);

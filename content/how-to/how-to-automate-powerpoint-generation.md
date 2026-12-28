@@ -79,7 +79,7 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -111,7 +111,7 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {
@@ -178,7 +178,7 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
           "light2": "#F0F0F0",
           "hyperlink": "#0000EE",
           "followedHyperlink": "#551A8B",
-          "tags": [
+          "keywords": [
             "professional",
             "trustworthy",
             "calm",

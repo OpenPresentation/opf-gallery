@@ -31,7 +31,7 @@ test("icons stay idle until search focus, then show real loading and all results
   await expect(page.locator("[data-icon-grid] button")).toHaveCount(240);
 });
 
-test("icon search matches tags in both sets and copies the exact reference by keyboard", async ({ page, context }) => {
+test("icon search matches keywords in every set and copies the exact reference by keyboard", async ({ page, context }) => {
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
   await page.goto("/icons");
   await iconsReady(page);

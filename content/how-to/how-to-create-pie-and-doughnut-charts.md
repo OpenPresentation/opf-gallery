@@ -61,7 +61,7 @@ Pie and doughnut charts show how parts relate to a whole. OPF supports both — 
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -146,7 +146,7 @@ Pie and doughnut charts show how parts relate to a whole. OPF supports both — 
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",

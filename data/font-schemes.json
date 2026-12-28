@@ -3315,7 +3315,7 @@
       "type": "serif",
       "summary": "A high-contrast serif heading over a plain humanist sans body.",
       "description": "Playfair Display headings set the editorial tone, with Source Sans 3 carrying body text, lists and numbers in a quiet, legible sans. Playfair Display draws old-style figures in headings.",
-      "tags": [
+      "keywords": [
         "latin",
         "serif-heading",
         "sans-body",
@@ -3357,7 +3357,7 @@
       "type": "serif",
       "summary": "A calligraphic serif heading over a friendly geometric sans body.",
       "description": "Lora gives headings a brushed, book-like warmth, and Figtree keeps body copy open and modern.",
-      "tags": [
+      "keywords": [
         "latin",
         "serif-heading",
         "sans-body",
@@ -3399,7 +3399,7 @@
       "type": "serif",
       "summary": "A classical Garamond heading over a clean geometric sans body.",
       "description": "EB Garamond headings recall printed books and journals, with Figtree body text keeping slides light and current.",
-      "tags": [
+      "keywords": [
         "latin",
         "serif-heading",
         "sans-body",
@@ -3441,7 +3441,7 @@
       "type": "serif",
       "summary": "A sturdy slab serif heading over a neutral sans body.",
       "description": "Bitter is a slab serif designed for screens; its headings read as firm and practical next to Roboto body text.",
-      "tags": [
+      "keywords": [
         "latin",
         "serif-heading",
         "slab",
@@ -3483,7 +3483,7 @@
       "type": "serif",
       "summary": "A traditional Caslon heading over a grotesque-style sans body.",
       "description": "Libre Caslon Text brings an eighteenth-century book face to headings, while Work Sans gives body text and figures a neutral, even texture. Libre Caslon Text draws old-style figures in headings.",
-      "tags": [
+      "keywords": [
         "latin",
         "serif-heading",
         "sans-body",
@@ -3525,7 +3525,7 @@
       "type": "sans-serif",
       "summary": "A wide geometric sans heading over a compact humanist sans body.",
       "description": "Montserrat headings are broad and urban; Source Sans 3 body text is narrower and sets more words per line.",
-      "tags": [
+      "keywords": [
         "latin",
         "sans-heading",
         "sans-body",
@@ -3567,7 +3567,7 @@
       "type": "sans-serif",
       "summary": "A condensed all-caps display heading over a humanist sans body.",
       "description": "Bebas Neue draws capitals only, so headings read as posters or banners, with Source Sans 3 supplying the sentence-case body text.",
-      "tags": [
+      "keywords": [
         "latin",
         "condensed",
         "display",
@@ -3610,7 +3610,7 @@
       "type": "sans-serif",
       "summary": "A heavy condensed display heading over a neutral sans body.",
       "description": "Anton is a tall, heavy headline face for short titles and big numbers; Work Sans carries the body at ordinary weight.",
-      "tags": [
+      "keywords": [
         "latin",
         "condensed",
         "display",
@@ -3653,7 +3653,7 @@
       "type": "sans-serif",
       "summary": "The Red Hat family: a display cut for headings and a text cut for body.",
       "description": "Red Hat Display has tighter spacing for large sizes, and Red Hat Text is spaced and drawn for reading at body size.",
-      "tags": [
+      "keywords": [
         "latin",
         "sans-heading",
         "sans-body",
@@ -3695,7 +3695,7 @@
       "type": "sans-serif",
       "summary": "An elegant, light-looking sans heading over a humanist sans body.",
       "description": "Raleway headings have a thin, tall, formal look, and Source Sans 3 keeps body text dense and plain.",
-      "tags": [
+      "keywords": [
         "latin",
         "sans-heading",
         "sans-body",
@@ -3737,7 +3737,7 @@
       "type": "sans-serif",
       "summary": "A round geometric sans heading over a widely used humanist body.",
       "description": "Poppins headings are circular and even in weight, and Open Sans gives body text a familiar, open texture.",
-      "tags": [
+      "keywords": [
         "latin",
         "sans-heading",
         "sans-body",
@@ -3780,7 +3780,7 @@
       "type": "sans-serif",
       "summary": "Figtree for both headings and body text.",
       "description": "Figtree is a friendly geometric sans with a large x-height; one family keeps hierarchy to size and weight.",
-      "tags": [
+      "keywords": [
         "latin",
         "one-family",
         "sans-heading",
@@ -3822,7 +3822,7 @@
       "type": "sans-serif",
       "summary": "Source Sans 3 for both headings and body text.",
       "description": "Source Sans 3 is a compact humanist sans that sets many words per line; one family keeps hierarchy to size and weight.",
-      "tags": [
+      "keywords": [
         "latin",
         "one-family",
         "sans-heading",
