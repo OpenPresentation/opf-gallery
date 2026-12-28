@@ -4,4 +4,4 @@ import { IconBrowser, type IconBrowserSet, type IconTile } from "@/components/ic
 import { iconSets, iconSvgAttributes, loadIconSet, totalIconCount } from "@/lib/icon-sets";
 import { SITE_URL } from "@/lib/reference-data";
 
-export const PREVIEW_PER_SET = 48;
+export const PREVIEW_PER_SET = 24;
