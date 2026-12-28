@@ -25,33 +25,61 @@ test("photos filter, open and download", async ({ page }) => {
 
 test("a graphic takes the picked color scheme in its preview, download and OPF", async ({ page, context }) => {
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
-  await page.goto("/graphics/summit");
+  await page.goto("/graphics/disc-peak");
   await expect(page.locator("[data-graphics-ready]")).toBeVisible();
   await page.locator("[data-artwork-scheme]").selectOption("cool-horizon");
+  await page.getByText("Dark 1", { exact: true }).click();
   const download = page.waitForEvent("download");
   await page.locator("[data-graphic-download]").click();
   const file = await download;
-  expect(file.suggestedFilename()).toBe("summit-cool-horizon.svg");
+  expect(file.suggestedFilename()).toBe("disc-peak-cool-horizon-dark1.svg");
   const svg = await readFile(await file.path(), "utf8");
   expect(svg).toContain("#36567E");
   await page.getByRole("button", { name: "Copy OPF config snippet to clipboard" }).click();
   const deck = JSON.parse(await page.evaluate(() => navigator.clipboard.readText()));
   expect(validate(deck).valid).toBe(true);
-  expect(Buffer.from(deck.assets.summit.src.split(",")[1], "base64").toString()).toBe(svg);
+  expect(deck.design).toMatchObject({ colorScheme: "cool-horizon", variant: "dark1" });
+  expect(Buffer.from(deck.assets["disc-peak"].src.split(",")[1], "base64").toString()).toBe(svg);
+});
+
+test("graphics and backgrounds can be searched, and a graphic gives its credit line", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto("/graphics");
+  await expect(page.locator("[data-graphics-ready]")).toBeVisible();
+  await page.locator("[data-graphic-search]").fill("time deadline");
+  await expect(page.locator('[data-graphic="disc-hourglass"]')).toBeVisible();
+  await expect(page.locator('[data-graphic="disc-peak"]')).toHaveCount(0);
+  await page.goto("/backgrounds");
+  await page.locator("[data-artwork-ground]").scrollIntoViewIfNeeded();
+  await expect(page.locator("[data-graphics-ready]")).toBeVisible();
+  const picture = page.locator('[data-graphic="wave-lines"] img'), light = await picture.getAttribute("src");
+  await page.getByText("Dark 2", { exact: true }).click();
+  await expect(picture).not.toHaveAttribute("src", light!);
+  await expect(page.locator("[data-graphic-count]")).toHaveText("24 backgrounds");
+  await page.goto("/graphics/disc-hourglass");
+  await expect(page.locator("[data-graphics-ready]")).toBeVisible();
+  await page.getByRole("button", { name: "Copy credit" }).click();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("Disc hourglass, from OPF Graphics: https://opf.gallery/graphics/disc-hourglass");
 });
 
 test("a ready-made background opens under /backgrounds", async ({ page }) => {
   await page.goto("/backgrounds");
-  await page.locator('[data-graphic="far-hills"] a').first().click();
-  await expect(page).toHaveURL(/\/backgrounds\/far-hills$/);
-  await expect(page.locator("main h1")).toHaveText("Far hills");
-  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/backgrounds\/far-hills$/);
-  expect((await page.request.get("/graphics/far-hills")).status()).toBe(404);
+  await page.locator('[data-graphic="wave-lines"] a').first().click();
+  await expect(page).toHaveURL(/\/backgrounds\/wave-lines$/);
+  await expect(page.locator("main h1")).toHaveText("Wave lines");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/backgrounds\/wave-lines$/);
+  expect((await page.request.get("/graphics/wave-lines")).status()).toBe(404);
+});
+
+test("the page of a replaced drawing leads to the new one", async ({ request }) => {
+  const answer = await request.get("/graphics/corner-wave", { maxRedirects: 0 });
+  expect(answer.status()).toBe(308);
+  expect(answer.headers().location).toContain("/graphics/sheet-fold-corner");
 });
 
 test("stock pages fit a phone", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  for (const path of ["/photos", "/photos/sea-and-sky", "/graphics", "/graphics/summit", "/backgrounds/soft-light", "/backgrounds"]) {
+  for (const path of ["/photos", "/photos/sea-and-sky", "/graphics", "/graphics/disc-peak", "/backgrounds/soft-folds", "/backgrounds"]) {
     await page.goto(path);
     expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(390);
   }

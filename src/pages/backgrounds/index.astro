@@ -8,6 +8,7 @@ import { CatalogItemActions } from "@/components/catalog-item-actions";
 import { backgroundBestPractices, backgroundItems } from "@/lib/reference-data";
 import { GraphicsBrowser } from "@/components/graphics-browser";
 import { stockGraphics, stockGraphicsScheme } from "@/lib/stock-items";
+import { CREDIT_ASK } from "@/lib/stock-credit.mjs";
 import { artworkSchemes } from "@/src/page-parts/graphics";
 import { BackgroundPreview } from "@/src/page-parts/backgrounds";
 
@@ -66,7 +67,7 @@ const metadata: PageMetadata = {
             <section id="ready-made" class="scroll-mt-24 border-t border-border pt-16 mb-8" aria-labelledby="ready-made-heading">
               <h2 id="ready-made-heading" class="font-display text-3xl text-foreground mb-3">Ready-Made Backgrounds</h2>
               <p class="mb-6 text-muted-foreground">
-                Pick your color scheme, then download the SVG or open one to copy it as OPF. Free to use (CC0), no credit needed.
+                Pick your color scheme and one of its four background colors, as in PowerPoint. Then download the SVG or open one to copy it as OPF. {CREDIT_ASK}
               </p>
               <GraphicsBrowser client:visible graphics={stockGraphics.filter((graphic) => graphic.kind === "background")} schemes={artworkSchemes} initialScheme={stockGraphicsScheme} />
             </section>

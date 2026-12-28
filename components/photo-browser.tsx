@@ -1,15 +1,16 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Download, Search } from "lucide-react";
 import { useEarlyInput } from "@/components/use-early-input";
-import { fileSize, focalPosition, mediaPath, photoUseLabels, type StockPhoto } from "@/lib/stock-items";
+import { fileSize, focalPosition, mediaPath, photoLibraries, photoUseLabels, type PhotoLibrary, type StockPhoto } from "@/lib/stock-items";
 
-export type PhotoTile = Pick<StockPhoto, "id" | "name" | "description" | "tags" | "group" | "mood" | "uses" | "titleSpace" | "focal" | "files">;
+export type PhotoTile = Pick<StockPhoto, "id" | "name" | "description" | "tags" | "group" | "mood" | "uses" | "titleSpace" | "focal" | "files"> & { library: PhotoLibrary };
 
 const title = (value: string) => value.charAt(0).toUpperCase() + value.slice(1);
 const selectClass = "h-11 rounded-md border border-border bg-background px-3 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent";
 
 export function PhotoBrowser({ photos }: { photos: PhotoTile[] }) {
   const [query, setQuery] = useState("");
+  const [library, setLibrary] = useState("");
   const [group, setGroup] = useState("");
   const [mood, setMood] = useState("");
   const [use, setUse] = useState("");
@@ -23,13 +24,14 @@ export function PhotoBrowser({ photos }: { photos: PhotoTile[] }) {
     const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
     return photos.filter((photo) => {
       const text = `${photo.name} ${photo.description} ${photo.tags.join(" ")}`.toLowerCase();
-      return (!group || photo.group === group) && (!mood || photo.mood === mood) && (!use || photo.uses.includes(use)) &&
+      return (!library || photo.library === library) && (!group || photo.group === group) && (!mood || photo.mood === mood) && (!use || photo.uses.includes(use)) &&
         (!titleSpace || photo.titleSpace) && terms.every((term) => text.includes(term));
     });
-  }, [photos, query, group, mood, use, titleSpace]);
+  }, [photos, query, library, group, mood, use, titleSpace]);
 
   const choices = (values: string[]) => [...new Set(values)].sort();
   const filters: [string, string, (value: string) => void, string[], (value: string) => string][] = [
+    ["Library", library, setLibrary, Object.keys(photoLibraries), (value) => photoLibraries[value as PhotoLibrary]],
     ["Subject", group, setGroup, choices(photos.map((photo) => photo.group)), title],
     ["Mood", mood, setMood, choices(photos.map((photo) => photo.mood)), title],
     ["Size on the slide", use, setUse, choices(photos.flatMap((photo) => photo.uses)), (value) => photoUseLabels[value] ?? value],

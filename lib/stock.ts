@@ -2,7 +2,7 @@
 import { galleryBrand as site } from "./gallery-site.mjs";
 import { MEDIA_BASE_URL } from "@/lib/media";
 import { galleryOpfDocument } from "@/lib/opf-snippets";
-import type { StockGraphic, StockPhoto } from "@/lib/stock-items";
+import { stockGraphicsScheme, type StockGraphic, type StockPhoto } from "@/lib/stock-items";
 
 export function getPhotoSnippet(photo: StockPhoto): string {
   return JSON.stringify(galleryOpfDocument({
@@ -12,17 +12,16 @@ export function getPhotoSnippet(photo: StockPhoto): string {
   }), null, 2);
 }
 
-/** Stands for the drawing in a graphic's snippet; the page puts the drawing in, in the colors the visitor picked. */
-export const GRAPHIC_SOURCE = "data:image/svg+xml;base64,GRAPHIC";
-
+/** The deck of a graphic. fillGraphicSnippet puts in the drawing, the color scheme and the background color the visitor picked. */
 export function getGraphicSnippet(graphic: StockGraphic): string {
   const background = graphic.kind === "background";
   return JSON.stringify(galleryOpfDocument({
     name: `${site.name} — ${background ? "backgrounds" : "graphics"}/${graphic.id}`,
-    extras: { assets: { [graphic.id]: { src: GRAPHIC_SOURCE, ...(background ? {} : { alt: graphic.description }) } } },
+    extras: { assets: { [graphic.id]: { src: "data:image/svg+xml;base64,", ...(background ? {} : { alt: graphic.description }) } } },
+    design: { colorScheme: stockGraphicsScheme, variant: "light1" },
     slideLayout: background ? "text" : "image",
     slide: background
-      ? { title: "Your title here", text: "The picture fills the slide behind the text.", design: { background: { type: "image", src: `asset:${graphic.id}`, appearance: graphic.appearance } } }
+      ? { title: "Your title here", text: "The picture fills the slide behind the text.", design: { background: { type: "image", src: `asset:${graphic.id}` } } }
       : { title: graphic.name, blocks: [{ image: { src: `asset:${graphic.id}`, alt: graphic.description } }] },
   }), null, 2);
 }

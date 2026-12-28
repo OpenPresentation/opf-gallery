@@ -14,10 +14,12 @@ export interface StockPhoto {
 }
 export interface StockGraphic {
   id: string; name: string; kind: string; description: string; tags: string[];
-  width: number; height: number; appearance?: "dark" | "light";
-  license: string; file: StockFile;
+  width: number; height: number;
+  license: string; file: StockFile; darkFile: StockFile;
   /** The drawing with color tokens ("{accent1}"); lib/artwork-colors.mjs puts the colors in. */
   svg: string;
+  /** The same drawing for dark slides. */
+  darkSvg: string;
 }
 
 export const stockPhotos = photosData.items as StockPhoto[];
@@ -25,13 +27,28 @@ export const stockGraphics = graphicsData.items as StockGraphic[];
 /** The color scheme of the ready-made files under /media/graphics. */
 export const stockGraphicsScheme = graphicsData.colorScheme;
 
-/** The page of a graphic: a background's is under /backgrounds, beside the gallery that lists it. */
-export const graphicPath = ({ id, kind }: Pick<StockGraphic, "id" | "kind">) => `/${kind === "background" ? "backgrounds" : "graphics"}/${id}`;
+export { graphicPath } from "@/lib/stock-credit.mjs";
 
 export const mediaPath = (file: StockFile) => `/media/${file.key}`;
 export { fileSize } from "@/lib/file-size";
 export const focalPosition = ({ x, y }: { x: number; y: number }) => `${Math.round(x * 100)}% ${Math.round(y * 100)}%`;
 export const photoLicenseLabel = (license: string) => (license === "public-domain" ? "Public domain (US government work)" : "CC0 1.0");
 
+/** The library a photo belongs to, told by its license basis and source. */
+export const photoLibraries = { unsplash: "Unsplash (CC0)", "us-government": "US Government", "open-collections": "Open collections" } as const;
+export type PhotoLibrary = keyof typeof photoLibraries;
+export function photoLibrary({ license, licenseBasis }: Pick<StockPhoto, "license" | "licenseBasis">): PhotoLibrary {
+  if (license === "public-domain") return "us-government";
+  return licenseBasis.includes("published on Unsplash") ? "unsplash" : "open-collections";
+}
+
 export const photoUseLabels: Record<string, string> = { "full-bleed": "Full slide", half: "Half slide", band: "Wide band", tile: "Small tile" };
-export const graphicKindLabels: Record<string, string> = { corner: "Corners", divider: "Dividers", accent: "Accents", picture: "Pictures", background: "Backgrounds" };
+/** The copied deck of a graphic (lib/stock.ts) with the drawing and the picked colors in it. */
+export function fillGraphicSnippet(snippet: string, { source, colorScheme, variant }: { source: string; colorScheme: string; variant: string }): string {
+  const deck = JSON.parse(snippet) as { design?: object; assets: Record<string, { src: string }> };
+  const [asset] = Object.values(deck.assets);
+  asset!.src = source;
+  deck.design = { ...deck.design, colorScheme, variant };
+  return JSON.stringify(deck, null, 2);
+}
+export const graphicKindLabels: Record<string, string> = { form: "Forms", corner: "Corners", divider: "Dividers", frame: "Frames", background: "Backgrounds" };

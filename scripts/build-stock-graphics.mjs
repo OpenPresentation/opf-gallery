@@ -15,14 +15,17 @@ const checking = process.argv.includes("--check");
 const scheme = JSON.parse(await fs.readFile(path.join(root, "data/color-schemes.json"), "utf8")).items.find((item) => item.id === SCHEME);
 const files = new Map();
 const entries = [];
-const items = artwork.map(({ svg, ...item }) => {
+function publish(name, svg) {
   const bytes = Buffer.from(colorArtwork(svg, scheme));
   const sha256 = createHash("sha256").update(bytes).digest("hex");
-  const key = `graphics/${item.id}.${sha256.slice(0, 12)}.svg`;
+  const key = `graphics/${name}.${sha256.slice(0, 12)}.svg`;
   files.set(path.basename(key), bytes);
   entries.push({ key, contentType: "image/svg+xml", bytes: bytes.length, sha256 });
-  return { ...item, license: "CC0-1.0", file: { key, bytes: bytes.length }, svg };
-});
+  return { key, bytes: bytes.length };
+}
+const items = artwork.map(({ svg, darkSvg, ...item }) => ({
+  ...item, license: "CC0-1.0", file: publish(item.id, svg), darkFile: publish(`${item.id}-dark`, darkSvg), svg, darkSvg,
+}));
 const data = `${JSON.stringify({ category: "graphics", colorScheme: SCHEME, items }, null, 2)}\n`;
 
 if (checking) {

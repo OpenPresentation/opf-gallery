@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 const pages = [
   "/audiences", "/audiences/board", "/backgrounds", "/backgrounds/solid-color", "/backgrounds/far-hills", "/blocks", "/blocks/pitch-deck-intro",
   "/charts", "/charts/bar", "/collection", "/colors", "/colors/bold-red", "/diagrams", "/diagrams/flowchart", "/docs", "/docs/api",
-  "/font-schemes", "/font-schemes/consolas", "/graphics", "/graphics/summit", "/headers-footers", "/headers-footers/slide-number-only",
+  "/font-schemes", "/font-schemes/consolas", "/graphics", "/graphics/disc-peak", "/headers-footers", "/headers-footers/slide-number-only",
   "/how-to", "/how-to/use-icons-and-shapes-in-opf", "/icons", "/icons/lucide", "/image-treatments", "/image-treatments/full-bleed",
   "/languages", "/languages/afrikaans", "/layouts", "/layouts/cover", "/narratives", "/narratives/problem-solution", "/photos",
   "/purposes", "/purposes/inform", "/shapes", "/shapes/line", "/socials", "/socials/linkedin", "/spec", "/themes", "/themes/studio",

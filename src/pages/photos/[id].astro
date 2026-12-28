@@ -9,7 +9,7 @@ import { Header } from "@/components/header";
 import { MEDIA_BASE_URL } from "@/lib/media";
 import { SITE_URL } from "@/lib/reference-data";
 import { getPhotoSnippet } from "@/lib/stock";
-import { fileSize, focalPosition, mediaPath, photoLicenseLabel, photoUseLabels, stockPhotos, type StockPhoto } from "@/lib/stock-items";
+import { fileSize, focalPosition, mediaPath, photoLibraries, photoLibrary, photoLicenseLabel, photoUseLabels, stockPhotos, type StockPhoto } from "@/lib/stock-items";
 
 export function getStaticPaths() {
   return stockPhotos.map((photo) => ({ params: { id: photo.id }, props: { photo } }));
@@ -25,6 +25,7 @@ const metadata: PageMetadata = {
 const snippet = getPhotoSnippet(photo);
 const crops = [["Full slide", "landscape", "aspect-video"], ["Square", "square", "aspect-square"], ["Portrait", "portrait", "aspect-[3/4]"]] as const;
 const facts = [
+  ["Library", photoLibraries[photoLibrary(photo)]],
   ["License", photoLicenseLabel(photo.license)],
   ["Author", photo.author],
   ["Size", `${photo.width} × ${photo.height} px`],

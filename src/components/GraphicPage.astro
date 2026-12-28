@@ -7,8 +7,9 @@ import Footer from "@/src/components/Footer.astro";
 import { Header } from "@/components/header";
 import { GraphicDetail } from "@/components/graphics-browser";
 import { SITE_URL } from "@/lib/reference-data";
-import { getGraphicSnippet, GRAPHIC_SOURCE } from "@/lib/stock";
+import { getGraphicSnippet } from "@/lib/stock";
 import { graphicKindLabels, graphicPath, stockGraphicsScheme, type StockGraphic } from "@/lib/stock-items";
+import { CREDIT_ASK } from "@/lib/stock-credit.mjs";
 import { artworkSchemes } from "@/src/page-parts/graphics";
 
 const { graphic } = Astro.props as { graphic: StockGraphic };
@@ -16,7 +17,7 @@ const background = graphic.kind === "background";
 const what = background ? "Free Slide Background" : "Free SVG Design";
 const metadata: PageMetadata = {
   title: `${graphic.name} | ${what}`,
-  description: `${graphic.description} Free SVG (CC0) in the colors of any OPF color scheme.`,
+  description: `${graphic.description} Free SVG (CC0) in the colors of any OPF color scheme, for light and dark slides.`,
   alternates: { canonical: graphicPath(graphic) },
   openGraph: { title: `${graphic.name} | ${what}`, description: graphic.description, url: `${SITE_URL}${graphicPath(graphic)}`, type: "website" },
 };
@@ -31,9 +32,9 @@ const metadata: PageMetadata = {
         <header class="mb-8">
           <p class="mb-2 text-sm uppercase tracking-widest text-accent">{graphicKindLabels[graphic.kind]}</p>
           <h1 class="mb-4 text-balance font-display text-4xl text-foreground md:text-5xl">{graphic.name}</h1>
-          <p class="text-lg leading-relaxed text-muted-foreground">{graphic.description} Free to use (CC0), no credit needed.</p>
+          <p class="text-lg leading-relaxed text-muted-foreground">{graphic.description} {CREDIT_ASK}</p>
         </header>
-        <GraphicDetail client:load graphic={graphic} schemes={artworkSchemes} initialScheme={stockGraphicsScheme} snippet={getGraphicSnippet(graphic)} source={GRAPHIC_SOURCE} />
+        <GraphicDetail client:load graphic={graphic} schemes={artworkSchemes} initialScheme={stockGraphicsScheme} snippet={getGraphicSnippet(graphic)} />
       </div>
     </div>
   </main>

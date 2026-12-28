@@ -1,0 +1,26 @@
+{
+  "description": "The first drawings of the gallery, replaced in 2026-12 by one family (docs/drawing-style.md). Their pages lead to the nearest new drawing. An empty destination is the gallery's index.",
+  "graphics": {
+    "corner-wave": "sheet-fold-corner",
+    "corner-rings": "disc-globe-corner",
+    "corner-steps": "glass-layers-corner",
+    "wave-divider": "line-wave-divider",
+    "dot-divider": "dot-beam-divider",
+    "dot-burst": "dot-globe",
+    "sunburst": "",
+    "summit": "disc-peak",
+    "sprout": ""
+  },
+  "backgrounds": {
+    "soft-light": "soft-folds",
+    "night-glow": "soft-folds",
+    "low-waves": "low-folds",
+    "far-hills": "low-folds",
+    "dot-fade": "dot-rise",
+    "blueprint": "rising-lines",
+    "slant-lines": "rising-lines",
+    "contour-map": "large-line-peak",
+    "big-arcs": "large-disc-globe",
+    "orbit": "large-line-globe"
+  }
+}
