@@ -12,7 +12,7 @@ describe("icon sets", () => {
     expect(iconSets.map((set) => set.id)).toEqual(index.records.map((record) => record.id));
     expect(iconSets.length).toBeGreaterThanOrEqual(2);
     for (const set of iconSets) {
-      expect(["ISC", "MIT", "Apache-2.0"], set.id).toContain(set.license);
+      expect(["ISC", "MIT", "Apache-2.0", "CC0-1.0"], set.id).toContain(set.license);
       const record = await loadIconSet(set.id);
       expect(Object.keys(record!.icons).length, set.id).toBe(set.iconCount);
       expect(record!.licenseText.length, set.id).toBeGreaterThan(100);

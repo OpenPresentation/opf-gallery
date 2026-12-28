@@ -17,7 +17,7 @@ const root = path.resolve(import.meta.dirname, "..");
 const dir = path.join(root, "public", "icon-sets");
 const check = process.argv.includes("--check");
 const RECORD_SCHEMA = "https://openpresentation.org/schema/opf-icon-set/v1";
-const ALLOWED_LICENSES = new Set(["ISC", "MIT", "Apache-2.0"]);
+const ALLOWED_LICENSES = new Set(["ISC", "MIT", "Apache-2.0", "CC0-1.0"]);
 
 const index = catalogIndexes.iconSets;
 if (!index) throw new Error("The installed @openpresentation/gallery has no icon sets (0.33.0 or later is needed).");
@@ -29,7 +29,7 @@ for (const entry of index.records) {
   const load = loaders[entry.id];
   if (!load) throw new Error(`galleryIconSets has no loader for ${entry.id}`);
   const { names } = await load();
-  const { names: _names, errors, ...record } = await load({ icons: names, tags: true });
+  const { names: _names, errors, ...record } = await load({ icons: names, keywords: true });
   if (errors && Object.keys(errors).length > 0) throw new Error(`${entry.id}: ${Object.values(errors)[0]}`);
   if (!ALLOWED_LICENSES.has(record.license)) throw new Error(`${entry.id}: license ${record.license} is not one the gallery publishes`);
   const pure = { $schema: RECORD_SCHEMA, id: entry.id, ...record };

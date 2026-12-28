@@ -123,7 +123,7 @@ export function getLanguageSearchText(language: LanguageItem) {
       meta.scriptFamilyLabel,
       meta.region,
       meta.regionLabel,
-      ...(language.tags ?? []),
+      ...(language.keywords ?? []),
     ]
       .filter(Boolean)
       .join(" "),

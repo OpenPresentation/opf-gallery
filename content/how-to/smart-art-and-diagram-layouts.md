@@ -77,10 +77,10 @@ PowerPoint's SmartArt converts bullet points into pre-formatted diagrams with on
 
 ## Diagram Layouts in OPF
 
-OPF has six [layouts](/layouts) that draw a list as a diagram: [Pyramid](/layouts/pyramid), [Matrix](/layouts/matrix), [Cycle](/layouts/cycle), [Chevrons](/layouts/chevrons), [Process](/layouts/process) and [Vertical process](/layouts/vertical-process). Write one short list entry per level, quadrant or stage in the slide's `items`; the layout's region arranges the entries (its `arrangement`) and the preview draws them in the deck's own colors and fonts.
+OPF has six [layouts](/layouts) that draw a list as a diagram: [Pyramid](/layouts/pyramid), [Matrix](/layouts/matrix), [Cycle](/layouts/cycle), [Chevrons](/layouts/chevrons), [Process](/layouts/process) and [Vertical process](/layouts/vertical-process). Write one short list entry per level, quadrant or stage in the slide's `list`; the layout's region arranges the entries (its `arrangement`) and the preview draws them in the deck's own colors and fonts.
 
 ```json
-{ "layout": "pyramid", "title": "What we build on", "items": ["Vision", "Strategy", "Programs", "Daily work"] }
+{ "layout": "pyramid", "title": "What we build on", "list": ["Vision", "Strategy", "Programs", "Daily work"] }
 ```
 
 In a PowerPoint export these slides are live SmartArt (Basic Pyramid, Basic Matrix, Basic Cycle, Basic Chevron Process, Basic Process and Vertical Process) where PowerPoint lays the SmartArt out as the preview draws it, so its nodes stay editable SmartArt in PowerPoint. Otherwise the export writes the same design as native shapes.

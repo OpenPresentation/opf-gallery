@@ -43,8 +43,8 @@ function titleForItem(item: {
   return item.label ?? item.name ?? item.title ?? item.style ?? getCatalogItemRouteSlug(item);
 }
 
-function keywordsForItem(item: { tags?: string[]; id?: string; slug?: string }): string {
-  return [getCatalogItemRouteSlug(item), ...(item.tags ?? [])].join(" ");
+function keywordsForItem(item: { keywords?: string[]; tags?: string[]; id?: string; slug?: string }): string {
+  return [getCatalogItemRouteSlug(item), ...(item.keywords ?? item.tags ?? [])].join(" ");
 }
 
 export function buildSearchIndex(): SearchIndex {
@@ -71,6 +71,7 @@ export function buildSearchIndex(): SearchIndex {
         style?: string;
         slug?: string;
         id?: string;
+        keywords?: string[];
         tags?: string[];
         summary?: string;
         description?: string;

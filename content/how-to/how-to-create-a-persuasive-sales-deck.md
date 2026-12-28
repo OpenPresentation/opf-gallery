@@ -54,7 +54,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
       "title": "The Solution",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "One API Call",
               "description": "Feed your data in, get a branded .pptx out. No manual formatting."
@@ -62,7 +62,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Always On-Brand",
               "description": "Color schemes, fonts, and layouts locked to your brand guidelines."
@@ -70,7 +70,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Fully Editable",
               "description": "Native PowerPoint output. Your team can still tweak anything."
@@ -127,7 +127,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -159,7 +159,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
         "text": {
           "name": "Text",
           "summary": "Prose. Several blocks sit side by side when short and stack when long.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -188,7 +188,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
         "list": {
           "name": "List",
           "summary": "Bulleted or numbered points; one long list flows into columns.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -214,7 +214,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {
@@ -268,7 +268,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
           "light2": "#FFFBF7",
           "hyperlink": "#003049",
           "followedHyperlink": "#D62828",
-          "tags": [
+          "keywords": [
             "warm",
             "energetic",
             "approachable",
@@ -303,7 +303,7 @@ Use the `persuasive-sales` narrative to guide this authored flow:
             "min": 15,
             "max": 45
           },
-          "tags": [
+          "keywords": [
             "sales",
             "go-to-market",
             "outbound",

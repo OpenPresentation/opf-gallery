@@ -55,7 +55,7 @@ describe("content block metrics", () => {
     };
     const slide = (buildContentBlockOpfObject(block) as { slides: Payload[] }).slides[0];
     expect(slide.blocks.map((payload: Payload) => Object.keys(payload).find((key) => key !== "composition"))).toEqual([
-      "items",
+      "list",
       "blocks",
       "chart",
       "table",

@@ -8,7 +8,7 @@
   "handlePrefix": "@",
   "handleExample": "@acme",
   "brandColor": "#E4405F",
-  "tags": [
+  "keywords": [
     "photo",
     "video",
     "lifestyle"

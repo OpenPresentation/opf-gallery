@@ -64,7 +64,7 @@ Use the OPF `world` chart type to describe geographic categories and their value
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -153,7 +153,7 @@ Use the OPF `world` chart type to describe geographic categories and their value
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -238,7 +238,7 @@ Use the OPF `world` chart type to describe geographic categories and their value
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",

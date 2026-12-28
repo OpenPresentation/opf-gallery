@@ -13,8 +13,8 @@ import { PREVIEW_PER_SET } from "@/src/page-parts/icons";
 
 const metadata: PageMetadata = {
   title: "Icons | OPF Icon Sets",
-  description: `Browse and search the ${totalIconCount.toLocaleString("en-US")} icons of the OPF icon sets (Lucide and Tabler). Copy an icon's reference, such as lucide:rocket, into a list entry, a metric or a group.`,
-  keywords: ["OPF icons", "presentation icons", "Lucide icons", "Tabler icons", "slide icons", "icon reference"],
+  description: `Browse and search the ${totalIconCount.toLocaleString("en-US")} icons of the OPF icon sets (Lucide, Tabler, Phosphor, Material Symbols and Health Icons). Copy an icon's reference, such as lucide:rocket, into a list entry, a metric or a group.`,
+  keywords: ["OPF icons", "presentation icons", "Lucide icons", "Tabler icons", "Phosphor icons", "Material Symbols", "Health Icons", "slide icons", "icon reference"],
   alternates: { canonical: "/icons" },
   openGraph: {
     title: "Icons | OPF Icon Sets",
@@ -110,7 +110,7 @@ const jsonLd = {
               <article>
                 <h3 class="mb-2 text-sm font-medium text-foreground">List entries</h3>
                 <p class="text-sm leading-relaxed text-muted-foreground">
-                  <code class="font-mono">items[].icon</code> puts the chip in place of the bullet. A short list that is the
+                  <code class="font-mono">list[].icon</code> puts the chip in place of the bullet. A short list that is the
                   whole body draws as icon cards.
                 </p>
               </article>

@@ -49,7 +49,7 @@ export function buildImageTreatmentOpfObject(
     slides: [{ id: GALLERY_PREVIEW_SLIDE_ID, ...slide }],
     extras: {
       assets,
-      tags: [`gallery:image-treatments/${item.slug}`],
+      keywords: [`gallery:image-treatments/${item.slug}`],
     },
   });
 }

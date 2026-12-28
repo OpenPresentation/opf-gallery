@@ -11,7 +11,7 @@ export const GALLERY_CONTENT_KINDS: readonly CatalogKind[] = [
 export const galleryCatalog = gallery as Catalog;
 
 /**
- * The gallery's icon sets (Lucide, Tabler), a catalog of their own registered beside the gallery. `galleryIconSets()` reads the
+ * The gallery's icon sets (Lucide, Tabler, Phosphor, Material Symbols, Health Icons), a catalog of their own registered beside the gallery. `galleryIconSets()` reads the
  * installed package's icon files (`@openpresentation/gallery/icons/*`), only the icons a deck names (`ensureIcons`). Node is the one
  * runtime on this site that draws icons: the build and generation scripts (chart, diagram and layout example previews) and the
  * tests, and the statically generated /icons pages (lib/icon-sets.ts). Server code that runs on the Worker (pages and API routes

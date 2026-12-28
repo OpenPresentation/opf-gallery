@@ -29,7 +29,7 @@ export function sampleTitle(layout: LayoutRecord): string {
 export function samplePayload(type: string, index: number): Record<string, any> {
   switch (type) {
     case 'text': return {text: ['A clear supporting point.', 'Explain the evidence.', 'Describe the next step.'][index % 3]};
-    case 'list': return {items: ['First point', 'Supporting detail', 'Next step']};
+    case 'list': return {list: ['First point', 'Supporting detail', 'Next step']};
     case 'image': return {image: {src: sampleImage, alt: 'Illustrative landscape'}};
     case 'video': return {video: {src: 'https://example.com/video.mp4', description: 'Replace with your video URL'}};
     case 'chart': return {chart: {type: 'column', data: {columns: ['Category', 'Revenue'], rows: [['Q1', 12], ['Q2', 19], ['Q3', 27]]}}};

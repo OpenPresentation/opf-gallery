@@ -46,7 +46,7 @@ OPF uses the `metric` content kind. Repeated metrics live in separate `blocks` e
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {
@@ -138,7 +138,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {
@@ -192,7 +192,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           "light2": "#EEF5F0",
           "hyperlink": "#4A7C59",
           "followedHyperlink": "#68B0AB",
-          "tags": [
+          "keywords": [
             "organic",
             "healthy",
             "sustainable",
@@ -282,7 +282,7 @@ For executive dashboards, the `metrics` layout arranges six KPIs in a clean grid
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {

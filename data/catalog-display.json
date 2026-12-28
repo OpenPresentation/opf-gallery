@@ -2576,8 +2576,8 @@
         "Prefer clarity over novelty"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/box-and-whisker.3d499dc77ab6.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/box-and-whisker.63aebaf1196d.svg"
+        "src": "https://opf.gallery/media/chart-previews/box-and-whisker.5651fc9c4216.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/box-and-whisker.707cfa75009d.svg"
       },
       "pageDescription": "Box & Whisker is an OPF other chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
@@ -2894,8 +2894,8 @@
         "Keep one or two line series"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/combo.212ad95444f2.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/combo.dd68618877e5.svg"
+        "src": "https://opf.gallery/media/chart-previews/combo.cc8d7cf76da8.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/combo.c08f48af4dcd.svg"
       },
       "pageDescription": "Combo: Column and Line is an OPF combo chart preset: clustered columns with a line series, the line on a secondary value axis in its own number format."
     },
@@ -3378,8 +3378,8 @@
         "Limit the number of levels so labels fit."
       ],
       "pagePreview": {
-        "vectorSrc": "https://opf.gallery/media/chart-previews/sunburst.bf4a30d090a3.svg",
-        "src": "https://opf.gallery/media/chart-previews/sunburst.538a33e23493.png"
+        "vectorSrc": "https://opf.gallery/media/chart-previews/sunburst.d1b1b80399b3.svg",
+        "src": "https://opf.gallery/media/chart-previews/sunburst.2aee32e80196.png"
       },
       "pageDescription": "Compare orders by channel in the inner ring and by product category in the outer ring."
     }

@@ -5,7 +5,7 @@ import { PurposePreview } from "@/components/purpose-preview";
 import { SlideCard } from "@/components/slide-card";
 import { purposeItems } from "@/lib/reference-data";
 
-export const allTags = new Set(purposeItems.flatMap((purpose) => purpose.tags));
+export const allTags = new Set(purposeItems.flatMap((purpose) => purpose.keywords));
 export const narrativeReferenceCount = new Set(
   purposeItems.flatMap((purpose) => purpose.recommendedNarratives),
 ).size;

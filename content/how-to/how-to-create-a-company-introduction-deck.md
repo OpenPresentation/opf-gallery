@@ -48,7 +48,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
       "title": "Why Teams Choose Acme",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "API-First",
               "description": "Generate presentations from any data source with a single HTTP request."
@@ -56,7 +56,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Enterprise Ready",
               "description": "SOC 2 compliant, SSO support, and 99.9% uptime SLA."
@@ -64,7 +64,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Beautiful by Default",
               "description": "Professional themes and color schemes built by designers."
@@ -113,7 +113,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -145,7 +145,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
         "text": {
           "name": "Text",
           "summary": "Prose. Several blocks sit side by side when short and stack when long.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -174,7 +174,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
         "list": {
           "name": "List",
           "summary": "Bulleted or numbered points; one long list flows into columns.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -200,7 +200,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {
@@ -254,7 +254,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
           "light2": "#EEF5F0",
           "hyperlink": "#4A7C59",
           "followedHyperlink": "#68B0AB",
-          "tags": [
+          "keywords": [
             "organic",
             "healthy",
             "sustainable",
@@ -290,7 +290,7 @@ First impressions matter. The default catalog’s `company-intro` narrative help
             "min": 10,
             "max": 30
           },
-          "tags": [
+          "keywords": [
             "overview",
             "go-to-market",
             "marketing",

@@ -50,7 +50,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -97,7 +97,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           "light2": "#FFFBF7",
           "hyperlink": "#003049",
           "followedHyperlink": "#D62828",
-          "tags": [
+          "keywords": [
             "warm",
             "energetic",
             "approachable",
@@ -154,7 +154,7 @@ Give the slide an image background (`design.background`) to put a photo behind y
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -217,7 +217,7 @@ A slide’s `design` can override its layout’s heading alignment. This example
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {

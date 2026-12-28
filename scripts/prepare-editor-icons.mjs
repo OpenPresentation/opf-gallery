@@ -2,7 +2,7 @@
 //
 // The vendored editor (public/opf-editor/playground.js) registers `galleryIconSets(fetchIcons(new URL("./opf-icons/", page)))`, so a
 // deck's `lucide:` and `tabler:` icons are fetched from /opf-editor/opf-icons/. The editor's own build copies only the six set-level
-// files there (each set's index `<set>.json`, its whole set `<set>.icons.json` and its search keywords `<set>.tags.json`; fetchIcons
+// files there (each set's index `<set>.json`, its whole set `<set>.icons.json` and its search keywords `<set>.keywords.json`; fetchIcons
 // reads the whole set once when a per-icon file is not served), and so does this script: six files instead of the package's 7,238,
 // which keeps the Worker's static-asset count low. They are copied byte for byte from the installed, exactly pinned
 // @openpresentation/gallery (its `dist/icons/`, exported as `@openpresentation/gallery/icons/*`), so there is no second pin to drift.
@@ -20,7 +20,7 @@ const check = process.argv.includes("--check");
 const galleryRoot = path.dirname(createRequire(path.join(root, "package.json")).resolve("@openpresentation/gallery/package.json"));
 const sourceDir = path.join(galleryRoot, "dist", "icons");
 
-const files = GALLERY_ICON_SETS.flatMap((id) => [`${id}.json`, `${id}.icons.json`, `${id}.tags.json`]);
+const files = GALLERY_ICON_SETS.flatMap((id) => [`${id}.json`, `${id}.icons.json`, `${id}.keywords.json`]);
 if (!check) fs.mkdirSync(outDir, { recursive: true });
 let bytes = 0;
 for (const file of files) {

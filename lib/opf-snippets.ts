@@ -152,7 +152,7 @@ export interface GalleryOpfInput {
   slideLayout?: string;
   /**
    * Additional top-level OPF properties (narrative, tone, language,
-   * audience, organization, speaker, tags, etc.). Anything passed here is
+   * audience, organization, speaker, keywords, etc.). Anything passed here is
    * shallow-merged into the document and MUST be a valid Presentation field
    * per the OPF v1 schema. Catalog records are never passed here: the
    * document embeds what it references from the gallery catalog.
@@ -218,7 +218,7 @@ function colorSchemeSnippetSlides(canonical: string): Record<string, unknown>[] 
       id: "gallery-color-variable-runs",
       layout: GALLERY_DEFAULT_LAYOUT,
       title: "Document variables",
-      items: [
+      list: [
         [
           "Highlight ",
           { text: "critical KPIs", color: "var:highlight", bold: true },
@@ -258,7 +258,7 @@ function colorSchemeSnippetSlides(canonical: string): Record<string, unknown>[] 
 }
 
 function colorSchemeSnippetExtras(canonical: string, slug: string): Record<string, unknown> {
-  const extras: Record<string, unknown> = { tags: [`gallery:color-schemes/${slug}`] };
+  const extras: Record<string, unknown> = { keywords: [`gallery:color-schemes/${slug}`] };
   if (opfReferenceLayerEnabled()) {
     extras.variables = {
       highlight: {
@@ -275,7 +275,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
   layouts: (slug) => galleryOpfDocument({
     name: `${site.name} — layouts/${slug}`,
     slides: [layoutExampleSlide(slug)],
-    extras: { tags: [`gallery:layouts/${slug}`] },
+    extras: { keywords: [`gallery:layouts/${slug}`] },
   }),
   "color-schemes": (slug) => {
     const canonical = canonicalColorScheme(slug);
@@ -295,7 +295,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
         title: "Font scheme preview",
         subtitle: `Applies the "${slug}" heading/body/accent/code pairing.`,
       },
-      extras: { tags: [`gallery:font-schemes/${slug}`] },
+      extras: { keywords: [`gallery:font-schemes/${slug}`] },
     }),
   backgrounds: (slug) =>
     galleryOpfDocument({
@@ -307,7 +307,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
       },
       extras: {
         ...(galleryBackgroundAssets(slug) ? { assets: galleryBackgroundAssets(slug) } : {}),
-        tags: [`gallery:backgrounds/${slug}`],
+        keywords: [`gallery:backgrounds/${slug}`],
       },
     }),
   narratives: (slug) =>
@@ -317,7 +317,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
         title: "Narrative preview",
         subtitle: `Storyline scaffolded by the "${slug}" narrative.`,
       },
-      extras: { narrative: slug, tags: [`gallery:narratives/${slug}`] },
+      extras: { narrative: slug, keywords: [`gallery:narratives/${slug}`] },
     }),
   charts: (slug) => {
     const chart = getChartBySlug(slug);
@@ -332,7 +332,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
         title: "Theme preview",
         subtitle: `Applies the "${slug}" theme bundle deck-wide.`,
       },
-      extras: { tags: [`gallery:themes/${slug}`] },
+      extras: { keywords: [`gallery:themes/${slug}`] },
     }),
   audiences: (slug) =>
     galleryOpfDocument({
@@ -341,7 +341,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
         title: "Audience preview",
         subtitle: `Tailored for the "${slug}" audience.`,
       },
-      extras: { audience: [slug], tags: [`gallery:audiences/${slug}`] },
+      extras: { audience: [slug], keywords: [`gallery:audiences/${slug}`] },
     }),
   tones: (slug) =>
     galleryOpfDocument({
@@ -350,7 +350,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
         title: "Tone preview",
         subtitle: `Voice tuned to the "${slug}" tone.`,
       },
-      extras: { tone: slug, tags: [`gallery:tones/${slug}`] },
+      extras: { tone: slug, keywords: [`gallery:tones/${slug}`] },
     }),
   purposes: (slug) =>
     galleryOpfDocument({
@@ -359,7 +359,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
         title: "Purpose preview",
         subtitle: `Deck structured to serve the "${slug}" purpose.`,
       },
-      extras: { purpose: slug, tags: [`gallery:purposes/${slug}`] },
+      extras: { purpose: slug, keywords: [`gallery:purposes/${slug}`] },
     }),
   languages: (slug) =>
     galleryOpfDocument({
@@ -370,7 +370,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
       },
       extras: {
         language: languageTag(slug),
-        tags: [`gallery:languages/${slug}`],
+        keywords: [`gallery:languages/${slug}`],
       },
     }),
   socials: (slug) =>
@@ -394,7 +394,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
         title: "Header & footer preview",
         subtitle: `Header/footer pattern "${slug}".`,
       },
-      extras: { tags: [`gallery:headers-footers/${slug}`] },
+      extras: { keywords: [`gallery:headers-footers/${slug}`] },
     });
   },
   blocks: (slug) =>
@@ -404,7 +404,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
         title: "Content block preview",
         subtitle: `Reusable content block "${slug}".`,
       },
-      extras: { tags: [`gallery:blocks/${slug}`] },
+      extras: { keywords: [`gallery:blocks/${slug}`] },
     }),
   "image-treatments": (slug) =>
     galleryOpfDocument({
@@ -416,7 +416,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
       },
       extras: {
         assets: { cover: { src: sampleImage, alt: "Sample landscape image" } },
-        tags: [`gallery:image-treatments/${slug}`],
+        keywords: [`gallery:image-treatments/${slug}`],
       },
     }),
   diagrams: (slug) => {
@@ -454,7 +454,7 @@ export function buildDiagramOpfObject(diagram: DiagramItem): SnippetShape {
       title: diagram.name,
       diagram: diagramPayload(diagram),
     },
-    extras: { tags: [`gallery:diagrams/${diagram.id}`] },
+    extras: { keywords: [`gallery:diagrams/${diagram.id}`] },
   });
 }
 
@@ -483,7 +483,7 @@ function buildChartOpfObject(chart: ChartItem): SnippetShape {
         ...chart.opfChart,
       },
     },
-    extras: { tags: [`gallery:charts/${chart.id}`] },
+    extras: { keywords: [`gallery:charts/${chart.id}`] },
   });
 }
 
@@ -532,7 +532,7 @@ export function buildThemeOpfSnippet(theme: ThemeSnippetInput): string {
         title: "Theme preview",
         subtitle: `Applies the "${theme.id}" theme bundle (color, font, background, dimensions).`,
       },
-      extras: { tags: [`gallery:themes/${theme.id}`] },
+      extras: { keywords: [`gallery:themes/${theme.id}`] },
     }),
     null,
     2,
@@ -560,7 +560,7 @@ export function buildAudienceOpfSnippet(audience: AudienceSnippetInput): string 
           : {}),
         ...(audience.recommendedTones[0] ? { tone: audience.recommendedTones[0] } : {}),
         takeaway: audience.summary,
-        tags: [`gallery:audiences/${audience.id}`],
+        keywords: [`gallery:audiences/${audience.id}`],
       },
     }),
     null,
@@ -589,7 +589,7 @@ export function buildLanguageOpfSnippet(language: LanguageItem): string {
       // `language` is a BCP-47 tag (an engine vocabulary); the gallery id only names the page.
       extras: {
         language: language.bcp47,
-        tags: [`gallery:languages/${language.id}`],
+        keywords: [`gallery:languages/${language.id}`],
       },
     }),
     null,
@@ -633,7 +633,7 @@ export function buildSocialPlatformOpfObject(
           [social.id]: handle,
         },
       },
-      tags: [`gallery:socials/${social.id}`],
+      keywords: [`gallery:socials/${social.id}`],
     },
   });
 }
@@ -770,7 +770,7 @@ export function buildHeaderFooterOpfObject(item: HeaderFooterSnippetInput): Snip
         id: "gallery-hf-content",
         layout: "list",
         title: "Header & footer preview",
-        items: ["Repeated furniture stays outside the content grid", "Slide numbers renumber in PowerPoint"],
+        list: ["Repeated furniture stays outside the content grid", "Slide numbers renumber in PowerPoint"],
         ...(section ? { section: HEADER_FOOTER_SAMPLES.section } : {}),
       },
     ],
@@ -781,7 +781,7 @@ export function buildHeaderFooterOpfObject(item: HeaderFooterSnippetInput): Snip
         // One logo for every shape; the zone places the icon (var:organization.logo.icon).
         ...(config.logoPosition ? { logo: { src: HEADER_FOOTER_LOGO, alt: `${HEADER_FOOTER_SAMPLES.companyName} logo` } } : {}),
       } } : {}),
-      tags: [`gallery:headers-footers/${item.slug}`],
+      keywords: [`gallery:headers-footers/${item.slug}`],
     },
   });
 }
@@ -804,7 +804,7 @@ export function buildContentBlockOpfObject(block: ContentBlockSnippetInput): Sni
       tone: block.tone,
       narrative: block.references.narrativeSlug,
       takeaway: block.opf.purpose,
-      tags: ["content-block", `gallery:blocks/${block.slug}`],
+      keywords: ["content-block", `gallery:blocks/${block.slug}`],
     },
   });
 }
@@ -878,7 +878,7 @@ function slideForBlockSlide(
   } else if (slide.kind === "grid" && out.layout === "pillars") {
     payloads.push(...(slide.bullets ?? []).map(text=>({text})));
   } else if (slide.bullets?.length) {
-    payloads.push({items: slide.bullets});
+    payloads.push({list: slide.bullets});
   }
   const metrics = (slide.metrics ?? []).map(metric => ({ metric: blockMetric(metric) }));
   if (slide.kind === "chart") {

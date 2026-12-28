@@ -55,9 +55,9 @@ describe("content-block metric text", () => {
     source.opf.slides[0].bullets = ["Plan beats forecast", "Burn flat"];
     source.opf.slides[0].table = { headers: ["A", "B"], rows: [["1", "2"]] };
     const doc = buildContentBlockOpfObject(source) as Payload;
-    expect(doc.slides[0].blocks.map((payload: Payload) => Object.keys(payload).find(key => key !== "composition"))).toEqual(["items", "blocks", "chart", "table"]);
+    expect(doc.slides[0].blocks.map((payload: Payload) => Object.keys(payload).find(key => key !== "composition"))).toEqual(["list", "blocks", "chart", "table"]);
     expect(doc.slides[0].composition).toEqual({ mode: "column", weights: [1, 1, 2, 1] });
-    expect(doc.slides[0].blocks[0].items).toEqual(source.opf.slides[0].bullets);
+    expect(doc.slides[0].blocks[0].list).toEqual(source.opf.slides[0].bullets);
     expect(doc.slides[0].blocks[3].table).toEqual({ columns: ["A", "B"], rows: [["1", "2"]] });
     expect(validate(doc, { only: ["format"] }).valid).toBe(true);
   });
@@ -78,7 +78,7 @@ describe("content-block metric text", () => {
       expect(buildContentBlockOpfObject(source), source.slug).toEqual(doc);
       expect(doc.name).toBe(source.name); expect(doc.description).toBe(source.description);
       expect(doc.takeaway).toBe(source.opf.purpose); expect(doc.tone).toBe(source.tone);
-      expect(doc.tags).toEqual(["content-block", `gallery:blocks/${source.slug}`]);
+      expect(doc.keywords).toEqual(["content-block", `gallery:blocks/${source.slug}`]);
       source.opf.slides.forEach((slide, index) => expect(metrics(doc.slides[index])).toHaveLength(slide.metrics?.length ?? 0));
     }
     expect(JSON.stringify(contentBlockItems)).toBe(snapshot);

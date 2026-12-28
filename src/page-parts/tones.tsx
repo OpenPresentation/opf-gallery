@@ -5,7 +5,7 @@ import { SlideCard } from "@/components/slide-card";
 import { TonePreview } from "@/components/tone-preview";
 import { toneItems } from "@/lib/reference-data";
 
-export const allTags = new Set(toneItems.flatMap((tone) => tone.tags ?? []));
+export const allTags = new Set(toneItems.flatMap((tone) => tone.keywords ?? []));
 export const narrativeReferenceCount = new Set(
   toneItems.flatMap((tone) => tone.recommendedNarratives ?? []),
 ).size;

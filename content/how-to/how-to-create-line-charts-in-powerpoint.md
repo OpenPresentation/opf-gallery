@@ -69,7 +69,7 @@ The number of series comes from your data, so a two- or three-series trend uses 
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -176,7 +176,7 @@ Add one series per dimension to compare trends; the chart type stays `line-with-
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -279,7 +279,7 @@ Show a metric with its confidence interval or range by plotting the bounds as ex
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",

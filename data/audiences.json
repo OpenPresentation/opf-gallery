@@ -24,7 +24,7 @@
         "formal",
         "authoritative"
       ],
-      "tags": [
+      "keywords": [
         "governance",
         "oversight",
         "leadership"
@@ -71,7 +71,7 @@
         "casual",
         "conversational"
       ],
-      "tags": [
+      "keywords": [
         "internal",
         "engineering",
         "practitioner"
@@ -123,7 +123,7 @@
         "inspirational",
         "conversational"
       ],
-      "tags": [
+      "keywords": [
         "internal",
         "company-wide"
       ],
@@ -170,7 +170,7 @@
         "casual",
         "authoritative"
       ],
-      "tags": [
+      "keywords": [
         "external",
         "hiring",
         "recruiting"
@@ -216,7 +216,7 @@
         "authoritative",
         "persuasive"
       ],
-      "tags": [
+      "keywords": [
         "leadership",
         "decision-making"
       ],
@@ -259,7 +259,7 @@
         "authoritative",
         "inspirational"
       ],
-      "tags": [
+      "keywords": [
         "external",
         "capital",
         "fundraising"
@@ -308,7 +308,7 @@
         "authoritative",
         "conversational"
       ],
-      "tags": [
+      "keywords": [
         "internal",
         "technical",
         "practitioner"
@@ -357,7 +357,7 @@
         "conversational",
         "casual"
       ],
-      "tags": [
+      "keywords": [
         "sales",
         "customer",
         "go-to-market"
@@ -405,7 +405,7 @@
         "persuasive",
         "authoritative"
       ],
-      "tags": [
+      "keywords": [
         "marketing",
         "brand",
         "go-to-market"
@@ -452,7 +452,7 @@
         "technical",
         "formal"
       ],
-      "tags": [
+      "keywords": [
         "research",
         "education",
         "analytical"
@@ -500,7 +500,7 @@
         "conversational",
         "authoritative"
       ],
-      "tags": [
+      "keywords": [
         "internal",
         "operations",
         "team"
@@ -546,7 +546,7 @@
         "persuasive",
         "conversational"
       ],
-      "tags": [
+      "keywords": [
         "external",
         "customer",
         "product"
@@ -594,7 +594,7 @@
         "casual",
         "inspirational"
       ],
-      "tags": [
+      "keywords": [
         "public",
         "education",
         "accessible"
@@ -642,7 +642,7 @@
         "authoritative",
         "formal"
       ],
-      "tags": [
+      "keywords": [
         "external",
         "press",
         "analyst"
@@ -687,7 +687,7 @@
         "casual",
         "authoritative"
       ],
-      "tags": [
+      "keywords": [
         "partner",
         "channel",
         "enablement"
@@ -735,7 +735,7 @@
         "technical",
         "authoritative"
       ],
-      "tags": [
+      "keywords": [
         "external",
         "compliance",
         "policy"

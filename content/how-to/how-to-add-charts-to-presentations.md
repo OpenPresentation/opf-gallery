@@ -92,7 +92,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -142,7 +142,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           "light2": "#EEF5F0",
           "hyperlink": "#4A7C59",
           "followedHyperlink": "#68B0AB",
-          "tags": [
+          "keywords": [
             "organic",
             "healthy",
             "sustainable",
@@ -213,7 +213,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "chart-beside": {
           "name": "Chart beside",
           "summary": "A chart with the takeaway beside it.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -329,7 +329,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",

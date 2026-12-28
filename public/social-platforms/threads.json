@@ -8,7 +8,7 @@
   "handlePrefix": "@",
   "handleExample": "@alicechen",
   "brandColor": "#000000",
-  "tags": [
+  "keywords": [
     "microblog",
     "text"
   ],

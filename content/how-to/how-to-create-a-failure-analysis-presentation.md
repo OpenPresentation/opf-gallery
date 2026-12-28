@@ -68,7 +68,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
       "title": "Incident Timeline",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "14:30 UTC",
               "description": "Monitoring alerts fire for API latency spike"
@@ -97,7 +97,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
       "title": "Root Causes",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "Connection Pool Limit",
               "description": "Default pool size of 20 was insufficient for new traffic patterns after product launch."
@@ -105,7 +105,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Missing Auto-Scaling",
               "description": "Database connection pooler had no auto-scaling configured."
@@ -113,7 +113,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Delayed Alerting",
               "description": "Latency alerts had a 15-minute delay due to aggregation window."
@@ -131,7 +131,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
       "title": "Action Items",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "Increase Pool Size",
               "description": "Raise default to 100, add auto-scaling. Owner: Platform team. Due: March 22."
@@ -139,7 +139,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Fix Alerting",
               "description": "Reduce aggregation window to 1 minute. Owner: SRE. Due: March 19."
@@ -147,7 +147,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Load Testing",
               "description": "Add load test for 3x traffic before every launch. Owner: QA. Due: March 30."
@@ -168,7 +168,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -200,7 +200,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {
@@ -239,7 +239,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
         "list": {
           "name": "List",
           "summary": "Bulleted or numbered points; one long list flows into columns.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -280,7 +280,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
           "light2": "#F8F8F8",
           "hyperlink": "#212121",
           "followedHyperlink": "#424242",
-          "tags": [
+          "keywords": [
             "neutral",
             "minimal",
             "mature",
@@ -316,7 +316,7 @@ When something goes wrong, a clear failure analysis presentation turns a setback
             "min": 15,
             "max": 45
           },
-          "tags": [
+          "keywords": [
             "postmortem",
             "incident",
             "review",

@@ -132,7 +132,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Founding Team",
       "blocks": [
         {
-          "items": [
+          "list": [
             {
               "text": "Sarah Kim, CEO",
               "description": "Ex-Stripe, 10 years in fintech"
@@ -140,7 +140,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Marcus Chen, CTO",
               "description": "Ex-Google, built systems at 100M scale"
@@ -148,7 +148,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           ]
         },
         {
-          "items": [
+          "list": [
             {
               "text": "Lisa Park, CPO",
               "description": "Ex-Figma, shipped 3 B2B products to 10K+ users"
@@ -178,7 +178,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "cover": {
           "name": "Cover",
           "summary": "The opening slide: title, subtitle and an optional picture.",
-          "tags": [
+          "keywords": [
             "Openers and closers"
           ],
           "design": {
@@ -210,7 +210,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "metrics": {
           "name": "Metrics",
           "summary": "One to six headline numbers, with an optional note.",
-          "tags": [
+          "keywords": [
             "Numbers"
           ],
           "design": {
@@ -249,7 +249,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "chart": {
           "name": "Chart",
           "summary": "One to six charts, with an optional note.",
-          "tags": [
+          "keywords": [
             "Visuals"
           ],
           "direction": "column",
@@ -284,7 +284,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "list": {
           "name": "List",
           "summary": "Bulleted or numbered points; one long list flows into columns.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -310,7 +310,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         "text": {
           "name": "Text",
           "summary": "Prose. Several blocks sit side by side when short and stack when long.",
-          "tags": [
+          "keywords": [
             "Text"
           ],
           "direction": "column",
@@ -354,7 +354,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           "light2": "#DCDCDC",
           "hyperlink": "#324472",
           "followedHyperlink": "#2693A1",
-          "tags": [
+          "keywords": [
             "bold",
             "urgent",
             "energetic",
@@ -390,7 +390,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "min": 10,
             "max": 30
           },
-          "tags": [
+          "keywords": [
             "startup",
             "fundraising",
             "pitch",

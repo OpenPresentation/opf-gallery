@@ -76,7 +76,7 @@ export function buildToneJsonLd(tone: ToneItem) {
       {
         "@type": "PropertyValue",
         name: "Tags",
-        value: (tone.tags ?? []).join(", "),
+        value: (tone.keywords ?? []).join(", "),
       },
     ],
   };

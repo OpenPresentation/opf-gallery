@@ -34,7 +34,7 @@ export interface LayoutItem {
   title?: string;
   summary?: string;
   description: string;
-  tags: string[];
+  keywords: string[];
   master: string;
   masterSlideIndex: number;
   groupHash: string;
@@ -80,7 +80,7 @@ export interface ColorPalette {
   light2: string;
   hyperlink: string;
   followedHyperlink: string;
-  tags: string[];
+  keywords: string[];
   usage: string;
   psychology: string;
   moodTags: string[];
@@ -195,7 +195,7 @@ export interface NarrativeItem {
     max: number;
   };
   audienceFit: string[];
-  tags: string[];
+  keywords: string[];
   beats: NarrativeBeat[];
   /**
    * Gallery presentation fields. The narratives that exist only in the OPF core
@@ -309,7 +309,7 @@ export interface ToneItem {
   avoid?: string[];
   samplePhrases?: string[];
   recommendedNarratives?: string[];
-  tags?: string[];
+  keywords?: string[];
   preview?: {
     src?: string;
     thumbnailSrc?: string;
@@ -329,7 +329,7 @@ export interface LanguageItem {
   googleFontScheme?: string;
   summary?: string;
   description?: string;
-  tags?: string[];
+  keywords?: string[];
   preview?: {
     src?: string;
     thumbnailSrc?: string;
@@ -349,7 +349,7 @@ export interface SocialPlatformItem {
   handlePrefix?: string;
   handleExample?: string;
   brandColor?: string;
-  tags?: string[];
+  keywords?: string[];
   preview?: {
     src?: string;
     thumbnailSrc?: string;
@@ -367,7 +367,7 @@ export interface PurposeItem {
   successCriteria: string[];
   recommendedNarratives: string[];
   recommendedTones: string[];
-  tags: string[];
+  keywords: string[];
 }
 
 export type ChartDensity = "low" | "medium" | "high";
@@ -387,7 +387,7 @@ export interface AudienceItem {
   attentionBudgetMinutes: number;
   recommendedNarratives: string[];
   recommendedTones: string[];
-  tags: string[];
+  keywords: string[];
   preview: {
     src?: string;
     thumbnailSrc?: string;
@@ -969,7 +969,7 @@ export function getLayoutKindLabel(layout: LayoutItem) {
 }
 
 export function getLayoutTags(layout: LayoutItem) {
-  return [...new Set([getLayoutKindLabel(layout), ...(layout.tags ?? [])])];
+  return [...new Set([getLayoutKindLabel(layout), ...(layout.keywords ?? [])])];
 }
 
 export function getLayoutBySlug(slug: string) {

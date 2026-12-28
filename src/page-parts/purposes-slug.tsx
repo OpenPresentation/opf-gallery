@@ -83,7 +83,7 @@ export function buildPurposeJsonLd(purpose: PurposeItem) {
       {
         "@type": "PropertyValue",
         name: "Tags",
-        value: purpose.tags.join(", "),
+        value: purpose.keywords.join(", "),
       },
     ],
   };

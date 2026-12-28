@@ -43,7 +43,7 @@
       "highlight": "primary",
       "summary": "Confident red and teal accents for urgent, high-salience stories.",
       "description": "A bold red-led scheme with teal and navy support. Use it when the deck needs urgency, contrast, and clear emphasis.",
-      "tags": [
+      "keywords": [
         "bold",
         "urgent",
         "energetic",
@@ -92,7 +92,7 @@
       "highlight": "primary",
       "summary": "High-energy digital accents for demos and launch moments.",
       "description": "A vivid blue-red digital palette with bright chart accents. Best for product stories that need strong on-screen presence.",
-      "tags": [
+      "keywords": [
         "digital",
         "bold",
         "high-energy",
@@ -141,7 +141,7 @@
       "highlight": "primary",
       "summary": "Warm orange and red accents for energetic commercial decks.",
       "description": "A warm palette built around a deep burnt orange, with amber, navy, sand and red support on cream neutrals and a deep brown ground. It feels active without losing structure.",
-      "tags": [
+      "keywords": [
         "warm",
         "energetic",
         "approachable",
@@ -190,7 +190,7 @@
       "highlight": "primary",
       "summary": "Cool blue-green palette tuned for professional business decks.",
       "description": "A balanced cool-toned scheme with deep navy, business blues, and teal accents. It works well across strategy, finance, and technical narratives.",
-      "tags": [
+      "keywords": [
         "professional",
         "trustworthy",
         "calm",
@@ -239,7 +239,7 @@
       "highlight": "primary",
       "summary": "Deep royal blue and bright azure for conservative business contexts.",
       "description": "A corporate blue scheme led by a deep royal blue that carries text and section grounds, with a bright azure second accent, steel and slate support, pale blue neutrals and a navy ground.",
-      "tags": [
+      "keywords": [
         "corporate",
         "stable",
         "trustworthy",
@@ -288,7 +288,7 @@
       "highlight": "primary",
       "summary": "Purple-led palette for innovation and premium positioning.",
       "description": "A focused purple palette for decks that need to feel creative, distinctive, and premium.",
-      "tags": [
+      "keywords": [
         "innovative",
         "creative",
         "premium",
@@ -337,7 +337,7 @@
       "highlight": "primary",
       "summary": "Organic green palette for growth, health, and sustainability stories.",
       "description": "A green and soft-neutral scheme for decks about growth, renewal, wellness, and environmental impact.",
-      "tags": [
+      "keywords": [
         "organic",
         "healthy",
         "sustainable",
@@ -386,7 +386,7 @@
       "highlight": "primary",
       "summary": "Paper cream, brown-black text, deep moss and a muted brick accent for editorial decks.",
       "description": "An editorial scheme with a paper cream ground, a darker cream tint, brown-black text and a deep moss ground for covers and sections. A muted brick lead carries text and rules on cream; ochre is the accent on moss, and umber, sage, walnut and clay are the chart steps.",
-      "tags": [
+      "keywords": [
         "editorial",
         "warm",
         "classic",
@@ -433,7 +433,7 @@
       "highlight": "primary",
       "summary": "Old gold and bright gold with teal and slate for optimistic, high-visibility decks.",
       "description": "A warm gold palette in two voices: a deep old gold that carries text and section grounds, and a bright gold for lines, numerals and dark grounds, balanced by slate, teal and raspberry. It is expressive, optimistic, and useful for bright public-facing stories.",
-      "tags": [
+      "keywords": [
         "optimistic",
         "bright",
         "friendly",
@@ -482,7 +482,7 @@
       "highlight": "primary",
       "summary": "Muted metallic and deep tones for premium, high-stakes decks.",
       "description": "A restrained luxury palette with gold, terracotta, dark green, and blue-gray support for premium narratives.",
-      "tags": [
+      "keywords": [
         "luxury",
         "premium",
         "sophisticated",
@@ -531,7 +531,7 @@
       "highlight": "primary",
       "summary": "Warm charcoal ground, off-white text and one citron accent for dark decks.",
       "description": "A dark scheme for a theme whose content ground is dark1: warm charcoal with a lighter panel in dark2, off-white text, and light stone for secondary text and a light break slide. One citron accent marks lines and numerals; a dimmer olive, stone, gray and sage fill out charts, and a deep olive (accent6) carries text on the light break slide.",
-      "tags": [
+      "keywords": [
         "dark",
         "focused",
         "modern",
@@ -578,7 +578,7 @@
       "highlight": "primary",
       "summary": "Rose and soft red with blue accents for approachable consumer stories.",
       "description": "A soft red scheme led by a deeper rose that carries text and section grounds, with the soft red as its second accent, blush neutrals, blue support and a deep teal ground, suited to friendly, human-centered decks.",
-      "tags": [
+      "keywords": [
         "warm",
         "friendly",
         "soft",
@@ -627,7 +627,7 @@
       "highlight": "primary",
       "summary": "Slate grays and soft near-black text for understated executive communication.",
       "description": "The catalog's neutral scheme: slate grays with a trace of blue, one warm gray for relief, soft near-black text and a deep slate ground. Use it when the content should feel calm, mature, and analytical, or when color should come only from pictures.",
-      "tags": [
+      "keywords": [
         "neutral",
         "minimal",
         "mature",
@@ -676,7 +676,7 @@
       "highlight": "primary",
       "summary": "Cool steel blues for credible, data-forward presentations.",
       "description": "A steel-blue palette that combines credibility, precision, and calm. Useful for analysis-heavy decks.",
-      "tags": [
+      "keywords": [
         "calm",
         "precise",
         "measured",
@@ -725,7 +725,7 @@
       "highlight": "primary",
       "summary": "Warm off-white, ink text and one deep sea-green accent for everyday decks.",
       "description": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-      "tags": [
+      "keywords": [
         "calm",
         "neutral",
         "professional",
@@ -772,7 +772,7 @@
       "highlight": "primary",
       "summary": "Expressive purple, green, and orange accents for creative decks.",
       "description": "A vibrant mixed-accent scheme for presentations that need personality, motion, and visual variety.",
-      "tags": [
+      "keywords": [
         "creative",
         "playful",
         "vibrant",

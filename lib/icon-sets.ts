@@ -25,7 +25,7 @@ export interface IconSetRecord {
   strokeLinecap?: string;
   strokeLinejoin?: string;
   icons: Readonly<Record<string, IconPath>>;
-  tags?: Readonly<Record<string, readonly string[]>>;
+  keywords?: Readonly<Record<string, readonly string[]>>;
 }
 
 export function getIconSet(id: string): IconSetSummary | undefined {
@@ -35,13 +35,13 @@ export function getIconSet(id: string): IconSetSummary | undefined {
 /**
  * A set's full record, every icon and its search keywords (build time only, in Node: pages pass the few icons they draw to the
  * client, never the whole set). Since OPF 0.34 a loader reads the set's index alone, then the icons it is asked for (all of them:
- * the whole-set file) and, with `tags`, the keywords.
+ * the whole-set file) and, with `keywords`, the search keywords.
  */
 export async function loadIconSet(id: string): Promise<IconSetRecord | undefined> {
   const load = galleryIconSetLoaders[id];
   if (!load) return undefined;
   const { names } = await load();
-  const { names: _names, errors, ...record } = await load({ icons: names, tags: true });
+  const { names: _names, errors, ...record } = await load({ icons: names, keywords: true });
   if (errors && Object.keys(errors).length > 0) throw new Error(`Icon set ${id}: ${Object.values(errors)[0]}`);
   return record as unknown as IconSetRecord;
 }
@@ -74,7 +74,7 @@ export async function iconSampleDocument(set: IconSetSummary, names: readonly [s
     slideLayout: "list",
     slide: {
       title: "What is new in this release",
-      items: [
+      list: [
         { text: "Faster launch", description: "Open a deck in a second.", icon: first },
         { text: "Shared insights", description: "One view for the whole team.", icon: second },
         { text: "Safer by default", description: "Every change is reviewed.", icon: third },

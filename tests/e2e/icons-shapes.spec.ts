@@ -1,9 +1,12 @@
 import { test, expect, type Page } from "@playwright/test";
 import { catalogIndexes } from "@openpresentation/gallery";
 import { validate } from "@openpresentation/opf";
+import { PREVIEW_PER_SET } from "../../src/page-parts/icons";
 import { holdIslands } from "./helpers/early-input";
 
 const totalIcons = catalogIndexes.iconSets.records.reduce((sum, set) => sum + Number(set.icons ?? 0), 0).toLocaleString("en-US");
+const setCount = catalogIndexes.iconSets.records.length;
+const previewIcons = setCount * PREVIEW_PER_SET;
 const lucideIcons = Number(catalogIndexes.iconSets.records.find((set) => set.id === "lucide")!.icons).toLocaleString("en-US");
 
 // The browsers are React islands: an interaction that lands before hydration reaches server HTML with no handler. Each
@@ -20,18 +23,18 @@ test("icons stay idle until search focus, then show real loading and all results
   await page.goto("/icons");
   await iconsReady(page);
   await expect(page.locator("[data-icon-count]")).toContainText("Search to browse every icon");
-  await expect(page.locator("[data-icon-grid] button")).toHaveCount(96);
+  await expect(page.locator("[data-icon-grid] button")).toHaveCount(previewIcons);
   expect(requests).toEqual([]);
   try {
     await page.getByRole("searchbox", { name: "Search icons by name or tag" }).focus();
-    await expect.poll(() => requests.length).toBe(2);
+    await expect.poll(() => requests.length).toBe(setCount);
     await expect(page.locator("[data-icon-count]")).toHaveText("Loading the icons…");
   } finally { release(); }
   await expect(page.locator("[data-icon-count]")).toContainText(`${totalIcons} icons`);
   await expect(page.locator("[data-icon-grid] button")).toHaveCount(240);
 });
 
-test("icon search matches tags in both sets and copies the exact reference by keyboard", async ({ page, context }) => {
+test("icon search matches keywords in every set and copies the exact reference by keyboard", async ({ page, context }) => {
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
   await page.goto("/icons");
   await iconsReady(page);
@@ -69,7 +72,7 @@ test("a search field focused before hydration still loads the icons", async ({ p
   hold.release();
   await iconsReady(page);
   await expect(page.locator("[data-icon-search]")).toBeFocused();
-  await expect.poll(() => requests.length).toBe(2);
+  await expect.poll(() => requests.length).toBe(setCount);
   await expect(page.locator("[data-icon-count]")).toHaveText("The icon files could not be loaded. Reload the page to try again.");
 });
 
@@ -79,7 +82,7 @@ test("failed icon requests leave a clear error and usable preview tiles", async 
   await iconsReady(page);
   await page.locator("[data-icon-search]").focus();
   await expect(page.locator("[data-icon-count]")).toHaveText("The icon files could not be loaded. Reload the page to try again.");
-  await expect(page.locator("[data-icon-grid] button")).toHaveCount(96);
+  await expect(page.locator("[data-icon-grid] button")).toHaveCount(previewIcons);
   await expect(page.locator("[data-icon-count]")).not.toContainText("Loading");
 });
 
