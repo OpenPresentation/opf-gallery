@@ -212,10 +212,10 @@ describe("theme pages", () => {
     }
   });
 
-  it("lists the 16 published color schemes and omits the retired monochrome palette", () => {
+  it("lists the 25 published color schemes and omits the retired monochrome palette", () => {
     const ids = Object.keys(defaultCatalog.colorSchemes).sort();
-    expect(ids).toHaveLength(16);
-    expect(ids).toEqual(expect.arrayContaining(["studio", "night", "gazette"]));
+    expect(ids).toHaveLength(25);
+    expect(ids).toEqual(expect.arrayContaining(["studio", "night", "gazette", "navy-brass", "midnight"]));
     expect(ids).not.toContain("black-and-white");
     expect(colorPalettes.map(({ id }) => id).sort()).toEqual(ids);
     expect(sitemapUrls.has(page("/colors/black-and-white"))).toBe(false);

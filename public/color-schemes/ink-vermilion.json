@@ -1,0 +1,51 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-color-scheme/v1",
+  "id": "ink-vermilion",
+  "name": "Ink and Vermilion",
+  "accent1": "#C8371B",
+  "accent2": "#8B949C",
+  "accent3": "#47627C",
+  "accent4": "#D98A6A",
+  "accent5": "#6B7075",
+  "accent6": "#B8BDC0",
+  "dark1": "#2B2D31",
+  "dark2": "#17181B",
+  "followedHyperlink": "#47627C",
+  "hyperlink": "#C8371B",
+  "light1": "#F7F7F5",
+  "light2": "#E9E9E6",
+  "positive": "#2E7D4F",
+  "negative": "#8E1B4A",
+  "neutral": "accent5",
+  "highlight": "primary",
+  "summary": "Off-white, ink black and one vermilion accent for strategy and design decks.",
+  "description": "A neutral off-white ground, ink black covers and a single vermilion lead. Every other color is a cool gray, a slate blue or a soft clay, so the lead stays the only loud color, in charts too.",
+  "keywords": [
+    "strategy",
+    "media",
+    "design",
+    "swiss",
+    "bold"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/colors/ink-vermilion",
+    "usage": "Strategy decks, design reviews, media pitches, brand work",
+    "psychology": "Black and gray keep the page quiet, so the vermilion lead gets all the attention.",
+    "moodTags": [
+      "bold",
+      "minimal",
+      "swiss",
+      "confident",
+      "sharp"
+    ],
+    "industryFit": [
+      "media",
+      "design",
+      "strategy",
+      "architecture"
+    ],
+    "wcagAaCompliant": true,
+    "contrastLevel": "AAA",
+    "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.86:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+  }
+}
