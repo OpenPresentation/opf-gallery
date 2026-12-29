@@ -37,7 +37,7 @@ for (const width of [320, 1280]) {
     await expect(page.locator("button.search")).toHaveAttribute("data-shortcut-ready", "true");
     await opener.press("Enter");
     await expect(opener).toHaveAttribute("aria-expanded", "true");
-    await expect(menu.getByRole("link")).toHaveCount(width === 320 ? 21 : 20);
+    await expect(menu.getByRole("link")).toHaveCount(width === 320 ? 22 : 21);
     await page.keyboard.press("Tab");
     await expect(menu.getByRole("link", { name: width === 320 ? "Collection" : "Themes" })).toBeFocused();
     await page.keyboard.press("Escape");
