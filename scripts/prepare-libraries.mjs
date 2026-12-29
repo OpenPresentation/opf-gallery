@@ -2,6 +2,7 @@
 // The picture libraries of /maps, /flags, /logos, /illustrations and /stickers: public/libraries/<library>/<id>.svg (or the
 // library's own "format") and index.json. They come from pinned npm packages, data/illustrations/ and scripts/library-maps.mjs, so they are never
 // committed: `predev` and `prebuild` write them. An id is part of a public address that decks link to, so it stays the same.
+// Also index.json of opf-graphics and opf-backgrounds, whose files are in the public picture store.
 //
 //   node scripts/prepare-libraries.mjs            write the files; fails when a count differs from data/libraries.json
 //   node scripts/prepare-libraries.mjs --counts   also write the counts and package versions into data/libraries.json
@@ -155,6 +156,25 @@ for (const library of data.libraries) {
   const { id, name, license, licenseUrl, author, source, version } = library;
   fs.writeFileSync(path.join(dir, "index.json"), `${JSON.stringify({ id, name, license, licenseUrl, author, source, version, items: list })}\n`);
   total += list.length;
+}
+
+// Our own drawings lie in the public picture store (docs/picture-store.md), so their lists name each file's address. The drawing
+// for dark slides is a picture of its own: glass-layers and glass-layers-dark. scripts/prepare-library-pictures.mjs gives the
+// stored files the same names, with a PNG copy beside every SVG.
+const STORE = "https://media.opf.gallery";
+const { items: drawings } = JSON.parse(fs.readFileSync(path.join(root, "data", "graphics.json"), "utf8"));
+for (const [id, name, page] of [["opf-graphics", "OPF Graphics", "graphics"], ["opf-backgrounds", "OPF Backgrounds", "backgrounds"]]) {
+  const isBackground = id === "opf-backgrounds";
+  const items = drawings.filter(({ kind }) => (kind === "background") === isBackground)
+    .flatMap(({ id: drawing, name: title, description, tags, width, height, file, darkFile }) => [["light", file], ["dark", darkFile]].map(([appearance, { key }]) => {
+      const src = `${STORE}/${id}/${path.basename(key)}`;
+      return {
+        id: appearance === "dark" ? `${drawing}-dark` : drawing, name: appearance === "dark" ? `${title}, for dark slides` : title,
+        alt: description, tags, width, height, ...(isBackground ? { appearance } : {}), src, png: src.replace(/\.svg$/, ".png"),
+      };
+    }));
+  fs.mkdirSync(path.join(out, id), { recursive: true });
+  fs.writeFileSync(path.join(out, id, "index.json"), `${JSON.stringify({ id, name, license: "CC0-1.0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/", author: "opf.gallery", source: `https://opf.gallery/${page}`, items })}\n`);
 }
 if (write) fs.writeFileSync(dataFile, `${JSON.stringify(data, null, 2)}\n`);
 console.log(`Wrote ${total} pictures of ${data.libraries.length} libraries to public/libraries/.`);

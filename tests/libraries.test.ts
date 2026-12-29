@@ -90,6 +90,25 @@ describe("picture libraries", () => {
     }
   });
 
+  it("lists our own graphics and backgrounds with their addresses in the picture store", () => {
+    const drawings = JSON.parse(fs.readFileSync("data/graphics.json", "utf8")).items as { id: string; kind: string; description: string; file: { key: string }; darkFile: { key: string } }[];
+    const listed = ["opf-graphics", "opf-backgrounds"].map((library) => [library, (JSON.parse(read(libraryIndexPath(library))) as { items: (LibraryPicture & { alt: string; appearance?: string; src: string; png: string })[] }).items] as const);
+    expect(listed.reduce((sum, [, pictures]) => sum + pictures.length, 0)).toBe(drawings.length * 2);
+    for (const [library, pictures] of listed) {
+      const byId = new Map(pictures.map((picture) => [picture.id, picture]));
+      const own = drawings.filter(({ kind }) => (kind === "background") === (library === "opf-backgrounds"));
+      expect([...byId.keys()].sort()).toEqual(own.flatMap(({ id }) => [id, `${id}-dark`]).sort());
+      for (const { id, description, file, darkFile } of own) {
+        for (const [name, appearance, { key }] of [[id, "light", file], [`${id}-dark`, "dark", darkFile]] as const) {
+          const src = `https://media.opf.gallery/${library}/${key.split("/").at(-1)}`;
+          expect(byId.get(name)).toMatchObject({ alt: description, src, png: src.replace(".svg", ".png") });
+          expect(byId.get(name)!.appearance).toBe(library === "opf-backgrounds" ? appearance : undefined);
+          expect(src).toMatch(new RegExp(`/${name}\\.[0-9a-f]{12}\\.svg$`));
+        }
+      }
+    }
+  });
+
   it("serves a picture to any site, as a drawing that can run nothing", () => {
     const headers = prerenderedHeaders("/libraries/circle-flags/ca.svg")!;
     expect(headers["Access-Control-Allow-Origin"]).toBe("*");
