@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Writes data/maps/borders.json and data/maps/regions.json, the data behind the maps of /maps that Natural Earth's own
+// Writes data/maps/borders.json, regions.json and small-provinces.json, the data behind the maps of /maps that Natural Earth's own
 // country views and states and provinces need. Run it by hand when Natural Earth publishes a new version; the results are committed.
 //
 //   node scripts/build-map-data.mjs <folder for the downloads>
@@ -12,7 +12,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const MAPSHAPER = "mapshaper@0.8.32";
-const BASE = "https://naciscdn.org/naturalearth/10m/cultural/";
+const BASE = "https://naciscdn.org/naturalearth/10m/";
 export const VIEWS = "arg bdg bra chn deu egy esp fra gbr grc idn ind isr ita jpn kor mar nep nld pak pol prt pse rus sau swe tur twn ukr usa vnm".split(" ");
 const work = process.argv[2];
 if (!work) throw new Error("Name a folder for the downloads");
@@ -21,9 +21,9 @@ const at = (name) => path.join(work, name);
 const mapshaper = (...args) => execFileSync("npx", ["--yes", MAPSHAPER, ...args], { stdio: ["ignore", "ignore", "pipe"], maxBuffer: 1 << 28 });
 const read = (file) => JSON.parse(fs.readFileSync(at(file), "utf8"));
 
-async function layer(name, out, fields) {
+async function layer(name, out, fields, theme = "cultural") {
   if (!fs.existsSync(at(`${name}.zip`))) {
-    const response = await fetch(`${BASE}${name}.zip`);
+    const response = await fetch(`${BASE}${theme}/${name}.zip`);
     if (!response.ok) throw new Error(`${name}: ${response.status}`);
     fs.writeFileSync(at(`${name}.zip`), Buffer.from(await response.arrayBuffer()));
   }
@@ -123,3 +123,17 @@ for (const feature of read("province-atoms.json").features) {
   regions.push({ polygon: feature.geometry.coordinates, properties, km2 });
 }
 finish(regions, "regions.json", "c,v,n,r,u");
+
+// 4. The Great Lakes are water: without this, Michigan and Wisconsin meet and Ontario has no shore.
+await layer("ne_10m_lakes", "lakes.json", "name", "physical");
+const GREAT_LAKES = ["Lake Superior", "Lake Michigan", "Lake Huron", "Lake Saint Clair", "Lake Erie", "Lake Ontario"];
+fs.writeFileSync(at("great-lakes.json"), JSON.stringify({ type: "FeatureCollection", features: read("lakes.json").features.filter(({ properties }) => GREAT_LAKES.includes(properties.name)) }));
+const regionsFile = path.join(import.meta.dirname, "..", "data", "maps", "regions.json");
+mapshaper("-i", regionsFile, at("great-lakes.json"), "combine-files", "-erase", "target=areas", "source=great-lakes", "-o", "target=areas", at("regions-shore.json"), "format=topojson", "quantization=200000");
+fs.writeFileSync(regionsFile, `${JSON.stringify(read("regions-shore.json"))}\n`);
+
+// 5. Small states and provinces that have a map of their own (scripts/library-maps-combined.mjs), in full detail: beside their
+// country they need only a few corners.
+const SMALL_KM2 = 60_000;
+fs.writeFileSync(at("alone.json"), JSON.stringify({ type: "FeatureCollection", features: provinces.filter(({ properties }) => ["CAN", "MEX", "BRA", "IND", "AUS", "DEU"].includes(properties.adm0_a3)) }));
+mapshaper(at("alone.json"), "-each", "n=(name_en || name || '').trim(), c=adm0_a3, km2=this.area/1e6", "-filter", `km2 < ${SMALL_KM2} && n !== ""`, "-each", "s=Math.max(30, Math.sqrt(km2) * 1000 / 900)", "-simplify", "weighted", "keep-shapes", "variable", "interval=s", "-filter-fields", "c,n", "-rename-layers", "areas", "-o", path.join(import.meta.dirname, "..", "data", "maps", "small-provinces.json"), "format=topojson", "quantization=1000000");

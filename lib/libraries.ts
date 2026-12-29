@@ -12,12 +12,16 @@ export interface PictureLibrary {
   trademarks?: boolean;
   /** The pictures' file type, when they are not SVG drawings. */
   format?: "webp";
+  /** The files lie in the public picture store (docs/picture-store.md). The Worker passes them on at /libraries/<library>/<id>.svg. */
+  store?: boolean;
   /** Pictures with pale and dark parts, shown on a gray tile. */
   grayTile?: boolean;
   note?: string;
 }
 export interface PictureGallery { slug: string; name: string; noun: string; description: string; intro: string; libraries: string[] }
 export interface LibraryPicture { id: string; name: string; group?: string; tags?: string[]; width: number; height: number; bytes: number;
+  /** The file's own address in the public picture store, when it is not beside the list. */
+  src?: string;
   /** A map as the country `view` sees it: another version of the picture `of`. */
   of?: string; view?: string }
 
@@ -30,4 +34,6 @@ export const librariesOf = (gallery: PictureGallery) => gallery.libraries.map((i
 export const libraryIndexPath = (library: string) => `/libraries/${library}/index.json`;
 const formats = new Map(pictureLibraries.map(({ id, format }) => [id, format ?? "svg"]));
 export const picturePath = (library: string, id: string) => `/libraries/${library}/${id}.${formats.get(library)}`;
+/** Where a page loads a picture from: the store, or the site. */
+export const pictureUrl = (library: string, { id, src }: Pick<LibraryPicture, "id" | "src">) => src ?? picturePath(library, id);
 export const libraryLicenseLabel = ({ license, credit }: PictureLibrary) => (license !== "CC0-1.0" ? `${license} (free, keep the notice)` : credit ? "CC0 (free)" : "CC0 (free, no credit needed)");

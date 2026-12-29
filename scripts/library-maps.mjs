@@ -1,11 +1,14 @@
 // Draws the maps of /maps from public-domain map data: Natural Earth (world-atlas) and the US Census Bureau (us-atlas).
 // Every map is one color, so one replacement recolors it. Borders between areas are gaps, drawn as white lines.
+// scripts/library-maps-combined.mjs adds the maps that join countries or states, and the ones of a single state or province.
+// Every area has an id and its name, so the page can color it and write the name on it (lib/map-areas.ts).
 // data/maps/ (scripts/build-map-data.mjs) adds Natural Earth's states and provinces, and its maps as 31 countries see them.
 import fs from "node:fs";
 import { createRequire } from "node:module";
 import { geoAlbersUsa, geoArea, geoAzimuthalEqualArea, geoCentroid, geoContains, geoDistance, geoNaturalEarth1, geoPath } from "d3-geo";
 import { feature, merge, mesh, neighbors } from "topojson-client";
 import { presimplify, simplify } from "topojson-simplify";
+import { combinedMaps, countyMaps, provinceMaps } from "./library-maps-combined.mjs";
 
 const require = createRequire(import.meta.url);
 const states = require("us-atlas/states-10m.json");
@@ -70,8 +73,10 @@ function near(shapeOf) {
 // No outline of their own: scattered atolls and islets draw as specks, and the others have a handful of corners in the data.
 const SPECKS = new Set("MV KI FM MH CK PF MP SC SH TO WF VA PN BL SX MF NF NU NR".split(" "));
 
+const escapeXml = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const LONG = 800;
-function draw(projection, whole, areas, borders, strokeWidth = 1) {
+/** `shade` steps the one color down for an area; `bold` are the borders between groups of areas. */
+function draw(projection, whole, areas, borders, strokeWidth = 1, bold) {
   const pad = 6;
   projection.fitExtent([[pad, pad], [LONG - pad, LONG - pad]], whole);
   const [[x0, y0], [x1, y1]] = geoPath(projection).bounds(whole);
@@ -80,11 +85,14 @@ function draw(projection, whole, areas, borders, strokeWidth = 1) {
   const [tx, ty] = projection.translate();
   projection.translate([tx - x0 + pad, ty - y0 + pad]);
   const path = geoPath(projection).digits(1);
-  const fills = areas.map(({ id, geometry, open }) => {
+  const fills = areas.map(({ id, name, geometry, open, fill = open && OPEN_COLOR, shade }) => {
     const d = path(geometry);
-    return d ? `<path${id ? ` id="${id}"` : ""}${open ? ` fill="${OPEN_COLOR}"` : ""} d="${d}"/>` : "";
+    if (!d) return "";
+    const start = `<path${id ? ` id="${id}"` : ""}${fill ? ` fill="${fill}"` : ""}${shade ? ` fill-opacity="${shade}"` : ""} d="${d}"`;
+    return id && name ? `${start}><title>${escapeXml(name)}</title></path>` : `${start}/>`;
   }).join("");
-  const line = borders ? `<path d="${path(borders)}" fill="none" stroke="#fff" stroke-width="${strokeWidth}" stroke-linejoin="round"/>` : "";
+  const stroke = (lines, width) => { const d = lines && path(lines); return d ? `<path d="${d}" fill="none" stroke="#fff" stroke-width="${width}" stroke-linejoin="round"/>` : ""; };
+  const line = stroke(borders, strokeWidth) + stroke(bold, 2.5);
   return { width, height, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}"><metadata>Map from https://opf.gallery/maps. Free to use (CC0). A link to opf.gallery is appreciated.</metadata><g fill="${MAP_COLOR}">${fills}</g>${line}</svg>` };
 }
 const centered = (whole) => { const [x, y] = geoCentroid(whole); return geoAzimuthalEqualArea().rotate([-x, -y]); };
@@ -97,11 +105,20 @@ const inWindow = (continent, coordinates) => {
   const [x, y] = geoCentroid({ type: "Polygon", coordinates });
   return x >= west && x <= east && y >= south && y <= north;
 };
+// Parts of a European country on another continent, by the box they lie in. Without them South America has a hole.
+const OVERSEAS = {
+  "South America": [["FR", "French Guiana", [-55, 1, -51, 7]]],
+  "North America": [["FR", "Guadeloupe", [-62, 15.7, -60.9, 16.6]], ["FR", "Martinique", [-61.4, 14.3, -60.7, 15]]],
+  Africa: [["ES", "Canary Islands", [-19, 27, -13, 30]], ["FR", "Mayotte", [44.9, -13.2, 45.4, -12.5]]],
+};
+const overseas = (continent, shapeOf) => (OVERSEAS[continent] ?? []).map(([code, name, [west, south, east, north]]) => ({ id: slugOf(name), name, geometry: { type: "MultiPolygon",
+  coordinates: shapeOf(code).geometry.coordinates.filter((polygon) => { const [x, y] = geoCentroid({ type: "Polygon", coordinates: polygon }); return x > west && x < east && y > south && y < north; }) } }));
+const overseasOwners = (continent) => [...new Set((OVERSEAS[continent] ?? []).map(([code]) => code))];
 /** `countries` are [code, shape] pairs; the code "" is land that the view leaves open. */
-function drawContinent(continent, countries, borders) {
+function drawContinent(continent, countries, borders, extra = []) {
   const [west, south, east, north] = WINDOWS[continent];
-  const areas = countries.map(([code, { geometry }]) => ({ id: code ? slugOf(countryName(code)) : "", open: !code, geometry: { type: "MultiPolygon", coordinates: geometry.coordinates.filter((polygon) => inWindow(continent, polygon)) } }))
-    .filter((area) => area.geometry.coordinates.length);
+  const areas = countries.map(([code, { geometry }]) => ({ id: code ? slugOf(countryName(code)) : "", name: code && countryName(code), open: !code, geometry: { type: "MultiPolygon", coordinates: geometry.coordinates.filter((polygon) => inWindow(continent, polygon)) } }))
+    .concat(extra).filter((area) => area.geometry.coordinates.length);
   const all = { type: "FeatureCollection", features: areas.map((area) => ({ type: "Feature", properties: {}, geometry: area.geometry })) };
   return draw(geoAzimuthalEqualArea().rotate([-(west + east) / 2, -(south + north) / 2]), all, areas, borders, 1);
 }
@@ -115,14 +132,14 @@ export function libraryMaps() {
   const countryBorders = (list) => mesh(world, { type: "GeometryCollection", geometries: list }, (a, b) => keyed.get(a) !== keyed.get(b));
   const whole = { type: "Feature", properties: {}, geometry: merge(world, all) };
   add("world", "World", "World and continents", ["globe", "land"], draw(geoNaturalEarth1(), whole, [{ geometry: whole }]));
-  add("world-countries", "World with countries", "World and continents", ["globe", "borders"], draw(geoNaturalEarth1(), whole, land.map((code) => ({ id: slugOf(countryName(code)), geometry: shape(code) })), countryBorders(all), 0.6));
+  add("world-countries", "World with countries", "World and continents", ["globe", "borders"], draw(geoNaturalEarth1(), whole, land.map((code) => ({ id: slugOf(countryName(code)), name: countryName(code), geometry: shape(code) })), countryBorders(all), 0.6));
   for (const [continent, codes] of Object.entries(CONTINENTS)) {
     const present = codes.split(" ");
-    add(slugOf(continent), continent, "World and continents", ["continent", "borders"], drawContinent(continent, present.map((code) => [code, shape(code)]), countryBorders(present.flatMap((code) => groups.get(code)))));
+    add(slugOf(continent), continent, "World and continents", ["continent", "borders"], drawContinent(continent, present.map((code) => [code, shape(code)]), countryBorders([...present, ...overseasOwners(continent)].flatMap((code) => groups.get(code))), overseas(continent, shape)));
   }
   const stateList = states.objects.states.geometries.filter((item) => Number(item.id) <= 56);
   const nation = { type: "Feature", properties: {}, geometry: merge(states, stateList) };
-  add("us-states", "United States with states", "United States", ["usa", "america", "borders"], draw(geoAlbersUsa(), nation, stateList.map((item) => ({ id: slugOf(item.properties.name), geometry: feature(states, item) })), mesh(states, { type: "GeometryCollection", geometries: stateList }, (a, b) => a !== b), 1));
+  add("us-states", "United States with states", "United States", ["usa", "america", "borders"], draw(geoAlbersUsa(), nation, stateList.map((item) => ({ id: slugOf(item.properties.name), name: item.properties.name, geometry: feature(states, item) })), mesh(states, { type: "GeometryCollection", geometries: stateList }, (a, b) => a !== b), 1));
   const countyList = counties.objects.counties.geometries.filter((item) => Number(item.id.slice(0, 2)) <= 56);
   const countyNation = { type: "Feature", properties: {}, geometry: merge(counties, countyList) };
   add("us-counties", "United States with counties", "United States", ["usa", "america", "borders", "county"], draw(geoAlbersUsa(), countyNation, [{ geometry: countyNation }], mesh(counties, { type: "GeometryCollection", geometries: countyList }, (a, b) => a !== b), 0.35));
@@ -137,9 +154,12 @@ export function libraryMaps() {
     const outline = code === "US" ? nation : near(source.shape(code));
     const continent = Object.entries(CONTINENTS).find(([, codes]) => codes.split(" ").includes(code))?.[0];
     if (!continent) continue;
-    add(slugOf(countryName(code)), countryName(code), "Countries", ["country", "outline", continent.toLowerCase(), ...(code.length === 2 ? [code.toLowerCase()] : [])], draw(code === "US" ? geoAlbersUsa() : centered(outline), outline, [{ geometry: outline }]));
+    add(slugOf(countryName(code)), countryName(code), "Countries", ["country", "outline", continent.toLowerCase(), ...(code.length === 2 ? [code.toLowerCase()] : []), ...(ADJECTIVES[code] ?? [])], draw(code === "US" ? geoAlbersUsa() : centered(outline), outline, [{ geometry: outline }]));
   }
-  return [...maps, ...regionMaps(), ...viewMaps()];
+  const help = { tidy, draw, centered, near, slugOf, countryName, CONTINENTS, states, stateList, counties, countyList };
+  const { world: combined, business } = combinedMaps(help);
+  const from = (kind) => maps.filter((map) => map.kind === kind);
+  return [...from("World and continents"), ...combined, ...from("United States"), ...business, ...from("US states"), ...countyMaps(help), ...from("Countries"), ...regionMaps(), ...provinceMaps(help), ...viewMaps()];
 }
 
 const data = (name) => JSON.parse(fs.readFileSync(new URL(`../data/maps/${name}.json`, import.meta.url), "utf8"));
@@ -183,7 +203,7 @@ function viewMaps() {
     const lines = (list) => mesh(coarse, { type: "GeometryCollection", geometries: list }, (a, b) => owner(a) !== owner(b));
     if (changedKm2(() => true) > VISIBLE_KM2) {
       const world = base("world-countries", "World with countries", "World and continents", ["globe", "borders"]);
-      maps.push(view({ ...world, ...once(world.id, owner, disputed, () => draw(geoNaturalEarth1(), joined(coarse, land), [...byOwner].map(([owned, list]) => ({ id: owned && slugOf(countryName(owned)), open: !owned, geometry: joined(coarse, list).geometry })), lines(land), 0.6)) }, code));
+      maps.push(view({ ...world, ...once(world.id, owner, disputed, () => draw(geoNaturalEarth1(), joined(coarse, land), [...byOwner].map(([owned, list]) => ({ id: owned && slugOf(countryName(owned)), name: owned && countryName(owned), open: !owned, geometry: joined(coarse, list).geometry })), lines(land), 0.6)) }, code));
     }
     for (const [continent, codes] of Object.entries(CONTINENTS)) {
       const members = new Set([...codes.split(" "), ""]);
@@ -192,7 +212,7 @@ function viewMaps() {
       const drawing = once(slugOf(continent), owner, disputed, () => {
         // Land the view leaves open belongs on the map of the continent whose country controls it.
         const lists = [...byOwner].map(([owned, list]) => [owned, owned ? list : list.filter((area) => members.has(area.properties.c))]).filter(([owned, list]) => members.has(owned) && list.length);
-        return drawContinent(continent, lists.map(([owned, list]) => [owned, joined(coarse, list)]), lines(lists.flatMap(([, list]) => list)));
+        return drawContinent(continent, lists.map(([owned, list]) => [owned, joined(coarse, list)]), lines([...lists.flatMap(([, list]) => list), ...overseasOwners(continent).flatMap((owned) => byOwner.get(owned))]), overseas(continent, (owned) => joined(coarse, byOwner.get(owned))));
       });
       maps.push(view({ ...base(slugOf(continent), continent, "World and continents", ["continent", "borders"]), ...drawing }, code));
     }
@@ -223,7 +243,17 @@ const CLAIMED = {
 };
 // Islands so far out that they would shrink the country: Svalbard and Jan Mayen, and Chile's islands in the Pacific.
 const FAR = { NO: (x, y) => y > 72 || x < 0, CL: (x) => x < -77 };
-const tidy = (name) => name.replace(/ \((Region|CAR|ARMM).*\)$/, "").replace(/ (Economic Region|Voivodeship)$/, "").replace(/^Canary Is\.$/, "Canary Islands");
+const PROPER = { "MX Mexico": "Mexico City", "BR Federal": "Federal District", "DE Free Hanseatic Bremen": "Bremen" };
+const tidy = (name, country) => PROPER[`${country} ${name}`] ?? name.replace(/ \((Region|CAR|ARMM).*\)$/, "").replace(/ (Economic Region|Voivodeship)$/, "").replace(/^Canary Is\.$/, "Canary Islands");
+
+// What people call the areas of a country. "Regions" for the others.
+const WORDS = {
+  provinces: "AF AR BE BG CD CN CR CU DO DZ EC ID IR KH KR LA MN MZ NL PA PK PL RW TH TR VN ZA ZM ZW", states: "AT BR DE MX MY NG SD SS VE", "states and territories": "AU IN", "provinces and territories": "CA",
+  counties: "EE HR IE LT NO RO SE", prefectures: "JP", cantons: "CH", departments: "BO CO GT HN NI PY SV UY", governorates: "EG IQ JO LB OM SY TN YE", districts: "LK PT", emirates: "AE", parishes: "JM", nations: "GB",
+};
+const wordOf = (code) => Object.entries(WORDS).find(([, codes]) => codes.split(" ").includes(code))?.[0] ?? "regions";
+// "Canadian provinces" finds Canada.
+const ADJECTIVES = Object.fromEntries("AR argentine,AU australian,AT austrian,BE belgian,BR brazilian,CA canadian,CL chilean,CN chinese,CO colombian,DK danish,NL dutch,EG egyptian,FI finnish,FR french,DE german,GR greek,HU hungarian,IN indian,ID indonesian,IE irish,IT italian,JP japanese,KE kenyan,KR korean,MY malaysian,MX mexican,NZ zealand,NG nigerian,NO norwegian,PK pakistani,PE peruvian,PH philippine,PL polish,PT portuguese,RO romanian,RU russian,SA saudi,ZA african,ES spanish,SE swedish,CH swiss,TW taiwanese,TH thai,TR turkish turkey,UA ukrainian,GB british uk,VN vietnamese".split(",").map((entry) => [entry.slice(0, 2), entry.slice(3).split(" ")]));
 
 /** The countries with their states, provinces or regions. */
 function regionMaps() {
@@ -231,7 +261,7 @@ function regionMaps() {
   const all = topology.objects.areas.geometries;
   const size = all.map((area) => geoArea(feature(topology, area)) * EARTH_KM2);
   const kmOf = new Map(all.map((area, at) => [area, size[at]]));
-  const own = ({ c, n, r, u }) => `${c}|${tidy((REGION_OF[c] === "r" ? r : REGION_OF[c] === "u" ? u : "") || n)}`;
+  const own = ({ c, n, r, u }) => `${c}|${tidy((REGION_OF[c] === "r" ? r : REGION_OF[c] === "u" ? u : "") || n, c)}`;
   const provinceKm2 = new Map();
   for (const area of all) provinceKm2.set(own(area.properties), (provinceKm2.get(own(area.properties)) ?? 0) + kmOf.get(area));
   const touching = neighbors(all);
@@ -270,7 +300,7 @@ function regionMaps() {
     const outline = near(joined(topology, areas));
     outline.geometry.coordinates = outline.geometry.coordinates.filter((polygon) => !isFar(...geoCentroid({ type: "Polygon", coordinates: polygon })));
     const far = joined(topology, areas).geometry.coordinates.filter((polygon) => !outline.geometry.coordinates.some((kept) => String(kept[0][0]) === String(polygon[0][0])));
-    const shapes = [...groupBy(areas, (area) => names.get(area))].map(([name, list]) => ({ id: slugOf(name), geometry: { type: "MultiPolygon", coordinates: merge(topology, list).coordinates.filter((polygon) => {
+    const shapes = [...groupBy(areas, (area) => names.get(area))].map(([name, list]) => ({ id: slugOf(name), name, geometry: { type: "MultiPolygon", coordinates: merge(topology, list).coordinates.filter((polygon) => {
       const middle = geoCentroid({ type: "Polygon", coordinates: polygon });
       return !far.some((dropped) => geoContains({ type: "Polygon", coordinates: dropped }, middle));
     }) } })).filter(({ geometry }) => geometry.coordinates.length);
@@ -281,7 +311,7 @@ function regionMaps() {
   for (const country of [...defaults.keys()].filter((code) => COUNTRY_CODES.includes(code) && !SPECKS.has(code) && !NO_REGIONS.has(code)).sort((a, b) => countryName(a).localeCompare(countryName(b), "en"))) {
     const { count, drawing } = drawRegions(country, defaults.get(country));
     if (count < 3) continue;
-    const map = { id: `${slugOf(countryName(country))}-regions`, name: `${countryName(country)} with regions`, kind: "Countries with regions", tags: ["country", "states", "provinces", "borders", country.toLowerCase()] };
+    const map = { id: `${slugOf(countryName(country))}-regions`, name: `${countryName(country)} with ${wordOf(country)}`, kind: "Countries with regions", tags: ["country", "regions", "states", "provinces", "borders", country.toLowerCase(), ...(ADJECTIVES[country] ?? [])] };
     maps.push({ ...map, ...drawing });
     for (const code of Object.keys(VIEWERS)) {
       const owner = ownerIn(code);

@@ -4,8 +4,8 @@
       "slug": "maps",
       "name": "Maps",
       "noun": "map",
-      "description": "Free maps for slides: the world, the continents, countries, their states and provinces, and US counties as SVG in one color.",
-      "intro": "Free maps for slides, in any color you pick. Free to use. A link to opf.gallery is appreciated.",
+      "description": "Free maps for slides: the world, continents, sales regions, countries, states, provinces and US counties as SVG. Color any area and show the names.",
+      "intro": "Free maps for slides. Pick the colors, highlight any area and show the names. Free to use. A link to opf.gallery is appreciated.",
       "libraries": [
         "opf-maps"
       ]
@@ -63,7 +63,8 @@
     {
       "id": "opf-maps",
       "name": "OPF Maps",
-      "count": 467,
+      "count": 682,
+      "store": true,
       "summary": "Our own maps, drawn from Natural Earth and US Census data.",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -72,7 +73,7 @@
       "version": "1",
       "recolor": "#2f5d8c",
       "credit": "Map: opf.gallery (https://opf.gallery/maps)",
-      "note": "Borders show who controls an area, as Natural Earth draws it. Countries disagree about some of them, so a map where that shows has a menu with the borders as 31 countries see them. Gray land is land that a view leaves open. A border on a map is not a legal statement. Country maps leave out far-off islands, Europe's map leaves out most of Russia, very small islands have no outline of their own, and regions can lag behind recent reforms."
+      "note": "Borders show who controls an area, as Natural Earth draws it. Countries disagree about some of them, so a map where that shows has a menu with the borders as 31 countries see them. Gray land is land that a view leaves open. A border on a map is not a legal statement. Country maps leave out far-off islands, Europe's map leaves out most of Russia, very small islands have no outline of their own, and regions can lag behind recent reforms. The world map with continents cuts Russia at the Urals. Maps that join countries, such as sales regions, show only the default borders. On maps of the United States with its neighbors, Hawaii is drawn nearer to the mainland than it is."
     },
     {
       "id": "circle-flags",
