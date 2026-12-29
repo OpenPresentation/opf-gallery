@@ -2,6 +2,7 @@
 // Keep this separate from reference-data, which client components import without catalog loaders.
 import { catalogDimensions, getCatalogItemRouteSlug, OPF_SCHEMA_URL } from "@/lib/reference-data";
 import { graphicPath, stockGraphics, stockPhotos, type StockGraphic } from "@/lib/stock-items";
+import { motionClips } from "@/lib/motion";
 import { librariesOf, libraryIndexPath, pictureGalleries } from "@/lib/libraries";
 import { iconSets, iconSetsDescription, shapeReferenceItems } from "@/lib/browser-reference-data";
 
@@ -34,6 +35,13 @@ export const referenceDimensions = [
     pagePath: "/graphics", apiPath: "/api/graphics.json",
     opfSchemaName: "image", opfSchemaUrl: `${OPF_SCHEMA_URL}#/$defs/ImagePayload`,
     category: "graphics", items: stockGraphics,
+  },
+  {
+    slug: "motion", name: "Motion graphics",
+    description: "Free short video clips for slides (CC0): objects that come apart, concepts that repeat without a jump and openers that end on a slide background. Each clip is filmed on the light and on the dark background of the color scheme Studio. File keys are served under https://media.opf.gallery/.",
+    pagePath: "/motion", apiPath: "/api/motion.json",
+    opfSchemaName: "video", opfSchemaUrl: `${OPF_SCHEMA_URL}#/$defs/VideoPayload`,
+    category: "motion", items: motionClips,
   },
   ...pictureGalleries.map((gallery) => ({
     slug: gallery.slug as "maps" | "flags" | "logos" | "illustrations" | "stickers", name: gallery.name,

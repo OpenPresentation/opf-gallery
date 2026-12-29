@@ -1,0 +1,42 @@
+---
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { MotionDetail } from "@/components/motion-browser";
+import { SITE_URL } from "@/lib/reference-data";
+import { motionCategories, motionClips, motionPath, type MotionClip } from "@/lib/motion";
+import { getMotionSnippet } from "@/lib/motion-snippet";
+
+export function getStaticPaths() {
+  return motionClips.map((clip) => ({ params: { id: clip.id }, props: { clip } }));
+}
+
+const { clip } = Astro.props as { clip: MotionClip };
+const title = `${clip.name} | Free Animated Clip for Slides`;
+const metadata: PageMetadata = {
+  title,
+  description: `${clip.description} Free MP4 (CC0) for light and dark slides.`,
+  alternates: { canonical: motionPath(clip) },
+  openGraph: { title, description: clip.description, url: `${SITE_URL}${motionPath(clip)}`, type: "website" },
+};
+---
+
+<Base metadata={metadata}>
+  <Header client:load />
+  <main class="py-8">
+    <div class="wrap">
+      <Breadcrumb parent={{ href: "/motion", label: "Motion graphics" }} current={clip.name} />
+      <div>
+        <header class="mb-8">
+          <p class="mb-2 text-sm uppercase tracking-widest text-accent">{motionCategories[clip.category]}</p>
+          <h1 class="mb-4 text-balance font-display text-4xl text-foreground md:text-5xl">{clip.name}</h1>
+          <p class="text-lg leading-relaxed text-muted-foreground">{clip.description}</p>
+        </header>
+        <MotionDetail client:load clip={clip} snippets={{ light: getMotionSnippet(clip, "light"), dark: getMotionSnippet(clip, "dark") }} />
+      </div>
+    </div>
+  </main>
+  <Footer />
+</Base>

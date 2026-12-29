@@ -8,8 +8,8 @@ The picture libraries have two halves. The **records** (names, descriptions, lic
 | Address | `https://media.opf.gallery/<library>/<picture>.<hash>.<ext>` |
 | Example | `https://media.opf.gallery/opf-photos/team-walking.3f9a1c0be274.jpg` |
 
-- **Libraries:** `opf-photos`, `opf-graphics`, `opf-backgrounds` and `opf-maps`. An outside library uses its own name.
-- **Files of one picture share one hash.** A photo, background or map scene has `.jpg` (what PowerPoint reads), `.avif` (web pages) and `-640.avif` (thumbnail). A graphic with a transparent ground has `.png` in place of `.jpg`. A drawing has `.svg` and a 2,000 px `.png`, for light slides and as `<id>-dark` for dark ones, because our web export cannot turn an SVG into a picture.
+- **Libraries:** `opf-photos`, `opf-graphics`, `opf-backgrounds`, `opf-maps` and `opf-motion-graphics`. An outside library uses its own name.
+- **Files of one picture share one hash.** A photo, background or map scene has `.jpg` (what PowerPoint reads), `.avif` (web pages) and `-640.avif` (thumbnail). A graphic with a transparent ground has `.png` in place of `.jpg`. A drawing has `.svg` and a 2,000 px `.png`, for light slides and as `<id>-dark` for dark ones, because our web export cannot turn an SVG into a picture. A motion graphic has a 1920 x 1080 `.mp4` and a `.png` still, for light and dark slides alike.
 - **A file never changes.** Its name holds the start of its hash, so it is cached for a year. A better picture gets a new name, and the old file stays for the decks that use it.
 - **Limits:** 8 MB a file, the largest that the web export reads. Pictures are at most 2,560 px long.
 - **Access:** anyone may read over https from any site; only the owner's upload may write. The bucket's own `r2.dev` address stays off.
@@ -17,7 +17,7 @@ The picture libraries have two halves. The **records** (names, descriptions, lic
 
 ## Records
 
-`scripts/prepare-library-pictures.mjs` writes the files and one `index.json` per library. It checks shape, size, transparency, ids and alt text, and writes the title, page address, CC0 license and, for generated pictures, the "Made with AI" mark into each file. It uploads nothing.
+`scripts/prepare-library-pictures.mjs` writes the files and one `index.json` per library. It checks shape, size, transparency, ids and alt text, and writes the title, page address, CC0 license and, for generated pictures, the "Made with AI" mark into each file. It uploads nothing. `scripts/motion/store.mjs` does the same for the motion graphics and writes `data/motion.json`.
 
 ```json
 {

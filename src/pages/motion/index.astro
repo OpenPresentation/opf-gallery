@@ -1,0 +1,34 @@
+---
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { MotionBrowser } from "@/components/motion-browser";
+import { SITE_URL } from "@/lib/reference-data";
+import { motionClips } from "@/lib/motion";
+import { CREDIT_ASK } from "@/lib/stock-credit.mjs";
+
+const metadata: PageMetadata = {
+  title: "Motion Graphics | Free Animated Clips for Slides",
+  description: `${motionClips.length} free animated clips for slides: 3D objects that come apart, concepts that repeat without a jump, and openers. MP4 for PowerPoint, Keynote and OPF, for light and dark slides.`,
+  keywords: ["free motion graphics", "animated slide background", "PowerPoint video", "presentation opener", "3D animation for slides"],
+  alternates: { canonical: "/motion" },
+  openGraph: { title: "Motion Graphics | Free Animated Clips for Slides", description: "Free animated clips for light and dark slides.", url: `${SITE_URL}/motion`, type: "website" },
+};
+---
+
+<Base metadata={metadata}>
+  <Header client:load />
+  <main class="py-8">
+    <div class="wrap">
+      <div class="mb-10">
+        <h1 class="catalog-title">Motion graphics</h1>
+        <p class="text-lg leading-relaxed text-muted-foreground">
+          Short clips that show how a thing is built, what an idea means, or that a talk begins. Point at a clip to play it. {CREDIT_ASK}
+        </p>
+      </div>
+      <MotionBrowser client:load clips={motionClips} />
+    </div>
+  </main>
+  <Footer />
+</Base>
