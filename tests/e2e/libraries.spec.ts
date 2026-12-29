@@ -46,11 +46,55 @@ test("a map switches to the borders another country sees", async ({ page }) => {
   await dialog.locator("[data-picture-view]").selectOption({ label: "Pakistan" });
   await expect(page).toHaveURL(/#opf-maps\/india-view-pak$/);
   await expect(dialog.getByRole("heading")).toHaveText("India, as seen by Pakistan");
-  await expect(dialog.locator("img")).toHaveAttribute("src", /india-view-pak\.svg$/);
+  await expect(dialog.locator("img")).toHaveAttribute("src", /^https:\/\/media\.opf\.gallery\/opf-maps\/india-view-pak\.[0-9a-f]{12}\.svg$/);
+  await expect.poll(() => dialog.locator("img").evaluate((node: HTMLImageElement) => node.naturalWidth)).toBeGreaterThan(0);
   await dialog.getByRole("button", { name: "Close" }).click();
   await page.locator("[data-library-search]").fill("india");
-  // India, India with regions and Indiana: the versions are not maps of their own in the list.
-  await expect(page.locator("[data-library-count]")).toHaveText(/^3 maps/);
+  await page.locator("[data-library-group]").selectOption("Countries");
+  // The versions are not maps of their own in the list.
+  await expect(page.locator("[data-library-count]")).toHaveText(/^1 map/);
+});
+
+test("maps are found by what people call them", async ({ page }) => {
+  await page.goto("/maps");
+  await expect(page.locator("[data-library-ready]")).toBeVisible();
+  for (const [query, first] of [["continents", "world-continents"], ["canadian provinces", "canada-regions"], ["us and canada", "us-canada"], ["emea", "emea"], ["india", "india"], ["texas counties", "us-texas-counties"]]) {
+    await page.locator("[data-library-search]").fill(query!);
+    await expect(page.locator("[data-picture]").first(), query).toHaveAttribute("data-picture", `opf-maps/${first}`);
+  }
+});
+
+test("single areas of a map take a color and show their names", async ({ page }) => {
+  await page.goto("/maps#opf-maps/us-states");
+  const dialog = page.locator("[data-picture-dialog]");
+  const image = dialog.locator("img");
+  await expect(dialog.locator("[data-map-areas]")).toBeVisible();
+  await dialog.locator("[data-map-find]").fill("Texas");
+  await expect(dialog.locator("[data-map-picks] button")).toHaveText(["Texas"]);
+  // The middle of the map is Kansas; a second click takes its color away.
+  const box = (await image.boundingBox())!;
+  const middle = { position: { x: box.width * 0.5, y: box.height * 0.5 } };
+  await image.click(middle);
+  await expect(dialog.locator("[data-map-picks] button")).toHaveCount(2);
+  await image.click(middle);
+  await expect(dialog.locator("[data-map-picks] button")).toHaveText(["Texas"]);
+  await dialog.locator("[data-map-names]").check();
+  const download = page.waitForEvent("download");
+  await dialog.locator("[data-picture-download]").click();
+  const file = await download;
+  expect(file.suggestedFilename()).toBe("us-states.svg");
+  const svg = await readFile(await file.path(), "utf8");
+  expect(svg).toMatch(/<path id="texas" fill="#d9692b"/);
+  expect(svg.includes(">CA</text>")).toBe(true);
+});
+
+test("the address decks use for a map answers with the file of the store", async ({ request }) => {
+  const answer = await request.get("/libraries/opf-maps/us-states.svg", { maxRedirects: 0 });
+  expect(answer.status()).toBe(200);
+  expect(answer.headers()["content-type"]).toBe("image/svg+xml");
+  expect(answer.headers()["access-control-allow-origin"]).toBe("*");
+  expect(await answer.text()).toContain('id="texas"');
+  expect((await request.get("/libraries/opf-maps/atlantis.svg")).status()).toBe(404);
 });
 
 test("a 3D sticker downloads as a PNG", async ({ page }) => {

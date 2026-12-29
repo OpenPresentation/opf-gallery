@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // The picture libraries of /maps, /flags, /logos, /illustrations and /stickers: public/libraries/<library>/<id>.svg (or the
-// library's own "format") and index.json. They come from pinned npm packages, data/illustrations/ and scripts/library-maps.mjs, so they are never
+// library's own "format") and index.json. They come from pinned npm packages and data/illustrations/, so they are never
 // committed: `predev` and `prebuild` write them. An id is part of a public address that decks link to, so it stays the same.
 // Also index.json of opf-graphics and opf-backgrounds, whose files are in the public picture store.
 //
@@ -10,7 +10,6 @@ import fs from "node:fs";
 import { createRequire } from "node:module";
 import path from "node:path";
 import * as simpleIcons from "simple-icons";
-import { libraryMaps } from "./library-maps.mjs";
 
 const require = createRequire(import.meta.url);
 const root = path.resolve(import.meta.dirname, "..");
@@ -80,8 +79,10 @@ function meteocons() {
   });
 }
 
+const STORE = "https://media.opf.gallery";
 const sources = {
-  "opf-maps": () => libraryMaps().map(({ kind, ...map }) => ({ ...map, group: kind })),
+  // Drawn by scripts/build-maps.mjs; the files are in the public picture store and only their list is here.
+  "opf-maps": () => JSON.parse(fs.readFileSync(path.join(root, "data", "maps", "list.json"), "utf8")).map(({ hash, ...map }) => ({ ...map, src: `${STORE}/opf-maps/${map.id}.${hash}.svg` })),
   "circle-flags": () => flags(iconify("@iconify-json/circle-flags")),
   "flag-icons": () => flags(iconify("@iconify-json/flag").filter(({ id }) => id.endsWith("-4x3")).map((item) => ({ ...item, id: item.id.slice(0, -4) }))),
   flagpack: () => flags(iconify("@iconify-json/flagpack")),
@@ -135,9 +136,10 @@ for (const library of data.libraries) {
   fs.mkdirSync(dir, { recursive: true });
   const ids = new Set();
   const format = library.format ?? "svg";
-  for (const { id, svg, file } of items) {
+  for (const { id, svg, file, src } of items) {
     if (!/^[a-z0-9][a-z0-9_-]*$/.test(id) || ids.has(id)) throw new Error(`${library.id}: bad or repeated id ${id}`);
     ids.add(id);
+    if (src) continue;
     if (file) {
       fs.copyFileSync(file, path.join(dir, `${id}.${format}`));
       continue;
@@ -146,7 +148,7 @@ for (const library of data.libraries) {
     fs.writeFileSync(path.join(dir, `${id}.svg`), svg);
   }
   const sorted = library.id === "opf-maps" ? items : items.sort((a, b) => a.name.localeCompare(b.name, "en"));
-  const list = sorted.map(({ svg, file, ...item }) => ({ ...item, bytes: file ? fs.statSync(file).size : Buffer.byteLength(svg) }));
+  const list = sorted.map(({ svg, file, ...item }) => ({ ...item, bytes: item.bytes ?? (file ? fs.statSync(file).size : Buffer.byteLength(svg)) }));
   // The other versions of a picture (a map as another country sees it) are not pictures of their own.
   const own = list.filter((item) => !item.of).length;
   if (write) {
@@ -161,7 +163,6 @@ for (const library of data.libraries) {
 // Our own drawings lie in the public picture store (docs/picture-store.md), so their lists name each file's address. The drawing
 // for dark slides is a picture of its own: glass-layers and glass-layers-dark. scripts/prepare-library-pictures.mjs gives the
 // stored files the same names, with a PNG copy beside every SVG.
-const STORE = "https://media.opf.gallery";
 const { items: drawings } = JSON.parse(fs.readFileSync(path.join(root, "data", "graphics.json"), "utf8"));
 for (const [id, name, page] of [["opf-graphics", "OPF Graphics", "graphics"], ["opf-backgrounds", "OPF Backgrounds", "backgrounds"]]) {
   const isBackground = id === "opf-backgrounds";

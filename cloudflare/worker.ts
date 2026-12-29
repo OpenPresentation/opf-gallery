@@ -10,6 +10,7 @@
 //   5. records registry hits in the REGISTRY_HITS Analytics Engine dataset (was proxy.ts; registry-hits.ts);
 //   6. answers Accept: application/json on /<kind> and /<kind>/<id> from the catalog files (negotiate.mjs);
 //   7. answers the alias redirects the Next.js pages performed (/color-schemes, /typography, /social-platforms, /api);
+//      and passes on the maps of the public picture store at /libraries/opf-maps/<id>.svg (map-store.ts);
 //   8. serves the prerendered file for the path (/layouts/cover -> layouts/cover.html) with the headers its endpoint
 //      or next.config.ts set (route-headers.ts, site-rules.ts);
 //   9. hands everything else to Astro, and serves 404.html with status 404 when nothing matched.
@@ -18,6 +19,7 @@ import { serveMedia } from "../lib/media";
 import { redirectWwwToApex } from "./apex-redirect.mjs";
 import { negotiateCatalogJson } from "./negotiate.mjs";
 import { applyRedirects, collectHeaders } from "./next-rules";
+import { serveStoredMap } from "./map-store";
 import { recordRegistryHit, type AnalyticsEngineDataset } from "./registry-hits";
 import {
   assetCandidates,
@@ -82,6 +84,8 @@ export default {
 
     const isRead = request.method === "GET" || request.method === "HEAD";
     if (isRead) {
+      const map = await serveStoredMap(request, pathname);
+      if (map) return finish(map, map.status < 400 ? prerenderedHeaders(pathname) : {});
       for (const candidate of assetCandidates(url)) {
         const asset = await fetchAsset(env, request, candidate);
         if (asset) return finish(asset, prerenderedHeaders(candidate) ?? {});

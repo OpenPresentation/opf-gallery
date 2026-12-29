@@ -22,8 +22,9 @@ describe("picture libraries", () => {
     }
   });
 
-  it("writes a drawing for every picture, without scripts or outside links", () => {
-    for (const { id: library, format } of pictureLibraries) {
+  it("writes a drawing for every picture that is not in the store, without scripts or outside links", () => {
+    for (const { id: library, format, store } of pictureLibraries) {
+      if (store) continue;
       for (const { id, name, width, height } of items(library)) {
         if (format) {
           if (!name || fs.readFileSync(`public${picturePath(library, id)}`).toString("latin1", 8, 12) !== "WEBP") throw new Error(`${library}/${id}`);
@@ -33,34 +34,6 @@ describe("picture libraries", () => {
         if (!name || !(width > 0) || !(height > 0) || !/^<svg [^>]*viewBox=/.test(svg) || /<script|<foreignObject|href="https?:/i.test(svg)) throw new Error(`${library}/${id}`);
       }
     }
-  });
-
-  it("draws the borders the note on the page describes", () => {
-    const maps = ids("opf-maps");
-    for (const id of ["world", "world-countries", "europe", "us-states", "us-counties", "us-texas", "us-georgia", "georgia", "ukraine", "france", "somaliland", "northern-cyprus"]) expect(maps, id).toContain(id);
-    for (const id of ["maldives"]) expect(maps, id).not.toContain(id);
-    expect(items("opf-maps").filter(({ group }) => group === "US states")).toHaveLength(51);
-    expect(read(picturePath("opf-maps", "us-states")).match(/<path id=/g)).toHaveLength(51);
-    expect(read(picturePath("opf-maps", "world"))).toContain("https://opf.gallery/maps");
-  });
-
-  it("draws the regions of countries, and the borders as other countries see them", () => {
-    const maps = items("opf-maps");
-    const areas = (id: string) => new Set([...read(picturePath("opf-maps", id)).matchAll(/<path id="([^"]+)"/g)].map(([, area]) => area));
-    expect(areas("germany-regions").size).toBe(16);
-    expect(areas("italy-regions").size).toBe(20);
-    expect([...areas("united-kingdom-regions")].sort()).toEqual(["england", "northern-ireland", "scotland", "wales"]);
-    const crimea = "autonomous-republic-of-crimea";
-    expect(areas("ukraine-regions")).not.toContain(crimea);
-    expect(areas("ukraine-regions-view-ukr")).toContain(crimea);
-    expect(areas("russia-regions")).toContain(crimea);
-    expect(areas("russia-regions-view-usa")).not.toContain(crimea);
-    expect(areas("world-countries-view-chn")).not.toContain("taiwan");
-    expect(areas("world-countries-view-usa")).toContain("taiwan");
-    expect(areas("africa-view-usa")).toContain("western-sahara");
-    expect(areas("africa-view-usa")).not.toContain("somaliland");
-    for (const { id, of, view } of maps) if (of && (!view || !maps.some((map) => map.id === of && !map.of))) throw new Error(id);
-    expect(maps.filter(({ of }) => of === "world-countries")).toHaveLength(31);
   });
 
   it("leaves out logos their owners or licenses keep back, language flags and skin-tone copies", () => {
@@ -81,6 +54,7 @@ describe("picture libraries", () => {
 
   it("copies a valid deck that exports with the picture", async () => {
     for (const [gallery, library] of pictureGalleries.flatMap((gallery) => librariesOf(gallery).map((library) => [gallery, library] as const))) {
+      if (library.store) continue; // tests/maps.test.ts
       const [picture] = items(library.id);
       const file = fs.readFileSync(`public${picturePath(library.id, picture!.id)}`).toString("base64");
       const deck = JSON.parse(pictureSnippet(gallery.slug).replaceAll(PICTURE_NAME, picture!.name).replace(PICTURE_SOURCE, `data:image/${library.format ?? "svg+xml"};base64,${file}`));
