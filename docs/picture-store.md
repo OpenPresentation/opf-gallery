@@ -28,6 +28,10 @@ The picture libraries have two halves. The **records** (names, descriptions, lic
 }
 ```
 
+## The public lists
+
+`https://opf.gallery/libraries/opf-graphics/index.json` and `.../opf-backgrounds/index.json` list our drawings with the address of each file (`src` the SVG, `png` its copy), so a tool can turn a name such as `opf-graphics:glass-layers` into a picture. The drawing for dark slides is a picture of its own, `glass-layers-dark`. `scripts/prepare-libraries.mjs` writes them in every build. A new drawing goes into the store before the site that lists it is published.
+
 ## How it is set up
 
 - The bucket has one public address, `media.opf.gallery`, with TLS 1.2 or later. `r2.dev` access is off.
