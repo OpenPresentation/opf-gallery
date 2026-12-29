@@ -1,0 +1,1285 @@
+{
+  "colorScheme": "studio",
+  "items": [
+    {
+      "id": "electric-motor",
+      "name": "Electric motor",
+      "category": "objects",
+      "description": "An electric motor comes apart into its caps, bearings, rotor, coils and housing, and goes back together.",
+      "tags": [
+        "3D",
+        "energy",
+        "engineering",
+        "manufacturing"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 9.2,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/electric-motor.13b715c8a6ce.mp4",
+            "bytes": 4648860,
+            "sha256": "13b715c8a6ce31bef2e15d95d6d8e84927187f21ee155f567140ce8ce647b169"
+          },
+          "still": {
+            "key": "opf-motion-graphics/electric-motor.13b715c8a6ce.png",
+            "bytes": 1030092,
+            "sha256": "3c597e3caa68469e617d7fffef6436864c575c505e095eb9ad21f5bb1f380f37"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/electric-motor-dark.66ee65524770.mp4",
+            "bytes": 4207361,
+            "sha256": "66ee65524770d073d1faf8b16b6a96529c516fbfbd03ef975b65f2ef25fcfeaa"
+          },
+          "still": {
+            "key": "opf-motion-graphics/electric-motor-dark.66ee65524770.png",
+            "bytes": 872058,
+            "sha256": "c499d784edde77ad5b9f6d05ee8c29e5a695c89698665eaf6a03161e6de41793"
+          }
+        }
+      }
+    },
+    {
+      "id": "battery-pack",
+      "name": "Battery pack",
+      "category": "objects",
+      "description": "A battery pack opens: the lid, the copper bars and four blocks of cells rise above the cooling plate.",
+      "tags": [
+        "3D",
+        "energy",
+        "electric vehicle",
+        "storage"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 9.2,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/battery-pack.19c50221ac6b.mp4",
+            "bytes": 5623212,
+            "sha256": "19c50221ac6bc2a955d8a6a8ae280ec9ba77441396a6b5ba0e2be812eb4602fb"
+          },
+          "still": {
+            "key": "opf-motion-graphics/battery-pack.19c50221ac6b.png",
+            "bytes": 1166562,
+            "sha256": "9df322029e96e955c62c19bc7e4e01e97d442ef0e64f75ee866d586b0e78fa12"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/battery-pack-dark.1d36cf4816bb.mp4",
+            "bytes": 5007376,
+            "sha256": "1d36cf4816bb4057dbf9d194110e2db81d80ad7c418f45a9d921c8d1bf9047e5"
+          },
+          "still": {
+            "key": "opf-motion-graphics/battery-pack-dark.1d36cf4816bb.png",
+            "bytes": 1059421,
+            "sha256": "359fc1e5765607e8afe5952473a9ecc5f7aa1fc7e3cd29ce678cceea43e8f08a"
+          }
+        }
+      }
+    },
+    {
+      "id": "wind-turbine",
+      "name": "Wind turbine",
+      "category": "objects",
+      "description": "A wind turbine turns with its roof lifted, so the shaft, gearbox and generator inside can be seen at work.",
+      "tags": [
+        "3D",
+        "energy",
+        "renewable",
+        "climate"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 8,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/wind-turbine.f11c08dd60b0.mp4",
+            "bytes": 687370,
+            "sha256": "f11c08dd60b0300558322898c0b3ad49756794b843653d469678d26581e14e4c"
+          },
+          "still": {
+            "key": "opf-motion-graphics/wind-turbine.f11c08dd60b0.png",
+            "bytes": 278797,
+            "sha256": "7c45507e840a453efdff0feb072b6efe7257f6a5236f4d03f2d30f50a10e1335"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/wind-turbine-dark.16e17d239af0.mp4",
+            "bytes": 702773,
+            "sha256": "16e17d239af0f34d724453010063f2d15aa06eed3326f619d393517cc4987716"
+          },
+          "still": {
+            "key": "opf-motion-graphics/wind-turbine-dark.16e17d239af0.png",
+            "bytes": 255323,
+            "sha256": "6c0b2ebaa32ce893e612c8496edaa8ebd569585039301413beaa123df56fc207"
+          }
+        }
+      }
+    },
+    {
+      "id": "robot-arm",
+      "name": "Robot arm",
+      "category": "objects",
+      "description": "A robot arm picks up a parcel, turns and sets it down on a second table, then brings it back.",
+      "tags": [
+        "3D",
+        "automation",
+        "manufacturing",
+        "logistics"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 9.7,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/robot-arm.f703e7d1f9bb.mp4",
+            "bytes": 3158860,
+            "sha256": "f703e7d1f9bbb67d6b5aab1863c2b962a083704e8c388fc5600309508eded804"
+          },
+          "still": {
+            "key": "opf-motion-graphics/robot-arm.f703e7d1f9bb.png",
+            "bytes": 777302,
+            "sha256": "86d9db920868fd63424465ca19c237d3b800bff2f2cec34e9575dc39b90d42c9"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/robot-arm-dark.11f0756967be.mp4",
+            "bytes": 2701532,
+            "sha256": "11f0756967be5d85cf3d93d6ce8298028106ceb0885cba752d80f25f3f1b3d38"
+          },
+          "still": {
+            "key": "opf-motion-graphics/robot-arm-dark.11f0756967be.png",
+            "bytes": 674639,
+            "sha256": "8d525ca5bee8365feabbedab1126107dce72de7d8fc190d3611c08ffc7bc4d3f"
+          }
+        }
+      }
+    },
+    {
+      "id": "computer-chip",
+      "name": "Computer chip",
+      "category": "objects",
+      "description": "A computer chip comes apart above its board: the cooler, the lid, the silicon, its carrier and the socket.",
+      "tags": [
+        "3D",
+        "technology",
+        "computing",
+        "AI"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 9.2,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/computer-chip.036db05fd674.mp4",
+            "bytes": 3798702,
+            "sha256": "036db05fd6740f43297a3d3c72ba20eee81907341f601bfa8622163b9455d15b"
+          },
+          "still": {
+            "key": "opf-motion-graphics/computer-chip.036db05fd674.png",
+            "bytes": 770720,
+            "sha256": "ab6edd8c56fc3532ca1fad35ed02309d701f92536d2405432d83daf0419f8f2c"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/computer-chip-dark.c383e967a9d7.mp4",
+            "bytes": 3347961,
+            "sha256": "c383e967a9d7bd5c252142a427dd4a096466e69200886e32108baeb3dc08c463"
+          },
+          "still": {
+            "key": "opf-motion-graphics/computer-chip-dark.c383e967a9d7.png",
+            "bytes": 697227,
+            "sha256": "d76c3d3be67767b6f0b8ae1a94e41f58f23791685c690e5421f606285bc99344"
+          }
+        }
+      }
+    },
+    {
+      "id": "solar-panel",
+      "name": "Solar panel",
+      "category": "objects",
+      "description": "A solar panel opens into its glass, its cells, the sheets behind them and the frame.",
+      "tags": [
+        "3D",
+        "energy",
+        "renewable",
+        "climate"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 9.2,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/solar-panel.d21c83f7309a.mp4",
+            "bytes": 4734969,
+            "sha256": "d21c83f7309acd12feecbaa2d0fa464023773bea46eb4488bcfe518258a32ef5"
+          },
+          "still": {
+            "key": "opf-motion-graphics/solar-panel.d21c83f7309a.png",
+            "bytes": 940101,
+            "sha256": "bdf8b689cee3eded90efbae7cb598523db191ed6b509f310b0fc9c6e0eba5779"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/solar-panel-dark.e08048eca7b6.mp4",
+            "bytes": 4458607,
+            "sha256": "e08048eca7b62f35b72ea84977a7c0e953b97d29725a37f7fcb102d9b3791ae5"
+          },
+          "still": {
+            "key": "opf-motion-graphics/solar-panel-dark.e08048eca7b6.png",
+            "bytes": 853557,
+            "sha256": "8ca08c054cc580f31f8fa58e706de39e3fcabd93cfff67b38ee979dd4e09a528"
+          }
+        }
+      }
+    },
+    {
+      "id": "phone",
+      "name": "Phone",
+      "category": "objects",
+      "description": "A phone comes apart into its screen, cameras, circuit board, battery, frame and back.",
+      "tags": [
+        "3D",
+        "technology",
+        "mobile",
+        "product"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 9.2,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/phone.ee2ebcb73a8b.mp4",
+            "bytes": 3908796,
+            "sha256": "ee2ebcb73a8b63d1592d1009f23acc8ada89a2adae7dc2aaaa1e9a6d9b3f484e"
+          },
+          "still": {
+            "key": "opf-motion-graphics/phone.ee2ebcb73a8b.png",
+            "bytes": 990281,
+            "sha256": "9142db862c8335f2394bfe8643d39e7311419a2fb21f9ee827b3eac59de0a8d6"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/phone-dark.0fc378593b28.mp4",
+            "bytes": 3381426,
+            "sha256": "0fc378593b284251bd893a639d3f037b42e3ad9fb75b73278f64a1061fd510e7"
+          },
+          "still": {
+            "key": "opf-motion-graphics/phone-dark.0fc378593b28.png",
+            "bytes": 872843,
+            "sha256": "025c44b23d7dcf150c09b5163576873127cc9626f8e4bc3b63f89dd4c00c2a89"
+          }
+        }
+      }
+    },
+    {
+      "id": "office-building",
+      "name": "Office building",
+      "category": "objects",
+      "description": "An office building opens floor by floor and shows the desks inside, then closes again.",
+      "tags": [
+        "3D",
+        "real estate",
+        "workplace",
+        "city"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 9.2,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/office-building.88876b861046.mp4",
+            "bytes": 4014536,
+            "sha256": "88876b861046f257163d075e3b75387e9b248b474e07cd5b394f6c876a2ea469"
+          },
+          "still": {
+            "key": "opf-motion-graphics/office-building.88876b861046.png",
+            "bytes": 903075,
+            "sha256": "36d029c15f62a411037dec0b60e1e5986676dc17cbcfa95a2c56132f7f34be37"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/office-building-dark.df5bb7590517.mp4",
+            "bytes": 3807861,
+            "sha256": "df5bb7590517da31f614e8e40fa108171c02b21147a2df6b521016b54acc8b69"
+          },
+          "still": {
+            "key": "opf-motion-graphics/office-building-dark.df5bb7590517.png",
+            "bytes": 835999,
+            "sha256": "854248e346a7f86abe792610e342a8c50f5bfa56502cfda701a19e33bf58a49e"
+          }
+        }
+      }
+    },
+    {
+      "id": "delivery-truck",
+      "name": "Delivery truck",
+      "category": "objects",
+      "description": "A delivery truck opens: the cargo box lifts off its parcels and the cab rolls forward from the frame.",
+      "tags": [
+        "3D",
+        "logistics",
+        "supply chain",
+        "transport"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 9.2,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/delivery-truck.e874fb4e6af5.mp4",
+            "bytes": 2609354,
+            "sha256": "e874fb4e6af5fe2c49209dcb3aaeddef3ad6027df5109c8698717ade035b8d31"
+          },
+          "still": {
+            "key": "opf-motion-graphics/delivery-truck.e874fb4e6af5.png",
+            "bytes": 794050,
+            "sha256": "5fc892a2bc7415b8f3807e3b40ff29b737d9acf7b2cf78af183aa6d94ff5b2ad"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/delivery-truck-dark.fcda184901e4.mp4",
+            "bytes": 2312761,
+            "sha256": "fcda184901e4a0727e721880fcc7eff192eb310c9a35df7f0ca6c90b94da0728"
+          },
+          "still": {
+            "key": "opf-motion-graphics/delivery-truck-dark.fcda184901e4.png",
+            "bytes": 682506,
+            "sha256": "a88fdc9d4deae15ac74ea319b15d93f3e99f7353d637054a7d8a0f88aa0721c4"
+          }
+        }
+      }
+    },
+    {
+      "id": "globe",
+      "name": "Globe",
+      "category": "objects",
+      "description": "A desk globe turns once around, with the land raised in small white dots.",
+      "tags": [
+        "3D",
+        "world",
+        "markets",
+        "international"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 8,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/globe.2e7085716ca2.mp4",
+            "bytes": 4828183,
+            "sha256": "2e7085716ca27038d39e1c91afe7a8572b73257c112f59409e77ca5e49692971"
+          },
+          "still": {
+            "key": "opf-motion-graphics/globe.2e7085716ca2.png",
+            "bytes": 824941,
+            "sha256": "199978dadf8273892e44018f8ba27161aeefa1a9ccacafcd864ce46c8f136b53"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/globe-dark.b9893fddfb7f.mp4",
+            "bytes": 4492180,
+            "sha256": "b9893fddfb7f5cea2ac608c8174b85ae252ce8fce3e371c2cb6f4859412c1c0d"
+          },
+          "still": {
+            "key": "opf-motion-graphics/globe-dark.b9893fddfb7f.png",
+            "bytes": 743214,
+            "sha256": "f80fe85ac4e270cd777215df853e71d0e94a65ddcab39c8b8cc7bb5ef64a5b87"
+          }
+        }
+      }
+    },
+    {
+      "id": "growth",
+      "name": "Growth",
+      "category": "concepts",
+      "description": "A flat sheet folds itself into five rising steps, then lies down again.",
+      "tags": [
+        "sheets",
+        "stages",
+        "progress"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 8,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/growth.56282131e7f0.mp4",
+            "bytes": 506933,
+            "sha256": "56282131e7f034c254a7f503f6f236eaf85d464570cb3579c1ef8c048f309939"
+          },
+          "still": {
+            "key": "opf-motion-graphics/growth.56282131e7f0.png",
+            "bytes": 77614,
+            "sha256": "cbc5a733c16e36b1497d7adb1d37abc32640ba75aeac384057587752007ec37b"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/growth-dark.fb8c2c004302.mp4",
+            "bytes": 531129,
+            "sha256": "fb8c2c00430208e505d24089b6a585d0d5cbc510f223cecedada44541ec8fa80"
+          },
+          "still": {
+            "key": "opf-motion-graphics/growth-dark.fb8c2c004302.png",
+            "bytes": 97711,
+            "sha256": "13ca81278eda96d83aabcfd7ad524a07417f2f220d65737538a62cecd35dca9c"
+          }
+        }
+      }
+    },
+    {
+      "id": "flow",
+      "name": "Flow",
+      "category": "concepts",
+      "description": "Many lanes of dots narrow, pass through one gate and open again.",
+      "tags": [
+        "dots",
+        "process",
+        "pipeline"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 6,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/flow.08ab898d490d.mp4",
+            "bytes": 4498863,
+            "sha256": "08ab898d490d2d9494a01ff1a32a9236a10e04bb9356c48ee724f7e6898db305"
+          },
+          "still": {
+            "key": "opf-motion-graphics/flow.08ab898d490d.png",
+            "bytes": 213992,
+            "sha256": "f59d133872937b59bc3ba6ed8dc4470284e19f321cbb54520c214a34410ddedd"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/flow-dark.6e3f20591bc9.mp4",
+            "bytes": 4660421,
+            "sha256": "6e3f20591bc938cfd370167a40cff86179f4a20bc914028c4ca98996f98c41ee"
+          },
+          "still": {
+            "key": "opf-motion-graphics/flow-dark.6e3f20591bc9.png",
+            "bytes": 213542,
+            "sha256": "67591bee214d89cea67cc1a0c7fb41f69eda17a714448610ea4336e8642343cf"
+          }
+        }
+      }
+    },
+    {
+      "id": "connection",
+      "name": "Connection",
+      "category": "concepts",
+      "description": "Lines leave one ring, reach the ring above it and draw both into one form.",
+      "tags": [
+        "lines",
+        "partnership",
+        "network"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 8,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/connection.8401d115ecca.mp4",
+            "bytes": 4005899,
+            "sha256": "8401d115ecca2dc3c20be2aa1182ee8333a78f175b00b127f999a37ec64101fb"
+          },
+          "still": {
+            "key": "opf-motion-graphics/connection.8401d115ecca.png",
+            "bytes": 469575,
+            "sha256": "4f7759ed1a673beb844699b1929b4eaf3b526a2d8fdaf00e9e3e018f50b19003"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/connection-dark.717037a2135f.mp4",
+            "bytes": 3983045,
+            "sha256": "717037a2135f8cd959e19fd9c07a0425cb08a3c59fdca9f9305344847de18c67"
+          },
+          "still": {
+            "key": "opf-motion-graphics/connection-dark.717037a2135f.png",
+            "bytes": 472728,
+            "sha256": "82f54885597402db3ec659eb188deb608f29f497844c7c08f164efe4eb079105"
+          }
+        }
+      }
+    },
+    {
+      "id": "cycle",
+      "name": "Cycle",
+      "category": "concepts",
+      "description": "A ring of dots turns without an end, with a wave that runs around it.",
+      "tags": [
+        "dots",
+        "loop",
+        "recurring"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 6,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/cycle.cfceb10dfe7c.mp4",
+            "bytes": 2003953,
+            "sha256": "cfceb10dfe7caff4124231b712b71ae675f93060ff98037d8ba1ac0e071fe6df"
+          },
+          "still": {
+            "key": "opf-motion-graphics/cycle.cfceb10dfe7c.png",
+            "bytes": 122888,
+            "sha256": "4d5a9e8d4c294a44e50787d4ff2145d89e85e9ec34055f7144ebb7e75366b27f"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/cycle-dark.2f56deaed936.mp4",
+            "bytes": 2113090,
+            "sha256": "2f56deaed936ed251e0f9aa63558eaad89d02614507e961ab5d3cf569d004a54"
+          },
+          "still": {
+            "key": "opf-motion-graphics/cycle-dark.2f56deaed936.png",
+            "bytes": 123660,
+            "sha256": "db79737bf51eb59b00de0f49f72c3867dc343b46c25b50b52097b9b07f982d39"
+          }
+        }
+      }
+    },
+    {
+      "id": "focus",
+      "name": "Focus",
+      "category": "concepts",
+      "description": "Rings that drift apart find one shared center.",
+      "tags": [
+        "lines",
+        "priority",
+        "clarity"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 8,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/focus.14f98ff68165.mp4",
+            "bytes": 2372253,
+            "sha256": "14f98ff681651efdba515198b376a51fb92301277d9ff109ed6956085f1f664c"
+          },
+          "still": {
+            "key": "opf-motion-graphics/focus.14f98ff68165.png",
+            "bytes": 158706,
+            "sha256": "12cc1860f62286ae7cc1e70d7fe2fdf54610f0d6573393fbf0480cd383590e32"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/focus-dark.33212786ba0d.mp4",
+            "bytes": 2402366,
+            "sha256": "33212786ba0de800c4747cc3b5375c5c8fdf3ab1b464f7beb70bb8c40d2a4b4d"
+          },
+          "still": {
+            "key": "opf-motion-graphics/focus-dark.33212786ba0d.png",
+            "bytes": 157925,
+            "sha256": "9f6fad165f07116c68182863d9a290d488f51d45ea9caff37ea33ae9122454be"
+          }
+        }
+      }
+    },
+    {
+      "id": "balance",
+      "name": "Balance",
+      "category": "concepts",
+      "description": "A tall form of thin discs sways and comes to rest exactly upright.",
+      "tags": [
+        "discs",
+        "stability",
+        "risk"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 8,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/balance.f35606850ea6.mp4",
+            "bytes": 616194,
+            "sha256": "f35606850ea687d28f3d90ea3e2847a70e2eb8c08ab23a5580bf8d88dc8e8576"
+          },
+          "still": {
+            "key": "opf-motion-graphics/balance.f35606850ea6.png",
+            "bytes": 216323,
+            "sha256": "6aea14e1d6e09cba8c60ce82d76b9060eccefedbc8517e12bb6b730d883abce3"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/balance-dark.b02eb0cb0a9a.mp4",
+            "bytes": 613880,
+            "sha256": "b02eb0cb0a9a1c7092fad0682719f7080614d913bf99e5def7249496213eca96"
+          },
+          "still": {
+            "key": "opf-motion-graphics/balance-dark.b02eb0cb0a9a.png",
+            "bytes": 233033,
+            "sha256": "ee376139675744e3c716345f96840130c164f899087b5bb0970546c475cee260"
+          }
+        }
+      }
+    },
+    {
+      "id": "layers",
+      "name": "Layers",
+      "category": "concepts",
+      "description": "One block opens into four levels, and a light passes through them.",
+      "tags": [
+        "sheets",
+        "platform",
+        "structure"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 8,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/layers.f71b1eb02f43.mp4",
+            "bytes": 452869,
+            "sha256": "f71b1eb02f43fd59fcdc4175c3a628f842fdfdc367a5d68f32186df38a0237a1"
+          },
+          "still": {
+            "key": "opf-motion-graphics/layers.f71b1eb02f43.png",
+            "bytes": 84907,
+            "sha256": "c8d6aac25b4e731bb5a2fecf1395fe51b7a159024aeecef8e9c68ee0e021a2f6"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/layers-dark.8f9aeaed4182.mp4",
+            "bytes": 452937,
+            "sha256": "8f9aeaed4182d1913eefddd265956bdc609c79eced4f5f617f3801d0b65bb2bb"
+          },
+          "still": {
+            "key": "opf-motion-graphics/layers-dark.8f9aeaed4182.png",
+            "bytes": 105817,
+            "sha256": "3d5523378562203eaa7c60886d8d5abc98006d58913f5afab07855cfc9689ea0"
+          }
+        }
+      }
+    },
+    {
+      "id": "change",
+      "name": "Change",
+      "category": "concepts",
+      "description": "A square pile turns, level by level, until it stands square again.",
+      "tags": [
+        "sheets",
+        "transformation",
+        "transition"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 7,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/change.be83edc33a11.mp4",
+            "bytes": 823822,
+            "sha256": "be83edc33a115d201075add3525c4dc23445656e02b66aecc37fd664d7af941f"
+          },
+          "still": {
+            "key": "opf-motion-graphics/change.be83edc33a11.png",
+            "bytes": 206987,
+            "sha256": "5494d8b19e07708b08bad2d2b0f1ae4dfa614f0a4cf8c751d834fe706841bd50"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/change-dark.82839738242f.mp4",
+            "bytes": 855245,
+            "sha256": "82839738242f9fe1e94cabddd7c5c3811820a5753cc60850bc9e69aa6df63163"
+          },
+          "still": {
+            "key": "opf-motion-graphics/change-dark.82839738242f.png",
+            "bytes": 225597,
+            "sha256": "64d152cdfdab158664972be6469380e3962f1a30e887cd587d4fb1467215cab6"
+          }
+        }
+      }
+    },
+    {
+      "id": "spread",
+      "name": "Spread",
+      "category": "concepts",
+      "description": "Waves travel outward from the middle of a field of dots.",
+      "tags": [
+        "dots",
+        "reach",
+        "impact"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 6,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/spread.6c518ef6c549.mp4",
+            "bytes": 1775965,
+            "sha256": "6c518ef6c54994df812b38058f4c4926ee38c1bfcd8fb49b867775a07f62250b"
+          },
+          "still": {
+            "key": "opf-motion-graphics/spread.6c518ef6c549.png",
+            "bytes": 161133,
+            "sha256": "084bb3de282afb3cf3ffe197fc0bb0c12a3e0adc268a510e82c004500b50d6b7"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/spread-dark.a891278f8124.mp4",
+            "bytes": 1959896,
+            "sha256": "a891278f81241ab677983e1d0ede1c4ea016e8261135301b901ef2e9f7eda1c1"
+          },
+          "still": {
+            "key": "opf-motion-graphics/spread-dark.a891278f8124.png",
+            "bytes": 162240,
+            "sha256": "073dfb64695f18622a702dc3e9fab29782144335a50c680b61402b7ed2acd3e2"
+          }
+        }
+      }
+    },
+    {
+      "id": "direction",
+      "name": "Direction",
+      "category": "concepts",
+      "description": "Lines that wander on their own fall into step and form one arrow.",
+      "tags": [
+        "lines",
+        "strategy",
+        "alignment"
+      ],
+      "loop": true,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 8,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/direction.322ba0c420f2.mp4",
+            "bytes": 4931102,
+            "sha256": "322ba0c420f201fe042ab3ee8b70a18213add3120ab2a99a064f57d72b935de6"
+          },
+          "still": {
+            "key": "opf-motion-graphics/direction.322ba0c420f2.png",
+            "bytes": 17970,
+            "sha256": "4e7a4e716da15a2ea4d53bac38fe89f93e6fb8e6455c326b38b3dae2ae2d009c"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/direction-dark.a44f997f6f0a.mp4",
+            "bytes": 5000079,
+            "sha256": "a44f997f6f0a7d79a810d3f9a526c73bcaa54363eeb038d5de655fca89d6b2d4"
+          },
+          "still": {
+            "key": "opf-motion-graphics/direction-dark.a44f997f6f0a.png",
+            "bytes": 17950,
+            "sha256": "3fa7628f08928bd46f79a6cf5ef320821d7bff63d664816a7f2a151a8e5b0eaa"
+          }
+        }
+      }
+    },
+    {
+      "id": "ribbon",
+      "name": "Ribbon",
+      "category": "openers",
+      "description": "A ribbon of fine lines sweeps through and settles along the bottom edge.",
+      "tags": [
+        "opener",
+        "lines",
+        "wave"
+      ],
+      "loop": false,
+      "endsOn": "wave-lines",
+      "width": 1920,
+      "height": 1080,
+      "seconds": 4.5,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/ribbon.792831da180e.mp4",
+            "bytes": 3796991,
+            "sha256": "792831da180ef3ca58428f422555ecb99985522e5ad82363fcf285a0c3f3ef01"
+          },
+          "still": {
+            "key": "opf-motion-graphics/ribbon.792831da180e.png",
+            "bytes": 255806,
+            "sha256": "00db904f95fa5ce69ae81db800a305efda833c75c1e197e89e1f147b648a42d6"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/ribbon-dark.67d6b9b4e0c3.mp4",
+            "bytes": 3958570,
+            "sha256": "67d6b9b4e0c32bcb6a493e44209beb6d298f68e3ed35ea992f1700dad4747e83"
+          },
+          "still": {
+            "key": "opf-motion-graphics/ribbon-dark.67d6b9b4e0c3.png",
+            "bytes": 512466,
+            "sha256": "90668ed1d7a84aa99d3ccd3b43c47eb4c9ada9ecedcb9881fe9c18c72681dee0"
+          }
+        }
+      }
+    },
+    {
+      "id": "rising-lines",
+      "name": "Rising lines",
+      "category": "openers",
+      "description": "Fine lines swell up from below and rise to the upper right.",
+      "tags": [
+        "opener",
+        "lines",
+        "growth"
+      ],
+      "loop": false,
+      "endsOn": "rising-lines",
+      "width": 1920,
+      "height": 1080,
+      "seconds": 3.6,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/rising-lines.51cfed2febc7.mp4",
+            "bytes": 1083101,
+            "sha256": "51cfed2febc7a91d028106668f41c58fa7c63353fd461988971bbaa87e0cd7f8"
+          },
+          "still": {
+            "key": "opf-motion-graphics/rising-lines.51cfed2febc7.png",
+            "bytes": 311222,
+            "sha256": "83ee8bfbcf8ae45c403fb00541bca8665a6195639461882f9c6889f6013afb50"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/rising-lines-dark.179f7632c500.mp4",
+            "bytes": 1241966,
+            "sha256": "179f7632c50002a7398637e2d4de21124923af22c6021015c47f358ca8665b7b"
+          },
+          "still": {
+            "key": "opf-motion-graphics/rising-lines-dark.179f7632c500.png",
+            "bytes": 608233,
+            "sha256": "e9fa464a0669501ea260ce6bb690ea3f393348c28819da5e5a98e30648ae87a8"
+          }
+        }
+      }
+    },
+    {
+      "id": "soft-folds",
+      "name": "Soft folds",
+      "category": "openers",
+      "description": "Slow folds of thin sheets rise to the upper right.",
+      "tags": [
+        "opener",
+        "sheets",
+        "calm"
+      ],
+      "loop": false,
+      "endsOn": "soft-folds",
+      "width": 1920,
+      "height": 1080,
+      "seconds": 3.6,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/soft-folds.32167c380ac3.mp4",
+            "bytes": 167796,
+            "sha256": "32167c380ac3237c8e3328008679318d15641b2d669b1e0391afab678685c88f"
+          },
+          "still": {
+            "key": "opf-motion-graphics/soft-folds.32167c380ac3.png",
+            "bytes": 99080,
+            "sha256": "55614179521a47b7ce1096df0fce72f300cd240ab1ce59dfc5c362c7aecfa191"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/soft-folds-dark.3f55fd100c95.mp4",
+            "bytes": 270909,
+            "sha256": "3f55fd100c95bddd6405654239ba6d7bfd2ea991326eb4475b87c3a411a8a5ab"
+          },
+          "still": {
+            "key": "opf-motion-graphics/soft-folds-dark.3f55fd100c95.png",
+            "bytes": 331712,
+            "sha256": "f1d13ec901d041ce2b9a7b46170e86c02448c29f8d7bcc030053138804d97bc7"
+          }
+        }
+      }
+    },
+    {
+      "id": "dot-tide",
+      "name": "Dot tide",
+      "category": "openers",
+      "description": "A tide of small dots comes in along the bottom edge.",
+      "tags": [
+        "opener",
+        "dots",
+        "wave"
+      ],
+      "loop": false,
+      "endsOn": "dot-tide",
+      "width": 1920,
+      "height": 1080,
+      "seconds": 4,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/dot-tide.e3b2231e6804.mp4",
+            "bytes": 673288,
+            "sha256": "e3b2231e680453b6f2e1502fb09e06395b9ddab8b409e78b8e89f7c6ba68c19a"
+          },
+          "still": {
+            "key": "opf-motion-graphics/dot-tide.e3b2231e6804.png",
+            "bytes": 182415,
+            "sha256": "15772d3d116da1ad38abbe8fd02a2ff5f97b2a052dce7044d2536cfd993c31ab"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/dot-tide-dark.9b5d3b858408.mp4",
+            "bytes": 774747,
+            "sha256": "9b5d3b85840813bc245e6950e4916b528933c11d4b0d6548abf9a21f22bde4f1"
+          },
+          "still": {
+            "key": "opf-motion-graphics/dot-tide-dark.9b5d3b858408.png",
+            "bytes": 456348,
+            "sha256": "e8082baaf8a730ba3f36d8a51a159883a4cf614a451b93ede5cfb180ecb7bde4"
+          }
+        }
+      }
+    },
+    {
+      "id": "glass-layers",
+      "name": "Glass layers",
+      "category": "openers",
+      "description": "A stack of glass slides in from the right, turns and opens into four levels.",
+      "tags": [
+        "opener",
+        "sheets",
+        "platform"
+      ],
+      "loop": false,
+      "endsOn": "large-glass-layers",
+      "width": 1920,
+      "height": 1080,
+      "seconds": 3.6,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/glass-layers.7c7122e452e7.mp4",
+            "bytes": 283385,
+            "sha256": "7c7122e452e76ae59c90ae83f361150b1c16a0804cbf27ac64a491b800a83948"
+          },
+          "still": {
+            "key": "opf-motion-graphics/glass-layers.7c7122e452e7.png",
+            "bytes": 89002,
+            "sha256": "61dfb5d2becf42b5b0d1f40a88b793db1e8af21f6217d783ec69d23eaba120bd"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/glass-layers-dark.3b9443704e17.mp4",
+            "bytes": 370779,
+            "sha256": "3b9443704e1786368d3eae7128e7704d68de74b5a067907cf14b080650f5365f"
+          },
+          "still": {
+            "key": "opf-motion-graphics/glass-layers-dark.3b9443704e17.png",
+            "bytes": 287765,
+            "sha256": "d6ca59f49999b233740409edbb4de28c55291a92a2e54e1709d1edf123881fd7"
+          }
+        }
+      }
+    },
+    {
+      "id": "dot-globe",
+      "name": "Dot globe",
+      "category": "openers",
+      "description": "A flat disc of dots comes in turning and swells into a globe.",
+      "tags": [
+        "opener",
+        "dots",
+        "world"
+      ],
+      "loop": false,
+      "endsOn": "large-dot-globe",
+      "width": 1920,
+      "height": 1080,
+      "seconds": 4.2,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/dot-globe.9802c7c95a40.mp4",
+            "bytes": 1255324,
+            "sha256": "9802c7c95a40bfa5a25df9eb8928cf08b68bfbb16b1cecb5315409c928b743d9"
+          },
+          "still": {
+            "key": "opf-motion-graphics/dot-globe.9802c7c95a40.png",
+            "bytes": 124712,
+            "sha256": "10583bdc5118b569bbe7197c9f71ad9f04ec5cf342a2bf149cc39e5269d95351"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/dot-globe-dark.d28e3774823d.mp4",
+            "bytes": 1428199,
+            "sha256": "d28e3774823dc44dc6a96ef1bb64741eb7e8485bcb8fbf0e3a3c0bb63a3801af"
+          },
+          "still": {
+            "key": "opf-motion-graphics/dot-globe-dark.d28e3774823d.png",
+            "bytes": 390278,
+            "sha256": "79d679e4bf7d870948ce97469af5a482c506f3f587b9d10eb1cc68938d8a3201"
+          }
+        }
+      }
+    },
+    {
+      "id": "line-horizon",
+      "name": "Line horizon",
+      "category": "openers",
+      "description": "The curve of a very large globe rises along the bottom edge.",
+      "tags": [
+        "opener",
+        "lines",
+        "future"
+      ],
+      "loop": false,
+      "endsOn": "line-horizon",
+      "width": 1920,
+      "height": 1080,
+      "seconds": 4,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/line-horizon.90ff7ca72eae.mp4",
+            "bytes": 1056368,
+            "sha256": "90ff7ca72eae22bb012f59b2e4a9709801e55e01924fa8ec0b8df3e91a78263d"
+          },
+          "still": {
+            "key": "opf-motion-graphics/line-horizon.90ff7ca72eae.png",
+            "bytes": 257710,
+            "sha256": "fc483fca10f0456c060461533e40d43f5910e826bcbbeb01ae8f4253a355584b"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/line-horizon-dark.c17e0b98725e.mp4",
+            "bytes": 1135541,
+            "sha256": "c17e0b98725e06309b6f3a9f99aa93fb0c5ae119f0444ea64809712a7ad285a6"
+          },
+          "still": {
+            "key": "opf-motion-graphics/line-horizon-dark.c17e0b98725e.png",
+            "bytes": 537311,
+            "sha256": "239941bd2ee55d12881021a5b80a92b5fd5fe3158868aff120ae3f7aa01aacf6"
+          }
+        }
+      }
+    },
+    {
+      "id": "disc-ring",
+      "name": "Disc ring",
+      "category": "openers",
+      "description": "A flat ring slides in from the right and fills out.",
+      "tags": [
+        "opener",
+        "discs",
+        "community"
+      ],
+      "loop": false,
+      "endsOn": "large-disc-ring",
+      "width": 1920,
+      "height": 1080,
+      "seconds": 3.6,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/disc-ring.32df6c8eed79.mp4",
+            "bytes": 475446,
+            "sha256": "32df6c8eed79561fbf936d4c4ea743597703f2df539baf5d4ce8af68d3d65e07"
+          },
+          "still": {
+            "key": "opf-motion-graphics/disc-ring.32df6c8eed79.png",
+            "bytes": 245211,
+            "sha256": "9d9d42b5aa08245816ad999d0a66feac1b8723e4451463e11155c91ad182d179"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/disc-ring-dark.b86d52e9276b.mp4",
+            "bytes": 562594,
+            "sha256": "b86d52e9276b41d42fc7a9955e087f8f1243e49178f087b320eaa9fa5a15612f"
+          },
+          "still": {
+            "key": "opf-motion-graphics/disc-ring-dark.b86d52e9276b.png",
+            "bytes": 435472,
+            "sha256": "7aa28270dbd78db44e4544445c0985647fd5ebed3bca9a3f7c48c04f5fc8c079"
+          }
+        }
+      }
+    },
+    {
+      "id": "rising-peak",
+      "name": "Rising peak",
+      "category": "openers",
+      "description": "A field of dots comes up from below and springs into a peak.",
+      "tags": [
+        "opener",
+        "dots",
+        "goal"
+      ],
+      "loop": false,
+      "endsOn": "large-dot-peak",
+      "width": 1920,
+      "height": 1080,
+      "seconds": 4.4,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/rising-peak.e843ff2beaa4.mp4",
+            "bytes": 555152,
+            "sha256": "e843ff2beaa4317a492b387b53abd1115804decb8c9e6b8b98b275a2560f72d6"
+          },
+          "still": {
+            "key": "opf-motion-graphics/rising-peak.e843ff2beaa4.png",
+            "bytes": 86824,
+            "sha256": "680d9bbe4497ad871ccd88375184d3d07b3015feba9d803b5a2246e3bb06bb2f"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/rising-peak-dark.6920ba02e4c2.mp4",
+            "bytes": 678082,
+            "sha256": "6920ba02e4c2a39a5006a95c90b3e9cd0465b6155419adb60f211b95d55c33c5"
+          },
+          "still": {
+            "key": "opf-motion-graphics/rising-peak-dark.6920ba02e4c2.png",
+            "bytes": 352397,
+            "sha256": "27930fc6ca23d10d9d1bd8d196cca8560d8301f1d2e5b527aa410e5f68f17372"
+          }
+        }
+      }
+    },
+    {
+      "id": "large-steps",
+      "name": "Large steps",
+      "category": "openers",
+      "description": "A flat sheet slides in from the right and folds into a flight of steps.",
+      "tags": [
+        "opener",
+        "sheets",
+        "plan"
+      ],
+      "loop": false,
+      "endsOn": "large-glass-steps",
+      "width": 1920,
+      "height": 1080,
+      "seconds": 3.8,
+      "license": "CC0-1.0",
+      "files": {
+        "light": {
+          "video": {
+            "key": "opf-motion-graphics/large-steps.d1b6a7065b5b.mp4",
+            "bytes": 322561,
+            "sha256": "d1b6a7065b5b80cce4891f127e8a0b44d4f5ee011eab652432c6ffb8f1390668"
+          },
+          "still": {
+            "key": "opf-motion-graphics/large-steps.d1b6a7065b5b.png",
+            "bytes": 84011,
+            "sha256": "72388db3b08c156e1ef6c3690e93895ce3bfa9f58721caed98c8d41910213318"
+          }
+        },
+        "dark": {
+          "video": {
+            "key": "opf-motion-graphics/large-steps-dark.8a160c73722c.mp4",
+            "bytes": 498512,
+            "sha256": "8a160c73722c6128095f3914dfa70adba9d41711199641ce6f31cfa07255273a"
+          },
+          "still": {
+            "key": "opf-motion-graphics/large-steps-dark.8a160c73722c.png",
+            "bytes": 336447,
+            "sha256": "749183301f5b76392c777e7f113d4b19c335d545f82ef622ec9aab80054e89bb"
+          }
+        }
+      }
+    }
+  ]
+}

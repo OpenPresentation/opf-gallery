@@ -76,6 +76,7 @@ export const API_DIMENSION_PAGES: Record<string, string> = {
   shapes: "/shapes",
   photos: "/photos",
   graphics: "/graphics",
+  motion: "/motion",
   maps: "/maps",
   flags: "/flags",
   logos: "/logos",

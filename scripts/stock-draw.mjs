@@ -8,7 +8,10 @@ export const W = 1600;
 export const H = 900;
 export const ease = (t) => 0.5 - Math.cos(Math.PI * t) / 2;
 export const clamp = (t) => Math.max(0, Math.min(1, t));
-const n = (value) => String(Math.round(value * 10) / 10);
+// A still needs one decimal and 15 tones, which keeps its file small. A film needs more of both, or its lines tremble.
+let decimals = 10, toneSteps = 14;
+export const drawForFilm = () => { decimals = 1000; toneSteps = 112; };
+const n = (value) => String(Math.round(value * decimals) / decimals);
 const at = ([x, y]) => `${n(x)} ${n(y)}`;
 const LINE = 1.6;
 
@@ -45,14 +48,14 @@ export const nearness = ([, y, z]) => clamp((y * 0.866 + z * 0.5 + 1) / 2);
  * PowerPoint can turn a picture into shapes, and these rules keep the look: nothing reaches past the drawing's edge, there
  * is no round gradient, and every gradient runs from corner to corner of its own shape's box. Measured in PowerPoint 16.
  */
-export function pen({ dark = false, width = W, height = H } = {}) {
+export function pen({ dark = false, width = W, height = H, trim = trimmer(width, height) } = {}) {
   let ids = 0;
-  const ink = dark ? "{light1}" : "{accent1}", sheets = [], tones = { line: new Map(), dot: new Map() }, trim = trimmer(width, height);
+  const ink = dark ? "{light1}" : "{accent1}", sheets = [], tones = { line: new Map(), dot: new Map() };
   const share = (value) => String(Math.round(value * 1000) / 1000);
   const gradient = (id, [x1, y1, x2, y2], color, stops) => `<linearGradient id="${id}" x1="${share(x1)}" y1="${share(y1)}" x2="${share(x2)}" y2="${share(y2)}">${stops.map(([offset, opacity]) => `<stop offset="${share(offset)}" stop-color="${color}" stop-opacity="${clamp(opacity).toFixed(2)}"/>`).join("")}</linearGradient>`;
   const fade = (from, to) => range(5).map((i) => [i / 4, from + (to - from) * ease(i / 4)]);
   // Lines and dots of one tone share one path, which keeps the files small.
-  const collect = (kind, tone, d) => { const key = Math.round(clamp(tone) * 14); tones[kind].set(key, (tones[kind].get(key) ?? "") + d); };
+  const collect = (kind, tone, d) => { const key = Math.round(clamp(tone) * toneSteps); tones[kind].set(key, (tones[kind].get(key) ?? "") + d); };
   return {
     /** A soft light over a dark background, from the lower right corner to the upper left. */
     glow() {
@@ -68,7 +71,7 @@ export function pen({ dark = false, width = W, height = H } = {}) {
     dot(point, t) { if (point[0] > 5 && point[0] < width - 5 && point[1] > 5 && point[1] < height - 5) collect("dot", t, `M${at(point)}h.1`); },
     /** The finished drawing. `size` is the width of the nearest dot. */
     done(size = 11) {
-      const sorted = (kind) => [...tones[kind]].sort((a, b) => a[0] - b[0]).map(([key, d]) => [key / 14, d]);
+      const sorted = (kind) => [...tones[kind]].sort((a, b) => a[0] - b[0]).map(([key, d]) => [key / toneSteps, d]);
       const group = (width, opacity, d) => `<path d="${d}" stroke-width="${n(width)}" opacity="${opacity.toFixed(2)}"/>`;
       const [lines, dots] = [sorted("line").map(([t, d]) => group(LINE, 0.2 + 0.7 * t, d)), sorted("dot").map(([t, d]) => group(size * (0.42 + 0.58 * t), 0.12 + 0.83 * t ** 1.4, d))].map((all) => all.join(""));
       return sheets.join("") + (lines && `<g fill="none" stroke="${ink}">${lines}</g>`) + (dots && `<g fill="none" stroke="${ink}" stroke-linecap="round">${dots}</g>`);
