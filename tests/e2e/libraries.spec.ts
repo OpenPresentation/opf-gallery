@@ -79,12 +79,13 @@ test("single areas of a map take a color and show their names", async ({ page })
   await image.click(middle);
   await expect(dialog.locator("[data-map-picks] button")).toHaveText(["Texas"]);
   await dialog.locator("[data-map-names]").check();
-  await expect.poll(async () => decodeURIComponent((await image.getAttribute("src"))!)).toContain(">CA</text>");
   const download = page.waitForEvent("download");
   await dialog.locator("[data-picture-download]").click();
   const file = await download;
   expect(file.suggestedFilename()).toBe("us-states.svg");
-  expect(await readFile(await file.path(), "utf8")).toMatch(/<path id="texas" fill="#d9692b"/);
+  const svg = await readFile(await file.path(), "utf8");
+  expect(svg).toMatch(/<path id="texas" fill="#d9692b"/);
+  expect(svg.includes(">CA</text>")).toBe(true);
 });
 
 test("the address decks use for a map answers with the file of the store", async ({ request }) => {
