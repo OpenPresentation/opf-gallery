@@ -1,0 +1,51 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-color-scheme/v1",
+  "id": "aubergine",
+  "name": "Aubergine",
+  "accent1": "#67366E",
+  "accent2": "#C28F50",
+  "accent3": "#5A7494",
+  "accent4": "#9C7FA6",
+  "accent5": "#756C78",
+  "accent6": "#CDB7C6",
+  "dark1": "#302A33",
+  "dark2": "#2E1533",
+  "followedHyperlink": "#5A7494",
+  "hyperlink": "#67366E",
+  "light1": "#F8F5F6",
+  "light2": "#EBE3E7",
+  "positive": "#2E7D4F",
+  "negative": "#B3261E",
+  "neutral": "accent5",
+  "highlight": "primary",
+  "summary": "Soft white, aubergine and an ochre accent for health, education and culture decks.",
+  "description": "A soft white ground with a pale mauve tint and an aubergine close to black for covers and closings. Aubergine leads; ochre is the warm partner; slate blue, mauve and grays fill out charts.",
+  "keywords": [
+    "health",
+    "education",
+    "culture",
+    "refined",
+    "distinctive"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/colors/aubergine",
+    "usage": "Health programs, education plans, culture projects, foundation reports",
+    "psychology": "Aubergine is distinctive but gentle; ochre keeps it warm and approachable.",
+    "moodTags": [
+      "refined",
+      "distinctive",
+      "thoughtful",
+      "warm",
+      "calm"
+    ],
+    "industryFit": [
+      "healthcare",
+      "education",
+      "culture",
+      "nonprofit"
+    ],
+    "wcagAaCompliant": true,
+    "contrastLevel": "AAA",
+    "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.88:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+  }
+}

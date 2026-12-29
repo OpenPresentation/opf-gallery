@@ -3385,6 +3385,26 @@
     }
   },
   "colorSchemes": {
+    "aubergine": {
+      "usage": "Health programs, education plans, culture projects, foundation reports",
+      "psychology": "Aubergine is distinctive but gentle; ochre keeps it warm and approachable.",
+      "moodTags": [
+        "refined",
+        "distinctive",
+        "thoughtful",
+        "warm",
+        "calm"
+      ],
+      "industryFit": [
+        "healthcare",
+        "education",
+        "culture",
+        "nonprofit"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.88:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
     "bold-red": {
       "usage": "Turnaround plans, product launches, competitive reviews, sales kickoffs",
       "psychology": "Red creates urgency and momentum; cooler supporting accents keep the system from feeling one-note.",
@@ -3447,6 +3467,26 @@
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
       "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.34:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
+    "cobalt": {
+      "usage": "Product launches, software demos, roadmaps, technology updates",
+      "psychology": "Strong blue is clear and dependable; sky blue makes it feel lighter and more modern.",
+      "moodTags": [
+        "modern",
+        "clear",
+        "confident",
+        "fresh",
+        "technical"
+      ],
+      "industryFit": [
+        "software",
+        "technology",
+        "telecom",
+        "SaaS"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.78:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "cool-horizon": {
       "usage": "Business reviews, investor decks, product overviews, technical presentations",
@@ -3511,6 +3551,46 @@
       "contrastLevel": "AAA",
       "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.43:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
+    "espresso": {
+      "usage": "Hotel and restaurant concepts, food brands, property brochures, craft stories",
+      "psychology": "Brown and caramel feel warm and familiar, like natural materials.",
+      "moodTags": [
+        "warm",
+        "craft",
+        "inviting",
+        "earthy",
+        "relaxed"
+      ],
+      "industryFit": [
+        "hospitality",
+        "food",
+        "real estate",
+        "retail"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.35:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
+    "evergreen": {
+      "usage": "Sustainability reports, property investments, wealth planning, foundation reports",
+      "psychology": "Deep green stands for growth and patience; copper adds a human, crafted touch.",
+      "moodTags": [
+        "natural",
+        "calm",
+        "grounded",
+        "steady",
+        "warm"
+      ],
+      "industryFit": [
+        "sustainability",
+        "real estate",
+        "wealth management",
+        "agriculture"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.60:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
     "forest-green": {
       "usage": "ESG reports, wellness presentations, healthcare updates, impact decks",
       "psychology": "Green signals growth, health, and balance. Softer support colors make the system approachable.",
@@ -3531,6 +3611,25 @@
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
       "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.45:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
+    "gazette": {
+      "usage": "Research briefings, Long-form reports, Feature stories",
+      "psychology": "An editorial scheme with a paper cream ground, a darker cream tint, brown-black text and a deep moss ground for covers and sections. A muted brick lead carries text and rules on cream; ochre is the accent on moss, and umber, sage, walnut and clay are the chart steps.",
+      "moodTags": [
+        "editorial",
+        "warm",
+        "classic",
+        "narrative",
+        "print"
+      ],
+      "industryFit": [
+        "publishing",
+        "research",
+        "education"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 10.03:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "golden-yellow": {
       "usage": "Education decks, consumer campaigns, innovation updates, event recaps",
@@ -3553,6 +3652,26 @@
       "contrastLevel": "AAA",
       "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.40:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
+    "ink-vermilion": {
+      "usage": "Strategy decks, design reviews, media pitches, brand work",
+      "psychology": "Black and gray keep the page quiet, so the vermilion lead gets all the attention.",
+      "moodTags": [
+        "bold",
+        "minimal",
+        "swiss",
+        "confident",
+        "sharp"
+      ],
+      "industryFit": [
+        "media",
+        "design",
+        "strategy",
+        "architecture"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.86:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
     "luxury": {
       "usage": "Luxury brand decks, private equity updates, hospitality proposals, partner meetings",
       "psychology": "Muted gold and deep tones suggest quality, restraint, and considered decision-making.",
@@ -3574,6 +3693,85 @@
       "contrastLevel": "AAA",
       "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.51:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
+    "midnight": {
+      "usage": "Keynotes, investor events, evening receptions, award nights",
+      "psychology": "A dark ground makes the room feel calm; champagne gives key figures a quiet shine.",
+      "moodTags": [
+        "dark",
+        "premium",
+        "focused",
+        "elegant",
+        "evening"
+      ],
+      "industryFit": [
+        "finance",
+        "events",
+        "investor relations",
+        "luxury"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 14.33:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
+    "navy-brass": {
+      "usage": "Board meetings, financial results, legal briefings, annual reports",
+      "psychology": "Navy signals stability and care; a little brass adds warmth without looking showy.",
+      "moodTags": [
+        "classic",
+        "premium",
+        "formal",
+        "trustworthy",
+        "composed"
+      ],
+      "industryFit": [
+        "finance",
+        "legal",
+        "insurance",
+        "consulting"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.33:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
+    "night": {
+      "usage": "Conference talks, Evening events, Large-screen presentations",
+      "psychology": "A dark scheme for a theme whose content ground is dark1: warm charcoal with a lighter panel in dark2, off-white text, and light stone for secondary text and a light break slide. One citron accent marks lines and numerals; a dimmer olive, stone, gray and sage fill out charts, and a deep olive (accent6) carries text on the light break slide.",
+      "moodTags": [
+        "dark",
+        "focused",
+        "modern",
+        "calm",
+        "low-light"
+      ],
+      "industryFit": [
+        "technology",
+        "events",
+        "media"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 14.86:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
+    "oxblood": {
+      "usage": "Private banking, premium brand decks, client proposals, brand books",
+      "psychology": "Burgundy suggests heritage and quality; clay and warm paper keep it welcoming.",
+      "moodTags": [
+        "elegant",
+        "warm",
+        "premium",
+        "rich",
+        "refined"
+      ],
+      "industryFit": [
+        "private banking",
+        "luxury",
+        "wine and spirits",
+        "hospitality"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.48:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
     "pastel-red": {
       "usage": "Consumer product decks, community updates, HR presentations, lifestyle campaigns",
       "psychology": "Pastel reds feel warm and human while the blue support keeps the palette useful for structured information.",
@@ -3594,6 +3792,26 @@
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
       "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.35:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
+    "petrol-amber": {
+      "usage": "Consulting reports, project reviews, engineering plans, energy strategy",
+      "psychology": "Petrol feels steady and technical; amber points to the one thing that matters.",
+      "moodTags": [
+        "professional",
+        "cool",
+        "focused",
+        "technical",
+        "clear"
+      ],
+      "industryFit": [
+        "consulting",
+        "energy",
+        "engineering",
+        "manufacturing"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.41:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
     "slate-gray": {
       "usage": "Executive summaries, legal materials, strategy decks, research reports",
@@ -3637,6 +3855,25 @@
       "contrastLevel": "AAA",
       "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.46:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     },
+    "studio": {
+      "usage": "Team updates, Project proposals, Operating reviews",
+      "psychology": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
+      "moodTags": [
+        "calm",
+        "neutral",
+        "professional",
+        "versatile",
+        "understated"
+      ],
+      "industryFit": [
+        "operations",
+        "consulting",
+        "education"
+      ],
+      "wcagAaCompliant": true,
+      "contrastLevel": "AAA",
+      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 11.69:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+    },
     "vibes": {
       "usage": "Creative pitches, campaign concepts, product explorations, social media reports",
       "psychology": "Contrasting bright accents create energy and variety, helping creative concepts feel less static.",
@@ -3657,63 +3894,6 @@
       "wcagAaCompliant": true,
       "contrastLevel": "AAA",
       "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.52:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
-    },
-    "studio": {
-      "usage": "Team updates, Project proposals, Operating reviews",
-      "psychology": "A quiet scheme with a warm off-white ground, a sand tint for statement slides, blue-black ink text and a deep ink ground for covers and closings. One sea-green lead carries text, rules and section grounds; a lighter green is the accent on the ink ground, and slate, warm neutral, gray and blue-gray tones fill out charts.",
-      "moodTags": [
-        "calm",
-        "neutral",
-        "professional",
-        "versatile",
-        "understated"
-      ],
-      "industryFit": [
-        "operations",
-        "consulting",
-        "education"
-      ],
-      "wcagAaCompliant": true,
-      "contrastLevel": "AAA",
-      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 11.69:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
-    },
-    "night": {
-      "usage": "Conference talks, Evening events, Large-screen presentations",
-      "psychology": "A dark scheme for a theme whose content ground is dark1: warm charcoal with a lighter panel in dark2, off-white text, and light stone for secondary text and a light break slide. One citron accent marks lines and numerals; a dimmer olive, stone, gray and sage fill out charts, and a deep olive (accent6) carries text on the light break slide.",
-      "moodTags": [
-        "dark",
-        "focused",
-        "modern",
-        "calm",
-        "low-light"
-      ],
-      "industryFit": [
-        "technology",
-        "events",
-        "media"
-      ],
-      "wcagAaCompliant": true,
-      "contrastLevel": "AAA",
-      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 14.86:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
-    },
-    "gazette": {
-      "usage": "Research briefings, Long-form reports, Feature stories",
-      "psychology": "An editorial scheme with a paper cream ground, a darker cream tint, brown-black text and a deep moss ground for covers and sections. A muted brick lead carries text and rules on cream; ochre is the accent on moss, and umber, sage, walnut and clay are the chart steps.",
-      "moodTags": [
-        "editorial",
-        "warm",
-        "classic",
-        "narrative",
-        "print"
-      ],
-      "industryFit": [
-        "publishing",
-        "research",
-        "education"
-      ],
-      "wcagAaCompliant": true,
-      "contrastLevel": "AAA",
-      "contrastNote": "The dark1 and light1 pair has a contrast ratio of 10.03:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
     }
   },
   "fontSchemes": {

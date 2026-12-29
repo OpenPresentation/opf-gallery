@@ -1,0 +1,51 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-color-scheme/v1",
+  "id": "evergreen",
+  "name": "Evergreen",
+  "accent1": "#1F5F48",
+  "accent2": "#C08A4E",
+  "accent3": "#7FA08C",
+  "accent4": "#5D7C8A",
+  "accent5": "#6C736B",
+  "accent6": "#C7C29F",
+  "dark1": "#28302B",
+  "dark2": "#08231A",
+  "followedHyperlink": "#7FA08C",
+  "hyperlink": "#1F5F48",
+  "light1": "#F6F7F2",
+  "light2": "#E5E9DD",
+  "positive": "#2E7D4F",
+  "negative": "#B3261E",
+  "neutral": "accent5",
+  "highlight": "primary",
+  "summary": "Soft white, deep green and copper for sustainability, property and wealth decks.",
+  "description": "A soft white ground with a pale moss tint and a green close to black for covers and closings. Deep green leads; copper is the warm partner; sage, slate blue, gray and dry grass fill out charts.",
+  "keywords": [
+    "sustainability",
+    "real-estate",
+    "wealth",
+    "natural",
+    "calm"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/colors/evergreen",
+    "usage": "Sustainability reports, property investments, wealth planning, foundation reports",
+    "psychology": "Deep green stands for growth and patience; copper adds a human, crafted touch.",
+    "moodTags": [
+      "natural",
+      "calm",
+      "grounded",
+      "steady",
+      "warm"
+    ],
+    "industryFit": [
+      "sustainability",
+      "real estate",
+      "wealth management",
+      "agriculture"
+    ],
+    "wcagAaCompliant": true,
+    "contrastLevel": "AAA",
+    "contrastNote": "The dark1 and light1 pair has a contrast ratio of 12.60:1 for normal text (WCAG AAA). Check accent colors against the chosen background."
+  }
+}

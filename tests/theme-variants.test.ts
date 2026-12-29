@@ -24,10 +24,10 @@ describe("theme variants", () => {
     expect(dark).toMatchObject({ background: scheme.dark1, text: scheme.light1 });
     expect(dark.accents[0]).toBe(scheme.accent6);
     expect(variantColors("dark2", scheme).background).toBe(scheme.dark2);
-    // surface is bg2 of core's color map: the other slot of the pair, except that the 2 slots map to themselves
+    // surface is bg2 of core's color map: the other slot of the pair; dark2 maps to itself, light2 to light1 (OPF 0.39.1), so cards show on it
     expect(light.surface).toBe(scheme.light2);
     expect(dark.surface).toBe(scheme.dark2);
-    expect(variantColors("light2", scheme).surface).toBe(scheme.light2);
+    expect(variantColors("light2", scheme).surface).toBe(scheme.light1);
     expect(variantColors("dark2", scheme).surface).toBe(scheme.dark2);
     expect(variantBackground({ background: "light2", accents: alt })).toBe("light2");
   });

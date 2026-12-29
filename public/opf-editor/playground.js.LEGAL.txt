@@ -427,7 +427,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-@openpresentation/gallery@0.39.0 — LICENSE
+@openpresentation/gallery@0.39.1 — LICENSE
 
 MIT License
 
@@ -452,7 +452,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-@openpresentation/opf@0.39.0 — LICENSE
+@openpresentation/opf@0.39.1 — LICENSE
 
 MIT License
 
@@ -477,7 +477,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-@openpresentation/opf-editor@0.39.0 — LICENSE
+@openpresentation/opf-editor@0.39.1 — LICENSE
 
 MIT License
 
@@ -502,7 +502,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-@openpresentation/opf-pptx@0.39.0 — LICENSE
+@openpresentation/opf-pptx@0.39.1 — LICENSE
 
 MIT License
 
@@ -527,7 +527,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-@openpresentation/opf-render@0.39.0 — LICENSE
+@openpresentation/opf-render@0.39.1 — LICENSE
 
 MIT License
 

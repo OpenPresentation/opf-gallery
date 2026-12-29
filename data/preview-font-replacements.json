@@ -3,7 +3,7 @@
   "contract": "opf-gallery-preview-fonts/v1",
   "policy": {
     "repository": "https://github.com/OpenPresentation/opf",
-    "commit": "6d8a8fedd61192023dcb1ef2bffea0eb14ff6e4e",
+    "commit": "501f79f10ab8136c75bcd9ddf21920518f9bafc8",
     "path": "spec/reference/font-policy.json",
     "sha256": "68d0f35f4897639d96fa42a1011449c855232351400057b3be2edfce86b739b6",
     "version": 1
