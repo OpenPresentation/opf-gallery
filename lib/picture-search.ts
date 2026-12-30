@@ -58,6 +58,9 @@ function scoreLine({ title, words }: Line, terms: string[], phrase: string, need
 
 const clampNumber = (value: number | undefined, low: number, high: number, usual: number) => (Number.isFinite(value) ? Math.min(high, Math.max(low, Math.trunc(value!))) : usual);
 
+/** With fewer pictures than this for all the words, pictures with some of them follow. */
+const FEW = 6;
+
 export function searchPictures({ libraries, lines }: PictureIndex, { query = "", library, gallery, shape, colors, license, limit, offset, perGallery }: PictureQuery, origin: string): { total: number; pictures: FoundPicture[] } {
   const wanted = new Set(Object.entries(libraries).filter(([id, about]) => (!library || id === library) && (!gallery || about.gallery === gallery) && (!license || about.license.toLowerCase() === license.toLowerCase())).map(([id]) => id));
   const all = plain(query.slice(0, 200)).split(" ").filter(Boolean).slice(0, 12);
@@ -87,8 +90,12 @@ export function searchPictures({ libraries, lines }: PictureIndex, { query = "",
     const again = find(terms);
     if ((again[0]?.score ?? 0) > (found[0]?.score ?? 0)) found = again;
   }
-  // Nothing has every word: the pictures with most of them.
-  if (!found.length && telling.length > 1) found = find(telling, Math.ceil(telling.length / 2));
+  // Few pictures have every word ("team meeting"): the ones with most of them follow. A word such as "logo" finds nothing by itself.
+  const subject = telling.filter((term) => !NOUNS[term]);
+  if (found.length < FEW && subject.length > 1) {
+    const have = new Set(found.map(({ line }) => line));
+    found = [...found, ...find(subject, Math.ceil(subject.length / 2)).filter(({ line }) => !have.has(line))];
+  }
   const total = found.length;
   if (perGallery) {
     const seen = new Map<string, number>();

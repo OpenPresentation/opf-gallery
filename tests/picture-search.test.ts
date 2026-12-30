@@ -11,6 +11,13 @@ describe("the search over every picture", () => {
     expect(find({ query: "rocket" })[0]!.gallery).not.toBe("logos");
     expect(find({ query: "toyota logo" })[0]!.gallery).toBe("logos");
   });
+  it("follows few exact finds with pictures for some of the words", () => {
+    const found = find({ query: "team meeting", limit: 20 });
+    expect(found.length).toBe(20);
+    expect(found.some(({ gallery }) => gallery === "photos")).toBe(true);
+    // "logo" names a kind of picture, so it brings no other logos.
+    expect(find({ query: "toyota logo", limit: 50 }).every(({ title }) => /toyota/i.test(title))).toBe(true);
+  });
   it("keeps to the filters asked for", () => {
     const found = find({ query: "chart", library: "lucide", limit: 5 });
     expect(found.length).toBeGreaterThan(0);
