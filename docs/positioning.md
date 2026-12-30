@@ -1,6 +1,6 @@
 # OPF.gallery positioning
 
-**The free library of pictures and designs for slides.** Maps, icons, logos, photos, backgrounds, layouts and themes. Each one is free to use, follows the deck’s colors where it can, and has a name that software can ask for.
+**Every slide decision, open source.** Themes, colors, fonts, layouts, charts, story outlines and pictures: the choices behind a good deck, already made and free to take. OPF makes a deck a text file that AI agents, people and code can all work on. The gallery is the open library of everything that file can name.
 
 The ideal customers below are a working judgment from the site and the project’s decisions. They have not been checked against visitor data.
 
@@ -62,7 +62,7 @@ Music, sound effects, fonts for sale and website templates are outside a slide l
 
 ## Messaging
 
-**Stop hunting for slide pictures.** Lead with the pain, then the four reliefs: no paywall, no license worry, no clashing colors, no made-up links. Show the pictures before explaining OPF.
+**Every slide decision, open source.** Then the four reliefs: no blank slide, no guessing what matches, no license worry, no made-up names. The gallery covers every choice in a deck, not only pictures, so never lead with one category. Show real pieces with their names before explaining OPF.
 
 - **Agents and builders**: every piece has a name that stays the same and a [JSON record](opf-catalog.md).
 - **People**: search, copy or download, no sign-up.

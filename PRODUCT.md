@@ -1,6 +1,6 @@
 # OPF Gallery
 
-The free library of pictures and designs for slides: maps, icons, logos, photos, backgrounds, layouts and themes. People search, copy or download without an account. Developers and AI agents ask for the same pieces by name and get JSON.
+Every slide decision, open source: themes, colors, fonts, layouts, charts, story outlines and pictures. People search, copy or download without an account. Developers and AI agents ask for the same pieces by name and get JSON.
 
 [Positioning, ideal customer profiles and StoryBrand messaging](docs/positioning.md)
 

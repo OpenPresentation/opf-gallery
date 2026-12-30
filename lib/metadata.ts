@@ -40,9 +40,9 @@ export interface PageMetadata {
   };
 }
 
-const SITE_TITLE = `${site.name} — Free pictures and designs for slides`;
+const SITE_TITLE = `${site.name} — Every slide decision, open source`;
 const SITE_DESCRIPTION =
-  "Free maps, icons, logos, photos, backgrounds, layouts and themes for slides. No sign-up. Each one has a name your AI agent can use.";
+  "Themes, colors, fonts, layouts, charts, story outlines and pictures for slides, open source and free to take. For AI agents, people and code.";
 
 /** The root layout's metadata of the Next.js site (app/layout.tsx). */
 export const siteMetadata: PageMetadata = {

@@ -1,8 +1,7 @@
 import { buildEditorUrl } from "@/lib/opf-links";
 import { useState } from "react";
 import { ChevronDown, Rocket, Search } from "lucide-react";
-import { mediaPath, stockGraphics, stockPhotos } from "@/lib/stock-items";
-import { picturePath } from "@/lib/libraries";
+import { mediaPath, stockGraphics } from "@/lib/stock-items";
 import maps from "@/data/maps/list.json";
 import { OPEN_SEARCH_EVENT } from "@/lib/open-search";
 
@@ -43,39 +42,31 @@ function Arcs({ colors }: { colors: string[] }) {
   );
 }
 
-// The four pains the library removes (docs/positioning.md).
+// The four worries the library removes (docs/positioning.md).
 const relief: [string, string][] = [
-  ["No paywall", "No account, no watermark, no trial."],
-  ["No license worry", "Every page says what you may do."],
-  ["No clashing colors", "Our drawings and maps follow your deck."],
-  ["No made-up links", "Each picture has a name that never changes."],
+  ["No blank slide", "Layouts, themes and story outlines to start from."],
+  ["No guessing what matches", "Colors, fonts and pictures that follow the deck."],
+  ["No license worry", "Open source. Every page says what you may do."],
+  ["No made-up names", "Each piece has a name that never changes."],
 ];
 
 const tries: [string, string][] = [
-  ["sales regions map", "/maps#opf-maps/sales-regions"],
   ["timeline", "/layouts/timeline"],
+  ["sales regions map", "/maps#opf-maps/sales-regions"],
   ["pitch outline", "/narratives"],
-  ["dark background", "/backgrounds"],
+  ["dark theme", "/themes"],
 ];
 
-// Six real pieces of the library, each under the name a deck or an agent asks for it by.
+// Real pieces of the library, each under the words a deck or an agent uses for it.
 const salesRegions = (maps as { id: string; hash: string }[]).find((map) => map.id === "sales-regions")!;
 const graphicFile = (id: string) => mediaPath(stockGraphics.find((item) => item.id === id)!.file);
-const photo = stockPhotos.find((item) => item.id === "reviewing-a-plan") ?? stockPhotos[0];
-const specimens: { name: string; href: string; src?: string; cover?: boolean }[] = [
-  { name: "lucide:rocket", href: "/icons" },
-  { name: "circle-flags:gb", href: "/flags", src: picturePath("circle-flags", "gb") },
-  { name: "opf-graphics:glass-layers", href: "/graphics/glass-layers", src: graphicFile("glass-layers") },
-  { name: "opf-backgrounds:wave-lines", href: "/backgrounds/wave-lines", src: graphicFile("wave-lines"), cover: true },
-  { name: `photo: ${photo.id}`, href: `/photos/${photo.id}`, src: mediaPath(photo.files.thumbnail), cover: true },
-];
 
-export function Hero() {
+export function Hero({ palette }: { palette: CoverPalette & { id: string } }) {
   return (
     <section className="hero wrap">
       <div className="intro">
-        <h1>Stop hunting for slide pictures.</h1>
-        <p>Maps, icons, logos, photos, backgrounds and layouts made for slides. Free to use at work, and easy for your AI agent to get right.</p>
+        <h1>Every slide decision, open source.</h1>
+        <p>Themes, colors, fonts, layouts, charts, story outlines and pictures. The choices behind a good deck, already made and free to take, for AI agents, people and code.</p>
         <div className="hero-cta">
           <button type="button" className="primary-link" onClick={() => window.dispatchEvent(new Event(OPEN_SEARCH_EVENT))}>
             <Search size={18} aria-hidden /> Search the library
@@ -85,23 +76,35 @@ export function Hero() {
         </div>
         <p className="tries">Try: {tries.map(([name, href]) => <a key={name} href={href}>{name}</a>)}</p>
       </div>
-      <div className="specimens" aria-label="Pieces of the library with their names">
-        <a className="specimen lead" href="/maps#opf-maps/sales-regions">
+      <div className="pieces" aria-label="Pieces of the library with their names">
+        <a className="piece lead" href="/maps#opf-maps/sales-regions">
           <div className="slide">
             <span>Annual review</span>
             <strong>Sales by region</strong>
             <img src={`https://media.opf.gallery/opf-maps/${salesRegions.id}.${salesRegions.hash}.svg`} alt="World map with four sales regions in different colors" />
           </div>
-          <code>opf-maps:sales-regions</code>
+          <code>image: opf-maps:sales-regions</code>
         </a>
-        {specimens.map((item) => (
-          <a key={item.name} className="specimen" href={item.href}>
-            <div className="shot" data-cover={item.cover ? "" : undefined}>
-              {item.src ? <img src={item.src} alt="" decoding="async" /> : <Rocket aria-hidden size={44} strokeWidth={1.5} />}
-            </div>
-            <code>{item.name}</code>
-          </a>
-        ))}
+        <a className="piece" href="/layouts/timeline">
+          <div className="shot" data-cover=""><img src="/layout-previews/timeline.svg" alt="" decoding="async" /></div>
+          <code>layout: timeline</code>
+        </a>
+        <a className="piece" href={`/colors/${palette.id}`}>
+          <div className="shot swatches" aria-hidden="true">{palette.colors.map((color) => <i key={color} style={{ background: color }} />)}</div>
+          <code>colorScheme: {palette.id}</code>
+        </a>
+        <a className="piece" href="/font-schemes/lora-figtree">
+          <div className="shot type" aria-hidden="true"><b>Aa</b><span>Aa</span></div>
+          <code>fontScheme: lora-figtree</code>
+        </a>
+        <a className="piece" href="/backgrounds/wave-lines">
+          <div className="shot" data-cover=""><img src={graphicFile("wave-lines")} alt="" decoding="async" /></div>
+          <code>background: opf-backgrounds:wave-lines</code>
+        </a>
+        <a className="piece" href="/icons">
+          <div className="shot"><Rocket aria-hidden size={44} strokeWidth={1.5} /></div>
+          <code>icon: lucide:rocket</code>
+        </a>
       </div>
       <ul className="relief">
         {relief.map(([title, text]) => <li key={title}><strong>{title}</strong>{text}</li>)}
