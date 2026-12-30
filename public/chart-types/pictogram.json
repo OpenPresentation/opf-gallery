@@ -1,0 +1,87 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+  "id": "pictogram",
+  "name": "Pictogram",
+  "summary": "A row of icons per category, filled up to its value: counts of people, stores or machines an audience can see one by one.",
+  "mappings": {
+    "openxml": {
+      "element": "barChart",
+      "barDir": "bar",
+      "grouping": "clustered",
+      "pictureFormat": "stackScale",
+      "composition": "single",
+      "notes": "A clustered c:barChart whose bars are filled with a picture of the icon, stacked and scaled (c:pictureFormat stackScale, c:pictureStackUnit the value one icon stands for). With a total, a second series behind the first holds the full row, filled with the same icon in gray."
+    }
+  },
+  "group": "Bar",
+  "groupSort": 4,
+  "series": 1,
+  "complexity": "simple",
+  "x-gallery": {
+    "page": "https://opf.gallery/charts/pictogram",
+    "type": "PICTOGRAM",
+    "categories": 4,
+    "seriesGroups": 1,
+    "useSecondaryCategories": false,
+    "workbookRange": "Sheet1!$A$1:$E$2",
+    "columns": [
+      "Region",
+      "Stores"
+    ],
+    "dataColumns": [
+      {
+        "name": "Region",
+        "role": "categoryLabel",
+        "type": "string",
+        "position": "row0_col0"
+      },
+      {
+        "name": "Stores",
+        "role": "series",
+        "type": "number",
+        "position": "row1_col0"
+      }
+    ],
+    "sampleData": {
+      "headers": [
+        "Region",
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "rows": [
+        [
+          "Stores",
+          8,
+          5,
+          9,
+          3
+        ]
+      ]
+    },
+    "opfChart": {
+      "pictogram": {
+        "icon": "store"
+      }
+    },
+    "use_case": "Show small counts the audience can see one by one.",
+    "data_requirements": "1 series of counts, 4 categories; `chart.pictogram.icon` names the icon",
+    "recommended_color_schemes": [
+      "corporate-trust",
+      "elegant-neutral"
+    ],
+    "when_to_use": "Use for counts of people, stores or machines, up to about ten icons in a row.",
+    "when_to_avoid": "Avoid for large or precise numbers; a bar chart compares them better.",
+    "best_practices": [
+      "Use one icon that shows what you count",
+      "Say in the title what one icon stands for",
+      "Keep the rows few"
+    ],
+    "pagePreview": {
+      "src": "https://opf.gallery/media/chart-previews/pictogram.f5978f52a9a7.png",
+      "vectorSrc": "https://opf.gallery/media/chart-previews/pictogram.949b5b679904.svg"
+    },
+    "pageDescription": "A row of icons for each category, filled up to its value."
+  }
+}

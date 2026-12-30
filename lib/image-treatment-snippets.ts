@@ -83,34 +83,34 @@ const headed = (item: ImageTreatmentSnippetInput) => ({ title: item.name, subtit
  */
 export const IMAGE_TREATMENT_RECIPES: Record<string, ImageTreatmentRecipe> = {
   "full-bleed": {
-    slide: (item) => ({ ...headed(item), design: { background: { type: "image", src: HERO, overlay: { color: "dark1", opacity: 0.2 } } } }),
+    slide: (item) => ({ ...headed(item), design: { background: { image: { src: HERO, overlay: { color: "dark1", opacity: 0.2 } } } } }),
   },
   "text-overlay": {
-    slide: (item) => ({ ...headed(item), design: { background: { type: "image", src: HERO, overlay: { color: "dark1", opacity: 0.55 } } } }),
+    slide: (item) => ({ ...headed(item), design: { background: { image: { src: HERO, overlay: { color: "dark1", opacity: 0.55 } } } } }),
   },
   "side-by-side": {
-    slide: (item) => ({ ...headed(item), blocks: [{ image: HERO, fit: "cover", placement: { edge: "start", size: 0.46 } }] }),
+    slide: (item) => ({ ...headed(item), blocks: [{ image: { src: HERO, fit: "cover", placement: { edge: "start", size: 0.46 } } }] }),
   },
   "caption-overlay": {
-    slide: (item) => ({ ...headed(item), blocks: [{ image: HERO, fit: "cover", overlay: { color: "dark1", opacity: 0.75, edge: "bottom", size: 0.25 } }] }),
+    slide: (item) => ({ ...headed(item), blocks: [{ image: { src: HERO, fit: "cover", overlay: { color: "dark1", opacity: 0.75, edge: "bottom", size: 0.25 } } }] }),
   },
   "masked-shape": {
-    slide: (item) => ({ ...headed(item), blocks: [{ image: HERO, fit: "cover", aspectRatio: 1.1547, shape: "hexagon", placement: { edge: "end", inset: true } }] }),
+    slide: (item) => ({ ...headed(item), blocks: [{ image: { src: HERO, fit: "cover", aspectRatio: 1.1547, shape: "hexagon", placement: { edge: "end", inset: 57.6 } } }] }),
   },
   "circular-crop": {
-    slide: (item) => ({ ...headed(item), blocks: [{ image: HERO, fit: "cover", shape: "ellipse", placement: { edge: "start", size: 0.4, inset: true } }] }),
+    slide: (item) => ({ ...headed(item), blocks: [{ image: { src: HERO, fit: "cover", shape: "ellipse", placement: { edge: "start", size: 0.4, inset: 57.6 } } }] }),
   },
   "rounded-card": {
-    slide: (item) => ({ ...headed(item), blocks: [{ image: HERO, fit: "cover", shape: "roundRect", adjust: { adj: 0.05 }, stroke: { color: "accent5", width: 1 } }] }),
+    slide: (item) => ({ ...headed(item), blocks: [{ image: { src: HERO, fit: "cover", shape: { name: "roundedRectangle", adjust: { adj: 0.05 } }, stroke: { color: "accent5", width: 1 } } }] }),
   },
   duotone: {
-    slide: (item) => ({ ...headed(item), design: { background: { type: "image", src: HERO, recolor: { dark: "accent1", light: "light1" } } } }),
+    slide: (item) => ({ ...headed(item), design: { background: { image: { src: HERO, recolor: { dark: "accent1", light: "light1" } } } } }),
   },
   "background-blur": {
-    slide: (item) => ({ ...headed(item), design: { surface: "card", background: { type: "image", src: HERO, overlay: { color: "light1", opacity: 0.4 } } } }),
+    slide: (item) => ({ ...headed(item), design: { surface: "card", background: { image: { src: HERO, overlay: { color: "light1", opacity: 0.4 } } } } }),
   },
   "image-strip": {
-    slide: (item) => ({ ...headed(item), blocks: [{ image: HERO, fit: "cover", placement: { edge: "bottom", size: 0.3 } }] }),
+    slide: (item) => ({ ...headed(item), blocks: [{ image: { src: HERO, fit: "cover", placement: { edge: "bottom", size: 0.3 } } }] }),
   },
   "collage-grid": {
     slide: (item) => ({
@@ -123,16 +123,16 @@ export const IMAGE_TREATMENT_RECIPES: Record<string, ImageTreatmentRecipe> = {
   "device-frame": {
     slide: (item) => ({
       ...headed(item),
-      blocks: [{ image: HERO, fit: "cover", aspectRatio: 0.5, shape: "roundRect", adjust: { adj: 0.12 }, stroke: { color: "dark1", width: 12 }, placement: { edge: "end", inset: true } }],
+      blocks: [{ image: { src: HERO, fit: "cover", aspectRatio: 0.5, shape: { name: "roundedRectangle", adjust: { adj: 0.12 } }, stroke: { color: "dark1", width: 12 }, placement: { edge: "end", inset: 57.6 } } }],
     }),
   },
   "cutout-subject": {
-    slide: (item) => ({ ...headed(item), blocks: [{ image: CUTOUT, fit: "contain", placement: { edge: "end" } }] }),
+    slide: (item) => ({ ...headed(item), blocks: [{ image: { src: CUTOUT, fit: "contain", placement: { edge: "end" } } }] }),
   },
   watermark: {
-    slide: (item) => ({ ...headed(item), blocks: [{ image: HERO, fit: "contain", opacity: 0.1, recolor: "grayscale" }] }),
+    slide: (item) => ({ ...headed(item), blocks: [{ image: { src: HERO, fit: "contain", opacity: 0.1, recolor: "grayscale" } }] }),
   },
   "cinematic-crop": {
-    slide: (item) => ({ ...headed(item), design: { background: "dark1" }, blocks: [{ image: HERO, fit: "cover", aspectRatio: 2.39 }] }),
+    slide: (item) => ({ ...headed(item), design: { background: "dark1" }, blocks: [{ image: { src: HERO, fit: "cover", aspectRatio: 2.39 } }] }),
   },
 };

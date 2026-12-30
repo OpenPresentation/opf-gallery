@@ -7,15 +7,13 @@
   "languages": [
     "ja"
   ],
-  "major": "Noto Sans JP",
-  "minor": "Noto Sans JP",
+  "heading": "Noto Sans JP",
+  "body": "Noto Sans JP",
   "textSample": "これは美しいです",
   "type": "sans-serif",
   "description": "Noto Sans JP is a sans serif OPF font scheme for East Asian presentations, using Noto Sans JP for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/noto-sans-jp",
-    "heading": "Noto Sans JP",
-    "body": "Noto Sans JP",
     "style": "Noto Sans JP",
     "typeLabel": "Sans Serif",
     "languageLabel": "East Asian",

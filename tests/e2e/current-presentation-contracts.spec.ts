@@ -39,7 +39,7 @@ test("homepage commands, six real font specimens and Minimal surfaces agree with
   }
   const theme = themes.items.find(item => item.id === "minimal")!;
   const colorsForTheme = colors.items.find(item => item.id === theme.colorScheme)!;
-  const palette = { background: colorsForTheme[theme.background.slot as keyof typeof colorsForTheme], text: colorsForTheme.light1 };
+  const palette = { background: colorsForTheme[theme.background as keyof typeof colorsForTheme], text: colorsForTheme.light1 };
   const surfaces = await page.locator(".s-minimal").evaluateAll(nodes => nodes.map(node => ({ background: getComputedStyle(node).backgroundColor, text: getComputedStyle(node).color })));
   expect(surfaces).toHaveLength(3);
   const rgb = (hex: string) => `rgb(${hex.slice(1).match(/../g)!.map(value => parseInt(value, 16)).join(", ")})`;

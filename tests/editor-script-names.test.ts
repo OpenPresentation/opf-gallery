@@ -49,7 +49,7 @@ const squash = (text: string) => text.replace(/[\s︎️]+/g, "");
 
 const nameDeck = (name: string, sample: any) => ({
   $schema: "https://openpresentation.org/schema/opf/v1", name: `Script name fixture ${name} ${sample.id}`, ...(sample.language ? { language: sample.language } : {}),
-  design: { fontScheme: { id: "x-script-name-fixture", major: name, minor: name, eastAsian: { major: name, minor: name }, complexScript: { major: name, minor: name } } },
+  design: { fontScheme: { id: "x-script-name-fixture", heading: name, body: name, eastAsian: { heading: name, body: name }, complexScript: { heading: name, body: name } } },
   slides: [{ id: "a", title: sample.text, text: [{ text: sample.text }, { text: sample.text, bold: true }] }],
 });
 const codeDeck = (name: string, sample: any) => {

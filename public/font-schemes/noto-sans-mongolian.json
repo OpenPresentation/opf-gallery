@@ -7,15 +7,13 @@
   "languages": [
     "mn"
   ],
-  "major": "Noto Sans Mongolian",
-  "minor": "Noto Sans Mongolian",
+  "heading": "Noto Sans Mongolian",
+  "body": "Noto Sans Mongolian",
   "textSample": "Энэ маш сайхан",
   "type": "sans-serif",
   "description": "Noto Sans Mongolian is a sans serif OPF font scheme for complex script presentations, using Noto Sans Mongolian for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/noto-sans-mongolian",
-    "heading": "Noto Sans Mongolian",
-    "body": "Noto Sans Mongolian",
     "style": "Noto Sans Mongolian",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

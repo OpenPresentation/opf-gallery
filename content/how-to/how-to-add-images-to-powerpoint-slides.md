@@ -128,10 +128,7 @@ A slide that is entirely an image is a slide with an image background and no lay
   "slides": [
     {
       "design": {
-        "background": {
-          "type": "image",
-          "src": "https://example.com/hero-shot.jpg"
-        }
+        "background": "https://example.com/hero-shot.jpg"
       }
     }
   ]
@@ -140,7 +137,7 @@ A slide that is entirely an image is a slide with an image background and no lay
 
 ## Background Images
 
-Any layout can sit on an image background: the slide's (or the deck's) `design.background` with `"type": "image"` places a photo behind your content without moving it. This works on title, text, number, and list layouts alike:
+Any layout can sit on an image background: the slide's (or the deck's) `design.background` with an `image` places a photo behind your content without moving it. This works on title, text, number, and list layouts alike:
 
 ```json
 {
@@ -153,11 +150,10 @@ Any layout can sit on an image background: the slide's (or the deck's) `design.b
       "title": "Welcome",
       "subtitle": "Annual Conference 2026",
       "design": {
-        "background": {
-          "type": "image",
-          "src": "https://example.com/conference-stage.jpg"
-        },
-        "title": { "align": "center" }
+        "background": "https://example.com/conference-stage.jpg",
+        "title": {
+          "align": "center"
+        }
       }
     }
   ],
@@ -172,14 +168,19 @@ Any layout can sit on an image background: the slide's (or the deck's) `design.b
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",

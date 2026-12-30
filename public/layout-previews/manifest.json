@@ -11,14 +11,19 @@
       "bytes": 44800,
       "url": "https://www.pptx.gallery/layout-previews/agenda-beside.svg"
     },
+    "board": {
+      "svg": "081630734fb5dffe9fc8e48d66e45a19a406f7313e3de43eb426124e0c9c3a30",
+      "bytes": 6146,
+      "url": "https://www.pptx.gallery/layout-previews/board.svg"
+    },
     "chart": {
       "svg": "3203f1845c0fd75527b052df79bf69abbb460d0ce45eb5ef6bec740ed1b78ade",
       "bytes": 5478,
       "url": "https://www.pptx.gallery/layout-previews/chart.svg"
     },
     "chart-beside": {
-      "svg": "bc86374d01cc8b7a8a31955feefdb74c203de61a8bba9a98105bffbd73ae6cc6",
-      "bytes": 4459,
+      "svg": "39e96ca02ef47a0507ae9321398d5fa5757390f8a655a3ce174ba6d868f38c08",
+      "bytes": 4736,
       "url": "https://www.pptx.gallery/layout-previews/chart-beside.svg"
     },
     "chart-under-title": {
@@ -32,8 +37,8 @@
       "url": "https://www.pptx.gallery/layout-previews/chevrons.svg"
     },
     "closing": {
-      "svg": "07eaf738a578764c289fcd2702d023804852165b238adf25a6cd96ce25d928b6",
-      "bytes": 1597,
+      "svg": "d5de16390f97be4e39a4c1fe5acceb592852cde317eeb3ec566b2537e4b50d2a",
+      "bytes": 1598,
       "url": "https://www.pptx.gallery/layout-previews/closing.svg"
     },
     "code": {
@@ -46,24 +51,29 @@
       "bytes": 2539,
       "url": "https://www.pptx.gallery/layout-previews/comparison.svg"
     },
+    "converging": {
+      "svg": "9bf58c28236426ea2222957d763118d5b54dcdcfc0c0a7f1ecb43a10752c1958",
+      "bytes": 2414,
+      "url": "https://www.pptx.gallery/layout-previews/converging.svg"
+    },
     "cover": {
-      "svg": "7bf5bf5fa77a801b005f89c50f21e27fcb50284126896eb7a05fbe02e998f270",
-      "bytes": 24566,
+      "svg": "4636698f6be9bbd262b4432f18177c57a09df9878aabe704890e3261c0662316",
+      "bytes": 24829,
       "url": "https://www.pptx.gallery/layout-previews/cover.svg"
     },
     "cover-middle": {
-      "svg": "59f2d946b5ff08d6cb7614f16fdf7a45b587fe7c4185cec9d2a8fff46578de4a",
-      "bytes": 43850,
+      "svg": "4393d2a685475d695ad769679cf08d755979b04abda8893dda4bde4cdf2ec9fb",
+      "bytes": 44117,
       "url": "https://www.pptx.gallery/layout-previews/cover-middle.svg"
     },
     "cover-split": {
-      "svg": "0a0d3b32d20ce71736c44faee6aeae5a90e0f1b0dca52ef98274742d52c0c42e",
-      "bytes": 43805,
+      "svg": "ca3dcf8fc3bb61e19c0acf9abb09d4ff054dc17eb7c173c899fbbe7e2a2d3b54",
+      "bytes": 43801,
       "url": "https://www.pptx.gallery/layout-previews/cover-split.svg"
     },
     "cover-top": {
-      "svg": "3543bc3fbf1ba95c692747fc7265a85f4ea847d3dd011cc3da23e1ee1e958d6b",
-      "bytes": 27614,
+      "svg": "3fe43260db8e4399a7cf33dbdee600d1b0440a408dac49a3c8ab74948b2ac03f",
+      "bytes": 27606,
       "url": "https://www.pptx.gallery/layout-previews/cover-top.svg"
     },
     "cycle": {
@@ -81,20 +91,35 @@
       "bytes": 2465,
       "url": "https://www.pptx.gallery/layout-previews/faq.svg"
     },
+    "funnel": {
+      "svg": "25c90f6fa4b3cb6d5a6b04f45d7bfc78edbc72cf04887104faff527afc18b775",
+      "bytes": 2171,
+      "url": "https://www.pptx.gallery/layout-previews/funnel.svg"
+    },
     "gallery": {
       "svg": "56939ba51727f2445f462c6b288f6d60639c8dab15f0ef19c3bb400cbfc17c33",
       "bytes": 60673,
       "url": "https://www.pptx.gallery/layout-previews/gallery.svg"
     },
     "hero": {
-      "svg": "6cfc83088d2be91b6b98475b2c20602fb587b91e83a6abf44ac97e8a0aeb1c6b",
-      "bytes": 30241,
+      "svg": "86123d614ecee8e97230dad85ef16f22e08bb1d628912ce08d9e8b4f62a5c54d",
+      "bytes": 30757,
       "url": "https://www.pptx.gallery/layout-previews/hero.svg"
     },
     "hierarchy": {
       "svg": "097b007c756752279add3e922ab83b98532c5b8a3a0bb50da5146fa1c2a04087",
       "bytes": 4340,
       "url": "https://www.pptx.gallery/layout-previews/hierarchy.svg"
+    },
+    "honeycomb": {
+      "svg": "592b028f7d4a36fb3474112784c112528f8062eaacdb599d3502ab73df8d3083",
+      "bytes": 3537,
+      "url": "https://www.pptx.gallery/layout-previews/honeycomb.svg"
+    },
+    "hub": {
+      "svg": "4ceb1a1241ae214faba1dc257eb35e7737635c46b84950e88cf452f0f0a2e7ff",
+      "bytes": 4353,
+      "url": "https://www.pptx.gallery/layout-previews/hub.svg"
     },
     "image": {
       "svg": "c499ec45904208acc808affdd130aaee11477b3ce89b8ea71207ac6bc2f9d050",
@@ -111,9 +136,14 @@
       "bytes": 2161,
       "url": "https://www.pptx.gallery/layout-previews/inverted-pyramid.svg"
     },
+    "linked-rings": {
+      "svg": "178fad014da8387a972629c845c9c942271a8f1ef4e36c31e373dd23f9f09a8d",
+      "bytes": 2102,
+      "url": "https://www.pptx.gallery/layout-previews/linked-rings.svg"
+    },
     "list": {
-      "svg": "a6487e606aa4de7966ea27e66b0d22046e672145549d162701eeeeb6ab09b5a1",
-      "bytes": 6178,
+      "svg": "cf2142d15c25a00d42afd0d2771956131ab18a5abb12ef848728ca13c022a4d8",
+      "bytes": 6785,
       "url": "https://www.pptx.gallery/layout-previews/list.svg"
     },
     "list-beside": {
@@ -122,8 +152,8 @@
       "url": "https://www.pptx.gallery/layout-previews/list-beside.svg"
     },
     "logos": {
-      "svg": "3f1a33b42dd340c41ac20d5e2eb4bcc858cf28718e76b535b690ac9586ac46b6",
-      "bytes": 2277,
+      "svg": "51cb1e8bcebe48cd80bb1f6398cafb5d6742e6318e04be5b773c0e98b4780711",
+      "bytes": 2895,
       "url": "https://www.pptx.gallery/layout-previews/logos.svg"
     },
     "matrix": {
@@ -132,14 +162,19 @@
       "url": "https://www.pptx.gallery/layout-previews/matrix.svg"
     },
     "metrics": {
-      "svg": "ebeeb832c61296dfcb299aa0d3e6f520ae39606ebb4f58a3361bec6b1fbf30bc",
-      "bytes": 3375,
+      "svg": "82aa901fe3297c654ce324d786de7305480bd88b2dfe5379db7fc939d629a41b",
+      "bytes": 3376,
       "url": "https://www.pptx.gallery/layout-previews/metrics.svg"
     },
     "metrics-beside": {
       "svg": "8f1c4d6ad1d72b3087388def3262f71a92ac9e24c20bda0ee2b37579fe46d0b4",
       "bytes": 4130,
       "url": "https://www.pptx.gallery/layout-previews/metrics-beside.svg"
+    },
+    "nested-circles": {
+      "svg": "786c1f829bba2ef810c2086a3bb5084c5b0df953d5ae34d2d60d6f65c8f165e5",
+      "bytes": 3094,
+      "url": "https://www.pptx.gallery/layout-previews/nested-circles.svg"
     },
     "numbers": {
       "svg": "c669260c3f5b5fa1cfa6f2133d488d2f2268607c099fa7ff01983d3ba41cc4d9",
@@ -151,9 +186,14 @@
       "bytes": 2679,
       "url": "https://www.pptx.gallery/layout-previews/org-chart.svg"
     },
+    "path": {
+      "svg": "9f1735730003eaab952357621c0038485b27bf9528101b721247ad47097d2328",
+      "bytes": 4015,
+      "url": "https://www.pptx.gallery/layout-previews/path.svg"
+    },
     "pillars": {
-      "svg": "9b6d93dff92aefff479a5f07d3002874d73e31b016e73f447bc82c4c46d1c22c",
-      "bytes": 5308,
+      "svg": "3924b0bf85ffd65ea8a2ff112e35cce255f80531883fff4c28ce80b8545def44",
+      "bytes": 6292,
       "url": "https://www.pptx.gallery/layout-previews/pillars.svg"
     },
     "process": {
@@ -172,24 +212,29 @@
       "url": "https://www.pptx.gallery/layout-previews/quote.svg"
     },
     "scorecard": {
-      "svg": "ea7cf6a8531e6cf2132396c0ac8d444e767c3d02fb297b1e7648260b99a68403",
-      "bytes": 3413,
+      "svg": "e5b73fc32e6ddc82f02b0fb0f3d6d7823ef3e504f65ef8c7591bc013a0d14741",
+      "bytes": 3754,
       "url": "https://www.pptx.gallery/layout-previews/scorecard.svg"
     },
     "section": {
-      "svg": "bc24625ca7d56270f3a43f13de8540aa09e0bc5b1c74543e17bd971fd154a8bf",
-      "bytes": 983,
+      "svg": "bb1269da4681c2bbb0a8c21d88083afd0ac5621016f9ece64f182358ae0bae26",
+      "bytes": 981,
       "url": "https://www.pptx.gallery/layout-previews/section.svg"
     },
     "section-centered": {
-      "svg": "5592db93169533b42ca7b11efd153355ffe056d06f3ff1aa9ea0d53f89ff481c",
-      "bytes": 908,
+      "svg": "1538cd6d62ee9a6b8b0e52c476a58b1e9c6704b22ab0ab9e2860bfb173e3aa14",
+      "bytes": 905,
       "url": "https://www.pptx.gallery/layout-previews/section-centered.svg"
     },
     "section-picture": {
-      "svg": "3db89cad25dd4cd1bf65055f46d6f1ab5f9ed347bfc2d6b5a94f3ed0c6af9957",
-      "bytes": 9906,
+      "svg": "52cd4a5368cc3c49a521793ebee967c0f7a982633bd1770cb40ee2c9aed38e3d",
+      "bytes": 9907,
       "url": "https://www.pptx.gallery/layout-previews/section-picture.svg"
+    },
+    "stairs": {
+      "svg": "4665dd73ec7a3422c5de14549c9e449f1ffb46077dd9b22d2b8a23ed409e0346",
+      "bytes": 2833,
+      "url": "https://www.pptx.gallery/layout-previews/stairs.svg"
     },
     "statement": {
       "svg": "006b731167ef271b239c25f0f2552caf4561d0a5644dda75ffa20020fa1c82a7",
@@ -202,18 +247,18 @@
       "url": "https://www.pptx.gallery/layout-previews/table.svg"
     },
     "table-beside": {
-      "svg": "086a669be64712d3fb259f124d1f94667412cc13c81006054ac2123862c1708f",
-      "bytes": 6537,
+      "svg": "856a59b96b6c7c21abb43334deeea574c4d85e9664a425fdee8ec9dd69491d1b",
+      "bytes": 6818,
       "url": "https://www.pptx.gallery/layout-previews/table-beside.svg"
     },
     "team": {
-      "svg": "e58c6ed170d152d174186054726b696f89597e6a4984192620b6f6e7dd93a8ca",
-      "bytes": 3353,
+      "svg": "8da5a5eafb8ebd1be8530f30f07b270b14ee2f0fa778bf614d6a02b7f65d4d5c",
+      "bytes": 3807,
       "url": "https://www.pptx.gallery/layout-previews/team.svg"
     },
     "text": {
-      "svg": "1bbc0d77526a7bb978dc9063be0cdf37c727674481d0bcb1067ec5a5a61f33d0",
-      "bytes": 4656,
+      "svg": "9c9638be0c9c05e33396e688a685d81ca36d6ffda110c8e7dfb8174074bc8c11",
+      "bytes": 4966,
       "url": "https://www.pptx.gallery/layout-previews/text.svg"
     },
     "three-column": {
@@ -221,14 +266,19 @@
       "bytes": 3328,
       "url": "https://www.pptx.gallery/layout-previews/three-column.svg"
     },
+    "tiles": {
+      "svg": "d38dc0861e7ed6f534d269a0d880e502088fce43c859f3cd87efc6c8cf0a2fad",
+      "bytes": 4049,
+      "url": "https://www.pptx.gallery/layout-previews/tiles.svg"
+    },
     "timeline": {
       "svg": "5f79561fcce2141830d0f94aa92b2d79fd2234eaca2bb4dd9029527f4c36ce5e",
       "bytes": 4181,
       "url": "https://www.pptx.gallery/layout-previews/timeline.svg"
     },
     "two-column": {
-      "svg": "2a3fb79655df24196c39b3d2afa5f1e8aab92dfaaadcf3546fb47afbd0ee3e72",
-      "bytes": 2249,
+      "svg": "8390840aba0fc7756b4989c248b7aab1e484391e84d0d8961ebff81ff07b6918",
+      "bytes": 2552,
       "url": "https://www.pptx.gallery/layout-previews/two-column.svg"
     },
     "venn": {

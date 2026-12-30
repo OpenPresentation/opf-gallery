@@ -39,7 +39,7 @@ Reserve this for emotional impact, not information delivery:
 - Reinforcing a key message with photography
 - Breaking up a data-heavy deck
 
-In OPF a full-bleed photo is not a layout: give the slide an image background (`design.background` with `"type": "image"`), and any layout, or none, sits on top of it.
+In OPF a full-bleed photo is not a layout: give the slide an image background (`design.background` with an `image`), and any layout, or none, sits on top of it.
 
 **Overlay tip:** When placing text over an image, use a semi-transparent dark overlay (40–60% opacity) to ensure readability without fully obscuring the photo. In OPF that is the background's `overlay`, for example `{ "color": "dark1", "opacity": 0.5 }`.
 

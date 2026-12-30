@@ -10,7 +10,7 @@ import { mergeDisplayRecords, LAYOUT_DISPLAY_FIELDS } from '../lib/package-catal
 const root = path.resolve(import.meta.dirname, '..');
 const local = process.argv.find(value => value.startsWith('--package='))?.slice(10);
 const pkg = await import(local ? pathToFileURL(path.resolve(local, 'dist/index.js')).href : '@openpresentation/gallery');
-if (pkg.CATALOG_SCHEMA !== 4) throw new Error('Site requires gallery catalog schema 4');
+if (pkg.CATALOG_SCHEMA !== 5) throw new Error('Site requires gallery catalog schema 5');
 const check = process.argv.includes('--check');
 const overlayFile = path.join(root, 'data/catalog-display.json');
 const overlays = JSON.parse(await fs.readFile(overlayFile, 'utf8'));
@@ -36,12 +36,12 @@ for (const config of OPF_CATALOG_KINDS) {
   const fields = config.kind === 'layouts' ? LAYOUT_DISPLAY_FIELDS : config.galleryFields;
   const items = mergeDisplayRecords(records, overlays[config.catalogKey] ?? {}, fields);
   const byId = Object.fromEntries(items.map(item => [item.id, item]));
-  data.items = index.records.map(entry => ({$schema: config.kind === 'layouts' ? 'https://openpresentation.org/schema/opf-layout/v2' : config.recordSchemaId, ...byId[entry.id], ...(config.kind === "chart-types" ? {preview: byId[entry.id].pagePreview, description: byId[entry.id].pageDescription ?? byId[entry.id].summary ?? byId[entry.id].name} : {})}));
+  data.items = index.records.map(entry => ({$schema: config.kind === 'layouts' ? 'https://openpresentation.org/schema/opf-layout/v1' : config.recordSchemaId, ...byId[entry.id], ...(config.kind === "chart-types" ? {preview: byId[entry.id].pagePreview, description: byId[entry.id].pageDescription ?? byId[entry.id].summary ?? byId[entry.id].name} : {})}));
   data.source = { name: '@openpresentation/gallery', generated: true, instruction: 'Edit OPF records in packages/gallery of OpenPresentation/opf; edit presentation fields in data/catalog-display.json.' };
   outputs.set(file, json(data));
   outputs.set(path.join(root, 'public', config.kind, 'index.json'), json(index));
   for (const entry of index.records) outputs.set(path.join(root, 'public', config.kind, `${entry.id}.json`), json({
-    $schema: config.kind === 'layouts' ? 'https://openpresentation.org/schema/opf-layout/v2' : config.recordSchemaId,
+    $schema: config.kind === 'layouts' ? 'https://openpresentation.org/schema/opf-layout/v1' : config.recordSchemaId,
     id: entry.id, ...records[entry.id],
     'x-gallery': { page: `${DEFAULT_GALLERY_ORIGIN}${config.pagePath}/${entry.id}`, ...(overlays[config.catalogKey]?.[entry.id] ?? {}) },
   }));

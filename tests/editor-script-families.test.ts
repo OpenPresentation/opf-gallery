@@ -125,7 +125,7 @@ describe("gallery editor script families", () => {
       for (const sample of samples.families[entry.family].samples) {
         const deck = {
           $schema: "https://openpresentation.org/schema/opf/v1", name: `Script fixture ${entry.family} ${sample.id}`, ...(sample.language ? { language: sample.language } : {}),
-          design: { fontScheme: { id: "x-script-fixture", major: entry.family, minor: entry.family, eastAsian: { major: entry.family, minor: entry.family }, complexScript: { major: entry.family, minor: entry.family } } },
+          design: { fontScheme: { id: "x-script-fixture", heading: entry.family, body: entry.family, eastAsian: { heading: entry.family, body: entry.family }, complexScript: { heading: entry.family, body: entry.family } } },
           slides: [{ id: "a", title: sample.text, text: [{ text: sample.text }, { text: sample.text, bold: true }] }],
         };
         const pending: string[] = registry.pendingScripts(deck);

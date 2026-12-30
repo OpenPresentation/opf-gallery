@@ -28,7 +28,7 @@ describe("current Gallery presentation contracts", () => {
     const preview = html(createElement(ImageTreatmentPreview, { treatment }));
     expect(preview).not.toMatch(/class="[^"]*\bblur-|filter:\s*blur/);
     const document = buildImageTreatmentOpfObject(treatment) as { slides: { design: unknown }[] };
-    expect(document.slides[0].design).toMatchObject({ surface: "card", background: { type: "image", overlay: { color: "light1", opacity: 0.4 } } });
+    expect(document.slides[0].design).toMatchObject({ surface: "card", background: { image: { overlay: { color: "light1", opacity: 0.4 } } } });
   });
   it("uses each of the six named schemes' actual heading/body stacks and weights", () => {
     const markup = html(createElement(TypeSection));

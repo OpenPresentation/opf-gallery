@@ -32,7 +32,9 @@ First impressions matter. The default catalog’s `company-intro` narrative help
       "title": "Acme Inc.",
       "subtitle": "Making presentations effortless for every team",
       "design": {
-        "title": { "align": "center" }
+        "title": {
+          "align": "center"
+        }
       }
     },
     {
@@ -73,7 +75,9 @@ First impressions matter. The default catalog’s `company-intro` narrative help
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -101,7 +105,9 @@ First impressions matter. The default catalog’s `company-intro` narrative help
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     }
@@ -117,14 +123,19 @@ First impressions matter. The default catalog’s `company-intro` narrative help
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",
@@ -218,7 +229,9 @@ First impressions matter. The default catalog’s `company-intro` narrative help
                 "group"
               ],
               "flow": "grid",
-              "anchor": { "y": "middle" }
+              "anchor": {
+                "y": "middle"
+              }
             },
             {
               "name": "aside",
@@ -266,14 +279,14 @@ First impressions matter. The default catalog’s `company-intro` narrative help
       "fontSchemes": {
         "garamond": {
           "name": "Garamond",
-          "major": "Garamond",
-          "minor": "Garamond",
           "type": "serif",
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
           "textSample": "Timeless book feel",
-          "description": "Garamond is a serif OPF font scheme for Latin presentations, using Garamond for both headings and body text."
+          "description": "Garamond is a serif OPF font scheme for Latin presentations, using Garamond for both headings and body text.",
+          "heading": "Garamond",
+          "body": "Garamond"
         }
       },
       "narratives": {

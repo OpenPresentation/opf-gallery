@@ -15,7 +15,7 @@ export function getMotionSnippet(clip: MotionClip, ground: MotionGround): string
     slides: clip.endsOn
       ? [
           { id: "opener", layout: "image", video: payload, design: { transition: "none", advance: { on: "click-or-time", after: "video" } } },
-          { id: "title", layout: "section", title: "Your title here", design: { transition: "none", background: { type: "image", src: `asset:${picture}`, overlay: "none" } } },
+          { id: "title", layout: "section", title: "Your title here", design: { transition: "none", background: { image: { src: `asset:${picture}`, overlay: "none" } } } },
         ]
       : [{ id: clip.id, layout: "image", title: clip.name, video: payload }],
   }), null, 2);

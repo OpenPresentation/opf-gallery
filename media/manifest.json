@@ -272,6 +272,22 @@
     "field": "src"
   },
   {
+    "key": "chart-previews/pictogram.949b5b679904.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 9561,
+    "sha256": "949b5b67990489e0ccba2d07ff896a04604a7fd03e83fef5f70d1b852cdb2306",
+    "chartId": "pictogram",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/pictogram.f5978f52a9a7.png",
+    "contentType": "image/png",
+    "bytes": 15018,
+    "sha256": "f5978f52a9a79f067e2b7f22f75935cb803dbb192512b8f58babae93ba53552d",
+    "chartId": "pictogram",
+    "field": "src"
+  },
+  {
     "key": "chart-previews/pie.49fb7d5060db.svg",
     "contentType": "image/svg+xml",
     "bytes": 1966,
@@ -317,6 +333,22 @@
     "bytes": 24852,
     "sha256": "2d12d43787ca9e2bbe5915848a87a5bcdcdb4b640d1fe12bdb100faeda461ee7",
     "chartId": "radar-with-markers",
+    "field": "src"
+  },
+  {
+    "key": "chart-previews/radial-bar.dee3379cbdd8.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 2171,
+    "sha256": "dee3379cbdd8d550157d5731cbfe282bc8f088126a78403e942f2b8231f8492c",
+    "chartId": "radial-bar",
+    "field": "vectorSrc"
+  },
+  {
+    "key": "chart-previews/radial-bar.c3c600cd026c.png",
+    "contentType": "image/png",
+    "bytes": 16143,
+    "sha256": "c3c600cd026c419d99d66a98abe02bd7c65331b2b14dc35d429c686aa7409095",
+    "chartId": "radial-bar",
     "field": "src"
   },
   {

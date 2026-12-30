@@ -7,15 +7,13 @@
   "languages": [
     "zh-Hant"
   ],
-  "major": "MingLiU",
-  "minor": "MingLiU",
+  "heading": "MingLiU",
+  "body": "MingLiU",
   "textSample": "這是以明體字型撰寫的",
   "type": "serif",
   "description": "MingLiU is a serif OPF font scheme for East Asian presentations, using MingLiU for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/mingliu",
-    "heading": "MingLiU",
-    "body": "MingLiU",
     "style": "MingLiU",
     "typeLabel": "Serif",
     "languageLabel": "East Asian",

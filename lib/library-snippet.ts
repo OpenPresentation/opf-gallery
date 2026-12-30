@@ -8,5 +8,5 @@ export const PICTURE_NAME = "PICTURE NAME";
 export const pictureSnippet = (gallery: string): string => JSON.stringify(galleryOpfDocument({
   name: `${site.name} — ${gallery}/${PICTURE_NAME}`,
   slideLayout: "image",
-  slide: { title: PICTURE_NAME, blocks: [{ image: { src: PICTURE_SOURCE, alt: PICTURE_NAME }, fit: "contain" }] },
+  slide: { title: PICTURE_NAME, blocks: [{ image: { src: PICTURE_SOURCE, alt: PICTURE_NAME, fit: "contain" } }] },
 }), null, 2);

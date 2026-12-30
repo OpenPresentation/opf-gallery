@@ -8,15 +8,13 @@
     "hi",
     "ne"
   ],
-  "major": "Noto Sans Devanagari",
-  "minor": "Noto Sans Devanagari",
+  "heading": "Noto Sans Devanagari",
+  "body": "Noto Sans Devanagari",
   "textSample": "यह बहुत अच्छा",
   "type": "sans-serif",
   "description": "Noto Sans Devanagari is a sans serif OPF font scheme for complex script presentations, using Noto Sans Devanagari for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/noto-sans-devanagari",
-    "heading": "Noto Sans Devanagari",
-    "body": "Noto Sans Devanagari",
     "style": "Noto Sans Devanagari",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

@@ -86,7 +86,7 @@ test("failed icon requests leave a clear error and usable preview tiles", async 
   await expect(page.locator("[data-icon-count]")).not.toContainText("Loading");
 });
 
-for (const route of ["/icons/lucide", "/icons/tabler", "/shapes/wedgeRectCallout"]) {
+for (const route of ["/icons/lucide", "/icons/tabler", "/shapes/rectangleCallout"]) {
   test(`the copied portable OPF from ${route} validates without host catalogs`, async ({ page, context }) => {
     await context.grantPermissions(["clipboard-read", "clipboard-write"]);
     await page.goto(route);
@@ -98,7 +98,7 @@ for (const route of ["/icons/lucide", "/icons/tabler", "/shapes/wedgeRectCallout
     if (route.startsWith("/icons/")) {
       const id = route.split("/").pop()!;
       expect(Object.keys(document.catalogs.default.iconSets[id].icons).sort()).toEqual(["rocket", "shield-check", "users"]);
-    } else expect(document.slides[0].blocks[0].shape).toBe("wedgeRectCallout");
+    } else expect(document.slides[0].blocks[0].shape).toBe("rectangleCallout");
   });
 }
 
@@ -107,11 +107,11 @@ test("shape search finds common words and opens the engine-derived adjustment re
   await shapesReady(page);
   await expect(page.locator("a[data-shape]")).toHaveCount(187);
   await page.getByRole("searchbox", { name: "Search shapes by name or word" }).fill("speech bubble");
-  const callout = page.locator('a[data-shape="wedgeRectCallout"]');
+  const callout = page.locator('a[data-shape="rectangleCallout"]');
   await callout.focus();
   await page.keyboard.press("Enter");
-  await expect(page).toHaveURL(/\/shapes\/wedgeRectCallout$/);
-  await expect(page.locator('[data-shape-preview="wedgeRectCallout"] svg')).toBeVisible();
+  await expect(page).toHaveURL(/\/shapes\/rectangleCallout$/);
+  await expect(page.locator('[data-shape-preview="rectangleCallout"] svg')).toBeVisible();
   await expect(page.locator("[data-shape-adjust] tbody tr")).toHaveCount(2);
 });
 
@@ -123,16 +123,16 @@ test("global keyboard search discovers new shape detail pages", async ({ page })
   const dialog = page.getByRole("dialog", { name: "Search the catalog" });
   const query = dialog.getByRole("combobox", { name: "Search query" });
   await expect(query).toBeFocused();
-  await query.fill("wedgeRectCallout");
+  await query.fill("rectangleCallout");
   await expect(dialog.getByRole("option").first()).toContainText("Wedge rect callout");
   await query.press("Enter");
-  await expect(page).toHaveURL(/\/shapes\/wedgeRectCallout$/);
+  await expect(page).toHaveURL(/\/shapes\/rectangleCallout$/);
 });
 
 for (const width of [320, 390]) {
   test.describe(`browser references at ${width}px`, () => {
     test.use({ viewport: { width, height: 800 }, hasTouch: true });
-    for (const route of ["/icons", "/icons/lucide", "/shapes", "/shapes/wedgeRectCallout", "/how-to/use-icons-and-shapes-in-opf"]) {
+    for (const route of ["/icons", "/icons/lucide", "/shapes", "/shapes/rectangleCallout", "/how-to/use-icons-and-shapes-in-opf"]) {
       test(`${route} fits and keeps its primary control usable`, async ({ page }) => {
         await page.goto(route);
         await expect(page.getByRole("heading", { level: 1 })).toBeVisible();

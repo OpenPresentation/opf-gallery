@@ -7,15 +7,13 @@
   "languages": [
     "ta"
   ],
-  "major": "Noto Sans Tamil",
-  "minor": "Noto Sans Tamil",
+  "heading": "Noto Sans Tamil",
+  "body": "Noto Sans Tamil",
   "textSample": "இது அழகாக இருக்கிறது",
   "type": "sans-serif",
   "description": "Noto Sans Tamil is a sans serif OPF font scheme for complex script presentations, using Noto Sans Tamil for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/noto-sans-tamil",
-    "heading": "Noto Sans Tamil",
-    "body": "Noto Sans Tamil",
     "style": "Noto Sans Tamil",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

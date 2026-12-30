@@ -30,7 +30,7 @@ test('all published canonical pages, records and public preview URLs use package
   expect((await request.get(`/layouts/${id}`,{headers:{Accept:'text/html'}})).status(),id).toBe(200);
   const json=await request.get(`/layouts/${id}`,{headers:{Accept:'application/json'}});
   expect(json.status(),id).toBe(200);const {$schema,id:publishedId,'x-gallery':display,...pure}=await json.json();
-  expect(publishedId).toBe(id);expect($schema).toBe('https://openpresentation.org/schema/opf-layout/v2');expect(pure).toEqual(record);
+  expect(publishedId).toBe(id);expect($schema).toBe('https://openpresentation.org/schema/opf-layout/v1');expect(pure).toEqual(record);
   const svg=await request.get(`/layout-previews/${id}.svg`);expect(svg.status(),id).toBe(200);
   const expected=Buffer.from(`${layoutPreviews[id]}\n`);
   expect(await svg.body(),id).toEqual(expected);

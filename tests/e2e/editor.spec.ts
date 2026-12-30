@@ -46,7 +46,7 @@ test('Yu Gothic commissioned own-host fixture draws all Japanese corpus samples 
   expect(samples).toHaveLength(7);
   const observed=[];
   for(const sample of samples){
-    const deck={name:`Yu Gothic ${sample.id}`,language:'ja',design:{fontScheme:{major:'Yu Gothic',minor:'Yu Gothic',eastAsian:{major:'Yu Gothic',minor:'Yu Gothic'},complexScript:{major:'Yu Gothic',minor:'Yu Gothic'}}},slides:[{id:'yu',title:sample.text,text:[{text:sample.text},{text:sample.text,bold:true}]}]};
+    const deck={name:`Yu Gothic ${sample.id}`,language:'ja',design:{fontScheme:{heading:'Yu Gothic',body:'Yu Gothic',eastAsian:{heading:'Yu Gothic',body:'Yu Gothic'},complexScript:{heading:'Yu Gothic',body:'Yu Gothic'}}},slides:[{id:'yu',title:sample.text,text:[{text:sample.text},{text:sample.text,bold:true}]}]};
     await editor.getByRole('button',{name:'Source',exact:true}).click();
     await editor.locator('#json').fill(JSON.stringify(deck));
     await expect(editor.locator('#json-error')).toBeEmpty();

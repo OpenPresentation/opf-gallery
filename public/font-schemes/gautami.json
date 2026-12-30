@@ -7,15 +7,13 @@
   "languages": [
     "te"
   ],
-  "major": "Gautami",
-  "minor": "Gautami",
+  "heading": "Gautami",
+  "body": "Gautami",
   "textSample": "ఇది గౌతమి ఫాంట్‌లో వ్రాయబడింది",
   "type": "sans-serif",
   "description": "Gautami is a sans serif OPF font scheme for complex script presentations, using Gautami for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/gautami",
-    "heading": "Gautami",
-    "body": "Gautami",
     "style": "Gautami",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

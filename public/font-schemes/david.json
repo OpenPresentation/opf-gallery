@@ -7,15 +7,13 @@
   "languages": [
     "he"
   ],
-  "major": "David",
-  "minor": "David",
+  "heading": "David",
+  "body": "David",
   "textSample": "זה כתוב בגופן דוד",
   "type": "serif",
   "description": "David is a serif OPF font scheme for complex script presentations, using David for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/david",
-    "heading": "David",
-    "body": "David",
     "style": "David",
     "typeLabel": "Serif",
     "languageLabel": "Complex script",

@@ -41,7 +41,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Introducing the project",
       "subtitle": "PowerPoint generation for developers",
       "design": {
-        "title": { "align": "center" }
+        "title": {
+          "align": "center"
+        }
       }
     },
     {
@@ -74,7 +76,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     }
@@ -90,14 +94,19 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",
@@ -145,10 +154,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "themes": {
         "classic": {
           "name": "Classic",
-          "background": {
-            "type": "theme",
-            "slot": "light1"
-          },
+          "background": "light1",
           "colorScheme": "cool-horizon",
           "description": "A timeless, clean, and versatile theme with balanced color contrasts and classic typography. Ideal for professional, readable presentations.",
           "fontScheme": "tenorite",
@@ -229,11 +235,11 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
-          "major": "Tenorite Display",
-          "minor": "Tenorite",
           "textSample": "Rounded modern tone",
           "type": "sans-serif",
-          "description": "Tenorite is a sans serif OPF font scheme for Latin presentations, using Tenorite Display for headings with Tenorite for body text."
+          "description": "Tenorite is a sans serif OPF font scheme for Latin presentations, using Tenorite Display for headings with Tenorite for body text.",
+          "heading": "Tenorite Display",
+          "body": "Tenorite"
         }
       }
     }

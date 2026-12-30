@@ -9,7 +9,7 @@ const local = process.argv.find(value => value.startsWith('--package='))?.slice(
 const check = process.argv.includes('--check');
 const catalog = await import(local ? pathToFileURL(path.resolve(local, 'dist/index.js')).href : '@openpresentation/gallery');
 const previews = await import(local ? pathToFileURL(path.resolve(local, 'dist/previews.js')).href : '@openpresentation/gallery/previews');
-if (catalog.CATALOG_SCHEMA !== 4) throw new Error('Layout preview synchronization requires gallery catalog schema 4');
+if (catalog.CATALOG_SCHEMA !== 5) throw new Error('Layout preview synchronization requires gallery catalog schema 5');
 const ids = Object.keys(catalog.gallery.layouts).sort();
 if (ids.length === 0 || JSON.stringify(ids) !== JSON.stringify(Object.keys(previews.layoutPreviews).sort())) {
   throw new Error('Every package layout must have exactly one preview');

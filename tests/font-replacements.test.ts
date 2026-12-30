@@ -31,7 +31,7 @@ const fixtureDir = path.join(root, "tests/fixtures");
 function usedFamilyNames(): string[] {
   const names = new Set<string>();
   for (const scheme of [...fontSchemesData.items, ...fontSchemesData.legacyItems]) {
-    for (const name of [scheme.heading, scheme.body, scheme.major, scheme.minor]) names.add(name);
+    for (const name of [scheme.heading, scheme.body]) names.add(name);
   }
   return [...names];
 }
@@ -210,7 +210,7 @@ describe("importer", () => {
     const withMissing = path.join(dir, "missing-schemes.json");
     fs.writeFileSync(
       withMissing,
-      JSON.stringify({ items: [{ id: "x", heading: "Comic Sans MS", body: "Arial", major: "Comic Sans MS", minor: "Arial" }] }),
+      JSON.stringify({ items: [{ id: "x", heading: "Comic Sans MS", body: "Arial" }] }),
     );
     const result = run([`--policy=${policy}`, `--schemes=${withMissing}`, `--out=${path.join(dir, "missing.json")}`]);
     expect(result.status).not.toBe(0);
@@ -234,7 +234,7 @@ describe("importer", () => {
     expect(run(base).status).toBe(0);
     const more = path.join(dir, "more-schemes.json");
     const grown = JSON.parse(fs.readFileSync(schemes, "utf8"));
-    grown.items.push({ id: "extra", heading: "Roboto", body: "Aptos", major: "Roboto", minor: "Aptos" });
+    grown.items.push({ id: "extra", heading: "Roboto", body: "Aptos" });
     fs.writeFileSync(more, JSON.stringify(grown));
     const drifted = run([`--policy=${policy}`, "--core-commit=" + "b".repeat(40), `--schemes=${more}`, `--out=${out}`, "--check"]);
     expect(drifted.status).toBe(1);
@@ -288,12 +288,12 @@ describe("importer", () => {
     expect(result.stderr).toMatch(/Aptos.*missing/);
   });
 
-  it("schemeFamilies reads heading, body, major and minor from items and legacyItems", () => {
+  it("schemeFamilies reads heading and body from items and legacyItems", () => {
     const families = schemeFamilies(JSON.parse(fs.readFileSync(schemes, "utf8")));
     expect([...families.keys()].sort()).toEqual(
       ["aptos", "arial", "arimo", "cambria", "roboto", "segoe ui emoji", "source sans pro"].sort(),
     );
-    expect(() => buildFontReplacements({ policy: { families: [] }, policyText: "", fontSchemes: { items: [{ id: "x", heading: "A", body: "A", major: "A", minor: "A" }] }, commit: null })).toThrow(/no row/);
+    expect(() => buildFontReplacements({ policy: { families: [] }, policyText: "", fontSchemes: { items: [{ id: "x", heading: "A", body: "A" }] }, commit: null })).toThrow(/no row/);
   });
 });
 

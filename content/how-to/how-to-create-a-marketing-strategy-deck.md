@@ -34,7 +34,9 @@ Use the `marketing-strategy` narrative to guide these authored sections:
       "title": "2026 Marketing Strategy",
       "subtitle": "H1 Go-to-Market Plan",
       "design": {
-        "title": { "align": "center" }
+        "title": {
+          "align": "center"
+        }
       }
     },
     {
@@ -67,7 +69,9 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -98,7 +102,9 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         }
       },
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -132,7 +138,9 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -163,7 +171,9 @@ Use the `marketing-strategy` narrative to guide these authored sections:
         }
       },
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     }
@@ -179,14 +189,19 @@ Use the `marketing-strategy` narrative to guide these authored sections:
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",
@@ -286,7 +301,9 @@ Use the `marketing-strategy` narrative to guide these authored sections:
                 "group"
               ],
               "flow": "grid",
-              "anchor": { "y": "middle" }
+              "anchor": {
+                "y": "middle"
+              }
             },
             {
               "name": "aside",
@@ -334,14 +351,14 @@ Use the `marketing-strategy` narrative to guide these authored sections:
       "fontSchemes": {
         "trebuchet-ms": {
           "name": "Trebuchet MS",
-          "major": "Trebuchet MS",
-          "minor": "Trebuchet MS",
           "type": "sans-serif",
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
           "textSample": "Casual web style",
-          "description": "Trebuchet MS is a sans serif OPF font scheme for Latin presentations, using Trebuchet MS for both headings and body text."
+          "description": "Trebuchet MS is a sans serif OPF font scheme for Latin presentations, using Trebuchet MS for both headings and body text.",
+          "heading": "Trebuchet MS",
+          "body": "Trebuchet MS"
         }
       },
       "narratives": {

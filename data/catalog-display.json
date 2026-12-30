@@ -2873,15 +2873,16 @@
         ]
       },
       "opfChart": {
-        "lineSeries": [
-          "Margin"
-        ],
-        "secondaryAxis": [
-          "Margin"
+        "series": [
+          {
+            "name": "Margin",
+            "draw": "line",
+            "axis": "secondary"
+          }
         ]
       },
       "use_case": "Show an amount and a rate for the same categories, such as revenue and margin by quarter.",
-      "data_requirements": "2 or more series, 4 categories; the last series (or the ones chart.line names) is drawn as a line, chart.secondaryAxis moves it to a right-hand axis",
+      "data_requirements": "2 or more series, 4 categories; the last series (or the ones `chart.series` sets to `draw: line`) is drawn as a line, and `axis: secondary` moves it to a right-hand axis",
       "recommended_color_schemes": [
         "corporate-trust",
         "elegant-neutral"
@@ -3382,6 +3383,134 @@
         "src": "https://opf.gallery/media/chart-previews/sunburst.2aee32e80196.png"
       },
       "pageDescription": "Compare orders by channel in the inner ring and by product category in the outer ring."
+    },
+    "pictogram": {
+      "type": "PICTOGRAM",
+      "categories": 4,
+      "seriesGroups": 1,
+      "useSecondaryCategories": false,
+      "workbookRange": "Sheet1!$A$1:$E$2",
+      "columns": [
+        "Region",
+        "Stores"
+      ],
+      "dataColumns": [
+        {
+          "name": "Region",
+          "role": "categoryLabel",
+          "type": "string",
+          "position": "row0_col0"
+        },
+        {
+          "name": "Stores",
+          "role": "series",
+          "type": "number",
+          "position": "row1_col0"
+        }
+      ],
+      "sampleData": {
+        "headers": [
+          "Region",
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "rows": [
+          [
+            "Stores",
+            8,
+            5,
+            9,
+            3
+          ]
+        ]
+      },
+      "opfChart": {
+        "pictogram": {
+          "icon": "store"
+        }
+      },
+      "use_case": "Show small counts the audience can see one by one.",
+      "data_requirements": "1 series of counts, 4 categories; `chart.pictogram.icon` names the icon",
+      "recommended_color_schemes": [
+        "corporate-trust",
+        "elegant-neutral"
+      ],
+      "when_to_use": "Use for counts of people, stores or machines, up to about ten icons in a row.",
+      "when_to_avoid": "Avoid for large or precise numbers; a bar chart compares them better.",
+      "best_practices": [
+        "Use one icon that shows what you count",
+        "Say in the title what one icon stands for",
+        "Keep the rows few"
+      ],
+      "pagePreview": {
+        "src": "https://opf.gallery/media/chart-previews/pictogram.f5978f52a9a7.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/pictogram.949b5b679904.svg"
+      },
+      "pageDescription": "A row of icons for each category, filled up to its value."
+    },
+    "radial-bar": {
+      "type": "RADIAL_BAR",
+      "categories": 3,
+      "seriesGroups": 1,
+      "useSecondaryCategories": false,
+      "workbookRange": "Sheet1!$A$1:$D$2",
+      "columns": [
+        "Region",
+        "Share of plan"
+      ],
+      "dataColumns": [
+        {
+          "name": "Region",
+          "role": "categoryLabel",
+          "type": "string",
+          "position": "row0_col0"
+        },
+        {
+          "name": "Share of plan",
+          "role": "series",
+          "type": "number",
+          "position": "row1_col0"
+        }
+      ],
+      "sampleData": {
+        "headers": [
+          "Region",
+          "North",
+          "South",
+          "West"
+        ],
+        "rows": [
+          [
+            "Share of plan",
+            0.82,
+            0.64,
+            0.47
+          ]
+        ],
+        "formats": [
+          "0%"
+        ]
+      },
+      "use_case": "Show a few shares of 100% at a glance.",
+      "data_requirements": "1 series of shares, up to 4 categories",
+      "recommended_color_schemes": [
+        "corporate-trust",
+        "elegant-neutral"
+      ],
+      "when_to_use": "Use for two to four shares when the impression matters more than the exact difference.",
+      "when_to_avoid": "Avoid when small differences matter; straight bars compare values more exactly.",
+      "best_practices": [
+        "Use at most four rings",
+        "Put the largest value outside",
+        "Label every ring"
+      ],
+      "pagePreview": {
+        "src": "https://opf.gallery/media/chart-previews/radial-bar.c3c600cd026c.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/radial-bar.dee3379cbdd8.svg"
+      },
+      "pageDescription": "A ring for each category, filled up to its value."
     }
   },
   "colorSchemes": {
@@ -3898,8 +4027,6 @@
   },
   "fontSchemes": {
     "consolas": {
-      "heading": "Consolas",
-      "body": "Consolas",
       "style": "Consolas",
       "typeLabel": "Monospace",
       "languageLabel": "Latin",
@@ -3919,8 +4046,6 @@
       "avoid": "Long narrative body text, emotional storytelling, and dense executive summaries."
     },
     "courier-new": {
-      "heading": "Courier New",
-      "body": "Courier New",
       "style": "Courier New",
       "typeLabel": "Monospace",
       "languageLabel": "Latin",
@@ -3940,8 +4065,6 @@
       "avoid": "Long narrative body text, emotional storytelling, and dense executive summaries."
     },
     "arial": {
-      "heading": "Arial Black",
-      "body": "Arial",
       "style": "Arial",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -3961,8 +4084,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "calibri": {
-      "heading": "Calibri",
-      "body": "Calibri",
       "style": "Calibri",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -3982,8 +4103,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "impact": {
-      "heading": "Impact",
-      "body": "Grandview",
       "style": "Impact",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4003,8 +4122,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "lucida-sans": {
-      "heading": "Lucida Sans",
-      "body": "Lucida Sans",
       "style": "Lucida Sans",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4024,8 +4141,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "segoe-ui": {
-      "heading": "Segoe UI Semibold",
-      "body": "Segoe UI",
       "style": "Segoe UI",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4045,8 +4160,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "segoe-ui-light": {
-      "heading": "Segoe UI Semilight",
-      "body": "Segoe UI Light",
       "style": "Segoe UI Light",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4066,8 +4179,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "tahoma": {
-      "heading": "Tahoma",
-      "body": "Tahoma",
       "style": "Tahoma",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4087,8 +4198,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "trebuchet-ms": {
-      "heading": "Trebuchet MS",
-      "body": "Trebuchet MS",
       "style": "Trebuchet MS",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4108,8 +4217,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "verdana": {
-      "heading": "Verdana",
-      "body": "Verdana",
       "style": "Verdana",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4129,8 +4236,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "bookman": {
-      "heading": "Bookman Old Style",
-      "body": "Bookman Old Style",
       "style": "Bookman",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -4150,8 +4255,6 @@
       "avoid": "Very small on-slide labels, cramped dashboards, and low-resolution room displays."
     },
     "century-schoolbook": {
-      "heading": "Century Schoolbook",
-      "body": "Century Schoolbook",
       "style": "Century Schoolbook",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -4171,8 +4274,6 @@
       "avoid": "Very small on-slide labels, cramped dashboards, and low-resolution room displays."
     },
     "constantia": {
-      "heading": "Constantia",
-      "body": "Constantia",
       "style": "Constantia",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -4192,8 +4293,6 @@
       "avoid": "Very small on-slide labels, cramped dashboards, and low-resolution room displays."
     },
     "garamond": {
-      "heading": "Garamond",
-      "body": "Garamond",
       "style": "Garamond",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -4213,8 +4312,6 @@
       "avoid": "Very small on-slide labels, cramped dashboards, and low-resolution room displays."
     },
     "rockwell": {
-      "heading": "Rockwell",
-      "body": "Rockwell",
       "style": "Rockwell",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -4234,8 +4331,6 @@
       "avoid": "Very small on-slide labels, cramped dashboards, and low-resolution room displays."
     },
     "times-new-roman": {
-      "heading": "Times New Roman",
-      "body": "Times New Roman",
       "style": "Times New Roman",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -4255,8 +4350,6 @@
       "avoid": "Very small on-slide labels, cramped dashboards, and low-resolution room displays."
     },
     "aptos": {
-      "heading": "Aptos Display",
-      "body": "Aptos",
       "style": "Aptos",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4276,8 +4369,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "grandview": {
-      "heading": "Grandview Display",
-      "body": "Grandview",
       "style": "Grandview",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4297,8 +4388,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "seaford": {
-      "heading": "Seaford Display",
-      "body": "Seaford",
       "style": "Seaford",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4318,8 +4407,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "skeena": {
-      "heading": "Skeena Display",
-      "body": "Skeena",
       "style": "Skeena",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4339,8 +4426,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "tenorite": {
-      "heading": "Tenorite Display",
-      "body": "Tenorite",
       "style": "Tenorite",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -4360,8 +4445,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "georgia": {
-      "heading": "Georgia",
-      "body": "Georgia",
       "style": "Georgia",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -4381,8 +4464,6 @@
       "avoid": "Very small on-slide labels, cramped dashboards, and low-resolution room displays."
     },
     "microsoft-yahei": {
-      "heading": "Microsoft YaHei",
-      "body": "Microsoft YaHei",
       "style": "Microsoft Yahei",
       "typeLabel": "Sans Serif",
       "languageLabel": "East Asian",
@@ -4402,8 +4483,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "simsun": {
-      "heading": "SimSun",
-      "body": "SimSun",
       "style": "SimSun",
       "typeLabel": "Serif",
       "languageLabel": "East Asian",
@@ -4423,8 +4502,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "fangsong": {
-      "heading": "FangSong",
-      "body": "FangSong",
       "style": "FangSong",
       "typeLabel": "Serif",
       "languageLabel": "East Asian",
@@ -4444,8 +4521,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "yu-gothic": {
-      "heading": "Yu Gothic",
-      "body": "Yu Gothic",
       "style": "Yu Gothic",
       "typeLabel": "Sans Serif",
       "languageLabel": "East Asian",
@@ -4465,8 +4540,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "pmingliu": {
-      "heading": "PMingLiU",
-      "body": "PMingLiU",
       "style": "PMingLiU",
       "typeLabel": "Serif",
       "languageLabel": "East Asian",
@@ -4486,8 +4559,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "mingliu": {
-      "heading": "MingLiU",
-      "body": "MingLiU",
       "style": "MingLiU",
       "typeLabel": "Serif",
       "languageLabel": "East Asian",
@@ -4507,8 +4578,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "ms-mincho": {
-      "heading": "MS Mincho",
-      "body": "MS Mincho",
       "style": "MS Mincho",
       "typeLabel": "Serif",
       "languageLabel": "East Asian",
@@ -4528,8 +4597,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "malgun-gothic": {
-      "heading": "Malgun Gothic",
-      "body": "Malgun Gothic",
       "style": "Malgun Gothic",
       "typeLabel": "Sans Serif",
       "languageLabel": "East Asian",
@@ -4549,8 +4616,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "batang": {
-      "heading": "BatangChe",
-      "body": "Batang",
       "style": "Batang",
       "typeLabel": "Serif",
       "languageLabel": "East Asian",
@@ -4570,8 +4635,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "gungsuh": {
-      "heading": "GungsuhChe",
-      "body": "Gungsuh",
       "style": "Gungsuh",
       "typeLabel": "Serif",
       "languageLabel": "East Asian",
@@ -4591,8 +4654,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "mangal": {
-      "heading": "Mangal",
-      "body": "Mangal",
       "style": "Mangal",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4612,8 +4673,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "nirmala-ui": {
-      "heading": "Nirmala UI",
-      "body": "Nirmala UI",
       "style": "Nirmala UI",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4633,8 +4692,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "latha": {
-      "heading": "Latha",
-      "body": "Latha",
       "style": "Latha",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4654,8 +4711,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "david": {
-      "heading": "David",
-      "body": "David",
       "style": "David",
       "typeLabel": "Serif",
       "languageLabel": "Complex script",
@@ -4675,8 +4730,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "miriam": {
-      "heading": "Miriam",
-      "body": "Miriam",
       "style": "Miriam",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4696,8 +4749,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "gisha": {
-      "heading": "Gisha",
-      "body": "Gisha",
       "style": "Gisha",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4717,8 +4768,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "vrinda": {
-      "heading": "Vrinda",
-      "body": "Vrinda",
       "style": "Vrinda",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4738,8 +4787,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "shruti": {
-      "heading": "Shruti",
-      "body": "Shruti",
       "style": "Shruti",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4759,8 +4806,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "tunga": {
-      "heading": "Tunga",
-      "body": "Tunga",
       "style": "Tunga",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4780,8 +4825,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "kartika": {
-      "heading": "Kartika",
-      "body": "Kartika",
       "style": "Kartika",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4801,8 +4844,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "kalinga": {
-      "heading": "Kalinga",
-      "body": "Kalinga",
       "style": "Kalinga",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4822,8 +4863,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "raavi": {
-      "heading": "Raavi",
-      "body": "Raavi",
       "style": "Raavi",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4843,8 +4882,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "gautami": {
-      "heading": "Gautami",
-      "body": "Gautami",
       "style": "Gautami",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4864,8 +4901,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "arabic-typesetting": {
-      "heading": "Arabic Typesetting",
-      "body": "Arabic Typesetting",
       "style": "Arabic Typesetting",
       "typeLabel": "Serif",
       "languageLabel": "Complex script",
@@ -4885,8 +4920,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "microsoft-jhenghei": {
-      "heading": "Microsoft JhengHei",
-      "body": "Microsoft JhengHei",
       "style": "Microsoft JhengHei",
       "typeLabel": "Sans Serif",
       "languageLabel": "East Asian",
@@ -4906,8 +4939,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "meiryo": {
-      "heading": "Meiryo",
-      "body": "Meiryo",
       "style": "Meiryo",
       "typeLabel": "Sans Serif",
       "languageLabel": "East Asian",
@@ -4927,8 +4958,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "angsana-new": {
-      "heading": "Angsana New",
-      "body": "Angsana New",
       "style": "Angsana New",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4948,8 +4977,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "aparajita": {
-      "heading": "Aparajita",
-      "body": "Aparajita",
       "style": "Aparajita",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4969,8 +4996,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "dilleniaupc": {
-      "heading": "DilleniaUPC",
-      "body": "DilleniaUPC",
       "style": "DilleniaUPC",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -4990,8 +5015,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "sakkal-majalla": {
-      "heading": "Sakkal Majalla",
-      "body": "Sakkal Majalla",
       "style": "Sakkal Majalla",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5011,8 +5034,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "shonar-bangla": {
-      "heading": "Shonar Bangla",
-      "body": "Shonar Bangla",
       "style": "Shonar Bangla",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5032,8 +5053,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "sylfaen": {
-      "heading": "Sylfaen",
-      "body": "Sylfaen",
       "style": "Sylfaen",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5053,8 +5072,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "traditional-arabic": {
-      "heading": "Traditional Arabic",
-      "body": "Traditional Arabic",
       "style": "Traditional Arabic",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5074,8 +5091,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "montserrat": {
-      "heading": "Montserrat",
-      "body": "Montserrat",
       "style": "Montserrat",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -5100,8 +5115,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "open-sans": {
-      "heading": "Open Sans",
-      "body": "Open Sans",
       "style": "Open Sans",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -5126,8 +5139,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "poppins": {
-      "heading": "Poppins",
-      "body": "Poppins",
       "style": "Poppins",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -5152,8 +5163,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "pt-serif": {
-      "heading": "PT Serif",
-      "body": "PT Serif",
       "style": "PT Serif",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -5178,8 +5187,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "raleway": {
-      "heading": "Raleway",
-      "body": "Raleway",
       "style": "Raleway",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -5204,8 +5211,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "roboto": {
-      "heading": "Roboto",
-      "body": "Roboto",
       "style": "Roboto",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -5230,8 +5235,6 @@
       "avoid": "Brand systems that require a specific proprietary typeface or highly expressive editorial tone."
     },
     "noto-sans-arabic": {
-      "heading": "Noto Naskh Arabic",
-      "body": "Noto Naskh Arabic",
       "style": "Noto Sans Arabic",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5256,8 +5259,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-armenian": {
-      "heading": "Noto Sans Armenian",
-      "body": "Noto Sans Armenian",
       "style": "Noto Sans Armenian",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5282,8 +5283,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-bengali": {
-      "heading": "Noto Sans Bengali",
-      "body": "Noto Sans Bengali",
       "style": "Noto Sans Bengali",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5308,8 +5307,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-devanagari": {
-      "heading": "Noto Sans Devanagari",
-      "body": "Noto Sans Devanagari",
       "style": "Noto Sans Devanagari",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5334,8 +5331,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-georgian": {
-      "heading": "Noto Sans Georgian",
-      "body": "Noto Sans Georgian",
       "style": "Noto Sans Georgian",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5360,8 +5355,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-gujarati": {
-      "heading": "Noto Sans Gujarati",
-      "body": "Noto Sans Gujarati",
       "style": "Noto Sans Gujarati",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5386,8 +5379,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-gurmukhi": {
-      "heading": "Noto Sans Gurmukhi",
-      "body": "Noto Sans Gurmukhi",
       "style": "Noto Sans Gurmukhi",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5412,8 +5403,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-hebrew": {
-      "heading": "Noto Sans Hebrew",
-      "body": "Noto Sans Hebrew",
       "style": "Noto Sans Hebrew",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5438,8 +5427,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-jp": {
-      "heading": "Noto Sans JP",
-      "body": "Noto Sans JP",
       "style": "Noto Sans JP",
       "typeLabel": "Sans Serif",
       "languageLabel": "East Asian",
@@ -5464,8 +5451,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-kannada": {
-      "heading": "Noto Sans Kannada",
-      "body": "Noto Sans Kannada",
       "style": "Noto Sans Kannada",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5490,8 +5475,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-kr": {
-      "heading": "Noto Sans KR",
-      "body": "Noto Sans KR",
       "style": "Noto Sans KR",
       "typeLabel": "Sans Serif",
       "languageLabel": "East Asian",
@@ -5516,8 +5499,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-malayalam": {
-      "heading": "Noto Sans Malayalam",
-      "body": "Noto Sans Malayalam",
       "style": "Noto Sans Malayalam",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5542,8 +5523,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-mongolian": {
-      "heading": "Noto Sans Mongolian",
-      "body": "Noto Sans Mongolian",
       "style": "Noto Sans Mongolian",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5568,8 +5547,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-oriya": {
-      "heading": "Noto Sans Oriya",
-      "body": "Noto Sans Oriya",
       "style": "Noto Sans Oriya",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5594,8 +5571,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-sc": {
-      "heading": "Noto Sans SC",
-      "body": "Noto Sans SC",
       "style": "Noto Sans SC",
       "typeLabel": "Sans Serif",
       "languageLabel": "East Asian",
@@ -5620,8 +5595,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-tamil": {
-      "heading": "Noto Sans Tamil",
-      "body": "Noto Sans Tamil",
       "style": "Noto Sans Tamil",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5646,8 +5619,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-tc": {
-      "heading": "Noto Sans TC",
-      "body": "Noto Sans TC",
       "style": "Noto Sans TC",
       "typeLabel": "Sans Serif",
       "languageLabel": "East Asian",
@@ -5672,8 +5643,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-telugu": {
-      "heading": "Noto Sans Telugu",
-      "body": "Noto Sans Telugu",
       "style": "Noto Sans Telugu",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5698,8 +5667,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans": {
-      "heading": "Noto Sans",
-      "body": "Noto Sans",
       "style": "Noto Sans",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5724,8 +5691,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-thai": {
-      "heading": "Noto Sans Thai",
-      "body": "Noto Sans Thai",
       "style": "Noto Sans Thai",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5750,8 +5715,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-nastaliq-urdu": {
-      "heading": "Noto Nastaliq Urdu",
-      "body": "Noto Nastaliq Urdu",
       "style": "Noto Nastaliq Urdu",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5776,8 +5739,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-naskh-arabic": {
-      "heading": "Noto Naskh Arabic",
-      "body": "Noto Naskh Arabic",
       "style": "Noto Naskh Arabic",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5802,8 +5763,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-ethiopic": {
-      "heading": "Noto Sans Ethiopic",
-      "body": "Noto Sans Ethiopic",
       "style": "Noto Sans Ethiopic",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5828,8 +5787,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "noto-sans-khmer": {
-      "heading": "Noto Sans Khmer",
-      "body": "Noto Sans Khmer",
       "style": "Noto Sans Khmer",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5854,8 +5811,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "nyala": {
-      "heading": "Nyala",
-      "body": "Nyala",
       "style": "Nyala",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5875,8 +5830,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "daunpenh": {
-      "heading": "DaunPenh",
-      "body": "DaunPenh",
       "style": "DaunPenh",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5896,8 +5849,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "khmer-ui": {
-      "heading": "Khmer UI",
-      "body": "Khmer UI",
       "style": "Khmer UI",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5917,8 +5868,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "times-new-roman-arial": {
-      "heading": "Times New Roman",
-      "body": "Arial",
       "style": "Times New Roman and Arial",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5938,8 +5887,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "leelawadee-ui": {
-      "heading": "Leelawadee UI",
-      "body": "Leelawadee UI",
       "style": "Leelawadee UI",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5959,8 +5906,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "ebrima": {
-      "heading": "Ebrima",
-      "body": "Ebrima",
       "style": "Ebrima",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -5980,8 +5925,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "segoe-ui-regular": {
-      "heading": "Segoe UI",
-      "body": "Segoe UI",
       "style": "Segoe UI",
       "typeLabel": "Sans Serif",
       "languageLabel": "Complex script",
@@ -6001,8 +5944,6 @@
       "avoid": "Single-language Latin decks where a narrower Latin-focused scheme would feel more intentional."
     },
     "playfair-source": {
-      "heading": "Playfair Display",
-      "body": "Source Sans 3",
       "style": "Playfair Display and Source Sans 3",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -6026,8 +5967,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "lora-figtree": {
-      "heading": "Lora",
-      "body": "Figtree",
       "style": "Lora and Figtree",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -6051,8 +5990,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "garamond-figtree": {
-      "heading": "EB Garamond",
-      "body": "Figtree",
       "style": "EB Garamond and Figtree",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -6076,8 +6013,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "bitter-roboto": {
-      "heading": "Bitter",
-      "body": "Roboto",
       "style": "Bitter and Roboto",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -6101,8 +6036,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "caslon-work": {
-      "heading": "Libre Caslon Text",
-      "body": "Work Sans",
       "style": "Libre Caslon Text and Work Sans",
       "typeLabel": "Serif",
       "languageLabel": "Latin",
@@ -6126,8 +6059,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "montserrat-source": {
-      "heading": "Montserrat",
-      "body": "Source Sans 3",
       "style": "Montserrat and Source Sans 3",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -6151,8 +6082,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "bebas-source": {
-      "heading": "Bebas Neue",
-      "body": "Source Sans 3",
       "style": "Bebas Neue and Source Sans 3",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -6176,8 +6105,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "anton-work": {
-      "heading": "Anton",
-      "body": "Work Sans",
       "style": "Anton and Work Sans",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -6201,8 +6128,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "redhat": {
-      "heading": "Red Hat Display",
-      "body": "Red Hat Text",
       "style": "Red Hat Display and Red Hat Text",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -6226,8 +6151,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "raleway-source": {
-      "heading": "Raleway",
-      "body": "Source Sans 3",
       "style": "Raleway and Source Sans 3",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -6251,8 +6174,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "poppins-opensans": {
-      "heading": "Poppins",
-      "body": "Open Sans",
       "style": "Poppins and Open Sans",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -6276,8 +6197,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "figtree": {
-      "heading": "Figtree",
-      "body": "Figtree",
       "style": "Figtree",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -6300,8 +6219,6 @@
       "avoid": "Check that the typefaces support every script used in your presentation."
     },
     "source-sans": {
-      "heading": "Source Sans 3",
-      "body": "Source Sans 3",
       "style": "Source Sans 3",
       "typeLabel": "Sans Serif",
       "languageLabel": "Latin",
@@ -6321,6 +6238,48 @@
       ],
       "scope": "system",
       "whenToUse": "Source Sans 3 is a compact humanist sans that sets many words per line; one family keeps hierarchy to size and weight.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "inter": {
+      "style": "Inter",
+      "typeLabel": "Sans Serif",
+      "languageLabel": "Latin",
+      "sampleText": "Plain, tight and exact",
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "headingStack": "\"Inter\", sans-serif",
+      "bodyStack": "\"Inter\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "Inter"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource-variable/inter@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "Inter is drawn for screens. Use it for tight bold headings with even body text from one family.",
+      "avoid": "Check that the typefaces support every script used in your presentation."
+    },
+    "dm-sans": {
+      "style": "DM Sans",
+      "typeLabel": "Sans Serif",
+      "languageLabel": "Latin",
+      "sampleText": "Large, calm and clear",
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "headingStack": "\"DM Sans\", sans-serif",
+      "bodyStack": "\"DM Sans\", sans-serif",
+      "license": "SIL Open Font License 1.1",
+      "webFontFamilies": [
+        "DM Sans"
+      ],
+      "webFontUrl": null,
+      "webFontPackages": [
+        "@fontsource-variable/dm-sans@5.3.0"
+      ],
+      "scope": "system",
+      "whenToUse": "DM Sans stays calm at large sizes. Use it when size and weight alone should carry the hierarchy.",
       "avoid": "Check that the typefaces support every script used in your presentation."
     }
   },
@@ -7450,6 +7409,203 @@
         "metric",
         "quote"
       ]
+    },
+    "board": {
+      "label": "Board",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "board",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: group, list, text"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list",
+        "text"
+      ]
+    },
+    "stairs": {
+      "label": "Stairs",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "stairs",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    "hub": {
+      "label": "Hub and spoke",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "hub",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    "nested-circles": {
+      "label": "Nested circles",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "nested-circles",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    "linked-rings": {
+      "label": "Linked rings",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "linked-rings",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    "converging": {
+      "label": "Converging",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "converging",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    "honeycomb": {
+      "label": "Honeycomb",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "honeycomb",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    "path": {
+      "label": "Path",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "path",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    "funnel": {
+      "label": "Funnel",
+      "category": "Groups of items",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "funnel",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "body: list"
+        }
+      ],
+      "spatialCategory": "1 regions",
+      "contentTypeTags": [
+        "list"
+      ]
+    },
+    "tiles": {
+      "label": "Tiles",
+      "category": "Mixed",
+      "master": "OPF",
+      "masterSlideIndex": 0,
+      "groupHash": "tiles",
+      "groupDefault": true,
+      "zones": [
+        {
+          "role": "primary",
+          "placeholder": "lead: metric, text, quote, image, group"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "second: text, list, metric, quote, image, group"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "third: text, list, metric, quote, image, group"
+        },
+        {
+          "role": "supporting",
+          "placeholder": "body: text, list, metric, quote, image, group"
+        }
+      ],
+      "spatialCategory": "4 regions",
+      "contentTypeTags": [
+        "metric",
+        "text",
+        "quote",
+        "image",
+        "list"
+      ]
     }
   },
   "narratives": {
@@ -7857,6 +8013,91 @@
       ],
       "references": {
         "defaultLayoutSlug": "chart-under-title"
+      }
+    },
+    "boardroom": {
+      "mood": "Formal, calm and precise",
+      "bestFor": [
+        "Board papers",
+        "Investor updates",
+        "Annual reviews"
+      ],
+      "avoid": [
+        "Playful consumer campaigns"
+      ],
+      "references": {
+        "defaultLayoutSlug": "table"
+      }
+    },
+    "sidebar": {
+      "mood": "Analytical, orderly and clear",
+      "bestFor": [
+        "Working papers",
+        "Consulting analysis",
+        "Research findings"
+      ],
+      "avoid": [
+        "Slides with long titles and very wide tables"
+      ],
+      "references": {
+        "defaultLayoutSlug": "chart"
+      }
+    },
+    "keynote": {
+      "mood": "Dark, confident and spacious",
+      "bestFor": [
+        "Product launches",
+        "Conference talks",
+        "Large-screen presentations"
+      ],
+      "avoid": [
+        "Printed handouts",
+        "Text-heavy reports"
+      ],
+      "references": {
+        "defaultLayoutSlug": "numbers"
+      }
+    },
+    "swiss": {
+      "mood": "Direct, graphic and exact",
+      "bestFor": [
+        "Strategy decks",
+        "Design reviews",
+        "Agency proposals"
+      ],
+      "avoid": [
+        "Soft or decorative brands"
+      ],
+      "references": {
+        "defaultLayoutSlug": "two-column"
+      }
+    },
+    "atelier": {
+      "mood": "Elegant, centered and warm",
+      "bestFor": [
+        "Brand presentations",
+        "Hospitality and property",
+        "Culture and events"
+      ],
+      "avoid": [
+        "Dense data reports"
+      ],
+      "references": {
+        "defaultLayoutSlug": "quote"
+      }
+    },
+    "signal": {
+      "mood": "Fresh, friendly and technical",
+      "bestFor": [
+        "Product updates",
+        "Roadmaps",
+        "Software team reviews"
+      ],
+      "avoid": [
+        "Formal legal or financial papers"
+      ],
+      "references": {
+        "defaultLayoutSlug": "metrics"
       }
     }
   },

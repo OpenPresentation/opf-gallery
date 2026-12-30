@@ -7,15 +7,13 @@
   "languages": [
     "ar"
   ],
-  "major": "Arabic Typesetting",
-  "minor": "Arabic Typesetting",
+  "heading": "Arabic Typesetting",
+  "body": "Arabic Typesetting",
   "textSample": "هذا مكتوب بخط الأنواع العربية",
   "type": "serif",
   "description": "Arabic Typesetting is a serif OPF font scheme for complex script presentations, using Arabic Typesetting for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/arabic-typesetting",
-    "heading": "Arabic Typesetting",
-    "body": "Arabic Typesetting",
     "style": "Arabic Typesetting",
     "typeLabel": "Serif",
     "languageLabel": "Complex script",
