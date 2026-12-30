@@ -1,4 +1,5 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useCountedSearch } from "@/components/use-counted-search";
 import { Download, ImagePlus, Search } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
 import { downloadPng, OpenInEditor, PictureFacts, SECONDARY } from "@/components/picture-actions";
@@ -84,6 +85,7 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme, powerPoint }
       return terms.every((term) => text.includes(term));
     });
   }, [graphics, terms]);
+  useCountedSearch(query, count(shown.length));
   const tall = (graphic: GraphicTile) => graphic.kind === "background" && graphic.height > graphic.width;
   const sections = [...new Set(shown.map((graphic) => graphic.kind))].flatMap((kind) => {
     const items = shown.filter((graphic) => graphic.kind === kind);

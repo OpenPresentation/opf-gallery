@@ -7,7 +7,7 @@
 //   2. serves /media/<key> from the same sealed static assets as the site (RR-20, lib/media.ts);
 //   3. removes a trailing slash (308), as Next.js did;
 //   4. applies the next.config.ts redirects (chart and layout slugs, retired catalog ids, /opf-editor; site-rules.ts);
-//   5. records registry hits in the REGISTRY_HITS Analytics Engine dataset (was proxy.ts; registry-hits.ts);
+//   5. records registry hits in the REGISTRY_HITS Analytics Engine dataset (was proxy.ts; registry-hits.ts) and counts downloads, copies and searches there (usage.ts);
 //   6. answers Accept: application/json on /<kind> and /<kind>/<id> from the catalog files (negotiate.mjs);
 //   7. answers the alias redirects the Next.js pages performed (/color-schemes, /typography, /social-platforms, /api);
 //      and passes on the maps of the public picture store at /libraries/opf-maps/<id>.svg (map-store.ts);
@@ -21,6 +21,7 @@ import { negotiateCatalogJson } from "./negotiate.mjs";
 import { applyRedirects, collectHeaders } from "./next-rules";
 import { serveStoredMap } from "./map-store";
 import { recordRegistryHit, type AnalyticsEngineDataset } from "./registry-hits";
+import { countPictureSearch, countUsage, USAGE_PATH } from "./usage";
 import {
   assetCandidates,
   endpointNotFound,
@@ -61,6 +62,7 @@ export default {
 
     const url = new URL(request.url);
     const { pathname } = url;
+    if (pathname === USAGE_PATH) return countUsage(request, env.REGISTRY_HITS);
     if (pathname.startsWith("/media/")) return serveMedia(request, env.ASSETS);
 
     if (pathname.length > 1 && pathname.endsWith("/")) {
@@ -105,6 +107,7 @@ export default {
 
     const response = await handle(request, env as never, ctx);
     if (response.status === 404 && isRead) return notFoundPage(env, request, ruleHeaders);
+    if (pathname === "/api/pictures" && env.REGISTRY_HITS) ctx.waitUntil(countPictureSearch(request, response.clone(), env.REGISTRY_HITS));
     return finish(response);
   },
 } satisfies ExportedHandler<Env>;

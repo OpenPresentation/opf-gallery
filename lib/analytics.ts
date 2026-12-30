@@ -3,14 +3,17 @@
 // - Cloudflare Web Analytics (pageviews only): on when PUBLIC_CF_BEACON_TOKEN is set at build time (unset = off).
 //   src/layouts/Base.astro adds the beacon.
 // - Server-side registry hits go to the REGISTRY_HITS Analytics Engine dataset (cloudflare/registry-hits.ts).
-// - Client events (copy, search, CTA): `track()` is kept as the one call site the islands use, so a client event sink can
-//   be added without touching them. The Workers build of the Next.js site already dropped these (they were recorded on
-//   Vercel only), so today it is a no-op.
+// - Downloads, copies and searches are posted to the Worker, which counts them without anything about the visitor
+//   (cloudflare/usage.ts). A browser that asks not to be tracked sends nothing.
 
 export const cfBeaconToken: string | undefined =
   (import.meta.env?.PUBLIC_CF_BEACON_TOKEN as string | undefined)?.trim() || undefined;
 
-export type TrackProperties = Record<string, string | number | boolean | null | undefined>;
+type CountUsage = (kind: "download" | "copy" | "search", item: string, results?: number) => void;
+/** Set by the inline script of src/layouts/Base.astro, which also counts every link with a `download` name. */
+const count: CountUsage = (...usage) => (window as Window & { countUsage?: CountUsage }).countUsage?.(...usage);
 
-/** Client-side custom event; a no-op until a client event sink exists. */
-export function track(_event: string, _properties?: TrackProperties): void {}
+export const countDownload = (file: string) => count("download", file);
+export const countCopy = (name: string) => count("copy", name);
+/** Called once the visitor stops typing (components/use-counted-search.ts). */
+export const countSearch = (words: string, results: number) => count("search", words, results);

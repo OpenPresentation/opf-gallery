@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { Check, Copy, PencilLine } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
 import { deckEditorUrl } from "@/lib/deck-link";
+import { countDownload } from "@/lib/analytics";
 import { licenseName, pictureRights, rightsLabels, rightsNotes } from "@/lib/picture-rights";
 
 export const PRIMARY = "tap inline-flex min-h-11 items-center gap-2 rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background hover:bg-foreground/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2";
@@ -23,6 +24,7 @@ export async function downloadPng(source: string, name: string, drawing: boolean
   link.href = canvas.toDataURL("image/png");
   link.download = name;
   link.click();
+  countDownload(name);
 }
 
 export function RightsBadge({ license, licenseUrl, trademarks, note = true }: { license: string; licenseUrl?: string; trademarks?: boolean; note?: boolean }) {

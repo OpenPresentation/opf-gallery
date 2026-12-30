@@ -2,7 +2,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useEarlyInput } from "@/components/use-early-input";
 import { Check, Download, Search } from "lucide-react";
 import { PRIMARY, SECONDARY } from "@/components/picture-actions";
-import { track } from "@/lib/analytics";
+import { useCountedSearch } from "@/components/use-counted-search";
+import { countCopy } from "@/lib/analytics";
 import { type IconPath, iconParts } from "@/lib/icon-path";
 
 export interface IconBrowserSet {
@@ -99,7 +100,7 @@ export function IconBrowser({ sets, initial, autoLoad }: { sets: IconBrowserSet[
     try {
       await navigator.clipboard.writeText(reference);
       setCopied(reference);
-      track("opf_snippet_copy", { dimension: "icons", slug: reference, page_path: window.location.pathname });
+      countCopy(reference);
       if (timer.current) clearTimeout(timer.current);
       timer.current = setTimeout(() => setCopied(null), 2000);
     } catch {
@@ -110,6 +111,7 @@ export function IconBrowser({ sets, initial, autoLoad }: { sets: IconBrowserSet[
   const bySet = Object.fromEntries(sets.map((set) => [set.id, set]));
   const shown = results.slice(0, limit);
   const total = ready ? results.length : null;
+  useCountedSearch(query, total ?? undefined);
 
   const mixed = new Set(sets.map((set) => set.svg.fill)).size > 1;
   return (

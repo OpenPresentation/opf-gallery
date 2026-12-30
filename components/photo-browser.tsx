@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useCountedSearch } from "@/components/use-counted-search";
 import { Download, Search } from "lucide-react";
 import { useEarlyInput } from "@/components/use-early-input";
 import { fileSize, focalPosition, mediaPath, photoLibraries, photoUseLabels, type PhotoLibrary, type StockPhoto } from "@/lib/stock-items";
@@ -28,6 +29,7 @@ export function PhotoBrowser({ photos }: { photos: PhotoTile[] }) {
         (!titleSpace || photo.titleSpace) && terms.every((term) => text.includes(term));
     });
   }, [photos, query, library, group, mood, use, titleSpace]);
+  useCountedSearch(query, shown.length);
 
   const choices = (values: string[]) => [...new Set(values)].sort();
   const filters: [string, string, (value: string) => void, string[], (value: string) => string][] = [
