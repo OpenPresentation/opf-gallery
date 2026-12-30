@@ -1,6 +1,6 @@
 # OPF Gallery
 
-Every slide decision, open source: themes, colors, fonts, layouts, charts, story outlines and pictures in Open Presentation Format (OPF). Search, copy or download without an account. Developers and AI agents fetch the same pieces by name as JSON. Teams can publish their own collection.
+The source code of great slides: themes, colors, fonts, layouts, charts, story outlines and pictures in Open Presentation Format (OPF). Search, copy or download without an account. Developers and AI agents fetch the same pieces by name as JSON. Teams can publish their own collection.
 
 [Who the gallery serves](docs/positioning.md)
 

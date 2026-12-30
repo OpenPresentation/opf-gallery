@@ -40,7 +40,7 @@ export interface PageMetadata {
   };
 }
 
-const SITE_TITLE = `${site.name} — Every slide decision, open source`;
+const SITE_TITLE = `${site.name} — The source code of great slides`;
 const SITE_DESCRIPTION =
   "Themes, colors, fonts, layouts, charts, story outlines and pictures for slides, open source and free to take. For AI agents, people and code.";
 

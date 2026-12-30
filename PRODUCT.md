@@ -1,6 +1,6 @@
 # OPF Gallery
 
-Every slide decision, open source: themes, colors, fonts, layouts, charts, story outlines and pictures. People search, copy or download without an account. Developers and AI agents ask for the same pieces by name and get JSON.
+The source code of great slides: themes, colors, fonts, layouts, charts, story outlines and pictures. People search, copy or download without an account. Developers and AI agents ask for the same pieces by name and get JSON.
 
 [Positioning, ideal customer profiles and StoryBrand messaging](docs/positioning.md)
 

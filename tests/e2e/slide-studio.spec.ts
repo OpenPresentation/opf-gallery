@@ -59,7 +59,7 @@ test("All layout samples switch between the generated preview and the matching r
 
 test("the homepage leads with search and the stock galleries", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Every slide decision, open source.");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("The source code of great slides.");
   await expect(page.locator(".relief li")).toHaveCount(4);
   for (const href of await page.locator(".piece").evaluateAll(links => links.map(link => link.getAttribute("href")!.split("#")[0]))) {
     expect((await page.request.get(href)).status(), href).toBe(200);

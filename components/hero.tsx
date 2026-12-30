@@ -65,7 +65,7 @@ export function Hero({ palette }: { palette: CoverPalette & { id: string } }) {
   return (
     <section className="hero wrap">
       <div className="intro">
-        <h1>Every slide decision, open source.</h1>
+        <h1>The source code of great slides.</h1>
         <p>Themes, colors, fonts, layouts, charts, story outlines and pictures. The choices behind a good deck, already made and free to take, for AI agents, people and code.</p>
         <div className="hero-cta">
           <button type="button" className="primary-link" onClick={() => window.dispatchEvent(new Event(OPEN_SEARCH_EVENT))}>
