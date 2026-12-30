@@ -2,7 +2,7 @@
   "contract": "opf-gallery-chart-previews/v1",
   "renderer": {
     "name": "@openpresentation/opf-render",
-    "version": "0.40.0"
+    "version": "0.40.1"
   },
   "padding": 24,
   "charts": {
@@ -138,7 +138,7 @@
     },
     "stacked-bar": {
       "opf": "3853c558129c6fac069e547545b433e017771793ecf7d780acd77133216e71cd",
-      "svg": "f2322926802015c7816e5244908af2e963a39bd990d9a0333f1799751b46810a",
+      "svg": "e3baceef70ca202e8272d2b385e47cb32f30532fad4f8ef78061f8eef8522e14",
       "diagnostics": {}
     },
     "stacked-column": {

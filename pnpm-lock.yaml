@@ -183,11 +183,11 @@ importers:
         specifier: 5.3.0
         version: 5.3.0
       '@openpresentation/gallery':
-        specifier: 0.40.0
-        version: 0.40.0
+        specifier: 0.40.1
+        version: 0.40.1
       '@openpresentation/opf':
-        specifier: 0.40.0
-        version: 0.40.0(@openpresentation/opf-pptx@0.40.0)(@openpresentation/opf-render@0.40.0)
+        specifier: 0.40.1
+        version: 0.40.1(@openpresentation/opf-pptx@0.40.1)(@openpresentation/opf-render@0.40.1)
       '@resvg/resvg-wasm':
         specifier: 2.4.1
         version: 2.4.1
@@ -397,11 +397,11 @@ importers:
         specifier: 0.1.0
         version: 0.1.0
       '@openpresentation/opf-pptx':
-        specifier: 0.40.0
-        version: 0.40.0(patch_hash=d1fc6420922d2395d2b4999ce7012bc1b1d5ef24c771c06b5e3dcfa21d7086b5)(@openpresentation/opf-render@0.40.0)(@types/node@24.13.4)
+        specifier: 0.40.1
+        version: 0.40.1(patch_hash=d1fc6420922d2395d2b4999ce7012bc1b1d5ef24c771c06b5e3dcfa21d7086b5)(@openpresentation/opf-render@0.40.1)(@types/node@24.13.4)
       '@openpresentation/opf-render':
-        specifier: 0.40.0
-        version: 0.40.0(f125883b1632899081ec7d910e203688)
+        specifier: 0.40.1
+        version: 0.40.1(5e31486d1a35af822b8245c3867fa3e1)
       '@playwright/test':
         specifier: 1.63.0
         version: 1.63.0
@@ -1668,21 +1668,21 @@ packages:
   '@nodable/entities@3.1.0':
     resolution: {integrity: sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ==}
 
-  '@openpresentation/gallery@0.40.0':
-    resolution: {integrity: sha512-WPL1O4Q5h/PAbapr27AhfasLLPzqih649gtBj6JXXe5fLxmz+69hwussj92cbXcq3mrP6YFvoOVEwe7YjPlJ7Q==}
+  '@openpresentation/gallery@0.40.1':
+    resolution: {integrity: sha512-OMWXbp7nrQjMYBjmtcx6+2kb2EAyyXR06UUaNRAGLCpdAGep0xTN4Sj9qEXGiQf39IOB0b/bIDyI73ACJwNCng==}
     engines: {node: '>=22'}
 
-  '@openpresentation/opf-pptx@0.40.0':
-    resolution: {integrity: sha512-/boCB6kekl8MuD3zv529jxpFGYyNSjO/aec3UoRZxKagF0uL/ZcJs/5kImb+BT8VCRnwSdCWp12bMIAJHUSf+g==}
+  '@openpresentation/opf-pptx@0.40.1':
+    resolution: {integrity: sha512-pbnzQwznEJBz007+1YiiIMcShP++1BitvfomvLNVt/gSLJGbmNo0c1Opq6LLjXGLnm4cBsbDGJpfcP9MpbmVIg==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@openpresentation/opf-render': ^0.40.0
+      '@openpresentation/opf-render': ^0.40.1
     peerDependenciesMeta:
       '@openpresentation/opf-render':
         optional: true
 
-  '@openpresentation/opf-render@0.40.0':
-    resolution: {integrity: sha512-Oj4c9DdlxeN+c59KHWoS3qLx6H/g0KKsAPQQiYhYzodfrdTwlqgFdxerfnwGnBcl0D/c/NHKPiUUugDOTr3bzQ==}
+  '@openpresentation/opf-render@0.40.1':
+    resolution: {integrity: sha512-JqMSjiejMwYDVujwwpUFSM4MdUasM1jGXOApohba80IbSKTEF0dGGU24WHhaoSU2LPp9VzQnVXtwU8u/fZhpkQ==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -1829,13 +1829,13 @@ packages:
       sharp:
         optional: true
 
-  '@openpresentation/opf@0.40.0':
-    resolution: {integrity: sha512-/MxryzLczErqALAknael9BErxt/0angOFFzpa01JGgGYDAcHDiXbqHsCrBhSlyRDRbJXcwDH5ALyHvFoVJBezA==}
+  '@openpresentation/opf@0.40.1':
+    resolution: {integrity: sha512-ml0ck7/B9xF/vBv7WneLUCeD/ynHQx1u2zPEDcASB73VHrDxw50R6opmbDFKloqsng1HkgG2eXUpoR1hE+6zJA==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@openpresentation/opf-odp': ^0.40.0
-      '@openpresentation/opf-pptx': ^0.40.0
-      '@openpresentation/opf-render': ^0.40.0
+      '@openpresentation/opf-odp': ^0.40.1
+      '@openpresentation/opf-pptx': ^0.40.1
+      '@openpresentation/opf-render': ^0.40.1
     peerDependenciesMeta:
       '@openpresentation/opf-odp':
         optional: true
@@ -5117,24 +5117,24 @@ snapshots:
 
   '@nodable/entities@3.1.0': {}
 
-  '@openpresentation/gallery@0.40.0': {}
+  '@openpresentation/gallery@0.40.1': {}
 
-  '@openpresentation/opf-pptx@0.40.0(patch_hash=d1fc6420922d2395d2b4999ce7012bc1b1d5ef24c771c06b5e3dcfa21d7086b5)(@openpresentation/opf-render@0.40.0)(@types/node@24.13.4)':
+  '@openpresentation/opf-pptx@0.40.1(patch_hash=d1fc6420922d2395d2b4999ce7012bc1b1d5ef24c771c06b5e3dcfa21d7086b5)(@openpresentation/opf-render@0.40.1)(@types/node@24.13.4)':
     dependencies:
-      '@openpresentation/gallery': 0.40.0
-      '@openpresentation/opf': 0.40.0(@openpresentation/opf-pptx@0.40.0)(@openpresentation/opf-render@0.40.0)
+      '@openpresentation/gallery': 0.40.1
+      '@openpresentation/opf': 0.40.1(@openpresentation/opf-pptx@0.40.1)(@openpresentation/opf-render@0.40.1)
       fast-xml-parser: 5.12.1
       fflate: 0.8.4
       sharp: 0.35.6(@types/node@24.13.4)
     optionalDependencies:
-      '@openpresentation/opf-render': 0.40.0(f125883b1632899081ec7d910e203688)
+      '@openpresentation/opf-render': 0.40.1(5e31486d1a35af822b8245c3867fa3e1)
     transitivePeerDependencies:
       - '@openpresentation/opf-odp'
       - '@types/node'
 
-  '@openpresentation/opf-render@0.40.0(f125883b1632899081ec7d910e203688)':
+  '@openpresentation/opf-render@0.40.1(5e31486d1a35af822b8245c3867fa3e1)':
     dependencies:
-      '@openpresentation/opf': 0.40.0(@openpresentation/opf-pptx@0.40.0)(@openpresentation/opf-render@0.40.0)
+      '@openpresentation/opf': 0.40.1(@openpresentation/opf-pptx@0.40.1)(@openpresentation/opf-render@0.40.1)
       bidi-js: 1.1.0
       fontkit: 3.1.1
       harfbuzzjs: 1.6.4
@@ -5191,16 +5191,16 @@ snapshots:
       - '@openpresentation/opf-odp'
       - '@openpresentation/opf-pptx'
 
-  '@openpresentation/opf@0.40.0(@openpresentation/opf-pptx@0.40.0)(@openpresentation/opf-render@0.40.0)':
+  '@openpresentation/opf@0.40.1(@openpresentation/opf-pptx@0.40.1)(@openpresentation/opf-render@0.40.1)':
     dependencies:
-      '@openpresentation/gallery': 0.40.0
+      '@openpresentation/gallery': 0.40.1
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       pele: 1.13.0
       yaml: 2.9.1
     optionalDependencies:
-      '@openpresentation/opf-pptx': 0.40.0(patch_hash=d1fc6420922d2395d2b4999ce7012bc1b1d5ef24c771c06b5e3dcfa21d7086b5)(@openpresentation/opf-render@0.40.0)(@types/node@24.13.4)
-      '@openpresentation/opf-render': 0.40.0(f125883b1632899081ec7d910e203688)
+      '@openpresentation/opf-pptx': 0.40.1(patch_hash=d1fc6420922d2395d2b4999ce7012bc1b1d5ef24c771c06b5e3dcfa21d7086b5)(@openpresentation/opf-render@0.40.1)(@types/node@24.13.4)
+      '@openpresentation/opf-render': 0.40.1(5e31486d1a35af822b8245c3867fa3e1)
 
   '@oslojs/encoding@1.1.0': {}
 

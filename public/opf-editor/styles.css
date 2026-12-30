@@ -196,6 +196,7 @@
 .opf-automation-body { display: flex; flex-direction: column; gap: 8px; padding: 2px 14px 14px 36px; }
 .opf-automation-body[hidden] { display: none; }
 .opf-automation-input { width: 100%; min-height: 32px; padding: 5px 8px; border: 1px solid var(--opf-ui-border); border-radius: var(--opf-ui-radius); background: var(--opf-ui-bg); color: inherit; font: inherit; }
+.opf-automation-input[data-formula] { font: 400 12px/1.5 var(--opf-ui-mono); }
 .opf-automation-input:focus-visible { outline: 2px solid var(--opf-ui-ring); outline-offset: 1px; }
 .opf-automation-input[aria-invalid="true"] { border-color: var(--opf-ui-danger); }
 .opf-automation-note { color: var(--opf-ui-muted-fg); font-size: 12px; }
@@ -7536,6 +7537,15 @@ input.opf-lx-input[data-field="max"] { font-family: var(--opf-ui-mono); font-siz
 .opf-studio-segmented .opf-studio-segment {
   min-height: 26px;
   padding: 0;
+}
+/* Choices written as words are as wide as their word and go on to a second row in a narrow panel. */
+.opf-studio-segmented.opf-studio-words {
+  display: flex;
+  flex-wrap: wrap;
+}
+.opf-studio-words > .opf-studio-segment {
+  flex: 1 0 auto;
+  padding: 0 6px;
 }
 .opf-studio-design .opf-dc-toolbar {
   margin: 0;
