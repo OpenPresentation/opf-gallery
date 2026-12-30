@@ -9,7 +9,7 @@ describe("the search over every picture", () => {
   it("finds a picture by its words, the thing before the company of that name", () => {
     expect(find({ query: "sales regions" })[0]!.name).toBe("opf-maps:sales-regions");
     expect(find({ query: "rocket" })[0]!.gallery).not.toBe("logos");
-    expect(find({ query: "github logo" })[0]!.gallery).toBe("logos");
+    expect(find({ query: "toyota logo" })[0]!.gallery).toBe("logos");
   });
   it("keeps to the filters asked for", () => {
     const found = find({ query: "chart", library: "lucide", limit: 5 });
