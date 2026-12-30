@@ -7,15 +7,13 @@
   "languages": [
     "kn"
   ],
-  "major": "Noto Sans Kannada",
-  "minor": "Noto Sans Kannada",
+  "heading": "Noto Sans Kannada",
+  "body": "Noto Sans Kannada",
   "textSample": "ಇದು ಸುಂದರ ಪುಸ್ತಕ",
   "type": "sans-serif",
   "description": "Noto Sans Kannada is a sans serif OPF font scheme for complex script presentations, using Noto Sans Kannada for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/noto-sans-kannada",
-    "heading": "Noto Sans Kannada",
-    "body": "Noto Sans Kannada",
     "style": "Noto Sans Kannada",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

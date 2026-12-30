@@ -109,14 +109,14 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "fontSchemes": {
         "segoe-ui": {
           "name": "Segoe UI",
-          "major": "Segoe UI Semibold",
-          "minor": "Segoe UI",
           "type": "sans-serif",
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
           "textSample": "Modern interface font",
-          "description": "Segoe UI is a sans serif OPF font scheme for Latin presentations, using Segoe UI Semibold for headings with Segoe UI for body text."
+          "description": "Segoe UI is a sans serif OPF font scheme for Latin presentations, using Segoe UI Semibold for headings with Segoe UI for body text.",
+          "heading": "Segoe UI Semibold",
+          "body": "Segoe UI"
         }
       }
     }
@@ -137,10 +137,7 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Our Mission",
       "text": "We believe every team deserves beautiful presentations without spending hours in PowerPoint.",
       "design": {
-        "background": {
-          "type": "image",
-          "src": "https://example.com/team-photo.jpg"
-        },
+        "background": "https://example.com/team-photo.jpg",
         "align": "center"
       }
     }

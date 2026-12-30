@@ -7,15 +7,13 @@
   "languages": [
     "pa-Guru"
   ],
-  "major": "Raavi",
-  "minor": "Raavi",
+  "heading": "Raavi",
+  "body": "Raavi",
   "textSample": "ਇਹ ਰਾਵੀ ਫੌਂਟ ਵਿੱਚ ਲਿਖਿਆ ਗਿਆ ਹੈ",
   "type": "sans-serif",
   "description": "Raavi is a sans serif OPF font scheme for complex script presentations, using Raavi for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/raavi",
-    "heading": "Raavi",
-    "body": "Raavi",
     "style": "Raavi",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

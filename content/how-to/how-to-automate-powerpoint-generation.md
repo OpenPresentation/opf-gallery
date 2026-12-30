@@ -40,7 +40,9 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
       "title": "Monthly Report",
       "subtitle": "March 2026",
       "design": {
-        "title": { "align": "center" }
+        "title": {
+          "align": "center"
+        }
       }
     },
     {
@@ -67,7 +69,9 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     }
@@ -83,14 +87,19 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",
@@ -129,7 +138,9 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
                 "group"
               ],
               "flow": "grid",
-              "anchor": { "y": "middle" }
+              "anchor": {
+                "y": "middle"
+              }
             },
             {
               "name": "aside",
@@ -154,10 +165,7 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
           "description": "A clean, minimalistic theme with a focus on simplicity and readability. Ideal for professional, straightforward presentations.",
           "colorScheme": "cool-horizon",
           "fontScheme": "aptos",
-          "background": {
-            "type": "theme",
-            "slot": "dark2"
-          },
+          "background": "dark2",
           "dimensions": "widescreen"
         }
       },
@@ -190,14 +198,14 @@ The pptx.dev API accepts your authored OPF presentation and returns the generate
       "fontSchemes": {
         "aptos": {
           "name": "Aptos",
-          "major": "Aptos Display",
-          "minor": "Aptos",
           "type": "sans-serif",
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
           "textSample": "Modern clean design",
-          "description": "Aptos is a sans serif OPF font scheme for Latin presentations, using Aptos Display for headings with Aptos for body text."
+          "description": "Aptos is a sans serif OPF font scheme for Latin presentations, using Aptos Display for headings with Aptos for body text.",
+          "heading": "Aptos Display",
+          "body": "Aptos"
         }
       }
     }

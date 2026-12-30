@@ -6,11 +6,37 @@
   "description": "Warm off-white content slides, a deep ink cover and closing, a sea-green section slide and a sand statement slide, set in Figtree. Quiet enough for any subject; the color scheme and the font scheme can be swapped without changing the rhythm.",
   "colorScheme": "studio",
   "fontScheme": "figtree",
-  "background": {
-    "type": "theme",
-    "slot": "light1"
-  },
+  "background": "light1",
   "dimensions": "widescreen",
+  "design": {
+    "card": {
+      "radius": 16,
+      "stroke": "none"
+    },
+    "icon": {
+      "size": 56,
+      "chip": {
+        "shape": "roundedRectangle",
+        "fill": "primary"
+      }
+    },
+    "tag": {
+      "caps": "none",
+      "letterSpacing": 0,
+      "fontWeight": 600
+    },
+    "list": {
+      "bullet": {
+        "color": "primary",
+        "size": 1.2
+      }
+    },
+    "titleSlide": {
+      "title": {
+        "fontSize": 60
+      }
+    }
+  },
   "variants": [
     {
       "id": "light",

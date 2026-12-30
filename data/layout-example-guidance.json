@@ -46,5 +46,15 @@
   "list-beside": "State the main point in the heading and use the adjacent list to spell out the steps.",
   "metrics-beside": "Set two to four measures beside the statement they support.",
   "numbers": "Compare three or four figures in a row. Keep each label short and include the units.",
-  "chart-under-title": "Place the chart under its title and put the takeaway beside it so readers can check the evidence."
+  "chart-under-title": "Place the chart under its title and put the takeaway beside it so readers can check the evidence.",
+  "board": "Sort work or ideas into columns; keep each card to one short text and give every column a clear heading.",
+  "stairs": "Show stages that each stand higher than the last; write the lowest step first and the goal last.",
+  "hub": "Show parts around one center; write the center first, then one entry for each part.",
+  "nested-circles": "Show parts that lie inside each other, the largest first; put the figure in the description.",
+  "linked-rings": "Show a few parts that depend on each other; keep each ring to one or two words.",
+  "converging": "Show several sources that lead to one result; write the result as the last entry.",
+  "honeycomb": "Show parts packed around one idea; write the center first and keep every cell short.",
+  "path": "Show milestones on the way to a goal; write one short entry per stop, in order.",
+  "funnel": "Show stages that fewer reach each time; state the numbers, because the widths show only the order.",
+  "tiles": "Give the main number or message the large tile and keep each small tile to one supporting fact."
 }

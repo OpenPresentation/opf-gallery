@@ -21,7 +21,7 @@ interface ThemeSnippetInput {
   id: string;
   colorScheme: string;
   fontScheme: string;
-  background: string | { type: "theme"; slot: string };
+  background: string;
   dimensions: string;
   references: {
     defaultLayoutSlug: string;
@@ -412,7 +412,7 @@ const SNIPPET_BUILDERS: Record<OpfDimension, (slug: string) => SnippetShape> = {
       slide: {
         title: "Image treatment preview",
         subtitle: `Image treatment "${slug}".`,
-        blocks: [{ image: "asset:cover", fit: "cover", placement: { edge: "end" } }],
+        blocks: [{ image: { src: "asset:cover", fit: "cover", placement: { edge: "end" } } }],
       },
       extras: {
         assets: { cover: { src: sampleImage, alt: "Sample landscape image" } },
@@ -469,6 +469,9 @@ export function buildDiagramMarkdownSnippet(diagram: DiagramItem): string {
   return markdown;
 }
 
+// The deck carries the icon its pictogram repeats, so the snippet needs no registered icon set.
+const STORE_ICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 9l2-6h12l2 6zM5 9v12h14V9M10 21v-6h4v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
 function buildChartOpfObject(chart: ChartItem): SnippetShape {
   return galleryOpfDocument({
     name: `${site.name} — charts/${chart.id}`,
@@ -483,7 +486,7 @@ function buildChartOpfObject(chart: ChartItem): SnippetShape {
         ...chart.opfChart,
       },
     },
-    extras: { keywords: [`gallery:charts/${chart.id}`] },
+    extras: { keywords: [`gallery:charts/${chart.id}`], ...(chart.id === "pictogram" ? { icons: { store: STORE_ICON } } : {}) },
   });
 }
 
@@ -524,7 +527,7 @@ export function buildThemeOpfSnippet(theme: ThemeSnippetInput): string {
         theme: theme.id,
         colorScheme: theme.colorScheme,
         fontScheme: theme.fontScheme,
-        background: typeof theme.background === "string" ? { type: "theme", slot: theme.background } : structuredClone(theme.background),
+        background: theme.background,
         dimensions: { preset: canonicalDimensionPreset(theme.dimensions) },
       },
       slideLayout: defaultLayout,
@@ -940,10 +943,9 @@ function galleryBackgroundAssets(slug: string): Record<string, unknown> | undefi
   return { cover: { src: sampleImage, alt: "Sample landscape background image" } };
 }
 
-function galleryBackgroundFor(slug: string): Record<string, unknown> {
+function galleryBackgroundFor(slug: string): string | Record<string, unknown> {
   if (slug === "subtle-gradient") {
     return {
-      type: "gradient",
       gradient: {
         angle: 135,
         stops: [
@@ -958,17 +960,14 @@ function galleryBackgroundFor(slug: string): Record<string, unknown> {
   // distinct in OPF and exports/re-imports as the same native pattFill preset.
   const pattern = GALLERY_BACKGROUND_PATTERNS[slug];
   if (pattern) {
-    return { type: "pattern", pattern: { ...pattern } };
+    return { pattern: { ...pattern } };
   }
 
   if (slug === "photography") {
-    return { type: "image", src: "asset:cover", fit: "cover" };
+    return { image: { src: "asset:cover", fit: "cover" } };
   }
 
-  return {
-    type: "solid",
-    color: "#ffffff",
-  };
+  return "#ffffff";
 }
 
 type Recipe = Record<string, any>;
@@ -984,7 +983,7 @@ function portableDocument(document: Recipe): Recipe {
   const fontId = typeof design.fontScheme === "string" ? design.fontScheme : design.fontScheme?.id;
   const legacyFont = galleryFonts.legacyItems.find(record => record.slug === fontId);
   if (legacyFont) document.catalogs = { ...document.catalogs, custom: { fontSchemes: { [legacyFont.slug]: {
-    name: legacyFont.name, major: legacyFont.heading, minor: legacyFont.body,
+    name: legacyFont.name, heading: legacyFont.heading, body: legacyFont.body,
   } } } };
   // Every layout, theme, scheme, narrative, audience, purpose and tone the document names is embedded once from the
   // gallery catalog (core embed), so the snippet needs no registered catalog anywhere.

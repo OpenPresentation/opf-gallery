@@ -18,7 +18,7 @@ OPF chart content pairs a chart type with tabular data. The Gallery has 28 chart
 | `dashboard` | Headline metrics above charts or tables |
 | `two-column` | Two independent columns, each accepting a chart or other content |
 
-Any of them can sit on an image background: set the slide's `design.background` to an image (`{ "type": "image", "src": "…" }`).
+Any of them can sit on an image background: set the slide's `design.background` to an image (`{ "image": "…" }`).
 
 ## OPF Chart Types
 
@@ -80,7 +80,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       },
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     }
@@ -154,14 +156,14 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "fontSchemes": {
         "calibri": {
           "name": "Calibri",
-          "major": "Calibri",
-          "minor": "Calibri",
           "type": "sans-serif",
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
           "textSample": "Smooth professional look",
-          "description": "Calibri is a sans serif OPF font scheme for Latin presentations, using Calibri for both headings and body text."
+          "description": "Calibri is a sans serif OPF font scheme for Latin presentations, using Calibri for both headings and body text.",
+          "heading": "Calibri",
+          "body": "Calibri"
         }
       }
     }

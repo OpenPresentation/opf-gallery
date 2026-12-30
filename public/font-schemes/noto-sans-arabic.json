@@ -9,15 +9,13 @@
     "ps",
     "pa-Arab"
   ],
-  "major": "Noto Naskh Arabic",
-  "minor": "Noto Naskh Arabic",
+  "heading": "Noto Naskh Arabic",
+  "body": "Noto Naskh Arabic",
   "textSample": "نص عربي أنيق",
   "type": "sans-serif",
   "description": "Noto Sans Arabic is a sans serif OPF font scheme for complex script presentations, using Noto Naskh Arabic for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/noto-sans-arabic",
-    "heading": "Noto Naskh Arabic",
-    "body": "Noto Naskh Arabic",
     "style": "Noto Sans Arabic",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

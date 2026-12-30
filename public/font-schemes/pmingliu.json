@@ -7,15 +7,13 @@
   "languages": [
     "zh-Hant"
   ],
-  "major": "PMingLiU",
-  "minor": "PMingLiU",
+  "heading": "PMingLiU",
+  "body": "PMingLiU",
   "textSample": "這是以新細明體字型撰寫的",
   "type": "serif",
   "description": "PMingLiU is a serif OPF font scheme for East Asian presentations, using PMingLiU for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/pmingliu",
-    "heading": "PMingLiU",
-    "body": "PMingLiU",
     "style": "PMingLiU",
     "typeLabel": "Serif",
     "languageLabel": "East Asian",

@@ -36,7 +36,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Q1 2026 Business Review",
       "subtitle": "Board Meeting — March 28, 2026",
       "design": {
-        "title": { "align": "center" }
+        "title": {
+          "align": "center"
+        }
       }
     },
     {
@@ -69,7 +71,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -102,7 +106,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       },
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -187,7 +193,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -221,7 +229,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     }
@@ -237,14 +247,19 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",
@@ -283,7 +298,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
                 "group"
               ],
               "flow": "grid",
-              "anchor": { "y": "middle" }
+              "anchor": {
+                "y": "middle"
+              }
             },
             {
               "name": "aside",
@@ -392,14 +409,14 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "fontSchemes": {
         "calibri": {
           "name": "Calibri",
-          "major": "Calibri",
-          "minor": "Calibri",
           "type": "sans-serif",
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
           "textSample": "Smooth professional look",
-          "description": "Calibri is a sans serif OPF font scheme for Latin presentations, using Calibri for both headings and body text."
+          "description": "Calibri is a sans serif OPF font scheme for Latin presentations, using Calibri for both headings and body text.",
+          "heading": "Calibri",
+          "body": "Calibri"
         }
       },
       "narratives": {

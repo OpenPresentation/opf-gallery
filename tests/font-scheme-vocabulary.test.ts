@@ -9,11 +9,11 @@ const records = recordFiles.map((file) => JSON.parse(readFileSync(path.join(root
 const data = JSON.parse(readFileSync(path.join(root, "data/font-schemes.json"), "utf8"));
 
 describe("font-scheme vocabulary", () => {
-  it("keeps 93 app-specific schemes and 13 portable pairings", () => {
-    expect(records).toHaveLength(106);
+  it("keeps 93 app-specific schemes and 15 portable schemes", () => {
+    expect(records).toHaveLength(108);
     const portable = records.filter((record) => record.app === undefined);
     expect(portable.map((item) => item.id).sort()).toEqual([
-      "anton-work", "bebas-source", "bitter-roboto", "caslon-work", "figtree", "garamond-figtree",
+      "anton-work", "bebas-source", "bitter-roboto", "caslon-work", "dm-sans", "figtree", "garamond-figtree", "inter",
       "lora-figtree", "montserrat-source", "playfair-source", "poppins-opensans", "raleway-source", "redhat", "source-sans",
     ]);
     for (const record of records.filter((item) => item.app !== undefined)) {

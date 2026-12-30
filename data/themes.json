@@ -13,11 +13,37 @@
       "description": "Warm off-white content slides, a deep ink cover and closing, a sea-green section slide and a sand statement slide, set in Figtree. Quiet enough for any subject; the color scheme and the font scheme can be swapped without changing the rhythm.",
       "colorScheme": "studio",
       "fontScheme": "figtree",
-      "background": {
-        "type": "theme",
-        "slot": "light1"
-      },
+      "background": "light1",
       "dimensions": "widescreen",
+      "design": {
+        "card": {
+          "radius": 16,
+          "stroke": "none"
+        },
+        "icon": {
+          "size": 56,
+          "chip": {
+            "shape": "roundedRectangle",
+            "fill": "primary"
+          }
+        },
+        "tag": {
+          "caps": "none",
+          "letterSpacing": 0,
+          "fontWeight": 600
+        },
+        "list": {
+          "bullet": {
+            "color": "primary",
+            "size": 1.2
+          }
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 60
+          }
+        }
+      },
       "variants": [
         {
           "id": "light",
@@ -77,11 +103,38 @@
       "description": "Charcoal slides with off-white text in Red Hat Display and Red Hat Text, a one-step-lighter panel for the cover, quote and closing, and one citron accent for rules, numerals and the highlighted value. One light stone slide can break the run.",
       "colorScheme": "night",
       "fontScheme": "redhat",
-      "background": {
-        "type": "theme",
-        "slot": "dark1"
-      },
+      "background": "dark1",
       "dimensions": "widescreen",
+      "design": {
+        "card": {
+          "radius": 0,
+          "stroke": "none",
+          "bar": {
+            "edge": "top",
+            "width": 4
+          }
+        },
+        "icon": {
+          "size": 64,
+          "chip": "none"
+        },
+        "tag": {
+          "caps": "all",
+          "letterSpacing": 0.12,
+          "fontWeight": 400
+        },
+        "list": {
+          "bullet": {
+            "character": "–",
+            "color": "primary"
+          }
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 60
+          }
+        }
+      },
       "variants": [
         {
           "id": "dark",
@@ -150,11 +203,38 @@
       "description": "Cream slides with brown-black text, Lora headings over Figtree, a deep moss cover and closing, a brick section slide and a muted brick accent used once per slide. For reports, essays and anything that should read like print.",
       "colorScheme": "gazette",
       "fontScheme": "lora-figtree",
-      "background": {
-        "type": "theme",
-        "slot": "light1"
-      },
+      "background": "light1",
       "dimensions": "widescreen",
+      "design": {
+        "card": {
+          "radius": 0,
+          "fill": "none",
+          "stroke": "none",
+          "bar": {
+            "edge": "top",
+            "width": 3,
+            "color": "text"
+          }
+        },
+        "icon": {
+          "size": 52,
+          "chip": "none"
+        },
+        "tag": {
+          "caps": "small",
+          "letterSpacing": 0.06,
+          "fontWeight": 500
+        },
+        "list": {
+          "style": "rows"
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 60,
+            "rule": "none"
+          }
+        }
+      },
       "variants": [
         {
           "id": "light",
@@ -214,11 +294,37 @@
       "description": "A clean, minimalistic theme with a focus on simplicity and readability. Ideal for professional, straightforward presentations.",
       "colorScheme": "cool-horizon",
       "fontScheme": "aptos",
-      "background": {
-        "type": "theme",
-        "slot": "dark2"
-      },
+      "background": "dark2",
       "dimensions": "widescreen",
+      "design": {
+        "card": {
+          "radius": 0,
+          "fill": "none",
+          "stroke": "none",
+          "padding": 0
+        },
+        "icon": {
+          "size": 48,
+          "chip": "none"
+        },
+        "title": {
+          "fontWeight": 400
+        },
+        "tag": {
+          "caps": "none",
+          "letterSpacing": 0,
+          "fontWeight": 400
+        },
+        "list": {
+          "bullet": "none"
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 60,
+            "fontWeight": 400
+          }
+        }
+      },
       "variants": [
         {
           "id": "light",
@@ -290,11 +396,42 @@
       "description": "A timeless, clean, and versatile theme with balanced color contrasts and classic typography. Ideal for professional, readable presentations.",
       "colorScheme": "cool-horizon",
       "fontScheme": "tenorite",
-      "background": {
-        "type": "theme",
-        "slot": "light1"
-      },
+      "background": "light1",
       "dimensions": "widescreen",
+      "design": {
+        "card": {
+          "radius": 4,
+          "bar": {
+            "edge": "start",
+            "width": 6
+          }
+        },
+        "icon": {
+          "size": 56,
+          "chip": {
+            "shape": "ellipse",
+            "fill": "primary"
+          }
+        },
+        "title": {
+          "rule": {
+            "position": "below"
+          }
+        },
+        "tag": {
+          "caps": "all"
+        },
+        "list": {
+          "bullet": {
+            "color": "primary"
+          }
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 60
+          }
+        }
+      },
       "variants": [
         {
           "id": "light",
@@ -366,11 +503,44 @@
       "description": "A vibrant, high-energy theme with bold colors and a dynamic, attention-grabbing style. Great for presentations that need to stand out.",
       "colorScheme": "burnt-orange",
       "fontScheme": "impact",
-      "background": {
-        "type": "theme",
-        "slot": "light1"
-      },
+      "background": "light1",
       "dimensions": "widescreen",
+      "design": {
+        "card": {
+          "radius": 0,
+          "fill": "primary",
+          "stroke": "none"
+        },
+        "icon": {
+          "size": 72,
+          "chip": {
+            "shape": "rectangle",
+            "fill": "light1",
+            "color": "dark1"
+          }
+        },
+        "title": {
+          "caps": "all"
+        },
+        "tag": {
+          "caps": "all",
+          "letterSpacing": 0,
+          "chip": {
+            "shape": "rectangle"
+          }
+        },
+        "list": {
+          "bullet": {
+            "size": 1.4
+          }
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 80,
+            "caps": "all"
+          }
+        }
+      },
       "variants": [
         {
           "id": "light",
@@ -433,6 +603,620 @@
       ],
       "references": {
         "defaultLayoutSlug": "cover"
+      }
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-theme/v1",
+      "name": "Boardroom",
+      "summary": "A board paper theme: ivory, navy and brass, serif titles over a fine rule, and square cards.",
+      "description": "Ivory slides in EB Garamond and Figtree, with a hairline brass rule under every title, square cards without outlines and open ruled lists. The cover stays on ivory; the closing turns navy. For board papers, investor updates and annual reviews.",
+      "colorScheme": "navy-brass",
+      "fontScheme": "garamond-figtree",
+      "background": "light1",
+      "backgrounds": {
+        "cover": "light1",
+        "section": "light2",
+        "quote": "light1",
+        "closing": "dark2"
+      },
+      "dimensions": "widescreen",
+      "design": {
+        "title": {
+          "fontWeight": 400,
+          "color": "accent1",
+          "rule": {
+            "position": "below",
+            "length": "full",
+            "width": 1,
+            "color": "accent2"
+          }
+        },
+        "card": {
+          "radius": 0,
+          "fill": "light2",
+          "stroke": "none"
+        },
+        "icon": {
+          "size": 48,
+          "chip": "none",
+          "color": "accent2"
+        },
+        "tag": {
+          "caps": "small",
+          "letterSpacing": 0.06,
+          "color": "accent4"
+        },
+        "list": {
+          "style": "rows"
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 68,
+            "fontWeight": 400,
+            "color": "text",
+            "rule": {
+              "position": "below",
+              "length": 120,
+              "width": 2,
+              "color": "accent2"
+            }
+          }
+        }
+      },
+      "variants": [
+        {
+          "id": "light",
+          "name": "Ivory",
+          "variant": "light1"
+        },
+        {
+          "id": "light-alt",
+          "name": "Ivory card",
+          "variant": "light2"
+        },
+        {
+          "id": "navy",
+          "name": "Navy",
+          "variant": "dark2"
+        },
+        {
+          "id": "ink",
+          "name": "Ink",
+          "variant": "dark1"
+        }
+      ],
+      "keywords": [
+        "business",
+        "formal",
+        "serif",
+        "light"
+      ],
+      "id": "boardroom",
+      "mood": "Formal, calm and precise",
+      "bestFor": [
+        "Board papers",
+        "Investor updates",
+        "Annual reviews"
+      ],
+      "avoid": [
+        "Playful consumer campaigns"
+      ],
+      "references": {
+        "defaultLayoutSlug": "table"
+      }
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-theme/v1",
+      "name": "Sidebar",
+      "summary": "A consulting theme: the title stands in a tinted column at the side, the content beside it.",
+      "description": "Near-white slides with a tinted column that holds the title, and the content in the wider column beside it, set in DM Sans on petrol and amber. Cards are open, with a petrol bar at the start. Covers, sections, quotes and closings fill the slide. For working papers and analysis.",
+      "colorScheme": "petrol-amber",
+      "fontScheme": "dm-sans",
+      "background": "light1",
+      "backgrounds": {
+        "cover": "dark2",
+        "section": "dark2",
+        "quote": "light2",
+        "closing": "dark2"
+      },
+      "dimensions": "widescreen",
+      "design": {
+        "title": {
+          "position": "start",
+          "width": 0.38,
+          "fontWeight": 600,
+          "fontSize": 36
+        },
+        "decoration": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0.385,
+            "height": 1,
+            "shape": {
+              "name": "rectangle",
+              "fill": "light2",
+              "stroke": "none"
+            }
+          }
+        ],
+        "card": {
+          "radius": 0,
+          "fill": "none",
+          "stroke": "none",
+          "bar": {
+            "edge": "start",
+            "width": 4,
+            "color": "accent1"
+          }
+        },
+        "icon": {
+          "size": 52,
+          "chip": {
+            "shape": "ellipse",
+            "fill": "accent1",
+            "color": "light1"
+          }
+        },
+        "tag": {
+          "caps": "none",
+          "letterSpacing": 0,
+          "color": "accent1"
+        },
+        "list": {
+          "style": "rows"
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 60,
+            "fontWeight": 600
+          }
+        }
+      },
+      "variants": [
+        {
+          "id": "light",
+          "name": "Near-white",
+          "variant": "light1"
+        },
+        {
+          "id": "petrol",
+          "name": "Petrol",
+          "variant": "accent1"
+        },
+        {
+          "id": "dark",
+          "name": "Deep petrol",
+          "variant": "dark2"
+        },
+        {
+          "id": "ink",
+          "name": "Ink",
+          "variant": "dark1"
+        }
+      ],
+      "keywords": [
+        "business",
+        "consulting",
+        "side-title",
+        "light"
+      ],
+      "id": "sidebar",
+      "mood": "Analytical, orderly and clear",
+      "bestFor": [
+        "Working papers",
+        "Consulting analysis",
+        "Research findings"
+      ],
+      "avoid": [
+        "Slides with long titles and very wide tables"
+      ],
+      "references": {
+        "defaultLayoutSlug": "chart"
+      }
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-theme/v1",
+      "name": "Keynote",
+      "summary": "A stage theme: near-black slides, large light type and thin outlined cards.",
+      "description": "Near-black slides with large, light DM Sans, panels with a thin outline and wide corners, rounded pictures and one bright accent. For product launches and talks on a big screen.",
+      "colorScheme": "midnight",
+      "fontScheme": "dm-sans",
+      "background": "dark1",
+      "backgrounds": {
+        "cover": "dark1",
+        "section": "dark1",
+        "quote": "dark2",
+        "closing": "dark1"
+      },
+      "dimensions": "widescreen",
+      "design": {
+        "title": {
+          "fontWeight": 400,
+          "fontSize": 40,
+          "letterSpacing": -0.02
+        },
+        "card": {
+          "radius": 20,
+          "fill": "dark2",
+          "stroke": {
+            "color": "accent6",
+            "width": 1
+          }
+        },
+        "image": {
+          "radius": 20
+        },
+        "icon": {
+          "size": 56,
+          "chip": "none",
+          "color": "accent1"
+        },
+        "tag": {
+          "caps": "none",
+          "letterSpacing": 0,
+          "color": "accent1"
+        },
+        "list": {
+          "bullet": {
+            "color": "primary",
+            "size": 1.2
+          }
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 76,
+            "fontWeight": 400,
+            "letterSpacing": -0.03,
+            "rule": "none"
+          }
+        }
+      },
+      "variants": [
+        {
+          "id": "dark",
+          "name": "Near-black",
+          "variant": "dark1"
+        },
+        {
+          "id": "dark-alt",
+          "name": "Panel",
+          "variant": "dark2"
+        },
+        {
+          "id": "light",
+          "name": "Light",
+          "variant": "light1"
+        },
+        {
+          "id": "light-alt",
+          "name": "Light panel",
+          "variant": "light2"
+        }
+      ],
+      "keywords": [
+        "dark",
+        "stage",
+        "launch",
+        "modern"
+      ],
+      "id": "keynote",
+      "mood": "Dark, confident and spacious",
+      "bestFor": [
+        "Product launches",
+        "Conference talks",
+        "Large-screen presentations"
+      ],
+      "avoid": [
+        "Printed handouts",
+        "Text-heavy reports"
+      ],
+      "references": {
+        "defaultLayoutSlug": "numbers"
+      }
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-theme/v1",
+      "name": "Swiss",
+      "summary": "A poster theme: near-white, black and one red, tight bold type under a heavy rule.",
+      "description": "Near-white slides in tight, bold Inter with a heavy black rule above the title, no cards or shadows, and one vermilion for icons, labels and section slides. For strategy decks and design-led teams.",
+      "colorScheme": "ink-vermilion",
+      "fontScheme": "inter",
+      "background": "light1",
+      "backgrounds": {
+        "cover": "light1",
+        "section": "accent1",
+        "quote": "light1",
+        "closing": "light1"
+      },
+      "dimensions": "widescreen",
+      "design": {
+        "title": {
+          "fontWeight": 700,
+          "fontSize": 44,
+          "letterSpacing": -0.03,
+          "rule": {
+            "position": "above",
+            "length": "full",
+            "width": 4,
+            "color": "text"
+          }
+        },
+        "card": {
+          "radius": 0,
+          "fill": "none",
+          "stroke": "none",
+          "padding": 0
+        },
+        "icon": {
+          "size": 56,
+          "chip": "none",
+          "color": "accent1"
+        },
+        "tag": {
+          "caps": "none",
+          "letterSpacing": 0,
+          "color": "accent1"
+        },
+        "list": {
+          "style": "rows"
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 84,
+            "fontWeight": 700,
+            "letterSpacing": -0.04,
+            "rule": {
+              "position": "above",
+              "length": "full",
+              "width": 8,
+              "color": "text"
+            }
+          }
+        }
+      },
+      "variants": [
+        {
+          "id": "light",
+          "name": "Near-white",
+          "variant": "light1"
+        },
+        {
+          "id": "red",
+          "name": "Vermilion",
+          "variant": "accent1"
+        },
+        {
+          "id": "dark",
+          "name": "Black",
+          "variant": "dark1"
+        },
+        {
+          "id": "dark-alt",
+          "name": "Dark panel",
+          "variant": "dark2"
+        }
+      ],
+      "keywords": [
+        "minimal",
+        "bold",
+        "grid",
+        "light"
+      ],
+      "id": "swiss",
+      "mood": "Direct, graphic and exact",
+      "bestFor": [
+        "Strategy decks",
+        "Design reviews",
+        "Agency proposals"
+      ],
+      "avoid": [
+        "Soft or decorative brands"
+      ],
+      "references": {
+        "defaultLayoutSlug": "two-column"
+      }
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-theme/v1",
+      "name": "Atelier",
+      "summary": "A centered theme: a fine serif, wide small capitals and solid dark cards in oxblood tones.",
+      "description": "Everything is centered: Libre Caslon titles without a rule, wide capital labels, and solid dark cards on a pale ground, with deep oxblood section and quote slides. For brands, hospitality, property and culture.",
+      "colorScheme": "oxblood",
+      "fontScheme": "caslon-work",
+      "background": "light1",
+      "backgrounds": {
+        "cover": "light2",
+        "section": "dark2",
+        "quote": "dark2",
+        "closing": "light2"
+      },
+      "dimensions": "widescreen",
+      "design": {
+        "title": {
+          "fontWeight": 400,
+          "align": "center",
+          "fontSize": 40,
+          "rule": "none"
+        },
+        "align": "center",
+        "card": {
+          "radius": 2,
+          "variant": "dark2"
+        },
+        "icon": {
+          "size": 48,
+          "chip": "none",
+          "color": "accent2"
+        },
+        "tag": {
+          "caps": "all",
+          "letterSpacing": 0.16,
+          "color": "accent1",
+          "fontWeight": 400
+        },
+        "list": {
+          "style": "rows"
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 68,
+            "fontWeight": 400,
+            "align": "center",
+            "rule": "none"
+          },
+          "subtitle": {
+            "align": "center"
+          }
+        }
+      },
+      "variants": [
+        {
+          "id": "light",
+          "name": "Pale",
+          "variant": "light1"
+        },
+        {
+          "id": "light-alt",
+          "name": "Blush",
+          "variant": "light2"
+        },
+        {
+          "id": "dark",
+          "name": "Oxblood",
+          "variant": "dark2"
+        },
+        {
+          "id": "ink",
+          "name": "Ink",
+          "variant": "dark1"
+        }
+      ],
+      "keywords": [
+        "elegant",
+        "centered",
+        "serif",
+        "brand"
+      ],
+      "id": "atelier",
+      "mood": "Elegant, centered and warm",
+      "bestFor": [
+        "Brand presentations",
+        "Hospitality and property",
+        "Culture and events"
+      ],
+      "avoid": [
+        "Dense data reports"
+      ],
+      "references": {
+        "defaultLayoutSlug": "quote"
+      }
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-theme/v1",
+      "name": "Signal",
+      "summary": "A product theme: cobalt covers, white raised cards on cool gray and rounded pictures.",
+      "description": "Cool gray slides with white, softly raised cards, cobalt covers, sections and closings, rounded pictures and Red Hat type. For product updates, roadmaps and software teams.",
+      "colorScheme": "cobalt",
+      "fontScheme": "redhat",
+      "background": "light2",
+      "backgrounds": {
+        "cover": "accent1",
+        "section": "accent1",
+        "quote": "light2",
+        "closing": "accent1"
+      },
+      "dimensions": "widescreen",
+      "design": {
+        "title": {
+          "fontWeight": 700
+        },
+        "card": {
+          "radius": 16,
+          "fill": "light1",
+          "stroke": "none",
+          "shadow": {
+            "blur": 24,
+            "distance": 6,
+            "angle": 90,
+            "color": "dark2",
+            "opacity": 0.14
+          }
+        },
+        "image": {
+          "radius": 16
+        },
+        "icon": {
+          "size": 60,
+          "chip": {
+            "shape": "roundedRectangle",
+            "fill": "accent1",
+            "color": "light1"
+          }
+        },
+        "tag": {
+          "caps": "none",
+          "letterSpacing": 0,
+          "chip": {
+            "shape": "roundedRectangle",
+            "fill": "accent1",
+            "color": "light1"
+          }
+        },
+        "list": {
+          "bullet": {
+            "color": "primary",
+            "size": 1.2
+          }
+        },
+        "titleSlide": {
+          "title": {
+            "fontSize": 72,
+            "fontWeight": 700,
+            "rule": "none"
+          }
+        }
+      },
+      "variants": [
+        {
+          "id": "light",
+          "name": "Cool gray",
+          "variant": "light2"
+        },
+        {
+          "id": "white",
+          "name": "Near-white",
+          "variant": "light1"
+        },
+        {
+          "id": "cobalt",
+          "name": "Cobalt",
+          "variant": "accent1"
+        },
+        {
+          "id": "dark",
+          "name": "Navy",
+          "variant": "dark1"
+        }
+      ],
+      "keywords": [
+        "product",
+        "modern",
+        "cards",
+        "light"
+      ],
+      "id": "signal",
+      "mood": "Fresh, friendly and technical",
+      "bestFor": [
+        "Product updates",
+        "Roadmaps",
+        "Software team reviews"
+      ],
+      "avoid": [
+        "Formal legal or financial papers"
+      ],
+      "references": {
+        "defaultLayoutSlug": "metrics"
       }
     }
   ],

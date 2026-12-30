@@ -38,7 +38,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Acme Inc.",
       "subtitle": "Series A — $8M Round",
       "design": {
-        "title": { "align": "center" }
+        "title": {
+          "align": "center"
+        }
       }
     },
     {
@@ -65,7 +67,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -96,7 +100,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       },
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -123,7 +129,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       },
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -157,9 +165,13 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center",
-        "list": { "bullet": "image" }
+        "list": {
+          "bullet": "image"
+        }
       }
     },
     {
@@ -182,14 +194,19 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",
@@ -228,7 +245,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
                 "group"
               ],
               "flow": "grid",
-              "anchor": { "y": "middle" }
+              "anchor": {
+                "y": "middle"
+              }
             },
             {
               "name": "aside",
@@ -366,14 +385,14 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "fontSchemes": {
         "segoe-ui": {
           "name": "Segoe UI",
-          "major": "Segoe UI Semibold",
-          "minor": "Segoe UI",
           "type": "sans-serif",
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
           "textSample": "Modern interface font",
-          "description": "Segoe UI is a sans serif OPF font scheme for Latin presentations, using Segoe UI Semibold for headings with Segoe UI for body text."
+          "description": "Segoe UI is a sans serif OPF font scheme for Latin presentations, using Segoe UI Semibold for headings with Segoe UI for body text.",
+          "heading": "Segoe UI Semibold",
+          "body": "Segoe UI"
         }
       },
       "narratives": {

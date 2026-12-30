@@ -36,7 +36,7 @@ describe("image treatments on the engines", () => {
 
   it("writes the watermark as a faded grayscale picture and imports it back as the same image block", async () => {
     const document = docs.find(([slug]) => slug === "watermark")![1];
-    expect(document.slides[0].blocks[0]).toMatchObject({ opacity: 0.1, recolor: "grayscale", fit: "contain" });
+    expect(document.slides[0].blocks[0].image).toMatchObject({ opacity: 0.1, recolor: "grayscale", fit: "contain" });
     const bytes = await toPptx(document, options);
     const files = unzipSync(bytes);
     const slide: string = strFromU8(files["ppt/slides/slide1.xml"]);
@@ -45,8 +45,8 @@ describe("image treatments on the engines", () => {
     expect(Object.keys(files).filter((name) => /^ppt\/media\/[^/]+\.\w+$/.test(name))).toHaveLength(1);
     const imported = (await fromPptx(bytes)) as { slides: Payload[] };
     const block = (imported.slides[0].blocks ?? []).find((entry: Payload) => entry.image !== undefined) ?? imported.slides[0];
-    expect(block.opacity).toBe(0.1);
-    expect(block.recolor).toBe("grayscale");
+    expect(block.image.opacity).toBe(0.1);
+    expect(block.image.recolor).toBe("grayscale");
   });
 
   it("writes the duotone background as a native duotone picture fill", async () => {

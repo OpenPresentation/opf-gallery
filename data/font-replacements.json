@@ -4,7 +4,7 @@
   "contract": "opf-gallery-font-replacements/v1",
   "source": {
     "repository": "https://github.com/OpenPresentation/opf",
-    "commit": "501f79f10ab8136c75bcd9ddf21920518f9bafc8",
+    "commit": "fb772fb77b1da07abf9240e9d7e8a498458bda29",
     "policy": {
       "path": "spec/reference/font-policy.json",
       "sha256": "68d0f35f4897639d96fa42a1011449c855232351400057b3be2edfce86b739b6",
@@ -52,8 +52,8 @@
     }
   },
   "counts": {
-    "families": 114,
-    "open": 43,
+    "families": 116,
+    "open": 45,
     "metric-compatible": 7,
     "visual look-alike": 64,
     "no open replacement": 0
@@ -729,6 +729,23 @@
       "schemeCount": 1
     },
     {
+      "family": "DM Sans",
+      "licenseClass": "open",
+      "licenseDetail": "OFL-1.1",
+      "status": "open",
+      "replacement": null,
+      "usedDirectly": true,
+      "sourceUrl": "https://github.com/googlefonts/dm-fonts/blob/4412393b7d2de9fe7a92064c2dce9b5af5d7fd26/Sans/OFL.txt",
+      "alternates": [],
+      "availability": [],
+      "embeddableByOpf": true,
+      "policySources": [
+        "https://github.com/googlefonts/dm-fonts/blob/4412393b7d2de9fe7a92064c2dce9b5af5d7fd26/Sans/OFL.txt",
+        "https://www.npmjs.com/package/@expo-google-fonts/dm-sans"
+      ],
+      "schemeCount": 1
+    },
+    {
       "family": "EB Garamond",
       "licenseClass": "open",
       "licenseDetail": "OFL-1.1",
@@ -1120,6 +1137,23 @@
         "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
         "https://learn.microsoft.com/en-us/typography/font-list/impact",
         "https://support.apple.com/en-us/122869"
+      ],
+      "schemeCount": 1
+    },
+    {
+      "family": "Inter",
+      "licenseClass": "open",
+      "licenseDetail": "OFL-1.1",
+      "status": "open",
+      "replacement": null,
+      "usedDirectly": true,
+      "sourceUrl": "https://github.com/rsms/inter/blob/v4.1/LICENSE.txt",
+      "alternates": [],
+      "availability": [],
+      "embeddableByOpf": true,
+      "policySources": [
+        "https://github.com/rsms/inter/blob/v4.1/LICENSE.txt",
+        "https://www.npmjs.com/package/@expo-google-fonts/inter"
       ],
       "schemeCount": 1
     },
@@ -3676,6 +3710,14 @@
     "figtree": {
       "heading": "Figtree",
       "body": "Figtree"
+    },
+    "inter": {
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "dm-sans": {
+      "heading": "DM Sans",
+      "body": "DM Sans"
     },
     "source-sans": {
       "heading": "Source Sans 3",

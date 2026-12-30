@@ -8,15 +8,13 @@
     "he",
     "ar"
   ],
-  "major": "Gisha",
-  "minor": "Gisha",
+  "heading": "Gisha",
+  "body": "Gisha",
   "textSample": "זה נכתב בגופן גישה",
   "type": "sans-serif",
   "description": "Gisha is a sans serif OPF font scheme for complex script presentations, using Gisha for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/gisha",
-    "heading": "Gisha",
-    "body": "Gisha",
     "style": "Gisha",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

@@ -7,15 +7,13 @@
   "languages": [
     "zh-Hant"
   ],
-  "major": "Microsoft JhengHei",
-  "minor": "Microsoft JhengHei",
+  "heading": "Microsoft JhengHei",
+  "body": "Microsoft JhengHei",
   "textSample": "這是用微軟正黑體寫的",
   "type": "sans-serif",
   "description": "Microsoft JhengHei is a sans serif OPF font scheme for East Asian presentations, using Microsoft JhengHei for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/microsoft-jhenghei",
-    "heading": "Microsoft JhengHei",
-    "body": "Microsoft JhengHei",
     "style": "Microsoft JhengHei",
     "typeLabel": "Sans Serif",
     "languageLabel": "East Asian",

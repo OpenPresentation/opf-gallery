@@ -7,15 +7,13 @@
   "languages": [
     "th"
   ],
-  "major": "DilleniaUPC",
-  "minor": "DilleniaUPC",
+  "heading": "DilleniaUPC",
+  "body": "DilleniaUPC",
   "textSample": "ราตรีสวัสดิ์นะ",
   "type": "sans-serif",
   "description": "DilleniaUPC is a sans serif OPF font scheme for complex script presentations, using DilleniaUPC for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/dilleniaupc",
-    "heading": "DilleniaUPC",
-    "body": "DilleniaUPC",
     "style": "DilleniaUPC",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

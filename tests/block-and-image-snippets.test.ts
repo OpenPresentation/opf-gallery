@@ -160,17 +160,17 @@ describe("image treatment snippets", () => {
     expect(geometry.backgroundImage?.overlay?.opacity).toBe(0.2);
   });
 
-  it("uses the OPF 0.15 image structures of core's image-treatments fixture", () => {
+  it("writes every picture setting inside `image`, as core's image-treatments fixture", () => {
     const slide = (slug: string) => docs.find(([id]) => id === slug)![1].slides[0];
-    const block = (slug: string) => slide(slug).blocks[0];
-    expect(slide("duotone").design.background.recolor).toEqual({ dark: "accent1", light: "light1" });
+    const block = (slug: string) => slide(slug).blocks[0].image;
+    expect(slide("duotone").design.background.image.recolor).toEqual({ dark: "accent1", light: "light1" });
     expect(block("side-by-side").placement).toEqual({ edge: "start", size: 0.46 });
-    expect(block("masked-shape")).toMatchObject({ shape: "hexagon", aspectRatio: 1.1547, placement: { edge: "end", inset: true } });
-    expect(block("circular-crop")).toMatchObject({ shape: "ellipse", placement: { edge: "start", size: 0.4, inset: true } });
+    expect(block("masked-shape")).toMatchObject({ shape: "hexagon", aspectRatio: 1.1547, placement: { edge: "end", inset: 57.6 } });
+    expect(block("circular-crop")).toMatchObject({ shape: "ellipse", placement: { edge: "start", size: 0.4, inset: 57.6 } });
     expect(block("caption-overlay").overlay).toEqual({ color: "dark1", opacity: 0.75, edge: "bottom", size: 0.25 });
     expect(block("watermark")).toMatchObject({ opacity: 0.1, recolor: "grayscale", fit: "contain" });
-    expect(block("rounded-card")).toMatchObject({ shape: "roundRect", adjust: { adj: 0.05 }, stroke: { color: "accent5", width: 1 } });
-    expect(block("device-frame")).toMatchObject({ shape: "roundRect", adjust: { adj: 0.12 }, stroke: { color: "dark1", width: 12 } });
+    expect(block("rounded-card")).toMatchObject({ shape: { name: "roundedRectangle", adjust: { adj: 0.05 } }, stroke: { color: "accent5", width: 1 } });
+    expect(block("device-frame")).toMatchObject({ shape: { name: "roundedRectangle", adjust: { adj: 0.12 } }, stroke: { color: "dark1", width: 12 } });
     const placed = composeSlide(slide("image-strip"), { width: 1280, height: 720 }).items.find((item: Payload) => item.field === "image");
     expect(placed?.image?.box).toEqual({ x: 0, y: 504, width: 1280, height: 216 });
   });

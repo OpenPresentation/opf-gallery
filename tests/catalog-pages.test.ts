@@ -176,9 +176,9 @@ describe("renamed font schemes", () => {
 
 // The retired dark slug still redirects. Night is a separate catalog record.
 describe("theme pages", () => {
-  it("lists the six current themes and omits the retired dark slug", () => {
-    expect(Object.keys(defaultCatalog.themes).sort()).toEqual(["bold", "classic", "gazette", "minimal", "night", "studio"]);
-    expect(themeItems.map((item) => item.id).sort()).toEqual(["bold", "classic", "gazette", "minimal", "night", "studio"]);
+  it("lists the twelve current themes and omits the retired dark slug", () => {
+    expect(Object.keys(defaultCatalog.themes).sort()).toEqual(["atelier", "boardroom", "bold", "classic", "gazette", "keynote", "minimal", "night", "sidebar", "signal", "studio", "swiss"]);
+    expect(themeItems.map((item) => item.id).sort()).toEqual(["atelier", "boardroom", "bold", "classic", "gazette", "keynote", "minimal", "night", "sidebar", "signal", "studio", "swiss"]);
     for (const { id } of themeItems) {
       expect(sitemapUrls.has(page(`/themes/${id}`)), id).toBe(true);
       expect(searchHrefs.has(`/themes/${id}`), id).toBe(true);
@@ -205,6 +205,12 @@ describe("theme pages", () => {
       gazette: ["light", "cream", "accent", "moss"],
       night: ["dark", "panel", "light-break", "light"],
       studio: ["light", "sand", "accent", "ink"],
+      boardroom: ["light", "light-alt", "navy", "ink"],
+      sidebar: ["light", "petrol", "dark", "ink"],
+      keynote: ["dark", "dark-alt", "light", "light-alt"],
+      swiss: ["light", "red", "dark", "dark-alt"],
+      atelier: ["light", "light-alt", "dark", "ink"],
+      signal: ["light", "white", "cobalt", "dark"],
     };
     for (const theme of themeItems) {
       expect(theme.variants?.map((variant) => variant.id), theme.id).toEqual(variantIds[theme.id]);

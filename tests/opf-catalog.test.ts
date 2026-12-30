@@ -33,7 +33,7 @@ describe('package-owned published catalog',()=>{
   const response=await GET(apiContext('https://opf.gallery/api/layouts.json', { dimension: 'layouts.json' }));
   expect(response.status).toBe(200);expect(response.headers.get('Link')).toContain('/layouts/index.json');
   const body=await response.json();
-  expect(body.items).toHaveLength(48);
+  expect(body.items).toHaveLength(58);
   expect(body.items.map(({ id }: { id: string }) => id).sort()).toEqual(Object.keys(gallery.layouts).sort());
  });
 });

@@ -1109,7 +1109,7 @@
               "marker": true
             }
           ],
-          "notes": "One c:plotArea holds a c:barChart (clustered columns, primary axes) and a c:lineChart with markers. When chart.secondaryAxis is set, the secondary line series form a second c:lineChart on a second c:valAx (crosses max, at the right) and a deleted second c:catAx."
+          "notes": "One c:plotArea holds a c:barChart (clustered columns, primary axes) and a c:lineChart with markers. The lines that chart.series puts on the secondary axis form a second c:lineChart on a second c:valAx (crosses max, at the right) and a deleted second c:catAx."
         }
       },
       "group": "Combo",
@@ -1177,15 +1177,16 @@
         ]
       },
       "opfChart": {
-        "lineSeries": [
-          "Margin"
-        ],
-        "secondaryAxis": [
-          "Margin"
+        "series": [
+          {
+            "name": "Margin",
+            "draw": "line",
+            "axis": "secondary"
+          }
         ]
       },
       "use_case": "Show an amount and a rate for the same categories, such as revenue and margin by quarter.",
-      "data_requirements": "2 or more series, 4 categories; the last series (or the ones chart.line names) is drawn as a line, chart.secondaryAxis moves it to a right-hand axis",
+      "data_requirements": "2 or more series, 4 categories; the last series (or the ones `chart.series` sets to `draw: line`) is drawn as a line, and `axis: secondary` moves it to a right-hand axis",
       "recommended_color_schemes": [
         "corporate-trust",
         "elegant-neutral"
@@ -1918,6 +1919,95 @@
     },
     {
       "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+      "name": "Pictogram",
+      "summary": "A row of icons per category, filled up to its value: counts of people, stores or machines an audience can see one by one.",
+      "mappings": {
+        "openxml": {
+          "element": "barChart",
+          "barDir": "bar",
+          "grouping": "clustered",
+          "pictureFormat": "stackScale",
+          "composition": "single",
+          "notes": "A clustered c:barChart whose bars are filled with a picture of the icon, stacked and scaled (c:pictureFormat stackScale, c:pictureStackUnit the value one icon stands for). With a total, a second series behind the first holds the full row, filled with the same icon in gray."
+        }
+      },
+      "group": "Bar",
+      "groupSort": 4,
+      "series": 1,
+      "complexity": "simple",
+      "id": "pictogram",
+      "type": "PICTOGRAM",
+      "categories": 4,
+      "seriesGroups": 1,
+      "useSecondaryCategories": false,
+      "workbookRange": "Sheet1!$A$1:$E$2",
+      "columns": [
+        "Region",
+        "Stores"
+      ],
+      "dataColumns": [
+        {
+          "name": "Region",
+          "role": "categoryLabel",
+          "type": "string",
+          "position": "row0_col0"
+        },
+        {
+          "name": "Stores",
+          "role": "series",
+          "type": "number",
+          "position": "row1_col0"
+        }
+      ],
+      "sampleData": {
+        "headers": [
+          "Region",
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "rows": [
+          [
+            "Stores",
+            8,
+            5,
+            9,
+            3
+          ]
+        ]
+      },
+      "opfChart": {
+        "pictogram": {
+          "icon": "store"
+        }
+      },
+      "use_case": "Show small counts the audience can see one by one.",
+      "data_requirements": "1 series of counts, 4 categories; `chart.pictogram.icon` names the icon",
+      "recommended_color_schemes": [
+        "corporate-trust",
+        "elegant-neutral"
+      ],
+      "when_to_use": "Use for counts of people, stores or machines, up to about ten icons in a row.",
+      "when_to_avoid": "Avoid for large or precise numbers; a bar chart compares them better.",
+      "best_practices": [
+        "Use one icon that shows what you count",
+        "Say in the title what one icon stands for",
+        "Keep the rows few"
+      ],
+      "pagePreview": {
+        "src": "https://opf.gallery/media/chart-previews/pictogram.f5978f52a9a7.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/pictogram.949b5b679904.svg"
+      },
+      "pageDescription": "A row of icons for each category, filled up to its value.",
+      "preview": {
+        "src": "https://opf.gallery/media/chart-previews/pictogram.f5978f52a9a7.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/pictogram.949b5b679904.svg"
+      },
+      "description": "A row of icons for each category, filled up to its value."
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
       "name": "Pie",
       "mappings": {
         "openxml": {
@@ -2166,6 +2256,89 @@
         "vectorSrc": "https://opf.gallery/media/chart-previews/radar-with-markers.f15fa40a037f.svg"
       },
       "description": "Radar with Markers is an OPF radar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
+    },
+    {
+      "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+      "name": "Radial Bar",
+      "summary": "A ring per category, filled up to its value: a few shares of 100% at a glance. Straight bars compare values more exactly.",
+      "mappings": {
+        "openxml": {
+          "element": "doughnutChart",
+          "ringOf": "category",
+          "composition": "single",
+          "notes": "A c:doughnutChart with one ring (c:ser) per category, the last category innermost. Each ring has three points: the value, the rest up to the full value and an empty quarter, a third of the full value, without a fill."
+        }
+      },
+      "group": "Pie",
+      "groupSort": 5,
+      "series": 1,
+      "complexity": "simple",
+      "id": "radial-bar",
+      "type": "RADIAL_BAR",
+      "categories": 3,
+      "seriesGroups": 1,
+      "useSecondaryCategories": false,
+      "workbookRange": "Sheet1!$A$1:$D$2",
+      "columns": [
+        "Region",
+        "Share of plan"
+      ],
+      "dataColumns": [
+        {
+          "name": "Region",
+          "role": "categoryLabel",
+          "type": "string",
+          "position": "row0_col0"
+        },
+        {
+          "name": "Share of plan",
+          "role": "series",
+          "type": "number",
+          "position": "row1_col0"
+        }
+      ],
+      "sampleData": {
+        "headers": [
+          "Region",
+          "North",
+          "South",
+          "West"
+        ],
+        "rows": [
+          [
+            "Share of plan",
+            0.82,
+            0.64,
+            0.47
+          ]
+        ],
+        "formats": [
+          "0%"
+        ]
+      },
+      "use_case": "Show a few shares of 100% at a glance.",
+      "data_requirements": "1 series of shares, up to 4 categories",
+      "recommended_color_schemes": [
+        "corporate-trust",
+        "elegant-neutral"
+      ],
+      "when_to_use": "Use for two to four shares when the impression matters more than the exact difference.",
+      "when_to_avoid": "Avoid when small differences matter; straight bars compare values more exactly.",
+      "best_practices": [
+        "Use at most four rings",
+        "Put the largest value outside",
+        "Label every ring"
+      ],
+      "pagePreview": {
+        "src": "https://opf.gallery/media/chart-previews/radial-bar.c3c600cd026c.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/radial-bar.dee3379cbdd8.svg"
+      },
+      "pageDescription": "A ring for each category, filled up to its value.",
+      "preview": {
+        "src": "https://opf.gallery/media/chart-previews/radial-bar.c3c600cd026c.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/radial-bar.dee3379cbdd8.svg"
+      },
+      "description": "A ring for each category, filled up to its value."
     },
     {
       "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",

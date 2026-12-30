@@ -6,11 +6,42 @@
   "description": "A timeless, clean, and versatile theme with balanced color contrasts and classic typography. Ideal for professional, readable presentations.",
   "colorScheme": "cool-horizon",
   "fontScheme": "tenorite",
-  "background": {
-    "type": "theme",
-    "slot": "light1"
-  },
+  "background": "light1",
   "dimensions": "widescreen",
+  "design": {
+    "card": {
+      "radius": 4,
+      "bar": {
+        "edge": "start",
+        "width": 6
+      }
+    },
+    "icon": {
+      "size": 56,
+      "chip": {
+        "shape": "ellipse",
+        "fill": "primary"
+      }
+    },
+    "title": {
+      "rule": {
+        "position": "below"
+      }
+    },
+    "tag": {
+      "caps": "all"
+    },
+    "list": {
+      "bullet": {
+        "color": "primary"
+      }
+    },
+    "titleSlide": {
+      "title": {
+        "fontSize": 60
+      }
+    }
+  },
   "variants": [
     {
       "id": "light",

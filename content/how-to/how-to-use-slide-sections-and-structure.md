@@ -28,7 +28,9 @@ Use title slide layouts as section dividers. Place a title slide before each gro
       "title": "Annual Strategy Review",
       "subtitle": "March 2026",
       "design": {
-        "title": { "align": "center" }
+        "title": {
+          "align": "center"
+        }
       }
     },
     {
@@ -68,7 +70,9 @@ Use title slide layouts as section dividers. Place a title slide before each gro
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -97,7 +101,9 @@ Use title slide layouts as section dividers. Place a title slide before each gro
         }
       },
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -138,7 +144,9 @@ Use title slide layouts as section dividers. Place a title slide before each gro
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -169,14 +177,19 @@ Use title slide layouts as section dividers. Place a title slide before each gro
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",
@@ -215,7 +228,9 @@ Use title slide layouts as section dividers. Place a title slide before each gro
                 "group"
               ],
               "flow": "grid",
-              "anchor": { "y": "middle" }
+              "anchor": {
+                "y": "middle"
+              }
             },
             {
               "name": "aside",
@@ -353,14 +368,14 @@ Use title slide layouts as section dividers. Place a title slide before each gro
       "fontSchemes": {
         "calibri": {
           "name": "Calibri",
-          "major": "Calibri",
-          "minor": "Calibri",
           "type": "sans-serif",
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
           "textSample": "Smooth professional look",
-          "description": "Calibri is a sans serif OPF font scheme for Latin presentations, using Calibri for both headings and body text."
+          "description": "Calibri is a sans serif OPF font scheme for Latin presentations, using Calibri for both headings and body text.",
+          "heading": "Calibri",
+          "body": "Calibri"
         }
       }
     }

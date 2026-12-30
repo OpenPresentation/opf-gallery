@@ -62,7 +62,9 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "title": "Our Brand Story",
       "subtitle": "March 2026",
       "design": {
-        "title": { "align": "center" }
+        "title": {
+          "align": "center"
+        }
       }
     }
   ],
@@ -77,14 +79,19 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",
@@ -132,14 +139,14 @@ Use this complete OPF document with the [complete authenticated API recipe](/how
       "fontSchemes": {
         "aptos": {
           "name": "Aptos",
-          "major": "Aptos Display",
-          "minor": "Aptos",
           "type": "sans-serif",
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
           "textSample": "Modern clean design",
-          "description": "Aptos is a sans serif OPF font scheme for Latin presentations, using Aptos Display for headings with Aptos for body text."
+          "description": "Aptos is a sans serif OPF font scheme for Latin presentations, using Aptos Display for headings with Aptos for body text.",
+          "heading": "Aptos Display",
+          "body": "Aptos"
         }
       }
     }

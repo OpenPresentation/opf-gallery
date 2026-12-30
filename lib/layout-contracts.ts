@@ -54,7 +54,7 @@ export function layoutExampleSlide(id: string) {
     if (!region) continue;
     const kind = region.accepts.find(type => type !== 'group');
     if (!kind) throw new Error(`Layout ${id}/${name} has no sampleable kind`);
-    for (let n = 0; n < (region.max === 1 ? 1 : 3); n++) body.push({...samplePayload(kind, body.length), region: name});
+    for (let n = 0; n < Math.min(region.max ?? 3, 3); n++) body.push({...samplePayload(kind, body.length), region: name});
   }
   if (body.length > 0) slide.blocks = body;
   return slide;

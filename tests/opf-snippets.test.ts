@@ -24,7 +24,7 @@ describe("OPF snippets", () => {
   it("emits a distinct, self-contained OPF background for every background treatment", () => {
     const slugs = ["solid-color", "subtle-gradient", "geometric-pattern", "photography", "abstract-shapes", "minimal-texture"];
     const docs = slugs.map((slug) => JSON.parse(buildOpfSnippet("backgrounds", slug)) as {
-      design: { background: { type: string; pattern?: { preset: string }; src?: string } };
+      design: { background: { pattern?: { preset: string }; image?: { src: string } } };
       assets?: Record<string, { src: string }>;
     });
     const backgrounds = docs.map((doc) => JSON.stringify(doc.design.background));
@@ -32,11 +32,10 @@ describe("OPF snippets", () => {
     const presets = docs.flatMap((doc) => doc.design.background.pattern?.preset ?? []);
     expect(presets).toEqual(["openDmnd", "wave", "pct5"]);
     for (const doc of docs) {
-      const src = doc.design.background.src;
+      const src = doc.design.background.image?.src;
       if (src?.startsWith("asset:")) expect(doc.assets?.[src.slice("asset:".length)]?.src).toMatch(/^data:image\/png;base64,/);
     }
-    // OPF 0.15: an image background is flat ({ type: "image", src, fit, ... }).
-    expect(docs[slugs.indexOf("photography")].design.background).toEqual({ type: "image", src: "asset:cover", fit: "cover" });
+    expect(docs[slugs.indexOf("photography")].design.background).toEqual({ image: { src: "asset:cover", fit: "cover" } });
   });
 
   it("builds playground deep links containing the slug", () => {

@@ -7,15 +7,13 @@
   "languages": [
     "pa-Guru"
   ],
-  "major": "Noto Sans Gurmukhi",
-  "minor": "Noto Sans Gurmukhi",
+  "heading": "Noto Sans Gurmukhi",
+  "body": "Noto Sans Gurmukhi",
   "textSample": "ਇਹ ਬਹੁਤ ਸੋਹਣਾ ਹੈ",
   "type": "sans-serif",
   "description": "Noto Sans Gurmukhi is a sans serif OPF font scheme for complex script presentations, using Noto Sans Gurmukhi for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/noto-sans-gurmukhi",
-    "heading": "Noto Sans Gurmukhi",
-    "body": "Noto Sans Gurmukhi",
     "style": "Noto Sans Gurmukhi",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

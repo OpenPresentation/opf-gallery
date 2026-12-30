@@ -76,8 +76,7 @@ describe("chart snippet data orientation", () => {
     const snippet = JSON.parse(buildChartOpfSnippet(chart)).slides[0].chart;
     expect(snippet.type).toBe("combo");
     expect(snippet.data.columns).toEqual(["Category", { name: "Revenue", format: "$#,##0.0" }, { name: "Margin", format: "0%" }]);
-    expect(snippet.lineSeries).toEqual(["Margin"]);
-    expect(snippet.secondaryAxis).toEqual(["Margin"]);
+    expect(snippet.series).toEqual([{ name: "Margin", draw: "line", axis: "secondary" }]);
     expect(snippet.data.rows[0]).toEqual(["Q1 2025", 12.4, 0.31]);
   });
 

@@ -7,15 +7,13 @@
   "languages": [
     "ta"
   ],
-  "major": "Latha",
-  "minor": "Latha",
+  "heading": "Latha",
+  "body": "Latha",
   "textSample": "இது லதா எழுத்துருவில் எழுதப்பட்டுள்ளது",
   "type": "sans-serif",
   "description": "Latha is a sans serif OPF font scheme for complex script presentations, using Latha for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/latha",
-    "heading": "Latha",
-    "body": "Latha",
     "style": "Latha",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

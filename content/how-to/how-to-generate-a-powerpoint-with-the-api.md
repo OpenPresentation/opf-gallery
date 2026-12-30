@@ -168,8 +168,8 @@ curl --fail-with-body --show-error --output presentation.pptx \
       "fontSchemes": {
         "aptos": {
           "name": "Aptos",
-          "major": "Aptos Display",
-          "minor": "Aptos",
+          "heading": "Aptos Display",
+          "body": "Aptos",
           "type": "sans-serif",
           "app": "powerpoint",
           "scriptGroup": "latin",
