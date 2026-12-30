@@ -6,7 +6,7 @@ import ThemeDetailPage from "@/src/pages/themes/[slug].astro";
 import { renderAstro } from "./helpers/astro";
 import { getThemeRouteSlug, themeItems } from "@/lib/reference-data";
 
-// Pages should link visitors to public project resources and the gallery collection.
+// Pages should link visitors to public project resources and the starter decks.
 
 const FORBIDDEN = [/storydapp\.com/i, /storyd\.ai/i, /\bSTORYD\b/, /github\.com\/data-advantage\/(?:opf|pptx)-gallery/i];
 
@@ -17,7 +17,7 @@ function expectClean(html: string) {
 describe("no STORYD call to action and no private repo link", () => {
   it("renders the homepage without them", async () => {
     const html = await renderAstro(HomePage);
-    expect(html).toContain("/collection");
+    expect(html).toContain("/decks");
     expectClean(html);
   });
 
@@ -26,7 +26,7 @@ describe("no STORYD call to action and no private repo link", () => {
     expect(slug).toBeTruthy();
     const html = await renderAstro(ThemeDetailPage, { params: { slug: slug! } });
     expect(html).toContain("OPF Config");
-    expect(html).toContain("/collection");
+    expect(html).toContain("/decks");
     expectClean(html);
   });
 

@@ -5,10 +5,7 @@ import { picturePath } from "@/lib/libraries";
 import maps from "@/data/maps/list.json";
 import { SectionHead } from "./section-head";
 
-// /backgrounds counts its ready-made pictures here; the catalog's count is its six style guides.
-const count = (href: string) => href === "/backgrounds"
-  ? `${stockGraphics.filter((item) => item.kind === "background").length} backgrounds`
-  : catalogLinks.find((link) => link.href === href)?.count ?? "";
+const count = (href: string) => catalogLinks.find((link) => link.href === href)?.count ?? "";
 const graphic = (id: string) => mediaPath(stockGraphics.find((item) => item.id === id)!.file);
 const photo = stockPhotos.find((item) => item.id === "reviewing-a-plan") ?? stockPhotos[0];
 const salesRegions = (maps as { id: string; hash: string }[]).find((map) => map.id === "sales-regions")!;

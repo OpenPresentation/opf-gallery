@@ -3,43 +3,50 @@ import { Wordmark } from "@/components/wordmark";
 import { IS_DEFAULT_SITE, SITE_NAME } from "@/lib/gallery-site.mjs";
 import { relatedSites } from "@/lib/site-family";
 
-const browse = [
-  { name: "Collection", href: "/collection" },
+const stock = [
+  { name: "Photos", href: "/photos" },
+  { name: "Icons", href: "/icons" },
+  { name: "Logos", href: "/logos" },
+  { name: "Maps", href: "/maps" },
+  { name: "Flags", href: "/flags" },
+  { name: "Backgrounds", href: "/backgrounds" },
+  { name: "Graphics", href: "/graphics" },
+  { name: "Illustrations", href: "/illustrations" },
+  { name: "Stickers", href: "/stickers" },
+  { name: "Motion graphics", href: "/motion" },
+];
+
+const slides = [
+  { name: "Decks", href: "/decks" },
+  { name: "Infographics", href: "/infographics" },
+  { name: "Layouts", href: "/layouts" },
+  { name: "Charts", href: "/charts" },
+  { name: "Diagrams", href: "/diagrams" },
+  { name: "Shapes", href: "/shapes" },
   { name: "Themes", href: "/themes" },
+  { name: "Kits", href: "/kits" },
   { name: "Color schemes", href: "/colors" },
   { name: "Font schemes", href: "/font-schemes" },
-  { name: "Layouts", href: "/layouts" },
-  { name: "Narratives", href: "/narratives" },
   { name: "Full catalog", href: "/#catalog" },
 ];
 
-const build = [
-  { name: "Team galleries", href: "/docs#company-galleries" },
-  { name: "OPF Editor", href: "/editor" },
-  { name: "OPF specification", href: "/spec" },
-  { name: "CLI & SDKs", href: "https://www.openpresentation.org/agents" },
-  { name: "API reference", href: "/docs/api" },
-  { name: "Open registry", href: "/registry.json" },
-];
-
 const learn = [
-  { name: "How-to articles", href: "/how-to" },
   { name: "How it works", href: "/docs" },
-  { name: "Charts", href: "/charts" },
-  { name: "Diagrams", href: "/diagrams" },
-  { name: "Icons", href: "/icons" },
-  { name: "Shapes", href: "/shapes" },
-  { name: "Photos", href: "/photos" },
-  { name: "Graphics", href: "/graphics" },
-  { name: "Motion graphics", href: "/motion" },
-  { name: "Illustrations", href: "/illustrations" },
-  { name: "Stickers", href: "/stickers" },
-  { name: "Maps", href: "/maps" },
-  { name: "Flags", href: "/flags" },
-  { name: "Logos", href: "/logos" },
+  { name: "How-to articles", href: "/how-to" },
+  { name: "Narratives", href: "/narratives" },
   { name: "Audiences", href: "/audiences" },
   { name: "Tones", href: "/tones" },
   { name: "Purposes", href: "/purposes" },
+];
+
+const build = [
+  { name: "Search for agents", href: "/docs/api#pictures" },
+  { name: "API reference", href: "/docs/api" },
+  { name: "Open registry", href: "/registry.json" },
+  { name: "OPF Editor", href: "/editor" },
+  { name: "OPF specification", href: "/spec" },
+  { name: "CLI & SDKs", href: "https://www.openpresentation.org/agents" },
+  { name: "Team galleries", href: "/docs#company-galleries" },
 ];
 ---
 
@@ -55,21 +62,27 @@ const learn = [
         </p>
       </div>
       <div>
-        <h6>Browse</h6>
+        <h6>Stock</h6>
         <ul>
-          {browse.map((l) => <li><a href={l.href}>{l.name}</a></li>)}
+          {stock.map((l) => <li><a href={l.href}>{l.name}</a></li>)}
         </ul>
       </div>
       <div>
-        <h6>Build</h6>
+        <h6>Slides</h6>
         <ul>
-          {build.map((l) => <li><a href={l.href}>{l.name}</a></li>)}
+          {slides.map((l) => <li><a href={l.href}>{l.name}</a></li>)}
         </ul>
       </div>
       <div>
         <h6>Learn</h6>
         <ul>
           {learn.map((l) => <li><a href={l.href}>{l.name}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <h6>Build</h6>
+        <ul>
+          {build.map((l) => <li><a href={l.href}>{l.name}</a></li>)}
         </ul>
       </div>
       <nav class="family" aria-label="Related sites">

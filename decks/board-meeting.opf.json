@@ -1,0 +1,248 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Board meeting",
+  "narrative": "board-meeting",
+  "design": {
+    "theme": "classic"
+  },
+  "slides": [
+    {
+      "layout": "cover-top",
+      "title": "Board meeting, second quarter",
+      "subtitle": "Corvid Foods · July 18"
+    },
+    {
+      "layout": "agenda",
+      "title": "Agenda",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "Results",
+            "Cash and outlook",
+            "Hiring",
+            "Vote: the Lyon plant"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "dashboard",
+      "title": "The quarter at a glance",
+      "blocks": [
+        {
+          "region": "lead",
+          "metric": {
+            "value": "$26.1M",
+            "label": "Revenue"
+          }
+        },
+        {
+          "region": "lead",
+          "metric": {
+            "value": "17%",
+            "label": "Growth in a year"
+          }
+        },
+        {
+          "region": "lead",
+          "metric": {
+            "value": "14",
+            "label": "Months of cash"
+          }
+        },
+        {
+          "region": "body",
+          "chart": {
+            "type": "line",
+            "data": {
+              "columns": [
+                "Month",
+                {
+                  "name": "Revenue",
+                  "format": "$0.0"
+                }
+              ],
+              "rows": [
+                [
+                  "Jan",
+                  7.6
+                ],
+                [
+                  "Feb",
+                  7.9
+                ],
+                [
+                  "Mar",
+                  8.3
+                ],
+                [
+                  "Apr",
+                  8.4
+                ],
+                [
+                  "May",
+                  8.7
+                ],
+                [
+                  "Jun",
+                  9
+                ]
+              ]
+            },
+            "alt": "Monthly revenue in millions of dollars from January to June: 7.6, 7.9, 8.3, 8.4, 8.7 and 9.0."
+          }
+        },
+        {
+          "region": "body",
+          "table": {
+            "columns": [
+              "Region",
+              {
+                "name": "Revenue",
+                "format": "$0.0"
+              }
+            ],
+            "rows": [
+              [
+                "France",
+                12.4
+              ],
+              [
+                "Spain",
+                8.3
+              ],
+              [
+                "Portugal",
+                5.4
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "chart-under-title",
+      "title": "We are ahead of plan in two of three regions",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "column",
+            "data": {
+              "columns": [
+                "Region",
+                {
+                  "name": "Plan",
+                  "format": "$0.0"
+                },
+                {
+                  "name": "Result",
+                  "format": "$0.0"
+                }
+              ],
+              "rows": [
+                [
+                  "France",
+                  11.8,
+                  12.4
+                ],
+                [
+                  "Spain",
+                  7.6,
+                  8.3
+                ],
+                [
+                  "Portugal",
+                  6,
+                  5.4
+                ]
+              ]
+            },
+            "alt": "Plan and result in millions of dollars: France 11.8 and 12.4, Spain 7.6 and 8.3, Portugal 6.0 and 5.4.",
+            "legend": "bottom",
+            "dataLabels": "all",
+            "highlight": {
+              "series": [
+                "Result"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "In millions of dollars. Portugal lost one large customer in April."
+        }
+      ]
+    },
+    {
+      "layout": "org-chart",
+      "title": "Two leadership roles are open",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Chief executive",
+              "level": 0
+            },
+            {
+              "text": "Finance",
+              "level": 1
+            },
+            {
+              "text": "Operations",
+              "level": 1
+            },
+            {
+              "text": "Sales (open)",
+              "level": 1
+            },
+            {
+              "text": "Quality (open)",
+              "level": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "The Lyon plant: buy or lease?",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Buy",
+              "description": "$6.2M now. Ours after nine years. Uses five months of cash."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Lease",
+              "description": "$74,000 a month. Leaves cash for Portugal. We can leave after four years."
+            }
+          ]
+        },
+        {
+          "region": "aside",
+          "text": "Management recommends the lease."
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "The vote",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Approve a four-year lease in Lyon at $74,000 a month."
+        }
+      ]
+    }
+  ]
+}

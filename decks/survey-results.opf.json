@@ -1,0 +1,213 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Survey results",
+  "narrative": "survey-analysis",
+  "design": {
+    "theme": "minimal"
+  },
+  "slides": [
+    {
+      "layout": "cover-top",
+      "title": "What 1,204 members told us",
+      "subtitle": "Member survey, spring"
+    },
+    {
+      "layout": "statement",
+      "title": "Members love the classes and dislike booking them.",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "That one sentence explains most of the answers."
+        }
+      ]
+    },
+    {
+      "layout": "metrics",
+      "title": "Who answered",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "1,204",
+            "label": "Members",
+            "description": "Of 3,110 asked"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "39%",
+            "label": "Answered",
+            "description": "Last year: 27%"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "4.4",
+            "label": "Average rating",
+            "description": "Out of 5"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "chart-under-title",
+      "title": "Booking is the weak spot",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "bar",
+            "data": {
+              "columns": [
+                "Topic",
+                {
+                  "name": "Rating",
+                  "format": "0.0"
+                }
+              ],
+              "rows": [
+                [
+                  "Teachers",
+                  4.8
+                ],
+                [
+                  "Classes",
+                  4.6
+                ],
+                [
+                  "Rooms",
+                  4.3
+                ],
+                [
+                  "Price",
+                  3.9
+                ],
+                [
+                  "Booking",
+                  2.7
+                ]
+              ]
+            },
+            "alt": "Average rating out of 5: teachers 4.8, classes 4.6, rooms 4.3, price 3.9 and booking 2.7.",
+            "dataLabels": "all",
+            "highlight": {
+              "categories": [
+                "Booking"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Average rating, out of 5."
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "Early classes fill first",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "100pct-stacked-bar",
+            "data": {
+              "columns": [
+                "Class",
+                "Full",
+                "Places left"
+              ],
+              "rows": [
+                [
+                  "7 a.m.",
+                  92,
+                  8
+                ],
+                [
+                  "Noon",
+                  61,
+                  39
+                ],
+                [
+                  "6 p.m.",
+                  88,
+                  12
+                ]
+              ]
+            },
+            "alt": "Share of places taken: 92% at 7 a.m., 61% at noon and 88% at 6 p.m.",
+            "legend": "bottom"
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Noon has room. Members say they did not know."
+        }
+      ]
+    },
+    {
+      "layout": "quote",
+      "title": "In their words",
+      "blocks": [
+        {
+          "region": "body",
+          "quote": {
+            "text": "I would come twice as often if I could book from my phone.",
+            "attribution": "Member since 2019"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "What we will do",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Booking on the phone",
+              "description": "Ready in May.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Noon offer",
+              "description": "Half price until June.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Ask again",
+              "description": "Same questions in October.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Thank you to all 1,204",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Read every answer, without names, at the front desk."
+        }
+      ]
+    }
+  ]
+}

@@ -159,7 +159,8 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "author": "Pablo Stanley",
       "source": "https://www.openpeeps.com",
-      "version": "selection of 2026-12-26"
+      "version": "selection of 2026-12-26",
+      "recolor": "#000"
     },
     {
       "id": "open-doodles",
@@ -170,7 +171,8 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "author": "Pablo Stanley",
       "source": "https://www.opendoodles.com",
-      "version": "selection of 2026-12-26"
+      "version": "selection of 2026-12-26",
+      "recolor": "#ff5678"
     },
     {
       "id": "fluent-emoji",

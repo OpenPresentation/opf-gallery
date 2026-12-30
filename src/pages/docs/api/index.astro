@@ -15,7 +15,7 @@ import {
 } from "@/lib/registry";
 import { GALLERY_CATALOG_SOURCE } from "@/lib/gallery-catalog";
 import { OPF_CATALOG_KINDS } from "@/lib/opf-catalog.mjs";
-import { envelopeExample, registryIndexExample, descriptorFields, CodeBlock } from "@/src/page-parts/docs-api";
+import { envelopeExample, pictureSearchExample, pictureSearchFields, registryIndexExample, descriptorFields, CodeBlock } from "@/src/page-parts/docs-api";
 
 const metadata: PageMetadata = {
   title: `API & Registry Reference | ${site.name}`,
@@ -49,7 +49,30 @@ const registryCategories = getRegistryCategoryConfigs();
             Fetch a <a class="underline" href="/layouts/timeline.json">layout record</a> or a <a class="underline" href="/registry/layouts/timeline.json">working timeline example</a>. Teams can also share a <a class="underline" href="/collection/catalog.json">design catalog</a> and <a class="underline" href="/collection">editable decks</a>.
           </p>
 
-          <section class="mt-12">
+          <section id="pictures" class="mt-12 scroll-mt-24">
+            <h2 class="font-display text-2xl md:text-3xl text-foreground mb-4">Pictures</h2>
+            <p class="text-muted-foreground leading-relaxed mb-4">
+              One address searches every photo, icon, logo, map, flag, background, graphic, illustration, sticker and clip. No key, open to any site.
+            </p>
+            <CodeBlock code={pictureSearchExample} />
+            <div class="my-6 rounded-lg border border-border overflow-x-auto">
+              <table class="w-full text-sm">
+                <thead class="bg-muted/30">
+                  <tr><th class="text-left font-medium text-foreground px-4 py-3">Ask with</th><th class="text-left font-medium text-foreground px-4 py-3">What it does</th></tr>
+                </thead>
+                <tbody>
+                  {pictureSearchFields.map(([field, meaning]) => (
+                    <tr class="border-t border-border"><td class="px-4 py-3 align-top font-mono text-xs text-foreground">{field}</td><td class="px-4 py-3 align-top text-muted-foreground">{meaning}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p class="text-sm text-muted-foreground leading-relaxed">
+              Write the <code class="text-xs">name</code> in a deck: <code class="text-xs">{`"image": "opf-maps:sales-regions"`}</code>. Or use the <code class="text-xs">file</code> anywhere else. A whole library is one list at <code class="text-xs">/libraries/&lt;library&gt;/index.json</code>, and one icon is a file at <a class="underline" href="/icon-sets/lucide/rocket.svg"><code class="text-xs">/icon-sets/lucide/rocket.svg</code></a>.
+            </p>
+          </section>
+
+          <section class="mt-16">
             <h2 class="font-display text-2xl md:text-3xl text-foreground mb-4">
               OPF default catalog
             </h2>

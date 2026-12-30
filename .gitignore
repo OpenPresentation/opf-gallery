@@ -33,6 +33,7 @@ r2-upload/
 # Icon sets (about 2.3 MB of SVG path data) are copied from the installed @openpresentation/gallery at build time
 # (scripts/prepare-icon-sets.mjs, run by predev and prebuild) and checked against the package index's content hash.
 /public/icon-sets/
+/public/decks/
 
 # The picture libraries are written from pinned npm packages, data/illustrations/ and scripts/library-maps.mjs at build time
 # (scripts/prepare-libraries.mjs, run by predev and prebuild).

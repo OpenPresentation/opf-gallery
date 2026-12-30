@@ -1,0 +1,302 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Startup pitch",
+  "narrative": "early-startup-pitch",
+  "design": {
+    "theme": "signal"
+  },
+  "slides": [
+    {
+      "layout": "cover-split",
+      "title": "Fresh food, half the waste",
+      "subtitle": "Larder · Seed round",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "unsplash:coffee-meeting",
+            "alt": "Two people talk across a wooden table with a notebook, a tablet and coffee."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "hero",
+      "title": "Small grocers throw away one crate in nine",
+      "blocks": [
+        {
+          "region": "lead",
+          "metric": {
+            "value": "11%",
+            "label": "of fresh stock is never sold"
+          }
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Orders are placed by hand",
+              "icon": "lucide:clipboard-list"
+            },
+            {
+              "text": "Demand moves with the weather",
+              "icon": "lucide:cloud-sun"
+            },
+            {
+              "text": "Margins are too thin to absorb it",
+              "icon": "lucide:trending-down"
+            }
+          ]
+        },
+        {
+          "region": "media",
+          "image": {
+            "src": "us-government:cherries",
+            "alt": "Dark red cherries with green stems, filling the frame."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "Larder orders for them, every night",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Read",
+              "description": "The till sends the day's sales at closing time.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Predict",
+              "description": "Weather, holidays and history set tomorrow's demand.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Order",
+              "description": "The supplier gets the order before 5 a.m.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "Waste fell by half in four months",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "line",
+            "data": {
+              "columns": [
+                "Month",
+                {
+                  "name": "Stock thrown away",
+                  "format": "0.0%"
+                }
+              ],
+              "rows": [
+                [
+                  "Jan",
+                  0.11
+                ],
+                [
+                  "Feb",
+                  0.09
+                ],
+                [
+                  "Mar",
+                  0.07
+                ],
+                [
+                  "Apr",
+                  0.055
+                ]
+              ]
+            },
+            "alt": "Share of fresh stock thrown away in 42 pilot shops: 11% in January, 9% in February, 7% in March and 5.5% in April.",
+            "dataLabels": "all"
+          }
+        },
+        {
+          "region": "aside",
+          "text": "42 pilot shops, January to April. No shop has left."
+        }
+      ]
+    },
+    {
+      "layout": "metrics",
+      "title": "Shops stay and pay",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "42",
+            "label": "Paying shops",
+            "description": "From 6 a year ago"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "$310",
+            "label": "Monthly price per shop",
+            "description": "Paid back by week three"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "0",
+            "label": "Shops lost",
+            "description": "Since the first pilot"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "funnel",
+      "title": "A large market, reached one town at a time",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "190,000 independent grocers",
+            "61,000 with a digital till",
+            "9,000 in our first three states",
+            "1,200 shops"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "Why now, and why us",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "What changed",
+              "description": "Two of three small grocers now have a till that shares its data."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "What we have",
+              "description": "Four months of orders from 42 shops, and the suppliers already connected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "team",
+      "title": "Built by people who stocked shelves",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Nadia Osei",
+              "description": "Chief executive\nRan her family's three shops."
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Marco Lindt",
+              "description": "Technology\nBuilt forecasting for a wholesaler."
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "June Park",
+              "description": "Suppliers\nTwelve years in fresh produce."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "chart-under-title",
+      "title": "We are raising $2.4 million for 18 months",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "bar",
+            "data": {
+              "columns": [
+                "Use",
+                {
+                  "name": "Amount",
+                  "format": "$#,##0"
+                }
+              ],
+              "rows": [
+                [
+                  "Engineering",
+                  1100000
+                ],
+                [
+                  "Sales in three states",
+                  800000
+                ],
+                [
+                  "Supplier links",
+                  350000
+                ],
+                [
+                  "Reserve",
+                  150000
+                ]
+              ]
+            },
+            "alt": "Use of the $2.4 million: $1.1 million for engineering, $800,000 for sales, $350,000 for supplier links and $150,000 in reserve.",
+            "dataLabels": "all"
+          }
+        },
+        {
+          "region": "aside",
+          "text": "It takes us from 42 shops to 1,200."
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Let's cut the waste together",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Nadia Osei\nnadia@larder.example"
+        }
+      ]
+    }
+  ]
+}

@@ -17,6 +17,7 @@ import {
   narrativeItems,
   SITE_URL,
 } from "@/lib/reference-data";
+import { starterDeckFor } from "@/lib/starter-decks";
 import { buildOpfSnippet } from "@/lib/opf-snippets";
 import { buildOgImageMetadata } from "@/lib/og";
 
@@ -48,6 +49,7 @@ return {
 const { slug } = Astro.params as { slug: string };
 const narrative = getNarrativeBySlug(slug);
 if (!narrative) return new Response(null, { status: 404 });
+const deck = starterDeckFor(narrative.id);
 const exampleDeckTypes = narrative.exampleDeckTypes ?? [];
 const durationLabel = `${narrative.duration.min}-${narrative.duration.max} minutes`;
 const relatedLayouts = (narrative.recommendedLayouts ?? []).flatMap((layoutSlug) => {
@@ -128,6 +130,16 @@ const jsonLd = JSON.stringify({
               <h1 class="font-display text-4xl md:text-5xl text-foreground">{narrative.name}</h1>
               <p class="text-lg text-muted-foreground leading-relaxed">{narrative.description}</p>
             </header>
+
+            {deck && (
+              <a href={`/decks/${deck.id}`} data-starter-deck={deck.id} class="group grid gap-5 rounded-lg border border-border bg-card p-5 hover:border-accent/50 sm:grid-cols-[260px_minmax(0,1fr)] sm:items-center">
+                <img src={deck.slides[0]} alt="" width="1280" height="720" loading="lazy" class="w-full rounded border border-border" />
+                <span>
+                  <span class="block font-medium text-foreground group-hover:text-accent">Start from a finished deck: {deck.name}</span>
+                  <span class="mt-1 block text-sm leading-relaxed text-muted-foreground">{deck.slides.length} slides in this order. {deck.summary}</span>
+                </span>
+              </a>
+            )}
 
             <section>
               <h2 class="font-display text-2xl text-foreground mb-4">Beat Diagram</h2>

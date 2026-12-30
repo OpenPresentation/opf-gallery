@@ -23,7 +23,7 @@ async function fontRole(page: Page, node: Locator, selected: string, stack: stri
   }
 }
 
-test("homepage commands, six real font specimens and Minimal surfaces agree with current records", async ({ page }, info) => {
+test("homepage commands, six real font specimens and Night surfaces agree with current records", async ({ page }, info) => {
   const externalFonts: string[] = [];
   page.on("request", request => {
     if (request.resourceType() === "font" && new URL(request.url()).origin !== new URL(info.project.use.baseURL as string).origin) externalFonts.push(request.url());
@@ -37,16 +37,16 @@ test("homepage commands, six real font specimens and Minimal surfaces agree with
     await fontRole(page, card.locator('[data-font-role="heading"]'), scheme.heading, scheme.headingStack, scheme.headingWeight);
     await fontRole(page, card.locator('[data-font-role="body"]'), scheme.body, scheme.bodyStack, scheme.bodyWeight);
   }
-  const theme = themes.items.find(item => item.id === "minimal")!;
+  const theme = themes.items.find(item => item.id === "night")!;
   const colorsForTheme = colors.items.find(item => item.id === theme.colorScheme)!;
   const palette = { background: colorsForTheme[theme.background as keyof typeof colorsForTheme], text: colorsForTheme.light1 };
-  const surfaces = await page.locator(".s-minimal").evaluateAll(nodes => nodes.map(node => ({ background: getComputedStyle(node).backgroundColor, text: getComputedStyle(node).color })));
+  const surfaces = await page.locator(".s-night").evaluateAll(nodes => nodes.map(node => ({ background: getComputedStyle(node).backgroundColor, text: getComputedStyle(node).color })));
   expect(surfaces).toHaveLength(3);
   const rgb = (hex: string) => `rgb(${hex.slice(1).match(/../g)!.map(value => parseInt(value, 16)).join(", ")})`;
   for (const surface of surfaces) expect(surface).toEqual({ background: rgb(String(palette.background)), text: rgb(palette.text) });
-  await expect(page.locator("#themes")).toContainText("Background: dark2");
+  await expect(page.locator("#themes")).toContainText("Background: dark1");
   await page.locator("#type").screenshot({ path: info.outputPath("font-specimens-desktop.png") });
-  await page.locator("#themes .theme-row").filter({ has: page.locator(".s-minimal") }).screenshot({ path: info.outputPath("minimal-desktop.png") });
+  await page.locator("#themes .theme-row").filter({ has: page.locator(".s-night") }).screenshot({ path: info.outputPath("night-desktop.png") });
   await page.setViewportSize({ width: 390, height: 844 });
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.locator("#type").screenshot({ path: info.outputPath("font-specimens-mobile.png") });

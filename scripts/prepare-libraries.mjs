@@ -128,6 +128,16 @@ function illustrations(library) {
   });
 }
 
+/** "one" when the drawing uses one color (shades of it by opacity count as one), else "many". */
+function colorsOf(svg) {
+  if (/<(linear|radial)Gradient|<image/i.test(svg)) return "many";
+  const found = new Set([...svg.matchAll(/(?:fill|stroke|stop-color)\s*[=:]\s*["']?\s*(#[0-9a-f]{3,8}|[a-z]+)/gi)].map(([, color]) => color.toLowerCase()).filter((color) => !["none", "inherit", "transparent", "url"].includes(color)).map((color) => (/^#[0-9a-f]{3}$/.test(color) ? `#${[...color.slice(1)].map((digit) => digit + digit).join("")}` : color === "black" || color === "currentcolor" ? "#000000" : color === "white" ? "#ffffff" : color)));
+  return found.size > 1 ? "many" : "one";
+}
+// Pictures that joined a library after it opened, by the day they did (scripts/record-new-pictures.mjs).
+const added = JSON.parse(fs.readFileSync(path.join(root, "data", "added-pictures.json"), "utf8"));
+const addedOn = (library) => new Map(Object.entries(added[library] ?? {}).flatMap(([day, ids]) => ids.map((id) => [id, day])));
+
 fs.rmSync(out, { recursive: true, force: true });
 const write = process.argv.includes("--counts");
 let total = 0;
@@ -148,8 +158,10 @@ for (const library of data.libraries) {
     if (/<script|<foreignObject|\son\w+=|href="(?!#|data:image\/)/i.test(svg)) throw new Error(`${library.id}/${id}: the drawing holds a script or a link`);
     fs.writeFileSync(path.join(dir, `${id}.svg`), svg);
   }
+  for (const item of items) if (item.svg) item.colors = colorsOf(item.svg);
   const sorted = library.id === "opf-maps" ? items : items.sort((a, b) => a.name.localeCompare(b.name, "en"));
-  const list = sorted.map(({ svg, file, ...item }) => ({ ...item, bytes: item.bytes ?? (file ? fs.statSync(file).size : Buffer.byteLength(svg)) }));
+  const days = addedOn(library.id);
+  const list = sorted.map(({ svg, file, ...item }) => ({ ...item, ...(days.has(item.id) ? { added: days.get(item.id) } : {}), bytes: item.bytes ?? (file ? fs.statSync(file).size : Buffer.byteLength(svg)) }));
   // The other versions of a picture (a map as another country sees it) are not pictures of their own.
   const own = list.filter((item) => !item.of).length;
   if (write) {

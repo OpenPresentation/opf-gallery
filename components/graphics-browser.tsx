@@ -1,6 +1,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { Download, Search } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
+import { OpenInEditor, PictureFacts } from "@/components/picture-actions";
 import { useEarlyInput } from "@/components/use-early-input";
 import { artworkCredit, CREDIT_ASK } from "@/lib/stock-credit.mjs";
 import { artworkOn, colorArtwork, GROUNDS, isDarkGround, themeDrawing } from "@/lib/artwork-colors.mjs";
@@ -139,11 +140,15 @@ export function GraphicDetail({ graphic, schemes, initialScheme, snippet }: { gr
           <SchemePicker schemes={schemes} value={schemeId} onChange={setSchemeId} />
           <GroundPicker scheme={scheme} value={ground} onChange={setGround} />
         </div>
-        <a href={svgSource(svg)} download={`${graphic.id}-${schemeId}-${ground}.svg`} data-graphic-download
-          className="inline-flex min-h-11 items-center gap-2 rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background hover:bg-foreground/90">
-          <Download className="h-4 w-4" aria-hidden="true" /> Download SVG ({fileSize(svg.length)})
-        </a>
+        <div className="flex flex-wrap items-center gap-3">
+          <OpenInEditor deck={() => deck(themeDrawing(graphic))} />
+          <a href={svgSource(svg)} download={`${graphic.id}-${schemeId}-${ground}.svg`} data-graphic-download
+            className="inline-flex min-h-11 items-center gap-2 rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background hover:bg-foreground/90">
+            <Download className="h-4 w-4" aria-hidden="true" /> Download SVG ({fileSize(svg.length)})
+          </a>
+        </div>
       </div>
+      <PictureFacts name={`${graphic.kind === "background" ? "opf-backgrounds" : "opf-graphics"}:${graphic.id}`} gallery={graphic.kind === "background" ? "backgrounds" : "graphics"} license="CC0-1.0" licenseUrl="https://creativecommons.org/publicdomain/zero/1.0/" format="svg" />
       <div className="mb-8 flex flex-wrap items-center gap-3 text-sm text-muted-foreground" data-graphic-credit>
         <span>{CREDIT_ASK}</span>
         <CopySnippetButton snippet={artworkCredit(graphic)} dimension="credit" slug={graphic.id} label="Copy credit" text="Copy credit" />

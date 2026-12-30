@@ -1,0 +1,182 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Conference talk",
+  "narrative": "conference-talk",
+  "design": {
+    "theme": "keynote"
+  },
+  "slides": [
+    {
+      "layout": "cover-middle",
+      "title": "Maps that lie politely",
+      "subtitle": "Ada Lindqvist · Data in Public",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "us-government:coast-from-orbit",
+            "alt": "Swirling cloud bands over a desert coast seen from orbit."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "Every map leaves something out. Good ones tell you what."
+    },
+    {
+      "layout": "numbers",
+      "title": "One country, three maps",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "1",
+            "label": "Set of numbers"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "3",
+            "label": "Color scales"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "3",
+            "label": "Different stories"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "Same data, different scale",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Equal steps",
+              "description": "One big state is dark. The rest looks fine."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Equal groups",
+              "description": "A quarter of the map is dark. It looks like a crisis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "Three questions before you publish",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Per what?",
+              "description": "Count per person, not per area.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Compared to what?",
+              "description": "Put the average on the scale.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "What is missing?",
+              "description": "Say it under the map.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "Readers do notice",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "column",
+            "data": {
+              "columns": [
+                "Version",
+                {
+                  "name": "Right answer",
+                  "format": "0%"
+                }
+              ],
+              "rows": [
+                [
+                  "No note",
+                  0.41
+                ],
+                [
+                  "With a note",
+                  0.73
+                ]
+              ]
+            },
+            "alt": "Share of readers who answered correctly: 41% without a note and 73% with one.",
+            "dataLabels": "all",
+            "highlight": {
+              "categories": [
+                "With a note"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "412 readers, one question about the same map."
+        }
+      ]
+    },
+    {
+      "layout": "quote",
+      "title": "If you remember one thing",
+      "blocks": [
+        {
+          "region": "body",
+          "quote": {
+            "text": "The note under the map is part of the map."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Thank you",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Slides and data\nmaps.example/talk"
+        }
+      ]
+    }
+  ]
+}

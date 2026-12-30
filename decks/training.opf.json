@@ -1,0 +1,202 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Training session",
+  "narrative": "educate",
+  "design": {
+    "theme": "gazette"
+  },
+  "slides": [
+    {
+      "layout": "cover-middle",
+      "title": "How to run a meeting people like",
+      "subtitle": "A one-hour workshop",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "unsplash:long-meeting-table",
+            "alt": "A long white meeting table with black chairs in front of large windows."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "agenda",
+      "title": "The next hour",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "Why meetings go wrong",
+            "Four habits that fix them",
+            "Practice in pairs",
+            "Your plan for next week"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "numbers",
+      "title": "What a bad meeting costs",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "8",
+            "label": "People in the room"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "1 h",
+            "label": "Long, with no agenda"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "0",
+            "label": "Decisions made"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "The four habits",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Ask",
+              "description": "Write the question the meeting must answer.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Invite",
+              "description": "Only the people who can answer it.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Decide",
+              "description": "Say the decision out loud.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Send",
+              "description": "Two lines, the same day.",
+              "start": 4
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "The same invitation, twice",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Before",
+              "description": "“Marketing sync”, 60 minutes, 12 people."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "After",
+              "description": "“Which of the two covers do we print?”, 20 minutes, 4 people."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "matrix",
+      "title": "Does this need a meeting?",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "Urgent, needs talk: meet today",
+            "Not urgent, needs talk: next weekly",
+            "Urgent, no talk: call one person",
+            "Not urgent, no talk: write it down"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "list-beside",
+      "title": "Practice in pairs",
+      "subtitle": "Ten minutes.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Pick a real meeting",
+              "description": "One from next week."
+            },
+            {
+              "text": "Write its question",
+              "description": "One sentence, with a question mark."
+            },
+            {
+              "text": "Cut the list",
+              "description": "Who is not needed for the answer?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "quote",
+      "title": "Worth remembering",
+      "blocks": [
+        {
+          "region": "body",
+          "quote": {
+            "text": "If you can't write the question, you don't need the meeting yet.",
+            "attribution": "This workshop"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Try it on Monday",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Change one meeting next week, then tell your partner how it went."
+        }
+      ]
+    }
+  ]
+}

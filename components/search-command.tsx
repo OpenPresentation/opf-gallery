@@ -1,8 +1,9 @@
 import { OPEN_SEARCH_EVENT } from "@/lib/open-search";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { track } from "@/lib/analytics";
-import { Search, X } from "lucide-react";
+import { Play, Search, X } from "lucide-react";
 import type { SearchRecord } from "@/lib/search-index";
+import type { FoundPicture } from "@/lib/picture-search";
 
 const RESULT_LIMIT = 20;
 
@@ -45,16 +46,58 @@ function scoreRecord(record: SearchRecord, terms: string[]): number {
   return total;
 }
 
-function searchRecords(records: SearchRecord[], query: string): SearchRecord[] {
+interface Result extends SearchRecord { score: number; picture?: FoundPicture }
+
+const galleryNames: Record<string, string> = { motion: "Motion graphics" };
+const galleryName = (gallery: string) => galleryNames[gallery] ?? gallery.charAt(0).toUpperCase() + gallery.slice(1);
+/** The page of the gallery itself, on this host: a copy of the site stays on its own address. */
+const localPath = (page: string) => new URL(page).pathname;
+
+/** Designs, pages and articles from the index in the browser, and pictures from the Worker, best match first. */
+function mergeResults(records: SearchRecord[], pictures: FoundPicture[], query: string): Result[] {
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
   if (terms.length === 0) return [];
 
-  return records
-    .map((record) => ({ record, score: scoreRecord(record, terms) }))
-    .filter((entry) => entry.score > 0)
-    .sort((a, b) => b.score - a.score || a.record.title.localeCompare(b.record.title))
-    .slice(0, RESULT_LIMIT)
-    .map((entry) => entry.record);
+  const shown = new Set(pictures.map((picture) => localPath(picture.page)));
+  const designs = records.filter((record) => !shown.has(record.href)).map((record): Result => {
+    const score = scoreRecord(record, terms) / terms.length;
+    return { ...record, score: record.title.toLowerCase() === terms.join(" ") ? score + 30 : score };
+  }).filter((result) => result.score > 0);
+  const found = pictures.map((picture): Result => ({
+    title: picture.title, href: localPath(picture.page), group: galleryName(picture.gallery), keywords: "", score: picture.score, picture,
+    description: `${picture.library} · ${picture.use}`,
+  }));
+
+  return [...designs, ...found]
+    .sort((a, b) => b.score - a.score || Number(!!a.picture) - Number(!!b.picture) || a.title.length - b.title.length)
+    .slice(0, RESULT_LIMIT);
+}
+
+/** The pictures for what is typed. An older answer never replaces a newer one, and a failed one leaves the designs. */
+function usePictures(query: string) {
+  const [answer, setAnswer] = useState<{ query: string; pictures: FoundPicture[] }>({ query: "", pictures: [] });
+  const words = query.trim();
+  useEffect(() => {
+    if (words.length < 2) return;
+    const request = new AbortController();
+    const timer = setTimeout(() => {
+      fetch(`/api/pictures?limit=14&per_gallery=4&q=${encodeURIComponent(words)}`, { signal: request.signal })
+        .then((response) => (response.ok ? (response.json() as Promise<{ pictures: FoundPicture[] }>) : { pictures: [] }))
+        .then(({ pictures }) => setAnswer({ query: words, pictures }))
+        .catch(() => { if (!request.signal.aborted) setAnswer({ query: words, pictures: [] }); });
+    }, 120);
+    return () => { clearTimeout(timer); request.abort(); };
+  }, [words]);
+  const waiting = words.length >= 2 && answer.query !== words;
+  // While the next letters are typed, the last pictures stay only if they still answer the start of the words.
+  return { pictures: words.length >= 2 && (!waiting || words.startsWith(answer.query)) && answer.query ? answer.pictures : [], waiting };
+}
+
+function ResultPicture({ picture }: { picture: FoundPicture }) {
+  if (picture.format === "mp4") return <Play className="h-4 w-4 text-muted-foreground" aria-hidden="true" />;
+  // The answer names the published site; a preview or a copy of the gallery shows its own files.
+  const { origin } = new URL(picture.page);
+  return <img src={picture.file.startsWith(`${origin}/`) ? picture.file.slice(origin.length) : picture.file} alt="" loading="lazy" decoding="async" className="max-h-full max-w-full object-contain" />;
 }
 
 export function SearchCommand({ mobile = false }: { mobile?: boolean }) {
@@ -69,9 +112,10 @@ export function SearchCommand({ mobile = false }: { mobile?: boolean }) {
   const listRef = useRef<HTMLUListElement>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
 
+  const { pictures, waiting } = usePictures(open ? query : "");
   const results = useMemo(
-    () => (records ? searchRecords(records, query) : []),
-    [records, query]
+    () => mergeResults(records ?? [], pictures, query),
+    [records, pictures, query]
   );
 
   const openPalette = useCallback(() => {
@@ -135,7 +179,7 @@ export function SearchCommand({ mobile = false }: { mobile?: boolean }) {
   }, [open]);
 
   const selectResult = useCallback(
-    (record: SearchRecord) => {
+    (record: Result) => {
       track("search_select", {
         query,
         href: record.href,
@@ -182,7 +226,7 @@ export function SearchCommand({ mobile = false }: { mobile?: boolean }) {
           className="flex w-full items-center gap-2 py-2 text-sm text-[var(--ink-600)] hover:text-[var(--ink-900)] transition-colors"
         >
           <Search className="h-4 w-4" aria-hidden="true" />
-          Search the catalog…
+          Search everything…
         </button>
       ) : (
         <button
@@ -193,7 +237,7 @@ export function SearchCommand({ mobile = false }: { mobile?: boolean }) {
           data-shortcut-ready={shortcutReady ? "true" : undefined}
         >
           <Search aria-hidden="true" />
-          <span>Search the catalog…</span>
+          <span>Search everything…</span>
           <span className="kbd" aria-hidden="true">
             ⌘K
           </span>
@@ -227,7 +271,7 @@ export function SearchCommand({ mobile = false }: { mobile?: boolean }) {
                   value={query}
                   onChange={(event) => setQuery(event.target.value)}
                   onKeyDown={onInputKeyDown}
-                  placeholder="Search layouts, color schemes, charts, articles…"
+                  placeholder="Try sales regions, rocket or timeline"
                   aria-label="Search query"
                   role="combobox"
                   aria-expanded={results.length > 0}
@@ -248,15 +292,15 @@ export function SearchCommand({ mobile = false }: { mobile?: boolean }) {
               </div>
 
               <div className="max-h-[50vh] overflow-y-auto">
-                {loadFailed ? (
+                {loadFailed && results.length === 0 ? (
                   <p className="px-4 py-8 text-center text-sm text-muted-foreground">
                     Search is unavailable right now. Try again in a moment.
                   </p>
                 ) : query.trim() === "" ? (
                   <p className="px-4 py-8 text-center text-sm text-muted-foreground">
-                    Search every gallery dimension and how-to article by name, tag, or description.
+                    Search every layout, theme, picture, icon, map, logo and article.
                   </p>
-                ) : !records ? (
+                ) : results.length === 0 && (!records || waiting) ? (
                   <p className="px-4 py-8 text-center text-sm text-muted-foreground">Loading…</p>
                 ) : results.length === 0 ? (
                   <p className="px-4 py-8 text-center text-sm text-muted-foreground">
@@ -276,10 +320,15 @@ export function SearchCommand({ mobile = false }: { mobile?: boolean }) {
                           type="button"
                           onClick={() => selectResult(record)}
                           onMouseEnter={() => setActiveIndex(index)}
-                          className={`flex w-full items-baseline gap-3 px-4 py-2.5 text-left ${
+                          className={`flex w-full items-center gap-3 px-4 py-2 text-left ${
                             index === activeIndex ? "bg-muted/40" : ""
                           }`}
                         >
+                          {record.picture ? (
+                            <span className="flex h-10 w-14 shrink-0 items-center justify-center rounded border border-border bg-white p-1">
+                              <ResultPicture picture={record.picture} />
+                            </span>
+                          ) : null}
                           <span className="min-w-0 flex-1">
                             <span className="block truncate text-sm text-foreground">
                               {record.title}

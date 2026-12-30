@@ -1,0 +1,227 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Company profile",
+  "narrative": "company-intro",
+  "design": {
+    "theme": "atelier"
+  },
+  "slides": [
+    {
+      "layout": "cover-split",
+      "title": "Furniture made to be repaired",
+      "subtitle": "Marlow & Finch",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:timber-frame-aerial",
+            "alt": "An aerial view of a timber building frame going up beside a plowed field."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "A chair should outlive the person who bought it.",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "That is why we design every joint so it can be opened again."
+        }
+      ]
+    },
+    {
+      "layout": "numbers",
+      "title": "Marlow & Finch in three numbers",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "1987",
+            "label": "First workshop",
+            "description": "Two benches and a borrowed lathe"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "64",
+            "label": "People",
+            "description": "In Leeds and Aarhus"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "41,000",
+            "label": "Pieces still in use",
+            "description": "And repaired by us"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "timeline",
+      "title": "How we got here",
+      "blocks": [
+        {
+          "region": "body",
+          "timeline": {
+            "events": [
+              {
+                "when": "1987",
+                "what": "First workshop"
+              },
+              {
+                "when": "2004",
+                "what": "Repair for life"
+              },
+              {
+                "when": "2016",
+                "what": "Aarhus opens"
+              },
+              {
+                "when": "2025",
+                "what": "All timber local"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "pillars",
+      "title": "What we make",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Seating",
+              "description": "Chairs and benches for homes, schools and libraries.",
+              "icon": "lucide:armchair"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Tables",
+              "description": "From two places to forty.",
+              "icon": "lucide:table-2"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Repair",
+              "description": "Any piece of ours, any age.",
+              "icon": "lucide:hammer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "image-beside",
+      "title": "Every board is within a day's drive",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:forest-road-dusk",
+            "alt": "An empty road curving into dark trees at dusk."
+          }
+        },
+        {
+          "region": "body",
+          "text": "We buy oak, ash and beech from eleven forests we visit each spring. Each piece carries the name of its forest."
+        }
+      ]
+    },
+    {
+      "layout": "quote",
+      "title": "From a customer",
+      "blocks": [
+        {
+          "region": "body",
+          "quote": {
+            "text": "The library bought sixty chairs in 1994. We still have all sixty.",
+            "attribution": "Helen Marsh",
+            "source": "Head librarian, Otley"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "chart-under-title",
+      "title": "More of our work is repair every year",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "stacked-column",
+            "data": {
+              "columns": [
+                "Year",
+                {
+                  "name": "New pieces",
+                  "format": "#,##0"
+                },
+                {
+                  "name": "Repairs",
+                  "format": "#,##0"
+                }
+              ],
+              "rows": [
+                [
+                  "2021",
+                  2900,
+                  600
+                ],
+                [
+                  "2022",
+                  2850,
+                  900
+                ],
+                [
+                  "2023",
+                  2950,
+                  1300
+                ],
+                [
+                  "2024",
+                  3000,
+                  1750
+                ],
+                [
+                  "2025",
+                  3050,
+                  2300
+                ]
+              ]
+            },
+            "alt": "New pieces stay near 3,000 a year from 2021 to 2025 while repairs grow from 600 to 2,300."
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Pieces per year."
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Come and see the workshop",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Open every Thursday, Leeds and Aarhus\nhello@marlowfinch.example"
+        }
+      ]
+    }
+  ]
+}

@@ -12,6 +12,10 @@ import {
   getRegistryCategoryForSourceSlug,
   getRegistryIndexUrl,
 } from "@/lib/registry";
+import { readFileSync } from "node:fs";
+import { pictureRights, rightsLabels } from "@/lib/picture-rights";
+import type { SearchLibrary } from "@/lib/picture-search";
+import { starterDecks } from "@/lib/starter-decks";
 import { iconSets } from "@/lib/icon-sets";
 import { OPF_CORE_VERSION } from "@/lib/opf-core-version";
 import { shapeItems } from "@/lib/shapes";
@@ -79,9 +83,46 @@ function linesForFontReplacements() {
   ];
 }
 
+/** One line per picture library, with the name of a picture that is in it. */
+function pictureLibraryRows() {
+  const text = readFileSync("public/libraries/search.txt", "utf8");
+  const end = text.indexOf("\n");
+  const libraries = JSON.parse(text.slice(0, end)) as Record<string, SearchLibrary>;
+  const counts = new Map<string, number>(), examples = new Map<string, string>(Object.entries({ "opf-maps": "sales-regions", lucide: "rocket", "opf-backgrounds": "wave-lines" }));
+  for (const line of text.slice(end + 1).split("\n")) {
+    const [library, id] = line.split("\t", 2);
+    if (!id) continue;
+    counts.set(library!, (counts.get(library!) ?? 0) + 1);
+    if (!examples.has(library!)) examples.set(library!, id);
+  }
+  return Object.entries(libraries).map(([id, about]) =>
+    `| ${about.gallery} | ${about.name} (\`${id}\`) | ${counts.get(id)} | ${about.license}, ${rightsLabels[pictureRights(about)].toLowerCase()} | ${about.format === "mp4" ? "use its file address" : `\`${id}:${examples.get(id)}\``} |`);
+}
+
 export function GET() {
   const content = [
     `# ${site.name}`,
+    "",
+    "The source code of great slides: open pictures, decks, layouts, themes and outlines for AI agents, people and code. Free, no account.",
+    "",
+    "## Pictures: search every library at once",
+    "",
+    `- Search: \`GET ${SITE_URL}/api/pictures?q=sales+regions\` finds photos, icons, logos, maps, flags, backgrounds, graphics, illustrations, stickers and clips. Optional: \`library\`, \`gallery\`, \`shape\` (wide, tall, square), \`colors\` (one, many), \`license\`, \`limit\` (up to 100), \`offset\`, \`per_gallery\`.`,
+    "- Each result has `name` (write it in a deck), `file` (the picture itself), `page`, `license`, `use` (Free, also for client work; Keep the notice; Trademark of its owner) and `credit` where the license or the library asks for one.",
+    "- A deck names a picture: `{ \"image\": \"opf-maps:sales-regions\" }`, and an icon: `{ \"text\": \"Launch\", \"icon\": \"lucide:rocket\" }`.",
+    "- One library as a list: `/libraries/<library>/index.json`. One icon as a file: `/icon-sets/<set>/<icon>.svg`.",
+    "",
+    "| Gallery | Library | Pictures | License | Example |",
+    "| --- | --- | --- | --- | --- |",
+    ...pictureLibraryRows(),
+    "",
+    "## Starter decks and infographics",
+    "",
+    `- [Decks](${SITE_URL}/decks): finished decks by occasion, each as OPF JSON and an editable PowerPoint file.`,
+    ...starterDecks.map((deck) => `  - [${deck.name}](${SITE_URL}/decks/${deck.id}): ${deck.summary} [OPF](${SITE_URL}${deck.files.opf}) [PPTX](${SITE_URL}${deck.files.pptx})`),
+    `- [Kits](${SITE_URL}/kits): a theme, a background, graphics and icons that match, each with a PowerPoint template (.potx).`,
+    `- Every layout as an editable PowerPoint file: \`/decks/layouts/<layout>/<layout>.pptx\`.`,
+    `- [Infographics](${SITE_URL}/infographics): timelines, processes, funnels, org charts and comparisons, grouped by job.`,
     "",
     "## OPF specification and editor",
     "- /spec — Search every presentation and catalog property definition.",
@@ -181,7 +222,7 @@ export function GET() {
     `- Catalog API version: 1.0`,
     "- OPF document schema: https://openpresentation.org/schema/opf/v1",
     "- Stable slugs are part of the OPF ecosystem contract; do not rename a slug without migration approval.",
-    "- The gallery is a reference catalog with a free visual editor, not a template store.",
+    "- The gallery is a free, open library of pictures, decks and designs for slides, with a visual editor.",
     "",
   ].join("\n");
 

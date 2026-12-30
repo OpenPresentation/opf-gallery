@@ -10,10 +10,11 @@ test("a flag is found, opened, downloaded and copied into a deck", async ({ page
   await expect(page.locator("[data-library-count]")).toHaveText(/^3 flags/);
   await page.locator("[data-library-filter]").selectOption("circle-flags");
   await page.locator('[data-picture="circle-flags/ca"]').click();
-  await expect(page).toHaveURL(/\/flags#circle-flags\/ca$/);
-  const dialog = page.locator("[data-picture-dialog]");
-  await expect(dialog.getByRole("heading")).toHaveText("Canada");
-  await expect.poll(() => dialog.locator("img").evaluate((node: HTMLImageElement) => node.naturalWidth)).toBeGreaterThan(0);
+  await expect(page).toHaveURL(/\/flags\/circle-flags\/ca$/);
+  const dialog = page.locator("main");
+  await expect(page.locator("[data-picture-page=ready]")).toBeVisible();
+  await expect(dialog.getByRole("heading", { level: 1 })).toHaveText("Canada");
+  await expect.poll(() => dialog.locator("[data-picture-image]").evaluate((node: HTMLImageElement) => node.naturalWidth)).toBeGreaterThan(0);
   const download = page.waitForEvent("download");
   await dialog.locator("[data-picture-download]").click();
   expect((await download).suggestedFilename()).toBe("ca.svg");
@@ -22,17 +23,20 @@ test("a flag is found, opened, downloaded and copied into a deck", async ({ page
   expect(validate(deck).valid).toBe(true);
   expect(deck.slides[0].title).toBe("Canada");
   expect(deck.slides[0].blocks[0].image.src).toMatch(/\/libraries\/circle-flags\/ca\.svg$/);
-  await page.keyboard.press("Escape");
-  await expect(dialog).toHaveCount(0);
-  await expect(page).toHaveURL(/\/flags$/);
+  await dialog.getByRole("button", { name: "Copy the name circle-flags:ca" }).click();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("circle-flags:ca");
+  await expect(dialog.locator("[data-rights]")).toHaveAttribute("data-rights", "notice");
+  await page.goBack();
+  await expect(page.locator("[data-library-search]")).toBeVisible();
 });
 
 test("a map takes the picked color in its download", async ({ page }) => {
   await page.goto("/maps/opf-maps#opf-maps/us-states");
-  const dialog = page.locator("[data-picture-dialog]");
-  await expect(dialog.getByRole("heading")).toHaveText("United States with states");
+  const dialog = page.locator("main");
+  await expect(page.locator("[data-picture-page=ready]")).toBeVisible();
+  await expect(dialog.getByRole("heading", { level: 1 })).toHaveText("United States with states");
   await dialog.locator("[data-picture-color]").fill("#c46a2b");
-  await expect(dialog.locator("img")).toHaveAttribute("src", /^data:/);
+  await expect(dialog.locator("[data-picture-image]")).toHaveAttribute("src", /^data:/);
   const download = page.waitForEvent("download");
   await dialog.locator("[data-picture-download]").click();
   const svg = await readFile(await (await download).path(), "utf8");
@@ -42,13 +46,15 @@ test("a map takes the picked color in its download", async ({ page }) => {
 
 test("a map switches to the borders another country sees", async ({ page }) => {
   await page.goto("/maps#opf-maps/india");
-  const dialog = page.locator("[data-picture-dialog]");
+  const dialog = page.locator("main");
+  await expect(page.locator("[data-picture-page=ready]")).toBeVisible();
   await dialog.locator("[data-picture-view]").selectOption({ label: "Pakistan" });
-  await expect(page).toHaveURL(/#opf-maps\/india-view-pak$/);
-  await expect(dialog.getByRole("heading")).toHaveText("India, as seen by Pakistan");
-  await expect(dialog.locator("img")).toHaveAttribute("src", /^https:\/\/media\.opf\.gallery\/opf-maps\/india-view-pak\.[0-9a-f]{12}\.svg$/);
-  await expect.poll(() => dialog.locator("img").evaluate((node: HTMLImageElement) => node.naturalWidth)).toBeGreaterThan(0);
-  await dialog.getByRole("button", { name: "Close" }).click();
+  await expect(page).toHaveURL(/\/opf-maps\/india-view-pak$/);
+  await expect(dialog.getByRole("heading", { level: 1 })).toHaveText("India, as seen by Pakistan");
+  await expect(dialog.locator("[data-picture-image]")).toHaveAttribute("src", /^https:\/\/media\.opf\.gallery\/opf-maps\/india-view-pak\.[0-9a-f]{12}\.svg$/);
+  await expect.poll(() => dialog.locator("[data-picture-image]").evaluate((node: HTMLImageElement) => node.naturalWidth)).toBeGreaterThan(0);
+  await page.goto("/maps");
+  await expect(page.locator("[data-library-ready]")).toBeVisible();
   await page.locator("[data-library-search]").fill("india");
   await page.locator("[data-library-group]").selectOption("Countries");
   // The versions are not maps of their own in the list.
@@ -66,8 +72,9 @@ test("maps are found by what people call them", async ({ page }) => {
 
 test("single areas of a map take a color and show their names", async ({ page }) => {
   await page.goto("/maps#opf-maps/us-states");
-  const dialog = page.locator("[data-picture-dialog]");
-  const image = dialog.locator("img");
+  const dialog = page.locator("main");
+  await expect(page.locator("[data-picture-page=ready]")).toBeVisible();
+  const image = dialog.locator("[data-picture-image]");
   await expect(dialog.locator("[data-map-areas]")).toBeVisible();
   await dialog.locator("[data-map-find]").fill("Texas");
   await expect(dialog.locator("[data-map-picks] button")).toHaveText(["Texas"]);
@@ -99,10 +106,11 @@ test("the address decks use for a map answers with the file of the store", async
 
 test("a 3D sticker downloads as a PNG", async ({ page }) => {
   await page.goto("/stickers/fluent-emoji-3d#fluent-emoji-3d/rocket");
-  const dialog = page.locator("[data-picture-dialog]");
-  await expect(dialog.getByRole("heading")).toHaveText("Rocket");
+  const dialog = page.locator("main");
+  await expect(page.locator("[data-picture-page=ready]")).toBeVisible();
+  await expect(dialog.getByRole("heading", { level: 1 })).toHaveText("Rocket");
   const download = page.waitForEvent("download");
-  await dialog.locator("[data-picture-download]").click();
+  await dialog.locator("[data-picture-png]").click();
   const file = await download;
   expect(file.suggestedFilename()).toBe("rocket.png");
   expect((await readFile(await file.path())).subarray(1, 4).toString()).toBe("PNG");
@@ -116,4 +124,46 @@ test("stickers filter by kind and a missing picture is a 404", async ({ page }) 
   await expect(page.locator("[data-library-count]")).toHaveText(/^136 stickers/);
   expect((await page.request.get("/libraries/fluent-emoji/middle-finger.svg")).status()).toBe(404);
   expect((await page.request.get("/flags/open-peeps")).status()).toBe(404);
+});
+
+test("every kind of picture has a page, and a drawing downloads as a PNG", async ({ page, request }) => {
+  await page.goto("/icons/lucide/rocket");
+  await expect(page.locator("[data-picture-page=ready]")).toBeVisible();
+  const download = page.waitForEvent("download");
+  await page.locator("[data-picture-png]").click();
+  expect((await readFile(await (await download).path())).subarray(1, 4).toString()).toBe("PNG");
+  for (const path of ["/logos/simple-icons/github", "/maps/lucide/rocket", "/icons/lucide/no-such-icon"]) {
+    expect((await request.get(path)).status(), path).toBe(path.startsWith("/logos") ? 200 : 404);
+  }
+});
+
+test("the search of the header finds single pictures", async ({ page }) => {
+  await page.goto("/layouts");
+  await expect(page.locator("button.search")).toHaveAttribute("data-shortcut-ready", "true");
+  await page.getByRole("button", { name: "Search the catalog", exact: true }).click();
+  await page.getByRole("combobox", { name: "Search query" }).fill("rocket");
+  await expect(page.getByRole("option", { name: /rocket/i }).first()).toBeVisible();
+  const icon = page.locator('[role="option"] img[src="/icon-sets/lucide/rocket.svg"]');
+  await icon.scrollIntoViewIfNeeded();
+  await expect.poll(() => icon.evaluate((node: HTMLImageElement) => node.naturalWidth)).toBeGreaterThan(0);
+});
+
+test("a starter deck downloads as PowerPoint and opens in the editor", async ({ page, request }) => {
+  await page.goto("/decks");
+  await expect(page.locator("[data-deck]")).toHaveCount(13);
+  await page.locator('[data-deck="startup-pitch"] a').click();
+  await expect(page).toHaveURL(/\/decks\/startup-pitch$/);
+  const pptx = await request.get((await page.locator("[data-deck-pptx]").getAttribute("href"))!);
+  expect(pptx.headers()["content-type"]).toBe("application/vnd.openxmlformats-officedocument.presentationml.presentation");
+  expect((await pptx.body()).subarray(0, 2).toString()).toBe("PK");
+  await page.locator("[data-deck-editor]").click();
+  await expect(page.frameLocator('iframe[title="OPF visual presentation editor"]').locator("#preview")).toContainText("Fresh food", { timeout: 20_000 });
+});
+
+test("a kit hands over a PowerPoint template and a layout its slide", async ({ page, request }) => {
+  await page.goto("/kits");
+  await expect(page.locator("[data-kit]")).toHaveCount(6);
+  for (const link of await page.locator("[data-kit-template]").all()) expect((await request.get((await link.getAttribute("href"))!)).status()).toBe(200);
+  await page.goto("/layouts/timeline");
+  expect((await request.get((await page.locator("[data-layout-pptx]").getAttribute("href"))!)).status()).toBe(200);
 });

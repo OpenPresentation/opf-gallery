@@ -1,0 +1,63 @@
+---
+// One picture of a library or one icon: /maps/opf-maps/us-states, /logos/svg-logos/figma, /icons/lucide/rocket. Rendered by the
+// Worker on request (lib/picture-page.ts). The ready drawings, photos and clips have pages of their own, written at build time.
+import Base from "@/src/layouts/Base.astro";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { PictureDetail } from "@/components/picture-detail";
+import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+import { picturePage } from "@/lib/libraries";
+import { iconSnippet, PICTURE_SOURCE, namedPictureSnippet } from "@/lib/library-snippet";
+import type { PageMetadata } from "@/lib/metadata";
+import { readPicturePage } from "@/lib/picture-page";
+import { artworkSchemes } from "@/src/page-parts/graphics";
+
+export const prerender = false;
+
+const { gallery: slug = "", library: libraryId = "", picture: id = "" } = Astro.params;
+const found = await readPicturePage(slug, libraryId, id, Astro.url.origin);
+if (!found) return new Response(null, { status: 404 });
+const { gallery, library, picture, file, address, versions, related, icon } = found;
+const path = picturePage(gallery.slug, library.id, picture.id);
+// A map as another country sees it is a version of the same map.
+const canonical = picturePage(gallery.slug, library.id, picture.of ?? picture.id);
+const lead = gallery.slug === "maps" ? "Free map for slides" : `Free ${gallery.noun} for slides`;
+const title = `${picture.name} | ${lead}`;
+const description = gallery.slug === "maps"
+  ? `Map: ${picture.name}. Highlight any area, show the names, pick your colors, then download it as SVG or PNG.`
+  : `${picture.name} from ${library.name}. Download it as ${library.format ? "PNG" : "SVG or PNG"} or put it on a slide.`;
+const metadata: PageMetadata = { title, description, alternates: { canonical }, openGraph: { title, description, url: `${site.origin}${canonical}`, type: "website" } };
+const snippet = icon ? iconSnippet(library.id, picture, icon) : namedPictureSnippet(gallery.slug, picture.name);
+const jsonLd = {
+  "@context": "https://schema.org", "@type": "ImageObject", name: picture.name, description, contentUrl: file.startsWith("https://") ? file : `${site.origin}${file}`,
+  ...(library.licenseUrl ? { license: library.licenseUrl } : {}), acquireLicensePage: `${site.origin}${canonical}`, creditText: library.author,
+};
+Astro.response.headers.set("Cache-Control", "public, max-age=3600, stale-while-revalidate=86400");
+---
+
+<Base metadata={metadata}>
+  <Header client:load />
+  <main class="py-8">
+    <div class="wrap">
+      <Breadcrumb parent={{ href: `/${gallery.slug}`, label: gallery.name }} current={picture.name} />
+      <h1 class="mb-6 text-balance font-display text-4xl text-foreground">{picture.name}</h1>
+      <PictureDetail client:load picture={picture} library={library} gallery={gallery.slug} file={file} address={`${site.origin}${address}`} snippet={snippet} source={PICTURE_SOURCE} schemes={artworkSchemes} versions={versions} />
+      {related.length > 0 && (
+        <section class="mt-14 border-t border-border pt-8" aria-labelledby="related-pictures">
+          <h2 id="related-pictures" class="mb-4 font-display text-2xl text-foreground">More from {picture.group ?? library.name}</h2>
+          <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+            {related.map((item) => (
+              <li><a href={picturePage(gallery.slug, library.id, item.id)} class="block h-full overflow-hidden rounded-lg border border-border bg-card hover:border-accent/50">
+                <span class={`block aspect-[4/3] p-4 ${library.grayTile ? "bg-slate-400" : "bg-white"}`}><img src={item.file} alt="" loading="lazy" class="h-full w-full object-contain" /></span>
+                <span class="block truncate border-t border-border px-3 py-2 text-sm text-foreground">{item.name}</span>
+              </a></li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
+  </main>
+  <Footer />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />
+</Base>

@@ -38,9 +38,9 @@ for (const width of [320, 1280]) {
     await expect(page.locator("button.search")).toHaveAttribute("data-shortcut-ready", "true");
     await opener.press("Enter");
     await expect(opener).toHaveAttribute("aria-expanded", "true");
-    await expect(menu.getByRole("link")).toHaveCount(width === 320 ? 22 : 21);
+    await expect(menu.getByRole("link")).toHaveCount(width === 320 ? 28 : 27);
     await page.keyboard.press("Tab");
-    await expect(menu.getByRole("link", { name: width === 320 ? "Collection" : "Themes" })).toBeFocused();
+    await expect(menu.getByRole("link", { name: width === 320 ? "Decks" : "Photos" }).first()).toBeFocused();
     await page.keyboard.press("Escape");
     await expect(menu).toBeHidden();
     await expect(opener).toBeFocused();
@@ -73,7 +73,7 @@ test("the homepage leads with search and the stock galleries", async ({ page }) 
   const query = page.getByRole("combobox", { name: "Search query" }).or(page.getByLabel("Search query"));
   await query.first().fill("sales regions");
   await page.getByRole("option", { name: /Sales regions/ }).first().getByRole("button").click();
-  await expect(page).toHaveURL(/\/maps#opf-maps\/sales-regions$/);
+  await expect(page).toHaveURL(/\/maps\/opf-maps\/sales-regions$/);
 });
 
 test("the homepage opens the timeline offered to developers as an editable slide", async ({ page, request }) => {

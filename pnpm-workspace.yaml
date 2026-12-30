@@ -42,3 +42,6 @@ overrides:
   # The owners' ranges already allow these patched releases. Drop once the lockfile resolves them without the override.
   "terser@>=5.0.0 <5.51.3": "5.51.4"
   "semver@>=7.0.0 <7.8.6": "7.8.6"
+# Template covers for longer titles and one of each layout (OpenPresentation/opf#2085). Remove it with the release that has them.
+patchedDependencies:
+  "@openpresentation/opf-pptx": patches/@openpresentation__opf-pptx.patch

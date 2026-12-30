@@ -3,14 +3,17 @@ import { getColorBySlug, getFontSchemeBySlug, getThemePreview, themeItems } from
 import { previewFontStack } from "@/lib/preview-fonts";
 import { SectionHead } from "./section-head";
 
+// A light, a dark and a colorful one. The page of all themes shows the rest.
+const FEATURED = ["studio", "night", "atelier"].map((id) => themeItems.find((theme) => theme.id === id)).filter((theme) => theme !== undefined);
+
 export function ThemesSection() {
   return (
     <section className="band" id="themes">
       <div className="wrap">
         <SectionHead title="Themes" meta="See how each theme carries from the first slide to the last."
-          href="/themes" action="All themes" />
+          href="/themes" action={`All ${themeItems.length} themes`} />
         <div className="themes-stack">
-          {themeItems.map(theme => {
+          {FEATURED.map(theme => {
             const colors = getColorBySlug(theme.colorScheme)!;
             const type = getFontSchemeBySlug(theme.fontScheme)!;
             const preview = getThemePreview(theme);
