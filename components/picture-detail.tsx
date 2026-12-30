@@ -3,35 +3,18 @@ import { useEffect, useMemo, useState } from "react";
 import { Download, X } from "lucide-react";
 import type { ArtworkScheme } from "@/components/graphics-browser";
 import { DeckColorPicker } from "@/components/deck-color-picker";
-import { CopyRow, OpenInEditor, OpensIn, PictureName, PRIMARY, RightsBadge, SECONDARY } from "@/components/picture-actions";
+import { CopyRow, downloadPng, OpenInEditor, OpensIn, PictureName, PRIMARY, RightsBadge, SECONDARY } from "@/components/picture-actions";
 import { fileSize } from "@/lib/file-size";
 import type { LibraryPicture, PictureLibrary } from "@/lib/libraries";
 import { areaAt, mapAreas, mapSize, styleMap } from "@/lib/map-areas";
 
 const HIGHLIGHT = "#d9692b";
-const PNG_WIDTH = 2000;
 
 function svgSource(svg: string) {
   // Byte by byte: a map is longer than the number of arguments one call can take.
   let binary = "";
   for (const byte of new TextEncoder().encode(svg)) binary += String.fromCharCode(byte);
   return `data:image/svg+xml;base64,${btoa(binary)}`;
-}
-
-/** The picture as a PNG, which every version of PowerPoint, Keynote and Google Slides can place. A drawing is written large enough for a full slide. */
-async function downloadPng(source: string, name: string, drawing: boolean) {
-  const image = new Image();
-  image.src = source;
-  await image.decode();
-  const scale = drawing ? PNG_WIDTH / Math.max(image.naturalWidth, image.naturalHeight) : 1;
-  const canvas = document.createElement("canvas");
-  canvas.width = Math.round(image.naturalWidth * scale);
-  canvas.height = Math.round(image.naturalHeight * scale);
-  canvas.getContext("2d")!.drawImage(image, 0, 0, canvas.width, canvas.height);
-  const link = document.createElement("a");
-  link.href = canvas.toDataURL("image/png");
-  link.download = name;
-  link.click();
 }
 
 const long = (color: string) => (/^#[0-9a-f]{3}$/i.test(color) ? `#${[...color.slice(1)].map((digit) => digit + digit).join("")}` : color);

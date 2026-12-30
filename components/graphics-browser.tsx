@@ -1,7 +1,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
-import { Download, Search } from "lucide-react";
+import { Download, ImagePlus, Search } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
-import { OpenInEditor, PictureFacts } from "@/components/picture-actions";
+import { downloadPng, OpenInEditor, PictureFacts, SECONDARY } from "@/components/picture-actions";
 import { useEarlyInput } from "@/components/use-early-input";
 import { artworkCredit, CREDIT_ASK } from "@/lib/stock-credit.mjs";
 import { artworkOn, colorArtwork, GROUNDS, isDarkGround, themeDrawing } from "@/lib/artwork-colors.mjs";
@@ -52,9 +52,9 @@ function GroundPicker({ scheme, value, onChange }: { scheme: ArtworkScheme; valu
 }
 
 function Preview({ graphic, svg, scheme, ground }: { graphic: GraphicTile; svg: string; scheme: ArtworkScheme; ground: string }) {
-  const background = graphic.kind === "background";
+  const background = graphic.kind === "background", tall = background && graphic.height > graphic.width;
   return (
-    <span className="relative flex aspect-video items-center justify-center overflow-hidden rounded-lg border border-border" style={{ backgroundColor: scheme[ground] }}>
+    <span className={`relative flex items-center ${tall ? "mx-auto aspect-[9/16] w-full max-w-sm" : "aspect-video"} justify-center overflow-hidden rounded-lg border border-border`} style={{ backgroundColor: scheme[ground] }}>
       <img src={svgSource(svg)} alt={graphic.description} width={graphic.width} height={graphic.height} className={background ? "h-full w-full object-cover" : graphic.kind === "corner" ? "absolute inset-0 h-full w-full object-contain object-right" : "max-h-full w-full object-contain p-6"} />
       {background ? (
         <span aria-hidden="true" className="absolute left-[7%] top-[12%] font-display text-xl" style={{ color: isDarkGround(ground) ? scheme.light1 : scheme.dark1 }}>Your title here</span>
@@ -81,7 +81,12 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
       return terms.every((term) => text.includes(term));
     });
   }, [graphics, query]);
-  const kinds = [...new Set(shown.map((graphic) => graphic.kind))];
+  const tall = (graphic: GraphicTile) => graphic.kind === "background" && graphic.height > graphic.width;
+  const sections = [...new Set(shown.map((graphic) => graphic.kind))].flatMap((kind) => {
+    const items = shown.filter((graphic) => graphic.kind === kind);
+    if (kind !== "background") return [{ name: graphicKindLabels[kind]!, tall: false, items }];
+    return [{ name: "For wide slides", tall: false, items: items.filter((graphic) => !tall(graphic)) }, { name: "For upright slides", tall: true, items: items.filter(tall) }].filter((section) => section.items.length);
+  });
   return (
     <div data-graphics-ready={ready}>
       <div className="mb-4 flex flex-wrap items-center gap-x-6 gap-y-3 rounded-lg border border-border bg-card p-4">
@@ -97,11 +102,11 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
       <p className="mb-6 text-sm text-muted-foreground" aria-live="polite" data-graphic-count>
         {shown.length} {backgrounds ? "background" : "graphic"}{shown.length === 1 ? "" : "s"}
       </p>
-      {kinds.map((kind) => (
-        <section key={kind} className="mb-12" aria-label={graphicKindLabels[kind]}>
-          {!backgrounds ? <h2 className="mb-4 font-display text-2xl text-foreground">{graphicKindLabels[kind]}</h2> : null}
-          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {shown.filter((graphic) => graphic.kind === kind).map((graphic) => {
+      {sections.map((section) => (
+        <section key={section.name} className="mb-12" aria-label={section.name}>
+          <h2 className="mb-4 font-display text-2xl text-foreground">{section.name}</h2>
+          <ul className={section.tall ? "grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-6" : "grid gap-6 sm:grid-cols-2 lg:grid-cols-3"}>
+            {section.items.map((graphic) => {
               const svg = colorArtwork(artworkOn(graphic, ground), scheme);
               return (
                 <li key={graphic.id} data-graphic={graphic.id}>
@@ -124,6 +129,39 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
   );
 }
 
+/** The device with the visitor's picture on its screen, from the top of the picture down. For a PNG only: a drawing for PowerPoint holds no clip path. */
+function withScreenshot(svg: string, shot: string) {
+  const [mark, path] = /<path d="([^"]+)"[^>]*id="screen"\/>/.exec(svg)!;
+  const numbers = path!.match(/-?[\d.]+/g)!.map(Number), [, y, , r, , , , , right] = numbers as [number, number, number, number, number, number, number, number, number], bottom = numbers[17]!;
+  const x = numbers[0]! - r, width = right - x, height = bottom - y;
+  return svg.replace(mark, () =>
+    `<clipPath id="shot"><path d="${path}"/></clipPath><image href="${shot}" x="${x}" y="${y}" width="${width}" height="${height}" preserveAspectRatio="xMidYMin slice" clip-path="url(#shot)"/>`);
+}
+
+function Screenshot({ graphic, framed, onShot }: { graphic: GraphicTile; framed?: string; onShot: (shot: string) => void }) {
+  const [failed, setFailed] = useState(false);
+  const pick = async (file?: File) => {
+    if (!file) return;
+    const read = new FileReader();
+    read.onload = () => { setFailed(false); onShot(String(read.result)); };
+    if (["image/png", "image/jpeg", "image/webp"].includes(file.type)) read.readAsDataURL(file); else setFailed(true);
+  };
+  return (
+    <div className="mt-6 flex flex-wrap items-center gap-3 text-sm" data-screenshot>
+      <label className="tap inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-md bg-foreground px-4 py-2 font-medium text-background hover:bg-foreground/90 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent has-[:focus-visible]:ring-offset-2">
+        <input type="file" accept="image/png,image/jpeg,image/webp" className="sr-only" onChange={(event) => void pick(event.target.files?.[0])} data-screenshot-file />
+        <ImagePlus className="h-4 w-4" aria-hidden="true" /> {framed ? "Change your screenshot" : "Add your screenshot"}
+      </label>
+      {framed ? (
+        <button type="button" className={SECONDARY} onClick={() => void downloadPng(svgSource(framed), `${graphic.id}.png`, true)} data-screenshot-download>
+          <Download className="h-4 w-4" aria-hidden="true" /> Download PNG
+        </button>
+      ) : null}
+      <span className="text-muted-foreground" role={failed ? "alert" : undefined}>{failed ? "Pick a PNG, JPEG or WebP picture." : "Your picture stays in your browser."}</span>
+    </div>
+  );
+}
+
 /** One graphic with its color scheme, SVG download and OPF. `snippet` is the deck without the drawing and the picked colors. */
 export function GraphicDetail({ graphic, schemes, initialScheme, snippet }: { graphic: GraphicTile & Pick<StockGraphic, "file" | "darkFile">; schemes: ArtworkScheme[]; initialScheme: string; snippet: string }) {
   const [schemeId, setSchemeId] = useState(initialScheme);
@@ -131,10 +169,13 @@ export function GraphicDetail({ graphic, schemes, initialScheme, snippet }: { gr
   const scheme = byId(schemes, schemeId);
   const [ground, setGround] = useState("light1");
   const svg = useMemo(() => colorArtwork(artworkOn(graphic, ground), scheme), [graphic, scheme, ground]);
+  const [shot, setShot] = useState<string>();
+  const framed = useMemo(() => (shot ? withScreenshot(svg, shot) : svg), [svg, shot]);
   const deck = (drawing: { light: string; dark: string }) => fillGraphicSnippet(snippet, { source: storedGraphic(graphic, isDarkGround(ground)), drawing, colorScheme: schemeId, variant: ground });
   return (
     <div data-graphics-ready={ready}>
-      <Preview graphic={graphic} svg={svg} scheme={scheme} ground={ground} />
+      <Preview graphic={graphic} svg={framed} scheme={scheme} ground={ground} />
+      {graphic.kind === "device" ? <Screenshot graphic={graphic} framed={shot ? framed : undefined} onShot={setShot} /> : null}
       <div className="my-6 flex flex-wrap items-center justify-between gap-4">
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <SchemePicker schemes={schemes} value={schemeId} onChange={setSchemeId} />

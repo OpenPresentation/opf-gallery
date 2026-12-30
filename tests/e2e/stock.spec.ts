@@ -61,7 +61,7 @@ test("graphics and backgrounds can be searched, and a graphic gives its credit l
   const picture = page.locator('[data-graphic="wave-lines"] img'), light = await picture.getAttribute("src");
   await page.getByText("Dark 2", { exact: true }).click();
   await expect(picture).not.toHaveAttribute("src", light!);
-  await expect(page.locator("[data-graphic-count]")).toHaveText("24 backgrounds");
+  await expect(page.locator("[data-graphic-count]")).toHaveText("42 backgrounds");
   await page.goto("/graphics/disc-hourglass");
   await expect(page.locator("[data-graphics-ready]")).toBeVisible();
   await page.getByRole("button", { name: "Copy credit" }).click();
@@ -89,4 +89,15 @@ test("stock pages fit a phone", async ({ page }) => {
     await page.goto(path);
     expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(390);
   }
+});
+
+test("a device frame takes a screenshot and downloads it as a PNG", async ({ page }) => {
+  await page.goto("/graphics/phone");
+  await expect(page.locator("[data-graphics-ready]")).toBeVisible();
+  await page.locator("[data-screenshot-file]").setInputFiles({ name: "shot.png", mimeType: "image/png", buffer: await page.screenshot() });
+  const download = page.waitForEvent("download");
+  await page.locator("[data-screenshot-download]").click();
+  const file = await download;
+  expect(file.suggestedFilename()).toBe("phone.png");
+  expect((await readFile(await file.path())).subarray(1, 4).toString()).toBe("PNG");
 });
