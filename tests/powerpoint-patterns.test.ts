@@ -15,9 +15,9 @@ const { strFromU8, unzipSync } = createRequire(createRequire(import.meta.url).re
 const inks = patternInks(artworkSchemes);
 
 describe("PowerPoint's own patterns", () => {
-  it("lists all 54, each with its own name", () => {
-    expect(powerPointPatterns).toHaveLength(54);
-    expect(new Set(powerPointPatterns.map(({ name }) => name)).size).toBe(54);
+  it("lists the 48 that PowerPoint and Keynote draw alike, each with its own name", () => {
+    expect(powerPointPatterns).toHaveLength(48);
+    expect(new Set(powerPointPatterns.map(({ name }) => name)).size).toBe(48);
     for (const { name, preset, rows } of powerPointPatterns) {
       expect(name, preset).toMatch(/^(\d+% dots|[A-Z][a-z]+( [a-z]+)*)$/);
       expect(rows, preset).toHaveLength(8);

@@ -6,18 +6,20 @@ import { galleryOpfDocument } from "@/lib/opf-snippets";
 
 /** PowerPoint's own words for its pattern fills, by the name in the file. */
 const NAMES: Record<string, string> = {
-  horz: "Horizontal", vert: "Vertical", ltHorz: "Light horizontal", ltVert: "Light vertical", dkHorz: "Dark horizontal", dkVert: "Dark vertical",
-  narHorz: "Narrow horizontal", narVert: "Narrow vertical", dashHorz: "Dashed horizontal", dashVert: "Dashed vertical", cross: "Cross",
-  dnDiag: "Downward diagonal", upDiag: "Upward diagonal", ltDnDiag: "Light downward diagonal", ltUpDiag: "Light upward diagonal",
+  ltHorz: "Light horizontal", ltVert: "Light vertical", dkHorz: "Dark horizontal", dkVert: "Dark vertical",
+  narHorz: "Narrow horizontal", narVert: "Narrow vertical", dashHorz: "Dashed horizontal", dashVert: "Dashed vertical",
+  ltDnDiag: "Light downward diagonal", ltUpDiag: "Light upward diagonal",
   dkDnDiag: "Dark downward diagonal", dkUpDiag: "Dark upward diagonal", wdDnDiag: "Wide downward diagonal", wdUpDiag: "Wide upward diagonal",
-  dashDnDiag: "Dashed downward diagonal", dashUpDiag: "Dashed upward diagonal", diagCross: "Diagonal cross",
+  dashDnDiag: "Dashed downward diagonal", dashUpDiag: "Dashed upward diagonal",
   smCheck: "Small checker board", lgCheck: "Large checker board", smGrid: "Small grid", lgGrid: "Large grid", dotGrid: "Dotted grid",
   smConfetti: "Small confetti", lgConfetti: "Large confetti", horzBrick: "Horizontal brick", diagBrick: "Diagonal brick",
   solidDmnd: "Solid diamond", openDmnd: "Outlined diamond", dotDmnd: "Dotted diamond", plaid: "Plaid", sphere: "Sphere", weave: "Weave",
   divot: "Divot", shingle: "Shingle", wave: "Wave", trellis: "Trellis", zigZag: "Zig zag",
 };
 
-export const powerPointPatterns: PowerPointPattern[] = [...PATTERN_PRESETS].map((preset) => ({
+/** Keynote swaps the two colors of these six (measured in Keynote 16.0), so the page leaves them out. Each has a close twin that it draws right. */
+const SWAPPED_IN_KEYNOTE = ["horz", "vert", "cross", "dnDiag", "upDiag", "diagCross"];
+export const powerPointPatterns: PowerPointPattern[] = [...PATTERN_PRESETS].filter((preset) => !SWAPPED_IN_KEYNOTE.includes(preset)).map((preset) => ({
   preset, name: NAMES[preset] ?? `${preset.replace("pct", "")}% dots`, rows: [...patternBitmap(preset)!],
 }));
 
