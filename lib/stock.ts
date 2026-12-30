@@ -17,7 +17,7 @@ export function getGraphicSnippet(graphic: StockGraphic): string {
   const background = graphic.kind === "background";
   return JSON.stringify(galleryOpfDocument({
     name: `${site.name} — ${background ? "backgrounds" : "graphics"}/${graphic.id}`,
-    extras: { assets: { [graphic.id]: { src: "data:image/svg+xml;base64,", ...(background ? {} : { alt: graphic.description }) } } },
+    extras: { assets: { [graphic.id]: { src: "", ...(background ? {} : { alt: graphic.description }) } } },
     design: { colorScheme: stockGraphicsScheme, variant: "light1" },
     slideLayout: background ? "text" : "image",
     slide: background

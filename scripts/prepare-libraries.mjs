@@ -10,6 +10,7 @@ import fs from "node:fs";
 import { createRequire } from "node:module";
 import path from "node:path";
 import * as simpleIcons from "simple-icons";
+import { themeDrawing } from "../lib/artwork-colors.mjs";
 
 const require = createRequire(import.meta.url);
 const root = path.resolve(import.meta.dirname, "..");
@@ -167,11 +168,13 @@ const { items: drawings } = JSON.parse(fs.readFileSync(path.join(root, "data", "
 for (const [id, name, page] of [["opf-graphics", "OPF Graphics", "graphics"], ["opf-backgrounds", "OPF Backgrounds", "backgrounds"]]) {
   const isBackground = id === "opf-backgrounds";
   const items = drawings.filter(({ kind }) => (kind === "background") === isBackground)
-    .flatMap(({ id: drawing, name: title, description, tags, width, height, file, darkFile }) => [["light", file], ["dark", darkFile]].map(([appearance, { key }]) => {
+    .flatMap(({ id: drawing, kind, name: title, description, tags, width, height, file, darkFile, svg, darkSvg }) => [["light", file], ["dark", darkFile]].map(([appearance, { key }]) => {
       const src = `${STORE}/${id}/${path.basename(key)}`;
       return {
         id: appearance === "dark" ? `${drawing}-dark` : drawing, name: appearance === "dark" ? `${title}, for dark slides` : title,
         alt: description, tags, width, height, ...(isBackground ? { appearance } : {}), src, png: src.replace(/\.svg$/, ".png"),
+        // Both versions in one, in the deck's colors: a deck that names the picture takes the one that fits each slide.
+        ...(appearance === "light" ? { drawing: themeDrawing({ kind, svg, darkSvg }) } : {}),
       };
     }));
   fs.mkdirSync(path.join(out, id), { recursive: true });

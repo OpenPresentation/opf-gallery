@@ -30,7 +30,7 @@ The picture libraries have two halves. The **records** (names, descriptions, lic
 
 ## The public lists
 
-`https://opf.gallery/libraries/opf-graphics/index.json` and `.../opf-backgrounds/index.json` list our drawings with the address of each file (`src` the SVG, `png` its copy), so a tool can turn a name such as `opf-graphics:glass-layers` into a picture. The drawing for dark slides is a picture of its own, `glass-layers-dark`. `scripts/prepare-libraries.mjs` writes them in every build. A new drawing goes into the store before the site that lists it is published.
+`https://opf.gallery/libraries/opf-graphics/index.json` and `.../opf-backgrounds/index.json` list our drawings with the address of each file (`src` the SVG, `png` its copy), so a tool can turn a name such as `opf-graphics:glass-layers` into a picture. The drawing for dark slides is a picture of its own, `glass-layers-dark`. `scripts/prepare-libraries.mjs` writes them in every build. A new drawing goes into the store before the site that lists it is published. The picture for light slides also has a `drawing` (OPF 0.40): both versions as SVG whose colors are names of the color scheme. A deck that takes it gets a drawing that follows its colors and each slide's background, as native shapes in PowerPoint.
 
 ## The maps
 
