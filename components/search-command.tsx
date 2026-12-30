@@ -1,6 +1,6 @@
 import { OPEN_SEARCH_EVENT } from "@/lib/open-search";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { track } from "@/lib/analytics";
+import { useCountedSearch } from "@/components/use-counted-search";
 import { Play, Search, X } from "lucide-react";
 import type { SearchRecord } from "@/lib/search-index";
 import type { FoundPicture } from "@/lib/picture-search";
@@ -117,6 +117,7 @@ export function SearchCommand({ mobile = false }: { mobile?: boolean }) {
     () => mergeResults(records ?? [], pictures, query),
     [records, pictures, query]
   );
+  useCountedSearch(open ? query : "", records && !waiting ? results.length : undefined);
 
   const openPalette = useCallback(() => {
     setOpen(true);
@@ -180,15 +181,10 @@ export function SearchCommand({ mobile = false }: { mobile?: boolean }) {
 
   const selectResult = useCallback(
     (record: Result) => {
-      track("search_select", {
-        query,
-        href: record.href,
-        group: record.group,
-      });
       closePalette();
       window.location.assign(record.href);
     },
-    [query, closePalette]
+    [closePalette]
   );
 
   function onInputKeyDown(event: React.KeyboardEvent<HTMLInputElement>) {

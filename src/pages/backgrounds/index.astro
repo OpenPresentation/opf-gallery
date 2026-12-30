@@ -10,13 +10,15 @@ import { GraphicsBrowser } from "@/components/graphics-browser";
 import { stockGraphics, stockGraphicsScheme } from "@/lib/stock-items";
 import { CREDIT_ASK } from "@/lib/stock-credit.mjs";
 import { artworkSchemes } from "@/src/page-parts/graphics";
+import { patternInks, patternSnippet, powerPointPatterns } from "@/lib/powerpoint-patterns";
 import { BackgroundPreview } from "@/src/page-parts/backgrounds";
 
 const backgrounds = stockGraphics.filter((graphic) => graphic.kind === "background");
+const powerPoint = { patterns: powerPointPatterns, inks: patternInks(artworkSchemes), snippet: patternSnippet };
 const metadata: PageMetadata = {
   alternates: { canonical: "/backgrounds" },
   title: "Backgrounds | Free Slide Backgrounds",
-  description: `${backgrounds.length} free slide backgrounds in the colors of your deck, light and dark. Download the SVG or put one on a slide.`,
+  description: `${backgrounds.length + powerPointPatterns.length} free slide backgrounds in the colors of your deck, light and dark. Download the SVG or put one on a slide.`,
   keywords: [
     "presentation backgrounds",
     "PowerPoint backgrounds",
@@ -42,7 +44,7 @@ const metadata: PageMetadata = {
             </div>
 
             <section id="ready-made" class="scroll-mt-24 mb-8" aria-label="Ready-made backgrounds">
-              <GraphicsBrowser client:load graphics={backgrounds} schemes={artworkSchemes} initialScheme={stockGraphicsScheme} />
+              <GraphicsBrowser client:load graphics={backgrounds} schemes={artworkSchemes} initialScheme={stockGraphicsScheme} powerPoint={powerPoint} />
             </section>
 
             <section id="styles" class="scroll-mt-24 border-t border-border pt-16" aria-labelledby="styles-heading">

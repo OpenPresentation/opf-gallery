@@ -18,7 +18,27 @@ const SETS = [
   { names: ["Large disc peak", "Large line peak", "Large dot peak"], draw: form(forms.cone, 1270, 730, 640, 1.5), text: (m) => `A large peak of ${m} at the lower right.`, tags: ["peak", "goal", "record"] },
 ];
 
-export const backgrounds = SETS.flatMap(({ names, draw, text, tags }) => ["sheet", "line", "dot"].map((mark, at) => ({
+/** The same forms for upright slides (9:16): the form stands in the lower half, the title above it. */
+const TALL_W = 900, TALL_H = 1600;
+const TALL = [
+  { name: "layers", draw: form(forms.sideLayers, 700, 1240, 430, 1.1), text: (m) => `Four levels of ${m} at the lower right.`, tags: ["layers", "platform", "stack"] },
+  { name: "steps", draw: form(forms.steps, 620, 1240, 480, 1.1), text: (m) => `A flight of steps in ${m} at the bottom.`, tags: ["steps", "plan", "growth"] },
+  { name: "globe", draw: form(forms.globe, 640, 1300, 470, 1.5), text: (m) => `A large globe of ${m} at the lower right.`, tags: ["globe", "world", "markets"] },
+  { name: "ring", draw: form(forms.ring, 560, 1330, 560), text: (m) => `A large lying ring of ${m} at the bottom.`, tags: ["ring", "cycle", "community"] },
+  { name: "horizon", draw: form(forms.horizon, 450, 1900, 1000, 2.2), text: (m) => `The curve of a very large globe in ${m} along the bottom edge.`, tags: ["horizon", "future", "world"] },
+  { name: "peak", draw: form(forms.cone, 520, 1390, 620, 1.5), text: (m) => `A large peak of ${m} at the bottom.`, tags: ["peak", "goal", "record"] },
+].flatMap(({ name, draw, text, tags }) => ["sheet", "line", "dot"].map((mark) => ({
+  id: `tall-${{ sheet: "glass", line: "line", dot: "dot" }[mark]}-${name}`, name: `Tall ${{ sheet: "glass", line: "line", dot: "dot" }[mark]} ${name}`, kind: "background",
+  description: `${text(madeOf[mark])} For upright slides, 9:16.`, tags: [`${mark}s`, "tall", "portrait", "9:16", "vertical", "phone", ...tags], width: TALL_W, height: TALL_H,
+  body: (dark) => {
+    const p = pen({ dark, width: TALL_W, height: TALL_H });
+    if (dark) p.glow();
+    draw(p, mark);
+    return `<rect width="${TALL_W}" height="${TALL_H}" fill="${dark ? "{dark2}" : "{light1}"}"/>${p.done(mark === "dot" ? 9 : 12.5)}`;
+  },
+})));
+
+const wide = SETS.flatMap(({ names, draw, text, tags }) => ["sheet", "line", "dot"].map((mark, at) => ({
   id: names[at].toLowerCase().replaceAll(" ", "-"), name: names[at], kind: "background",
   description: text(madeOf[mark]), tags: [`${mark}s`, ...tags], width: W, height: H,
   body: (dark) => {
@@ -28,3 +48,4 @@ export const backgrounds = SETS.flatMap(({ names, draw, text, tags }) => ["sheet
     return `<rect width="${W}" height="${H}" fill="${dark ? "{dark2}" : "{light1}"}"/>${p.done(names[at].startsWith("Dot ") ? 9 : 12.5)}`;
   },
 })));
+export const backgrounds = [...wide, ...TALL];

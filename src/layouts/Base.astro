@@ -57,6 +57,17 @@ const fontPreloads = [figtree, inter, frauncesNormal, frauncesItalic, jetbrainsM
   </head>
   <body class="font-sans">
     <slot />
+    <script is:inline>
+      // Counts downloads, copies and searches (lib/analytics.ts). Inline, so a page without islands loads no extra file.
+      window.countUsage = (kind, item, results) => {
+        if (navigator.globalPrivacyControl || navigator.doNotTrack === "1" || !navigator.sendBeacon) return;
+        navigator.sendBeacon("/api/usage", JSON.stringify({ kind, page: location.pathname, item, results }));
+      };
+      document.addEventListener("click", (event) => {
+        const link = event.target instanceof Element && event.target.closest("a[download]");
+        if (link && link.download) window.countUsage("download", link.download);
+      });
+    </script>
     {
       cfBeaconToken ? (
         <script

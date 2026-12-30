@@ -57,11 +57,13 @@ describe("stock photos", () => {
 });
 
 describe("stock graphics", () => {
-  it("holds 60 graphics and 24 backgrounds in three marks", () => {
+  it("holds the designs and backgrounds in three marks, the devices and the people", () => {
     const grounds = stockGraphics.filter((graphic) => graphic.kind === "background");
     expect(new Set(stockGraphics.map((graphic) => graphic.id)).size).toBe(stockGraphics.length);
-    expect([stockGraphics.length - grounds.length, grounds.length]).toEqual([60, 24]);
-    for (const mark of ["sheets", "lines", "dots"]) expect(stockGraphics.filter((graphic) => graphic.tags.includes(mark))).toHaveLength(28);
+    expect([stockGraphics.length - grounds.length, grounds.length]).toEqual([74, 52]);
+    expect(["device", "person"].map((kind) => stockGraphics.filter((graphic) => graphic.kind === kind).length)).toEqual([6, 8]);
+    for (const { svg, id } of stockGraphics.filter(({ kind }) => kind === "device")) expect(svg.match(/id="screen"/g), id).toHaveLength(1);
+    for (const mark of ["sheets", "lines", "dots"]) expect(stockGraphics.filter((graphic) => graphic.tags.includes(mark))).toHaveLength(34);
     for (const { kind, name, description, tags } of stockGraphics) {
       expect(graphicKindLabels[kind], name).toBeTruthy();
       expect(description, name).toMatch(/\.$/);
@@ -99,8 +101,8 @@ describe("stock graphics", () => {
     expect(() => colorArtwork("{accent1}", { accent1: '"/><script>' })).toThrow();
   });
 
-  it("draws in the deck's main color only", () => {
-    for (const { id, svg } of versions) for (const [, slot] of svg.matchAll(/\{(\w+)\}/g)) expect(["accent1", "light1", "dark2"], id).toContain(slot);
+  it("draws in the deck's main color only, but for devices and people", () => {
+    for (const { id, svg } of versions.filter(({ kind }) => !["device", "person"].includes(kind))) for (const [, slot] of svg.matchAll(/\{(\w+)\}/g)) expect(["accent1", "light1", "dark2"], id).toContain(slot);
   });
 
   it("leads the page of every replaced drawing to a page that exists", () => {
@@ -128,7 +130,7 @@ describe("stock graphics", () => {
       expect(result.valid, `${graphic.id}: ${JSON.stringify(result.findings)}`).toBe(true);
       expect(deck.design).toMatchObject({ colorScheme: artworkSchemes[0]!.id, variant: id });
     }
-  });
+  }, 30_000); // Every drawing on four backgrounds takes seconds, and longer on a busy machine.
 
   it("links a background under /backgrounds and any other graphic under /graphics", () => {
     const search = buildSearchIndex().records.map((record) => record.href);
@@ -152,7 +154,7 @@ describe("stock graphics", () => {
       const drawn = Object.entries(parts).filter(([name]) => name.endsWith(".xml")).flatMap(([, xml]) => [...strFromU8(xml).matchAll(/<p:sp>.*?<\/p:sp>/gs)].map(([shape]) => shape))
         .filter((shape) => /name="OPF (?:background|image) drawing[^"]*"/.test(shape) && shape.includes("<a:custGeom>")).join("");
       expect(problems, graphic.id).toEqual([]);
-      expect(drawn, graphic.id).toContain('<a:schemeClr val="accent1"');
+      expect(drawn, graphic.id).toContain(["device", "person"].includes(graphic.kind) ? "<a:schemeClr" : '<a:schemeClr val="accent1"');
       expect(drawn, graphic.id).not.toContain("<a:srgbClr");
       expect(Object.keys(parts).filter((name) => name.startsWith("ppt/media/")), graphic.id).toEqual([]);
     }));

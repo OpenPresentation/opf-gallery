@@ -61,11 +61,25 @@ test("graphics and backgrounds can be searched, and a graphic gives its credit l
   const picture = page.locator('[data-graphic="wave-lines"] img'), light = await picture.getAttribute("src");
   await page.getByText("Dark 2", { exact: true }).click();
   await expect(picture).not.toHaveAttribute("src", light!);
-  await expect(page.locator("[data-graphic-count]")).toHaveText("24 backgrounds");
+  await expect(page.locator("[data-graphic-count]")).toHaveText("100 backgrounds");
   await page.goto("/graphics/disc-hourglass");
   await expect(page.locator("[data-graphics-ready]")).toBeVisible();
   await page.getByRole("button", { name: "Copy credit" }).click();
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("Disc hourglass, from OPF Graphics: https://opf.gallery/graphics/disc-hourglass");
+});
+
+test("PowerPoint's own patterns copy as a slide in the picked colors", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto("/backgrounds");
+  await expect(page.locator("[data-graphics-ready]")).toBeVisible();
+  await page.locator("[data-graphic-search]").fill("brick");
+  await expect(page.locator("[data-graphic-count]")).toHaveText("2 backgrounds");
+  await page.getByText("Dark 1", { exact: true }).click();
+  await page.locator('[data-pattern="horzBrick"]').getByRole("button", { name: "Copy a slide with Horizontal brick" }).click();
+  const deck = JSON.parse(await page.evaluate(() => navigator.clipboard.readText()));
+  expect(validate(deck).valid).toBe(true);
+  expect(deck.design.variant).toBe("dark1");
+  expect(deck.slides[0].design.background.pattern).toMatchObject({ preset: "horzBrick", backgroundColor: "dark1" });
 });
 
 test("a ready-made background opens under /backgrounds", async ({ page }) => {
@@ -89,4 +103,15 @@ test("stock pages fit a phone", async ({ page }) => {
     await page.goto(path);
     expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(390);
   }
+});
+
+test("a device frame takes a screenshot and downloads it as a PNG", async ({ page }) => {
+  await page.goto("/graphics/phone");
+  await expect(page.locator("[data-graphics-ready]")).toBeVisible();
+  await page.locator("[data-screenshot-file]").setInputFiles({ name: "shot.png", mimeType: "image/png", buffer: await page.screenshot() });
+  const download = page.waitForEvent("download");
+  await page.locator("[data-screenshot-download]").click();
+  const file = await download;
+  expect(file.suggestedFilename()).toBe("phone.png");
+  expect((await readFile(await file.path())).subarray(1, 4).toString()).toBe("PNG");
 });

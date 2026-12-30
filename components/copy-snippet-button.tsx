@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { track } from "@/lib/analytics";
+import { countCopy } from "@/lib/analytics";
 import { Check, Copy } from "lucide-react";
 
 interface CopySnippetButtonProps {
@@ -31,11 +31,7 @@ export function CopySnippetButton({ snippet, dimension, slug, label = "Copy OPF 
     try {
       await navigator.clipboard.writeText(snippet);
       setCopied(true);
-      track("opf_snippet_copy", {
-        dimension: dimension ?? null,
-        slug: slug ?? null,
-        page_path: window.location.pathname,
-      });
+      countCopy([dimension, slug].filter(Boolean).join("/") || "snippet");
       if (timerRef.current) clearTimeout(timerRef.current);
       timerRef.current = setTimeout(() => setCopied(false), 2000);
     } catch {

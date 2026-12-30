@@ -3,10 +3,29 @@ import { useEffect, useState } from "react";
 import { Check, Copy, PencilLine } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
 import { deckEditorUrl } from "@/lib/deck-link";
+import { countDownload } from "@/lib/analytics";
 import { licenseName, pictureRights, rightsLabels, rightsNotes } from "@/lib/picture-rights";
 
 export const PRIMARY = "tap inline-flex min-h-11 items-center gap-2 rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background hover:bg-foreground/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2";
 export const SECONDARY = "tap inline-flex min-h-11 items-center gap-2 rounded-md border border-border bg-background px-4 py-2 text-sm font-medium text-foreground hover:border-foreground/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent";
+
+const PNG_WIDTH = 2000;
+/** The picture as a PNG, which every version of PowerPoint, Keynote and Google Slides can place. A drawing is written large enough for a full slide. */
+export async function downloadPng(source: string, name: string, drawing: boolean) {
+  const image = new Image();
+  image.src = source;
+  await image.decode();
+  const scale = drawing ? PNG_WIDTH / Math.max(image.naturalWidth, image.naturalHeight) : 1;
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.round(image.naturalWidth * scale);
+  canvas.height = Math.round(image.naturalHeight * scale);
+  canvas.getContext("2d")!.drawImage(image, 0, 0, canvas.width, canvas.height);
+  const link = document.createElement("a");
+  link.href = canvas.toDataURL("image/png");
+  link.download = name;
+  link.click();
+  countDownload(name);
+}
 
 export function RightsBadge({ license, licenseUrl, trademarks, note = true }: { license: string; licenseUrl?: string; trademarks?: boolean; note?: boolean }) {
   const rights = pictureRights({ license, trademarks });
@@ -34,7 +53,7 @@ export function PictureName({ name, gallery }: { name: string; gallery: string }
 }
 
 /** Opens the deck in the browser editor. `deck` is called on the click, since it can hold a whole drawing. */
-export function OpenInEditor({ deck, className = SECONDARY }: { deck: () => string; className?: string }) {
+export function OpenInEditor({ deck, className = SECONDARY, label = "Open in editor" }: { deck: () => string; className?: string; label?: string }) {
   const [failed, setFailed] = useState(false);
   const [ready, setReady] = useState(false);
   useEffect(() => setReady(true), []);
@@ -45,7 +64,7 @@ export function OpenInEditor({ deck, className = SECONDARY }: { deck: () => stri
   };
   return (
     <>
-      <button type="button" onClick={open} className={className} data-open-editor data-editor-ready={ready ? "true" : undefined}><PencilLine className="h-4 w-4" aria-hidden="true" /> Open in editor</button>
+      <button type="button" onClick={open} className={className} data-open-editor data-editor-ready={ready ? "true" : undefined}><PencilLine className="h-4 w-4" aria-hidden="true" /> {label}</button>
       {failed ? <span role="status" className="text-sm text-muted-foreground">This picture is too large to hand over. Download it and add it in the editor.</span> : null}
     </>
   );

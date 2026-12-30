@@ -56,4 +56,4 @@ export function fillGraphicSnippet(snippet: string, { source, drawing, colorSche
   deck.design = { ...deck.design, colorScheme, variant };
   return JSON.stringify(deck, null, 2);
 }
-export const graphicKindLabels: Record<string, string> = { form: "Forms", corner: "Corners", divider: "Dividers", frame: "Frames", background: "Backgrounds" };
+export const graphicKindLabels: Record<string, string> = { form: "Forms", corner: "Corners", divider: "Dividers", frame: "Frames", device: "Device frames", person: "People", background: "Backgrounds" };

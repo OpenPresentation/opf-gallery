@@ -18,7 +18,7 @@ export function getGraphicSnippet(graphic: StockGraphic): string {
   return JSON.stringify(galleryOpfDocument({
     name: `${site.name} — ${background ? "backgrounds" : "graphics"}/${graphic.id}`,
     extras: { assets: { [graphic.id]: { src: "", ...(background ? {} : { alt: graphic.description }) } } },
-    design: { colorScheme: stockGraphicsScheme, variant: "light1" },
+    design: { colorScheme: stockGraphicsScheme, variant: "light1", ...(background && graphic.height > graphic.width ? { dimensions: "9:16" } : {}) },
     slideLayout: background ? "text" : "image",
     slide: background
       ? { title: "Your title here", text: "The picture fills the slide behind the text.", design: { background: `asset:${graphic.id}` } }

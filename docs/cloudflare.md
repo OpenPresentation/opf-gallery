@@ -35,6 +35,20 @@ Check the failed step in **Cloudflare deploy**. A deployment requires a successf
 
 The [shared CI/CD contract](https://github.com/OpenPresentation/opf/blob/main/docs/ci-cd.md) describes the build, upload, qualification and cleanup gates.
 
+## What people use
+
+The Worker counts downloads, copies and searches in the `opf_gallery_registry_hits` dataset ([cloudflare/usage.ts](../cloudflare/usage.ts)). A row holds the page, the file or the words, whether the site or the API was used, and the number of results. It holds no cookie, address or browser, and email addresses, links and long numbers are taken out of the words. Browsers that ask not to be tracked send nothing. Cloudflare keeps the rows for three months. Previews and your own instances have no dataset, so they count nothing.
+
+Ask with the Analytics Engine SQL API. The searches that found nothing come first, because they say what to add next:
+
+```sql
+SELECT blob2 AS words, SUM(_sample_interval) AS times FROM opf_gallery_registry_hits
+WHERE index1 = 'use:search' AND double1 = 0 AND timestamp > NOW() - INTERVAL '30' DAY
+GROUP BY words ORDER BY times DESC LIMIT 50
+```
+
+For all searches leave out `double1 = 0`. For downloads and copies use `use:download` and `use:copy`; `blob1` is the page and `blob2` the file or name.
+
 ## Self-hosting a dedicated instance
 
 Use a separate checkout for each instance. The operator supplies a canonical URL, display name and distinct Worker name. The Worker serves the gallery, catalog and chart media from its own versioned static assets. A fresh instance needs no database, R2 bucket or analytics dataset. Use an account you control or a dedicated Worker in the account operated for your organization.

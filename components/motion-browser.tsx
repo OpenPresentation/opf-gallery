@@ -1,4 +1,6 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useCountedSearch } from "@/components/use-counted-search";
+import { countDownload } from "@/lib/analytics";
 import { Download, Pause, Play, RotateCcw, Search } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
 import { OpenInEditor, PictureFacts } from "@/components/picture-actions";
@@ -56,6 +58,7 @@ export function MotionBrowser({ clips }: { clips: MotionClip[] }) {
       return terms.every((term) => text.includes(term));
     });
   }, [clips, query]);
+  useCountedSearch(query, shown.length);
   return (
     <div data-motion-ready={ready}>
       <div className="mb-4 flex flex-wrap items-center gap-x-6 gap-y-3 rounded-lg border border-border bg-card p-4">
@@ -96,6 +99,7 @@ export function MotionBrowser({ clips }: { clips: MotionClip[] }) {
 async function save(event: React.MouseEvent<HTMLAnchorElement>, name: string) {
   const { href } = event.currentTarget;
   event.preventDefault();
+  countDownload(name);
   try {
     const url = URL.createObjectURL(await (await fetch(href)).blob());
     Object.assign(document.createElement("a"), { href: url, download: name }).click();

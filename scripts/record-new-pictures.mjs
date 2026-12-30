@@ -24,5 +24,5 @@ for (const [library, ids] of here) {
   added[library] = { ...added[library], [day]: [...(added[library]?.[day] ?? []), ...fresh] };
   count += fresh.length;
 }
-if (count) writeFileSync(file, `${JSON.stringify(added, null, 2)}\n`);
+if (count) writeFileSync(file, `${JSON.stringify(added, null, 1).replace(/^ +/gm, "")}\n`);
 console.log(`${count} new pictures.`);

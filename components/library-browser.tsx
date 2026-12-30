@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useCountedSearch } from "@/components/use-counted-search";
 import { Search } from "lucide-react";
 import { useEarlyInput } from "@/components/use-early-input";
 import { libraryIndexPath, picturePage, pictureUrl, type LibraryPicture, type PictureLibrary } from "@/lib/libraries";
@@ -73,6 +74,7 @@ export function LibraryBrowser({ gallery, noun, libraries, initial }: { gallery:
     const found = shown.filter((picture) => matches(terms, picture)).sort((a, b) => rank(a) - rank(b));
     return found.length || terms.every((term) => LINKING.has(term)) ? found : shown.filter((picture) => matches(terms.filter((term) => !LINKING.has(term)).map(singular), picture));
   }, [all, only, group, shape, colors, fresh, newest, terms]);
+  useCountedSearch(query, pictures ? results.length : undefined);
   const plural = results.length === 1 ? noun : `${noun}s`;
   const field = "h-11 rounded-md border border-border bg-background px-3 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent";
   return (

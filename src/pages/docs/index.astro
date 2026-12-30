@@ -1,5 +1,5 @@
 ---
-import { galleryBrand as site } from "@/lib/gallery-site.mjs";
+import { galleryBrand as site, IS_DEFAULT_SITE } from "@/lib/gallery-site.mjs";
 import { buildEditorUrl } from "@/lib/opf-links";
 import Base from "@/src/layouts/Base.astro";
 import { Header } from "@/components/header";
@@ -73,6 +73,7 @@ const description = "Edit a slide, give your agent a working example or publish 
               <li>This gallery uses OPF core {OPF_CORE_VERSION}.</li>
             </ul>
           </details>
+          {IS_DEFAULT_SITE && <p>We count downloads, copies and search words to see what the gallery is missing. No cookies, and nothing about you.</p>}
           <p>Read the <a href="https://www.openpresentation.org">format specification</a> or follow a <a href="/how-to">step-by-step guide</a>.</p>
         </section>
       </div>

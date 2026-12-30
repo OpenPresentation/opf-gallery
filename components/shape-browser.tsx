@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useCountedSearch } from "@/components/use-counted-search";
 import { useEarlyInput } from "@/components/use-early-input";
 import { Search } from "lucide-react";
 import { searchShapeCatalog } from "@openpresentation/opf/shape-catalog";
@@ -24,6 +25,7 @@ export function ShapeBrowser({ categories }: { categories: { id: string; title: 
     if (!text) return null;
     return searchShapeCatalog(text).map((result) => all.get(result.entry.name)).filter((shape): shape is ShapeTile => Boolean(shape));
   }, [query, all]);
+  useCountedSearch(query, found?.length);
 
   const grid = (shapes: ShapeTile[]) => (
     <ul className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8">
