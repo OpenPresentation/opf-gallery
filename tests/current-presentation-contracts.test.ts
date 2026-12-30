@@ -44,12 +44,12 @@ describe("current Gallery presentation contracts", () => {
     expect(markup).toContain("otherwise Intos");
     expect(markup).not.toContain("system-installed everywhere");
   });
-  it("binds every homepage Minimal mock to its actual dark record palette", async () => {
-    const theme = getThemeBySlug("minimal")!;
+  it("binds every homepage Night mock to its actual dark record palette", async () => {
+    const theme = getThemeBySlug("night")!;
     const palette = getThemePreview(theme);
-    expect(theme.background).toBe("dark2");
-    expect(palette.background).toBe(gallery.colorSchemes["cool-horizon"].dark2);
-    expect(palette.text).toBe(gallery.colorSchemes["cool-horizon"].light1);
+    expect(theme.background).toBe("dark1");
+    expect(palette.background).toBe(gallery.colorSchemes[theme.colorScheme as "night"].dark1);
+    expect(palette.text).toBe(gallery.colorSchemes[theme.colorScheme as "night"].light1);
     const markup = await renderAstro(HomePage);
     expect(markup).toContain(`--paper:${palette.background};--ink:${palette.text}`);
     expect(markup).not.toContain("Light surface");

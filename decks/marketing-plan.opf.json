@@ -1,0 +1,271 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Marketing plan",
+  "narrative": "marketing-strategy",
+  "design": {
+    "theme": "bold"
+  },
+  "slides": [
+    {
+      "layout": "cover-split",
+      "title": "More weekday guests",
+      "subtitle": "Marketing plan, spring season",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:hillside-lane",
+            "alt": "A narrow lane between tiled-roof houses with a city in the distance."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "hero",
+      "title": "Weekends are full. Tuesdays are not.",
+      "blocks": [
+        {
+          "region": "lead",
+          "metric": {
+            "value": "38%",
+            "label": "of rooms sold on weekdays"
+          }
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "93% sold on weekends",
+              "icon": "lucide:calendar-check"
+            },
+            {
+              "text": "Fixed costs run all week",
+              "icon": "lucide:receipt"
+            },
+            {
+              "text": "Remote workers are looking",
+              "icon": "lucide:laptop"
+            }
+          ]
+        },
+        {
+          "region": "media",
+          "image": {
+            "src": "unsplash:typing-in-soft-light",
+            "alt": "Hands on a laptop on a wooden table in soft, pale light."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "three-column",
+      "title": "Who we want to meet",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Remote workers",
+              "description": "Want quiet, a desk and good coffee."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Small teams",
+              "description": "Want one room to think in for two days."
+            }
+          ]
+        },
+        {
+          "region": "third",
+          "list": [
+            {
+              "text": "Retired couples",
+              "description": "Want a calm week and long walks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "Where the budget goes",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "doughnut",
+            "data": {
+              "columns": [
+                "Channel",
+                {
+                  "name": "Budget",
+                  "format": "0%"
+                }
+              ],
+              "rows": [
+                [
+                  "Search",
+                  0.35
+                ],
+                [
+                  "Partners",
+                  0.25
+                ],
+                [
+                  "Newsletter",
+                  0.2
+                ],
+                [
+                  "Local press",
+                  0.12
+                ],
+                [
+                  "Test budget",
+                  0.08
+                ]
+              ]
+            },
+            "alt": "Budget by channel: 35% search, 25% partners, 20% newsletter, 12% local press and 8% for tests.",
+            "dataLabels": "all",
+            "legend": "bottom"
+          }
+        },
+        {
+          "region": "aside",
+          "text": "$84,000 for March to June."
+        }
+      ]
+    },
+    {
+      "layout": "table",
+      "title": "What runs when",
+      "blocks": [
+        {
+          "region": "body",
+          "table": {
+            "columns": [
+              "Activity",
+              "March",
+              "April",
+              "May",
+              "June"
+            ],
+            "rows": [
+              [
+                "Search ads",
+                "Start",
+                "Run",
+                "Run",
+                "Run"
+              ],
+              [
+                "Two-day team offer",
+                "Prepare",
+                "Launch",
+                "Run",
+                "Run"
+              ],
+              [
+                "Newsletter",
+                "Monthly",
+                "Monthly",
+                "Monthly",
+                "Monthly"
+              ],
+              [
+                "Press visit",
+                "",
+                "Invite",
+                "Host",
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "scorecard",
+      "title": "How we know it works",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "55%",
+            "label": "Weekday rooms sold",
+            "description": "Today: 38%"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "$41",
+            "label": "Cost per booking",
+            "description": "Today: $58"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "6,000",
+            "label": "Newsletter readers",
+            "description": "Today: 3,900"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "First three steps",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Photos",
+              "description": "New pictures of the desks and the garden.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Team offer",
+              "description": "Price and page ready by March 20.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Partners",
+              "description": "Call the ten nearest companies.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Approve the budget, and we start Monday",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Hill House Inn\nmarketing@hillhouse.example"
+        }
+      ]
+    }
+  ]
+}

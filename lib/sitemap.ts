@@ -2,6 +2,8 @@ import { galleryBrand as site } from "./gallery-site.mjs";
 // The sitemap (was app/sitemap.ts, a Next.js metadata route). `sitemap()` returns the entries in the same shape and order;
 // `renderSitemap()` writes the XML exactly as Next.js did. Served at /sitemap.xml by src/pages/sitemap.xml.ts.
 import { getAllArticles } from "@/lib/articles";
+import maps from "@/data/maps/list.json";
+import { starterDecks } from "@/lib/starter-decks";
 import { getReferenceItemPath, referenceDimensions } from "@/lib/reference-dimensions";
 
 const BASE = site.origin;
@@ -37,9 +39,16 @@ export default function sitemap(): SitemapEntry[] {
     ];
   });
 
+  // Each map has a page. The versions as other countries see them name their base map as the canonical page.
+  const mapEntries: SitemapEntry[] = (maps as { id: string; of?: string }[]).filter((map) => !map.of).map((map) => ({ url: `${BASE}/maps/opf-maps/${map.id}`, changeFrequency: "monthly", priority: 0.6 }));
+
   // Redirect aliases stay routable but are not canonical sitemap destinations.
 
   return [
+    { url: `${BASE}/decks`, changeFrequency: "weekly", priority: 0.9 },
+    ...starterDecks.map((deck) => ({ url: `${BASE}/decks/${deck.id}`, changeFrequency: "monthly" as const, priority: 0.8 })),
+    { url: `${BASE}/kits`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE}/infographics`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE}/collection`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE}/spec`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/editor`, changeFrequency: "monthly", priority: 0.8 },
@@ -48,6 +57,7 @@ export default function sitemap(): SitemapEntry[] {
     { url: `${BASE}/docs/api`, changeFrequency: "monthly", priority: 0.85 },
     { url: `${BASE}/how-to`, changeFrequency: "weekly", priority: 0.8 },
     ...dimensionEntries,
+    ...mapEntries,
     ...articleEntries,
   ];
 }

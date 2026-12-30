@@ -1,0 +1,66 @@
+---
+import { readFileSync, statSync } from "node:fs";
+import { gzipSync } from "node:zlib";
+import { Download, PencilLine } from "lucide-react";
+import Base from "@/src/layouts/Base.astro";
+import type { PageMetadata } from "@/lib/metadata";
+import Breadcrumb from "@/src/components/Breadcrumb.astro";
+import Footer from "@/src/components/Footer.astro";
+import { Header } from "@/components/header";
+import { PRIMARY, SECONDARY } from "@/components/picture-actions";
+import { fileSize } from "@/lib/file-size";
+import { SITE_URL, getNarrativeBySlug, themeItems } from "@/lib/reference-data";
+import { starterDecks, type StarterDeck } from "@/lib/starter-decks";
+
+export function getStaticPaths() {
+  return starterDecks.map((deck) => ({ params: { deck: deck.id }, props: { deck } }));
+}
+
+const { deck } = Astro.props as { deck: StarterDeck };
+const title = `${deck.name} | Free Presentation Template`;
+const description = `${deck.summary} ${deck.slides.length} slides as a free, editable PowerPoint file.`;
+const image = `${SITE_URL}${deck.slides[0]}`;
+const metadata: PageMetadata = {
+  title, description,
+  alternates: { canonical: `/decks/${deck.id}` },
+  openGraph: { title, description, url: `${SITE_URL}/decks/${deck.id}`, type: "website", images: [{ url: image, width: 1280, height: 720, alt: `First slide of ${deck.name}` }] },
+};
+const editor = `/editor#opf=${gzipSync(readFileSync(`public${deck.files.opf}`)).toString("base64url")}`;
+const theme = themeItems.find((item) => item.id === deck.theme);
+const narrative = getNarrativeBySlug(deck.narrative);
+const link = "text-accent underline-offset-4 hover:underline";
+---
+
+<Base metadata={metadata}>
+  <Header client:load />
+  <main class="py-8">
+    <div class="wrap">
+      <Breadcrumb parent={{ href: "/decks", label: "Decks" }} current={deck.name} />
+      <div class="mb-8 flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <h1 class="mb-3 text-balance font-display text-4xl text-foreground md:text-5xl">{deck.name}</h1>
+          <p class="text-lg leading-relaxed text-muted-foreground">{deck.summary}</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <a href={deck.files.pptx} download={`${deck.id}.pptx`} class={PRIMARY} data-deck-pptx><Download className="h-4 w-4" aria-hidden="true" /> PowerPoint ({fileSize(statSync(`public${deck.files.pptx}`).size)})</a>
+          <a href={editor} class={SECONDARY} data-deck-editor><PencilLine className="h-4 w-4" aria-hidden="true" /> Open in editor</a>
+          <a href={deck.files.opf} download={`${deck.id}.opf.json`} class={SECONDARY} data-deck-opf>OPF</a>
+        </div>
+      </div>
+      <ol class="grid gap-5 sm:grid-cols-2" aria-label="Slides">
+        {deck.slides.map((slide, at) => (
+          <li><img src={slide} alt={`Slide ${at + 1}: ${deck.titles[at]}`} width="1280" height="720" loading={at < 4 ? "eager" : "lazy"} decoding="async" class="w-full rounded-lg border border-border" /></li>
+        ))}
+      </ol>
+      <section class="mt-12 border-t border-border pt-8" aria-labelledby="deck-use">
+        <h2 id="deck-use" class="mb-6 font-display text-2xl text-foreground">Make it yours</h2>
+        <div class="grid gap-6 text-sm leading-relaxed text-muted-foreground md:grid-cols-3">
+          <p><span class="mb-1 block font-medium text-foreground">Replace the example</span>The company, names and numbers are made up. The text, charts and tables are real PowerPoint objects, so you can type over them.</p>
+          <p><span class="mb-1 block font-medium text-foreground">Change the look</span>The deck uses {theme ? <a href={`/themes/${theme.id}`} class={link}>the {theme.name} theme</a> : "one theme"}. Pick another in the editor and every slide follows.</p>
+          <p><span class="mb-1 block font-medium text-foreground">Keep the story</span>{narrative && <>The slides follow <a href={`/narratives/${narrative.id}`} class={link}>the {narrative.name} outline</a>. </>}The photos are CC0 or public domain, so you can use the deck at work.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <Footer />
+</Base>

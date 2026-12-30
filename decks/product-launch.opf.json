@@ -1,0 +1,235 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Product launch",
+  "narrative": "product-launch",
+  "design": {
+    "theme": "night"
+  },
+  "slides": [
+    {
+      "layout": "cover",
+      "title": "Meet Lumen",
+      "subtitle": "The desk lamp that follows the sun",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:dune-sundown",
+            "alt": "The sun setting on a dark dune horizon under a streak of cloud."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "Your light at noon is the same as your light at midnight.",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Your body can tell the difference."
+        }
+      ]
+    },
+    {
+      "layout": "pillars",
+      "title": "One lamp, three jobs",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Wakes you",
+              "description": "Cool and bright from seven.",
+              "icon": "lucide:sunrise"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Keeps you going",
+              "description": "Even light all day, no glare.",
+              "icon": "lucide:sun"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Lets you rest",
+              "description": "Warm and low after eight.",
+              "icon": "lucide:moon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "It moves with the day",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "area",
+            "data": {
+              "columns": [
+                "Hour",
+                {
+                  "name": "Light warmth in kelvin",
+                  "format": "#,##0"
+                }
+              ],
+              "rows": [
+                [
+                  "6",
+                  2700
+                ],
+                [
+                  "9",
+                  4800
+                ],
+                [
+                  "12",
+                  6200
+                ],
+                [
+                  "15",
+                  5400
+                ],
+                [
+                  "18",
+                  3600
+                ],
+                [
+                  "21",
+                  2200
+                ]
+              ]
+            },
+            "alt": "Color temperature over a day: 2,700 kelvin at 6, rising to 6,200 at noon and falling to 2,200 at 21 hours."
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Higher is cooler. No app needed: it knows the date and the time."
+        }
+      ]
+    },
+    {
+      "layout": "metrics",
+      "title": "Small, and made to last",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "9 W",
+            "label": "At full power"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "25 yr",
+            "label": "Expected life",
+            "description": "Four hours a day"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "5 min",
+            "label": "To replace any part",
+            "description": "With one screwdriver"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "quote",
+      "title": "From our test homes",
+      "blocks": [
+        {
+          "region": "body",
+          "quote": {
+            "text": "I stopped noticing the lamp after a week. I noticed when it was gone.",
+            "attribution": "Test home 14",
+            "source": "Rotterdam"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "table",
+      "title": "Two sizes at launch",
+      "blocks": [
+        {
+          "region": "body",
+          "table": {
+            "columns": [
+              "Lumen",
+              {
+                "name": "Price",
+                "format": "$#,##0"
+              },
+              "Ships"
+            ],
+            "rows": [
+              [
+                "Desk",
+                189,
+                "September 9"
+              ],
+              [
+                "Floor",
+                269,
+                "October 14"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "timeline",
+      "title": "The next hundred days",
+      "blocks": [
+        {
+          "region": "body",
+          "timeline": {
+            "events": [
+              {
+                "when": "June 12",
+                "what": "Orders open"
+              },
+              {
+                "when": "September 9",
+                "what": "Desk ships"
+              },
+              {
+                "when": "October 14",
+                "what": "Floor ships"
+              },
+              {
+                "when": "November",
+                "what": "In 60 stores"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Orders open today",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "lumen.example\nThe first 500 come with a spare shade."
+        }
+      ]
+    }
+  ]
+}

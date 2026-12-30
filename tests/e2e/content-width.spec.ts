@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 // The content of every page template is as wide as the header and the footer.
 const pages = [
   "/audiences", "/audiences/board", "/backgrounds", "/backgrounds/solid-color", "/backgrounds/far-hills", "/blocks", "/blocks/pitch-deck-intro",
-  "/charts", "/charts/bar", "/collection", "/colors", "/colors/bold-red", "/diagrams", "/diagrams/flowchart", "/docs", "/docs/api",
+  "/charts", "/charts/bar", "/collection", "/decks", "/decks/startup-pitch", "/kits", "/infographics", "/maps/opf-maps/us-states", "/icons/lucide/rocket", "/colors", "/colors/bold-red", "/diagrams", "/diagrams/flowchart", "/docs", "/docs/api",
   "/font-schemes", "/font-schemes/consolas", "/graphics", "/graphics/disc-peak", "/motion", "/motion/growth", "/headers-footers", "/headers-footers/slide-number-only",
   "/how-to", "/how-to/use-icons-and-shapes-in-opf", "/icons", "/icons/lucide", "/image-treatments", "/image-treatments/full-bleed",
   "/languages", "/languages/afrikaans", "/layouts", "/layouts/cover", "/narratives", "/narratives/problem-solution", "/photos",

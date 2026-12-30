@@ -14,6 +14,7 @@ const config: ViteUserConfig = {
   test: {
     environment: "node",
     include: ["tests/**/*.test.ts"],
+    globalSetup: ["tests/helpers/prepare-files.ts"],
     // The engine packages always run natively in Node, as they do from a registry install under node_modules, also when a
     // sibling checkout is linked for ecosystem development (its real path is outside node_modules, so Vitest would
     // otherwise inline it). The PPTX exporter's vendored pptxgenjs loads Node built-ins through a dynamic import that

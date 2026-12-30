@@ -20,3 +20,8 @@ interface ExecutionContext {
 interface ExportedHandler<Env = unknown> {
   fetch?(request: Request, env: Env, ctx: ExecutionContext): Response | Promise<Response>;
 }
+
+/** The Worker's bindings, as lib/site-files.ts reads them. */
+declare module "cloudflare:workers" {
+  export const env: { ASSETS?: { fetch(input: string | URL): Promise<Response> } };
+}

@@ -1,0 +1,248 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Strategy and roadmap",
+  "narrative": "vision-roadmap",
+  "design": {
+    "theme": "sidebar"
+  },
+  "slides": [
+    {
+      "layout": "cover-middle",
+      "title": "A city you can cross by bike",
+      "subtitle": "Three-year plan",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:suburb-waterways-aerial",
+            "alt": "An aerial view of a suburb threaded by winding waterways catching the light."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "By 2029, every school is ten safe minutes from home.",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Today that is true for three schools in ten."
+        }
+      ]
+    },
+    {
+      "layout": "metrics-beside",
+      "title": "Where we are today",
+      "subtitle": "Counted in April at 34 schools.",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "31%",
+            "label": "Schools with a safe route"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "48 km",
+            "label": "Protected lanes"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "9%",
+            "label": "Trips made by bike"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "pillars",
+      "title": "Three things to build",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Links",
+              "description": "Close the 22 gaps between lanes that exist.",
+              "icon": "lucide:route"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Crossings",
+              "description": "Rebuild the 15 most dangerous ones.",
+              "icon": "lucide:traffic-cone"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Parking",
+              "description": "A covered place at every school.",
+              "icon": "lucide:warehouse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "path",
+      "title": "The road to 2029",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "22 gaps closed",
+            "15 crossings rebuilt",
+            "Parking at 34 schools",
+            "Routes signed",
+            "Every school connected"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "timeline",
+      "title": "Year by year",
+      "blocks": [
+        {
+          "region": "body",
+          "timeline": {
+            "events": [
+              {
+                "when": "2027",
+                "what": "Close the gaps"
+              },
+              {
+                "when": "2028",
+                "what": "Rebuild crossings"
+              },
+              {
+                "when": "2029",
+                "what": "Connect the last schools"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "What it costs each year",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "stacked-column",
+            "data": {
+              "columns": [
+                "Year",
+                {
+                  "name": "Links",
+                  "format": "$0.0"
+                },
+                {
+                  "name": "Crossings",
+                  "format": "$0.0"
+                },
+                {
+                  "name": "Parking",
+                  "format": "$0.0"
+                }
+              ],
+              "rows": [
+                [
+                  "2027",
+                  3.1,
+                  0.8,
+                  0.4
+                ],
+                [
+                  "2028",
+                  1.2,
+                  3.6,
+                  0.6
+                ],
+                [
+                  "2029",
+                  0.6,
+                  1.4,
+                  0.9
+                ]
+              ]
+            },
+            "alt": "Cost in millions of dollars: 4.3 in 2027, 5.4 in 2028 and 2.9 in 2029, split into links, crossings and parking.",
+            "legend": "bottom",
+            "colors": [
+              "accent1",
+              "accent2",
+              "accent3"
+            ]
+          }
+        },
+        {
+          "region": "aside",
+          "text": "In millions of dollars. $12.6M in all."
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "The first ninety days",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Count",
+              "description": "Bikes and cars at all 22 gaps.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Listen",
+              "description": "One evening at each school.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Dig",
+              "description": "Start with the four cheapest gaps.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Start with four gaps this fall",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Office for Streets\nstreets@city.example"
+        }
+      ]
+    }
+  ]
+}

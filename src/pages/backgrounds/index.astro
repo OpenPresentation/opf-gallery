@@ -12,11 +12,11 @@ import { CREDIT_ASK } from "@/lib/stock-credit.mjs";
 import { artworkSchemes } from "@/src/page-parts/graphics";
 import { BackgroundPreview } from "@/src/page-parts/backgrounds";
 
+const backgrounds = stockGraphics.filter((graphic) => graphic.kind === "background");
 const metadata: PageMetadata = {
   alternates: { canonical: "/backgrounds" },
-  title: "Backgrounds | PowerPoint Design Reference",
-  description:
-    "Explore background design options for presentations. From solid colors to photography, find the perfect backdrop for your slide content.",
+  title: "Backgrounds | Free Slide Backgrounds",
+  description: `${backgrounds.length} free slide backgrounds in the colors of your deck, light and dark. Download the SVG or put one on a slide.`,
   keywords: [
     "presentation backgrounds",
     "PowerPoint backgrounds",
@@ -34,14 +34,20 @@ const metadata: PageMetadata = {
       <main class="py-8">
         <section>
           <div class="wrap">
-            <div class="mb-12">
+            <div class="mb-10">
               <h1 class="catalog-title">Backgrounds</h1>
               <p class="text-lg text-muted-foreground leading-relaxed">
-                See how a color, gradient, pattern or photo changes the same slide, or
-                <a href="#ready-made" class="text-accent underline-offset-4 hover:underline">pick a ready-made background</a>.
+                Pick your color scheme and one of its four background colors, light or dark. Then download the SVG or open one in the editor. {CREDIT_ASK}
               </p>
             </div>
 
+            <section id="ready-made" class="scroll-mt-24 mb-8" aria-label="Ready-made backgrounds">
+              <GraphicsBrowser client:load graphics={backgrounds} schemes={artworkSchemes} initialScheme={stockGraphicsScheme} />
+            </section>
+
+            <section id="styles" class="scroll-mt-24 border-t border-border pt-16" aria-labelledby="styles-heading">
+              <h2 id="styles-heading" class="font-display text-3xl text-foreground mb-3">Which kind to use</h2>
+              <p class="mb-8 text-muted-foreground">The same slide on a color, a gradient, a pattern and a photo.</p>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
               {backgroundItems.map((bg) => (
                 <div >
@@ -50,7 +56,7 @@ const metadata: PageMetadata = {
                     <div class="aspect-[16/9] rounded-lg overflow-hidden border border-border mb-4 transition-all duration-300 group-hover:shadow-lg group-hover:border-accent/20">
                       <BackgroundPreview type={bg.preview} />
                     </div>
-                    <h2 class="font-medium text-foreground mb-1">{bg.name}</h2>
+                    <h3 class="font-medium text-foreground mb-1">{bg.name}</h3>
                     <p class="text-sm text-muted-foreground leading-relaxed mb-2">
                       {bg.description}
                     </p>
@@ -64,18 +70,12 @@ const metadata: PageMetadata = {
               ))}
             </div>
 
-            <section id="ready-made" class="scroll-mt-24 border-t border-border pt-16 mb-8" aria-labelledby="ready-made-heading">
-              <h2 id="ready-made-heading" class="font-display text-3xl text-foreground mb-3">Ready-Made Backgrounds</h2>
-              <p class="mb-6 text-muted-foreground">
-                Pick your color scheme and one of its four background colors, as in PowerPoint. Then download the SVG or open one to copy it as OPF. {CREDIT_ASK}
-              </p>
-              <GraphicsBrowser client:visible graphics={stockGraphics.filter((graphic) => graphic.kind === "background")} schemes={artworkSchemes} initialScheme={stockGraphicsScheme} />
             </section>
 
             {/* Detailed Tips Per Background */}
             <div class="border-t border-border pt-16 mb-16">
               <h2 class="font-display text-3xl text-foreground mb-8">
-                Background-Specific Tips
+                Tips for each kind
               </h2>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 {backgroundItems.map((bg) => (
@@ -97,7 +97,7 @@ const metadata: PageMetadata = {
             {/* General Tips */}
             <div class="bg-card rounded-lg border border-border p-8">
               <h2 class="font-display text-xl text-foreground mb-6">
-                Background Best Practices
+                Good to know
               </h2>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {backgroundBestPractices.map((tip, index) => (

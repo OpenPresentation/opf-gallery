@@ -37,11 +37,11 @@ Teams that want a hosted gallery of their own, with accounts and private decks, 
 | --- | --- | --- |
 | A picture for one slide: photo, icon, illustration, background | Stock photo and icon sites | Have. Photos are few |
 | A map, a flag or a logo | Search engines, with unclear rights | Have |
-| An infographic: timeline, roadmap, process, funnel, org chart, table | Template sites | Have as layouts, diagrams and charts. Not yet grouped by job |
-| A whole deck for an occasion: pitch, quarterly review, proposal, company profile | Template sites | Have the outlines (narratives). Finished starter decks are planned |
+| An infographic: timeline, roadmap, process, funnel, org chart, table | Template sites | Have, grouped by job on [Infographics](https://opf.gallery/infographics) |
+| A whole deck for an occasion: pitch, quarterly review, proposal, company profile | Template sites | Have 13 [starter decks](https://opf.gallery/decks), and an outline for more occasions |
 | A frame for a screenshot: phone, laptop, browser | Mockup sites | Planned |
-| Pieces that match: icons, pictures and colors in one style | Paid packs | Have themes. Matched packs are planned |
-| A file for the app they use: PowerPoint, Google Slides, Keynote, PNG, SVG | Template sites | Have PowerPoint, PDF, PNG and SVG. A download in one step is planned |
+| Pieces that match: icons, pictures and colors in one style | Paid packs | Have six [kits](https://opf.gallery/kits) and the themes |
+| A file for the app they use: PowerPoint, Google Slides, Keynote, PNG, SVG | Template sites | Have PowerPoint, PDF, PNG and SVG. Decks, layouts and kits download as PowerPoint in one step |
 | People for a team or quote slide | Avatar and illustration sites | Have hand-drawn people. Portrait placeholders are planned |
 | A short clip, a 3D object | Video and 3D stock sites | Have 30 clips. More are planned |
 | A picture nobody has drawn yet, or one in the company’s brand | AI tools | Not here. That is [openpresentation.com](https://www.openpresentation.com) |
@@ -52,12 +52,12 @@ Music, sound effects, fonts for sale and website templates are outside a slide l
 
 | Pain | Gain | Feature today | Next |
 | --- | --- | --- | --- |
-| Agents make up picture links | A name that always gives the same file | Names, JSON lists, `/llms.txt`, registry | One search for agents across every library |
-| “May I use this at work?” | The answer is on the page | License and credit line on each picture | The same plain badge everywhere |
-| Pictures clash with the deck | The picture follows the deck’s colors | Our drawings and maps recolor | Icons and illustrations too |
-| A business picture is hard to find | Found in one search | Maps, flags, logos; search covers each map | Search covers every picture |
+| Agents make up picture links | A name that always gives the same file | Names, `/llms.txt`, registry, and one search over every library at `/api/pictures` | The same search in the OPF connector |
+| “May I use this at work?” | The answer is on the page | The same plain badge on every picture, with its credit line | |
+| Pictures clash with the deck | The picture follows the deck’s colors | Our drawings, maps, icons and one-color logos recolor | Illustrations too |
+| A business picture is hard to find | Found in one search | Search covers every picture, and each has its own page | |
 | Few photos | Enough to finish a deck | 79 photos | A few hundred business photos |
-| A blank slide | A designed start | Layouts, themes, narratives, editor | Starter decks by occasion |
+| A blank slide | A designed start | Starter decks by occasion, layouts, themes, narratives, editor | |
 | It has to be in our brand | A clear next step | A link to openpresentation.com | |
 
 ## Messaging

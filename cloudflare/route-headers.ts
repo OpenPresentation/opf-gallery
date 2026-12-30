@@ -51,6 +51,13 @@ export const LIBRARY_HEADERS = {
   "X-Content-Type-Options": "nosniff",
 } as const;
 
+/** The search over every picture (src/pages/api/pictures.ts), open to any site and agent. */
+export const PICTURE_SEARCH_HEADERS = {
+  "Access-Control-Allow-Origin": "*",
+  "Cache-Control": "public, max-age=3600, stale-while-revalidate=86400",
+  "X-Content-Type-Options": "nosniff",
+} as const;
+
 /** Next.js metadata routes (robots.ts, sitemap.ts) were served with these. */
 export const METADATA_ROUTE_CACHE = "public, max-age=0, must-revalidate";
 
@@ -112,6 +119,7 @@ export function prerenderedHeaders(pathname: string): Record<string, string> | u
   if (pathname === "/sitemap.xml") return { "Content-Type": "application/xml", "Cache-Control": METADATA_ROUTE_CACHE };
   if (pathname === "/registry.json") return { ...REGISTRY_HEADERS };
   if (pathname.startsWith("/libraries/")) {
+    if (pathname === "/libraries/search.txt") return { ...LIBRARY_HEADERS, "Content-Type": "text/plain; charset=utf-8" };
     if (pathname.endsWith(".webp")) return { ...LIBRARY_HEADERS, "Content-Type": "image/webp" };
     return pathname.endsWith(".svg") ? { ...LIBRARY_HEADERS, "Content-Type": "image/svg+xml", "Content-Security-Policy": SVG_CONTENT_SECURITY_POLICY } : { ...JSON_TYPE, ...LIBRARY_HEADERS };
   }
@@ -152,8 +160,8 @@ export const NOT_FOUND_CACHE_CONTROL = "private, no-cache, no-store, max-age=0, 
 
 /** The JSON 404 bodies the route handlers returned for an unknown endpoint, preview or registry descriptor. */
 export function endpointNotFound(pathname: string): Response | undefined {
-  // Rendered by the Worker on request (src/pages/api/og.ts).
-  if (pathname === "/api/og") return undefined;
+  // Rendered by the Worker on request (src/pages/api/og.ts, pictures.ts).
+  if (pathname === "/api/og" || pathname === "/api/pictures") return undefined;
   const preview = /^\/api\/layout-previews\/([^/]+)$/.exec(pathname);
   if (preview) return undefined; // answered by the Worker with the list of preview ids (see worker.ts).
   const dimension = /^\/api\/([^/]+)$/.exec(pathname);

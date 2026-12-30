@@ -8,6 +8,32 @@ import {
 } from "@/lib/registry";
 import { OPF_CATALOG_KINDS } from "@/lib/opf-catalog.mjs";
 
+export const pictureSearchExample = `GET ${SITE_URL}/api/pictures?q=sales+regions&limit=1
+
+{
+  "query": "sales regions",
+  "total": 6,
+  "count": 1,
+  "pictures": [{
+    "name": "opf-maps:sales-regions",
+    "title": "Sales regions: NA, LATAM, EMEA, APAC",
+    "gallery": "maps",
+    "license": "CC0-1.0",
+    "use": "Free, also for client work",
+    "file": "${SITE_URL}/libraries/opf-maps/sales-regions.svg",
+    "page": "${SITE_URL}/maps/opf-maps/sales-regions"
+  }]
+}`;
+export const pictureSearchFields = [
+  ["q", "What the picture shows: \"sales regions\", \"rocket\", \"slack logo\"."],
+  ["gallery", "photos, icons, logos, maps, flags, backgrounds, graphics, illustrations, stickers or motion."],
+  ["library", "One library by its id, for example lucide or opf-maps."],
+  ["shape", "wide, tall or square."],
+  ["colors", "one or many. One-color pictures can take a color of the deck."],
+  ["license", "For example CC0-1.0, when no notice may be needed."],
+  ["limit, offset", "Up to 100 at a time; 20 if you ask for none."],
+  ["per_gallery", "At most this many from each gallery, for a mixed list."],
+];
 export const envelopeExample = `{
   "version": "1.0",
   "dimension": "color-schemes",

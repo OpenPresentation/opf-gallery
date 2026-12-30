@@ -1,6 +1,5 @@
-import { execFileSync } from "node:child_process";
 import fs from "node:fs";
-import { beforeAll, describe, expect, it } from "vitest";
+import { describe, expect, it } from "vitest";
 import { validate } from "@openpresentation/opf";
 import { toPptx } from "@openpresentation/opf-pptx";
 import { prerenderedHeaders } from "@/cloudflare/route-headers";
@@ -12,8 +11,6 @@ const items = (library: string) => (JSON.parse(read(libraryIndexPath(library))) 
 const ids = (library: string) => new Set(items(library).map(({ id }) => id));
 
 describe("picture libraries", () => {
-  beforeAll(() => { execFileSync(process.execPath, ["scripts/prepare-libraries.mjs"]); }, 60_000);
-
   it("puts every library in one gallery, with a license that lets us hand its pictures on", () => {
     expect(pictureGalleries.flatMap((gallery) => gallery.libraries).sort()).toEqual(pictureLibraries.map(({ id }) => id).sort());
     for (const library of pictureLibraries) {

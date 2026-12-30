@@ -1,0 +1,256 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Project proposal",
+  "narrative": "project-proposal",
+  "design": {
+    "theme": "studio"
+  },
+  "slides": [
+    {
+      "layout": "cover",
+      "title": "A calmer front desk",
+      "subtitle": "Proposal for the Eastfield clinics",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "unsplash:bright-meeting-room",
+            "alt": "A bright meeting room with a white table, gray chairs, a herringbone floor and black window frames."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "Patients wait eleven minutes on the phone to do something that takes one.",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Four of five calls are to book, move or cancel a visit."
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "What people call about",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "bar",
+            "data": {
+              "columns": [
+                "Reason",
+                {
+                  "name": "Share of calls",
+                  "format": "0%"
+                }
+              ],
+              "rows": [
+                [
+                  "Move a visit",
+                  0.38
+                ],
+                [
+                  "Book a visit",
+                  0.31
+                ],
+                [
+                  "Cancel",
+                  0.12
+                ],
+                [
+                  "Test results",
+                  0.11
+                ],
+                [
+                  "Everything else",
+                  0.08
+                ]
+              ]
+            },
+            "alt": "Share of calls: 38% to move a visit, 31% to book, 12% to cancel, 11% about test results and 8% other.",
+            "dataLabels": "all"
+          }
+        },
+        {
+          "region": "aside",
+          "text": "2,140 calls in March, at all four clinics."
+        }
+      ]
+    },
+    {
+      "layout": "pillars",
+      "title": "What we propose",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Book by text",
+              "description": "Patients answer the reminder to move or cancel.",
+              "icon": "lucide:message-square"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "One calendar",
+              "description": "All four clinics see the same open times.",
+              "icon": "lucide:calendar"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "A person when needed",
+              "description": "Staff take the calls that need a talk.",
+              "icon": "lucide:phone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "metrics",
+      "title": "What it changes",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "80%",
+            "label": "Fewer routine calls",
+            "description": "By the third month"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "2 min",
+            "label": "Longest wait",
+            "description": "Today it is eleven"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "26 h",
+            "label": "Staff time back each week",
+            "description": "Across four clinics"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "timeline",
+      "title": "Live in ten weeks",
+      "blocks": [
+        {
+          "region": "body",
+          "timeline": {
+            "events": [
+              {
+                "when": "Week 1",
+                "what": "Kickoff"
+              },
+              {
+                "when": "Week 3",
+                "what": "Calendar connected"
+              },
+              {
+                "when": "Week 6",
+                "what": "First clinic live"
+              },
+              {
+                "when": "Week 10",
+                "what": "All four live"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "table",
+      "title": "What it costs",
+      "blocks": [
+        {
+          "region": "body",
+          "table": {
+            "columns": [
+              "Part",
+              {
+                "name": "Once",
+                "format": "$#,##0"
+              },
+              {
+                "name": "Each month",
+                "format": "$#,##0"
+              }
+            ],
+            "rows": [
+              [
+                "Setup and connection",
+                18000,
+                0
+              ],
+              [
+                "Training, four half days",
+                4800,
+                0
+              ],
+              [
+                "Text messages and support",
+                0,
+                950
+              ],
+              [
+                "Total",
+                22800,
+                950
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "list-beside",
+      "title": "What could slow us down",
+      "subtitle": "And what we do about it.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "The old calendar",
+              "description": "We run both for two weeks, then switch."
+            },
+            {
+              "text": "Patients without a mobile phone",
+              "description": "The phone line stays open."
+            },
+            {
+              "text": "Holiday weeks",
+              "description": "No clinic goes live in December."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Say yes by June 6 and Eastfield is live in August",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Priya Raman, Tidepool Studio\npriya@tidepool.example"
+        }
+      ]
+    }
+  ]
+}

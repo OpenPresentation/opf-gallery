@@ -1,4 +1,6 @@
 ---
+import { existsSync } from "node:fs";
+import { SECONDARY } from "@/components/picture-actions";
 import { galleryBrand as site } from "@/lib/gallery-site.mjs";
 // Ported from the Next.js page app/layouts/[slug]/page.tsx (D-59).
 import Base from "@/src/layouts/Base.astro";
@@ -82,6 +84,7 @@ const bestFit = layout.contentTypeTags?.length
     ? layout.contentTypeTags
     : tags;
 const relatedLayouts = getRelatedLayouts(layout);
+const pptx = `/decks/layouts/${layout.id}/${layout.id}.pptx`;
 const jsonLd = buildLayoutJsonLd(layout, snippet);
 ---
 
@@ -120,6 +123,9 @@ const jsonLd = buildLayoutJsonLd(layout, snippet);
                   </span>
                 ))}
               </div>
+              {existsSync(`public${pptx}`) && (
+                <a href={pptx} download={`${layout.id}.pptx`} class={SECONDARY} data-layout-pptx>Download as PowerPoint</a>
+              )}
             </header>
 
             <section class="border-t border-border pt-8">

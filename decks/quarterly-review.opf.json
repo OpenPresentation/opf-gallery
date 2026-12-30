@@ -1,0 +1,322 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Quarterly business review",
+  "narrative": "qbr",
+  "design": {
+    "theme": "boardroom"
+  },
+  "slides": [
+    {
+      "layout": "cover-middle",
+      "title": "Third quarter review",
+      "subtitle": "Halden Logistics · October",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:harbor-town-aerial",
+            "alt": "An aerial view of a small harbor town with docks on clear green water."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "agenda",
+      "title": "What we will cover",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "The quarter in numbers",
+            "What worked and what did not",
+            "Priorities for the fourth quarter",
+            "Decisions we need today"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "scorecard",
+      "title": "Three of four targets met",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "$18.4M",
+            "label": "Revenue",
+            "description": "Target: $17.5M"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "96%",
+            "label": "Delivered on time",
+            "description": "Target: 95%"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "31%",
+            "label": "Gross margin",
+            "description": "Target: 33%"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "112",
+            "label": "New accounts",
+            "description": "Target: 100"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "Revenue grew every quarter this year",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "column",
+            "data": {
+              "columns": [
+                "Quarter",
+                {
+                  "name": "Revenue",
+                  "format": "$0.0"
+                }
+              ],
+              "rows": [
+                [
+                  "Q4",
+                  15.2
+                ],
+                [
+                  "Q1",
+                  16.1
+                ],
+                [
+                  "Q2",
+                  17
+                ],
+                [
+                  "Q3",
+                  18.4
+                ]
+              ]
+            },
+            "alt": "Revenue in millions of dollars: 15.2 in the fourth quarter, 16.1, 17.0 and 18.4 in the third quarter.",
+            "dataLabels": "all",
+            "highlight": {
+              "categories": [
+                "Q3"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "In millions of dollars. Half of the growth came from the new Baltic route."
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "What worked, and what did not",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Night sorting",
+              "description": "Moved 14% more parcels with the same crew."
+            },
+            {
+              "text": "Baltic route",
+              "description": "Full from its second week."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Fuel costs",
+              "description": "Up 9%, and only half of it passed on."
+            },
+            {
+              "text": "Two late depots",
+              "description": "Gdansk and Turku missed five Mondays."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "chart-under-title",
+      "title": "Fuel took two points off the margin",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "waterfall",
+            "data": {
+              "columns": [
+                "Step",
+                {
+                  "name": "Margin",
+                  "format": "0.0"
+                }
+              ],
+              "rows": [
+                [
+                  "Q2 margin",
+                  33.2
+                ],
+                [
+                  "Fuel",
+                  -2.4
+                ],
+                [
+                  "Wages",
+                  -0.7
+                ],
+                [
+                  "Night sorting",
+                  0.9
+                ],
+                [
+                  "Q3 margin",
+                  31
+                ]
+              ]
+            },
+            "alt": "Gross margin in percent from 33.2 in the second quarter: fuel minus 2.4, wages minus 0.7, night sorting plus 0.9, giving 31.0 in the third quarter.",
+            "dataLabels": "all"
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Gross margin, in percent."
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "Three priorities until December",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Fuel clause",
+              "description": "Add it to the 40 largest contracts.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Depot repair",
+              "description": "New shift plan in Gdansk and Turku.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Baltic, twice a week",
+              "description": "Second sailing from November.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "timeline",
+      "title": "When each one lands",
+      "blocks": [
+        {
+          "region": "body",
+          "timeline": {
+            "events": [
+              {
+                "when": "October",
+                "what": "Clause agreed with legal"
+              },
+              {
+                "when": "November",
+                "what": "Second sailing starts"
+              },
+              {
+                "when": "December",
+                "what": "All 40 contracts signed"
+              },
+              {
+                "when": "January",
+                "what": "Margin back at 33%"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "table",
+      "title": "Decisions we need today",
+      "blocks": [
+        {
+          "region": "body",
+          "table": {
+            "columns": [
+              "Decision",
+              "Owner",
+              {
+                "name": "Cost",
+                "format": "$#,##0"
+              }
+            ],
+            "rows": [
+              [
+                "Lease a second Baltic vessel",
+                "Operations",
+                420000
+              ],
+              [
+                "Hire two depot leads",
+                "People",
+                180000
+              ],
+              [
+                "Outside counsel for the clause",
+                "Legal",
+                35000
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Next review: January 21",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Questions before then go to\nplanning@halden.example"
+        }
+      ]
+    }
+  ]
+}

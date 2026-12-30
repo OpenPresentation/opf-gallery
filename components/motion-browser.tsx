@@ -1,6 +1,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { Download, Pause, Play, RotateCcw, Search } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
+import { OpenInEditor, PictureFacts } from "@/components/picture-actions";
 import { useEarlyInput } from "@/components/use-early-input";
 import { fileSize } from "@/lib/file-size";
 import { CREDIT_ASK } from "@/lib/stock-credit.mjs";
@@ -129,6 +130,7 @@ export function MotionDetail({ clip, snippets }: { clip: MotionClip; snippets: R
           </button>
         </div>
         <div className="flex flex-wrap items-center gap-3">
+          <OpenInEditor deck={() => snippets[ground]} />
           <a href={motionUrl(still)} onClick={(event) => save(event, `${clip.id}-${ground}.png`)} className={`${button} border border-border bg-background text-foreground hover:border-foreground/40`}>
             Still picture ({fileSize(still.bytes)})
           </a>
@@ -137,6 +139,7 @@ export function MotionDetail({ clip, snippets }: { clip: MotionClip; snippets: R
           </a>
         </div>
       </div>
+      <PictureFacts gallery="motion" license="CC0-1.0" licenseUrl="https://creativecommons.org/publicdomain/zero/1.0/" format="mp4" />
       <div className="mb-8 flex flex-wrap items-center gap-3 text-sm text-muted-foreground">
         <span>{CREDIT_ASK}</span>
         <CopySnippetButton snippet={motionCredit(clip)} dimension="credit" slug={clip.id} label="Copy credit" text="Copy credit" />

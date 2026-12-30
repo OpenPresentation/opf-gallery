@@ -4,17 +4,18 @@ import { Wordmark } from "@/components/wordmark";
 import { SearchCommand } from "@/components/search-command";
 
 const groups = {
-  Design: [
-    ["Themes", "/themes"], ["Color schemes", "/colors"],
-    ["Font schemes", "/font-schemes"], ["Layouts", "/layouts"],
-  ],
-  Content: [
-    ["Narratives", "/narratives"], ["Charts", "/charts"], ["Diagrams", "/diagrams"],
-    ["Icons", "/icons"], ["Shapes", "/shapes"],
-  ],
   Stock: [
-    ["Photos", "/photos"], ["Graphics", "/graphics"], ["Motion graphics", "/motion"], ["Backgrounds", "/backgrounds"],
-    ["Illustrations", "/illustrations"], ["Stickers", "/stickers"], ["Maps", "/maps"], ["Flags", "/flags"], ["Logos", "/logos"],
+    ["Photos", "/photos"], ["Icons", "/icons"], ["Logos", "/logos"], ["Maps", "/maps"], ["Flags", "/flags"], ["Backgrounds", "/backgrounds"],
+    ["Graphics", "/graphics"], ["Illustrations", "/illustrations"], ["Stickers", "/stickers"], ["Motion graphics", "/motion"],
+  ],
+  Slides: [
+    ["Decks", "/decks"], ["Infographics", "/infographics"], ["Layouts", "/layouts"], ["Charts", "/charts"], ["Diagrams", "/diagrams"], ["Shapes", "/shapes"],
+  ],
+  Design: [
+    ["Themes", "/themes"], ["Kits", "/kits"], ["Color schemes", "/colors"], ["Font schemes", "/font-schemes"],
+  ],
+  "Writing guides": [
+    ["Narratives", "/narratives"], ["Audiences", "/audiences"], ["Tones", "/tones"], ["Purposes", "/purposes"],
   ],
   Tools: [
     ["Editor", "/editor"], ["OPF Spec", "/spec"], ["Docs", "/docs"],
@@ -60,7 +61,7 @@ export function Header() {
           </button>
           <div id="site-navigation-menu" hidden={!open} className="browse-menu">
             <div className="wrap">
-              <a className="compact-collection" href="/collection">Collection</a>
+              <a className="compact-collection" href="/decks">Decks</a>
               {Object.entries(groups).map(([label, links]) => (
                 <div key={label}>
                   <strong>{label}</strong>
@@ -71,7 +72,7 @@ export function Header() {
               ))}
             </div>
           </div>
-          <a href="/collection">Collection</a>
+          <a href="/decks">Decks</a>
           <a href="/editor">Editor</a>
           <a href="/docs">Docs</a>
         </nav>

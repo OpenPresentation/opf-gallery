@@ -22,6 +22,10 @@ export interface PictureGallery { slug: string; name: string; noun: string; desc
 export interface LibraryPicture { id: string; name: string; group?: string; tags?: string[]; width: number; height: number; bytes: number;
   /** The file's own address in the public picture store, when it is not beside the list. */
   src?: string;
+  /** One color (shades of it count as one) or many. */
+  colors?: "one" | "many";
+  /** The day it joined a library that was already open. */
+  added?: string;
   /** A map as the country `view` sees it: another version of the picture `of`. */
   of?: string; view?: string }
 
@@ -36,4 +40,4 @@ const formats = new Map(pictureLibraries.map(({ id, format }) => [id, format ?? 
 export const picturePath = (library: string, id: string) => `/libraries/${library}/${id}.${formats.get(library)}`;
 /** Where a page loads a picture from: the store, or the site. */
 export const pictureUrl = (library: string, { id, src }: Pick<LibraryPicture, "id" | "src">) => src ?? picturePath(library, id);
-export const libraryLicenseLabel = ({ license, credit }: PictureLibrary) => (license !== "CC0-1.0" ? `${license} (free, keep the notice)` : credit ? "CC0 (free)" : "CC0 (free, no credit needed)");
+export const picturePage = (gallery: string, library: string, id: string) => `/${gallery}/${library}/${id}`;

@@ -1,0 +1,227 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Sales presentation",
+  "narrative": "persuasive-sales",
+  "design": {
+    "theme": "swiss"
+  },
+  "slides": [
+    {
+      "layout": "cover-top",
+      "title": "Close the books in three days",
+      "subtitle": "Tally for finance teams"
+    },
+    {
+      "layout": "statement",
+      "title": "The month ends on the 30th. Your numbers arrive on the 14th.",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "By then the next month is half over."
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "Two kinds of finance teams",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Still waiting",
+              "description": "Chase receipts, fix spreadsheets, explain old numbers."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Already deciding",
+              "description": "See the month while there is time to change it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "How Tally closes a month",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Collect",
+              "description": "Bank, card and payroll data arrive every night.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Match",
+              "description": "Nine of ten entries match without a person.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Review",
+              "description": "Your team sees only what does not fit.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "From 14 days to 3",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "column",
+            "data": {
+              "columns": [
+                "Month",
+                {
+                  "name": "Days to close",
+                  "format": "0"
+                }
+              ],
+              "rows": [
+                [
+                  "Start",
+                  14
+                ],
+                [
+                  "Month 1",
+                  9
+                ],
+                [
+                  "Month 2",
+                  5
+                ],
+                [
+                  "Month 3",
+                  3
+                ]
+              ]
+            },
+            "alt": "Average days to close the books: 14 at the start, 9 after one month, 5 after two and 3 after three.",
+            "dataLabels": "all",
+            "highlight": {
+              "categories": [
+                "Month 3"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Average of 38 customers."
+        }
+      ]
+    },
+    {
+      "layout": "quote",
+      "title": "Ask one of them",
+      "blocks": [
+        {
+          "region": "body",
+          "quote": {
+            "text": "We used to argue about whose number was right. Now we argue about what to do.",
+            "attribution": "Dana Whitlock",
+            "source": "Finance director, Corvid Foods"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "table",
+      "title": "Plans",
+      "blocks": [
+        {
+          "region": "body",
+          "table": {
+            "columns": [
+              "Plan",
+              {
+                "name": "Each month",
+                "format": "$#,##0"
+              },
+              "For"
+            ],
+            "rows": [
+              [
+                "Team",
+                490,
+                "Up to 3 companies"
+              ],
+              [
+                "Group",
+                1200,
+                "Up to 15 companies"
+              ],
+              [
+                "Enterprise",
+                "Ask us",
+                "More, or your own server"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "timeline",
+      "title": "Your first month",
+      "blocks": [
+        {
+          "region": "body",
+          "timeline": {
+            "events": [
+              {
+                "when": "Day 1",
+                "what": "Connect the bank"
+              },
+              {
+                "when": "Day 5",
+                "what": "First matches"
+              },
+              {
+                "when": "Day 20",
+                "what": "Team trained"
+              },
+              {
+                "when": "Day 33",
+                "what": "First three-day close"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Start with last month",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Send us one closed month. We show you the matches in 48 hours.\nsales@tally.example"
+        }
+      ]
+    }
+  ]
+}

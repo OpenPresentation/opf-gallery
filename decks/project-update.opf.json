@@ -1,0 +1,258 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Project update",
+  "narrative": "status-update",
+  "design": {
+    "theme": "minimal",
+    "variant": "light1"
+  },
+  "slides": [
+    {
+      "layout": "cover-top",
+      "title": "New warehouse: June update",
+      "subtitle": "For the steering group"
+    },
+    {
+      "layout": "scorecard",
+      "title": "On time, slightly over budget",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "62%",
+            "label": "Built",
+            "description": "Plan: 60%"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "$4.9M",
+            "label": "Spent",
+            "description": "Plan: $4.7M"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "0",
+            "label": "Injuries",
+            "description": "212 days"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "list-beside",
+      "title": "Done since May",
+      "subtitle": "Everything on the plan, and one extra.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Roof closed",
+              "description": "Two days before the rain."
+            },
+            {
+              "text": "Loading docks poured",
+              "description": "All eight of them."
+            },
+            {
+              "text": "Power connected",
+              "description": "A month early."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "board",
+      "title": "Where the work stands",
+      "blocks": [
+        {
+          "region": "body",
+          "blocks": [
+            {
+              "text": "Next"
+            },
+            {
+              "text": "Shelving",
+              "surface": "card"
+            },
+            {
+              "text": "Fire test",
+              "surface": "card"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "blocks": [
+            {
+              "text": "Under way"
+            },
+            {
+              "text": "Floor coating",
+              "surface": "card"
+            },
+            {
+              "text": "Office walls",
+              "surface": "card"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "blocks": [
+            {
+              "text": "Done"
+            },
+            {
+              "text": "Roof",
+              "surface": "card"
+            },
+            {
+              "text": "Docks",
+              "surface": "card"
+            },
+            {
+              "text": "Power",
+              "surface": "card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "Spending is $200,000 above plan",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "column",
+            "data": {
+              "columns": [
+                "Month",
+                {
+                  "name": "Plan",
+                  "format": "$0.0"
+                },
+                {
+                  "name": "Spent",
+                  "format": "$0.0"
+                }
+              ],
+              "rows": [
+                [
+                  "Feb",
+                  1.1,
+                  1
+                ],
+                [
+                  "Mar",
+                  2,
+                  2
+                ],
+                [
+                  "Apr",
+                  3.1,
+                  3.2
+                ],
+                [
+                  "May",
+                  3.9,
+                  4.1
+                ],
+                [
+                  "Jun",
+                  4.7,
+                  4.9
+                ]
+              ]
+            },
+            "alt": "Spending in millions of dollars from February to June: the plan rises from 1.1 to 4.7, and spending from 1.0 to 4.9.",
+            "legend": "bottom",
+            "highlight": {
+              "series": [
+                "Spent"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "In millions of dollars. Steel cost more than quoted. The reserve covers it."
+        }
+      ]
+    },
+    {
+      "layout": "table",
+      "title": "Two risks to watch",
+      "blocks": [
+        {
+          "region": "body",
+          "table": {
+            "columns": [
+              "Risk",
+              "How likely",
+              "What we do"
+            ],
+            "rows": [
+              [
+                "Shelving arrives late",
+                "Medium",
+                "Second supplier on hold until July 10"
+              ],
+              [
+                "Fire test needs a repeat",
+                "Low",
+                "Spare week kept in August"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "timeline",
+      "title": "What comes next",
+      "blocks": [
+        {
+          "region": "body",
+          "timeline": {
+            "events": [
+              {
+                "when": "July",
+                "what": "Shelving in"
+              },
+              {
+                "when": "August",
+                "what": "Fire test"
+              },
+              {
+                "when": "September",
+                "what": "First goods"
+              },
+              {
+                "when": "October",
+                "what": "Fully open"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "One decision for today",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Release $200,000 from the reserve for steel."
+        }
+      ]
+    }
+  ]
+}

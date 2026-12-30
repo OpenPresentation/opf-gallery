@@ -1,5 +1,5 @@
 import {
-  audienceItems, backgroundItems, chartItems, colorPalettes,
+  audienceItems, chartItems, colorPalettes,
   contentBlockItems, diagramItems, fontSchemes, headerFooterItems, imageTreatmentItems, languageItems,
   layouts, narrativeItems, purposeItems, socialPlatformItems, themeItems, toneItems,
 } from "@/lib/reference-data";
@@ -7,6 +7,9 @@ import { iconSets, totalIconCount, shapeReferenceItems } from "@/lib/browser-ref
 
 import { librariesOf, pictureGalleries } from "@/lib/libraries";
 import { stockGraphics, stockPhotos } from "@/lib/stock-items";
+import kitData from "@/data/kits.json";
+import { starterDecks } from "@/lib/starter-decks";
+import { infographicCount } from "@/lib/infographics";
 import { motionClips } from "@/lib/motion";
 
 type Cell = {
@@ -17,6 +20,9 @@ type Cell = {
 };
 
 export const catalogLinks: Cell[] = [
+  { count: `${starterDecks.length} decks`, title: "Decks", desc: "Start from a finished pitch, review or plan.", href: "/decks" },
+  { count: `${kitData.items.length} kits`, title: "Kits", desc: "Take pictures and a template that match.", href: "/kits" },
+  { count: `${infographicCount} designs`, title: "Infographics", desc: "Show a timeline, a process or a funnel.", href: "/infographics" },
   { count: `${layouts.length} layouts`, title: "Layouts", desc: "Arrange text, images and data.", href: "/layouts" },
   { count: `${colorPalettes.length} schemes`, title: "Color schemes", desc: "Choose a palette and check contrast.", href: "/colors" },
   { count: `${fontSchemes.length} schemes`, title: "Font schemes", desc: "Pair headings with readable body text.", href: "/font-schemes" },
@@ -28,7 +34,7 @@ export const catalogLinks: Cell[] = [
   { count: `${purposeItems.length} purposes`, title: "Purposes", desc: "Decide what you want people to do next.", href: "/purposes" },
   { count: `${contentBlockItems.length} blocks`, title: "Content blocks", desc: "Reuse a timeline, quote or group of metrics.", href: "/blocks" },
   { count: `${imageTreatmentItems.length} treatments`, title: "Image treatments", desc: "Crop a photo or add a caption.", href: "/image-treatments" },
-  { count: `${backgroundItems.length} patterns`, title: "Backgrounds", desc: "Set the scene behind your content.", href: "/backgrounds" },
+  { count: `${stockGraphics.filter((item) => item.kind === "background").length} backgrounds`, title: "Backgrounds", desc: "Set the scene behind your content.", href: "/backgrounds" },
   { count: `${headerFooterItems.length} patterns`, title: "Headers & footers", desc: "Add dates, logos or slide numbers.", href: "/headers-footers" },
   { count: `${languageItems.length} records`, title: "Languages", desc: "Find a language tag and suggested fonts.", href: "/languages" },
   { count: `${socialPlatformItems.length} platforms`, title: "Social platforms", desc: "Add a speaker’s profile links.", href: "/socials" },

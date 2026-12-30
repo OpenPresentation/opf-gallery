@@ -38,6 +38,8 @@ Open http://localhost:4322 to preview the built Worker. The public origin contro
 | `/collection` | Curated organization presentations, previews and downloads |
 | `/collection/catalog.json` | The organization’s design records |
 | `/collection/decks/field-notes.json` | A portable example deck with its organization palette embedded |
+| `/decks`, `/kits`, `/infographics` | Finished decks and matched kits as PowerPoint files, and slides by what they show |
+| `/api/pictures?q=` | One search over every picture |
 | `/themes`, `/colors`, `/font-schemes`, `/layouts` | Default design choices and examples |
 | `/maps`, `/icons`, `/logos`, `/flags`, `/photos`, `/graphics`, `/backgrounds`, `/illustrations`, `/stickers`, `/motion` | Free pictures for slides, each with its license |
 | `/registry.json` and `/api/` | Machine-readable discovery and gallery data |

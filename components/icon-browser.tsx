@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useEarlyInput } from "@/components/use-early-input";
-import { Check, Search } from "lucide-react";
+import { Check, Download, Search } from "lucide-react";
+import { PRIMARY, SECONDARY } from "@/components/picture-actions";
 import { track } from "@/lib/analytics";
 import { type IconPath, iconParts } from "@/lib/icon-path";
 
@@ -48,6 +49,8 @@ export function IconBrowser({ sets, initial, autoLoad }: { sets: IconBrowserSet[
   const [status, setStatus] = useState<"idle" | "loading" | "loaded" | "error">("idle");
   const [limit, setLimit] = useState(PAGE);
   const [copied, setCopied] = useState<string | null>(null);
+  const [picked, setPicked] = useState<IconTile | null>(null);
+  const [style, setStyle] = useState("");
   // True once the island has hydrated and the search field has its handlers; exposed as data-icons-ready.
   const [hydrated, setHydrated] = useState(false);
   const started = useRef(false);
@@ -82,15 +85,17 @@ export function IconBrowser({ sets, initial, autoLoad }: { sets: IconBrowserSet[
   const ready = sets.every((set) => loaded[set.id]);
   const results = useMemo<IconTile[]>(() => {
     if (!ready) return terms.length ? initial.filter((tile) => matches(terms, tile.name)) : initial;
-    return sets.flatMap((set) => {
+    return sets.filter((set) => !style || (style === "filled") === (set.svg.fill === "currentColor")).flatMap((set) => {
       const record = loaded[set.id];
       return Object.entries(record.icons)
         .filter(([name]) => matches(terms, name, record.keywords?.[name]))
         .map(([name, path]) => ({ set: set.id, name, path }));
     });
-  }, [ready, terms, initial, sets, loaded]);
+  }, [ready, terms, style, initial, sets, loaded]);
 
-  const copy = useCallback(async (reference: string) => {
+  const copy = useCallback(async (tile: IconTile) => {
+    const reference = `${tile.set}:${tile.name}`;
+    setPicked(tile);
     try {
       await navigator.clipboard.writeText(reference);
       setCopied(reference);
@@ -106,9 +111,11 @@ export function IconBrowser({ sets, initial, autoLoad }: { sets: IconBrowserSet[
   const shown = results.slice(0, limit);
   const total = ready ? results.length : null;
 
+  const mixed = new Set(sets.map((set) => set.svg.fill)).size > 1;
   return (
     <div>
-      <label className="relative mb-4 block">
+      <div className="mb-4 flex flex-wrap items-center gap-4">
+      <label className="relative block min-w-0 grow basis-64">
         <span className="sr-only">Search icons by name or tag</span>
         <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
         <input
@@ -123,14 +130,23 @@ export function IconBrowser({ sets, initial, autoLoad }: { sets: IconBrowserSet[
           data-icons-ready={hydrated ? "true" : undefined}
         />
       </label>
+      {mixed ? (
+        <label className="flex items-center gap-3 text-sm text-foreground">Style
+          <select value={style} onChange={(event) => { load(); setStyle(event.target.value); setLimit(PAGE); }} data-icon-style
+            className="h-11 rounded-md border border-border bg-background px-3 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <option value="">Any</option><option value="line">Line</option><option value="filled">Filled</option>
+          </select>
+        </label>
+      ) : null}
+      </div>
       <p className="mb-6 text-sm text-muted-foreground" aria-live="polite" data-icon-count>
         {status === "error"
           ? "The icon files could not be loaded. Reload the page to try again."
           : status === "idle"
-            ? "Search to browse every icon. Select an icon below to copy its reference."
+            ? "Search to browse every icon. Pick an icon below to copy its name."
             : total === null
               ? "Loading the icons…"
-              : `${total.toLocaleString("en-US")} ${total === 1 ? "icon" : "icons"}${terms.length ? ` for “${query.trim()}”` : ""}. Select an icon to copy its reference.`}
+              : `${total.toLocaleString("en-US")} ${total === 1 ? "icon" : "icons"}${terms.length ? ` for “${query.trim()}”` : ""}. Pick an icon to copy its name.`}
       </p>
       <ul className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8" data-icon-grid>
         {shown.map((tile) => {
@@ -140,7 +156,7 @@ export function IconBrowser({ sets, initial, autoLoad }: { sets: IconBrowserSet[
             <li key={reference}>
               <button
                 type="button"
-                onClick={() => copy(reference)}
+                onClick={() => copy(tile)}
                 aria-label={`Copy ${reference}`}
                 title={reference}
                 data-icon={reference}
@@ -180,6 +196,14 @@ export function IconBrowser({ sets, initial, autoLoad }: { sets: IconBrowserSet[
         >
           Show more ({(results.length - shown.length).toLocaleString("en-US")} more)
         </button>
+      ) : null}
+      {picked ? (
+        <div className="sticky bottom-4 z-10 mt-6 flex flex-wrap items-center gap-3 rounded-lg border border-border bg-background p-3 shadow-lg" data-icon-picked={`${picked.set}:${picked.name}`}>
+          <img src={`/icon-sets/${picked.set}/${picked.name}.svg`} alt="" width={36} height={36} className="h-9 w-9" />
+          <p className="min-w-0 grow basis-40 text-sm"><code className="block truncate font-mono text-foreground">{picked.set}:{picked.name}</code><span className="text-muted-foreground">Name copied</span></p>
+          <a href={`/icon-sets/${picked.set}/${picked.name}.svg`} download={`${picked.name}.svg`} className={SECONDARY} data-icon-download><Download className="h-4 w-4" aria-hidden="true" /> SVG</a>
+          <a href={`/icons/${picked.set}/${picked.name}`} className={PRIMARY} data-icon-open>Color, PNG and slide</a>
+        </div>
       ) : null}
     </div>
   );
