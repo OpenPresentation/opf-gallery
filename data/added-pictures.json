@@ -217,5 +217,55 @@
 "united-kingdom-scotland",
 "united-kingdom-wales"
 ]
+},
+"opf-graphics": {
+"2026-12-30": [
+"phone",
+"tablet",
+"laptop",
+"monitor",
+"browser-window",
+"app-window",
+"person-short-hair",
+"person-long-hair",
+"person-curly-hair",
+"person-headscarf",
+"person-bald-beard",
+"person-bun",
+"person-glasses",
+"person-plain"
+]
+},
+"opf-backgrounds": {
+"2026-12-30": [
+"tall-glass-layers",
+"tall-line-layers",
+"tall-dot-layers",
+"tall-glass-steps",
+"tall-line-steps",
+"tall-dot-steps",
+"tall-glass-globe",
+"tall-line-globe",
+"tall-dot-globe",
+"tall-glass-ring",
+"tall-line-ring",
+"tall-dot-ring",
+"tall-glass-horizon",
+"tall-line-horizon",
+"tall-dot-horizon",
+"tall-glass-peak",
+"tall-line-peak",
+"tall-dot-peak",
+"grid-pattern",
+"dot-pattern",
+"diagonal-pattern",
+"wave-pattern",
+"zigzag-pattern",
+"honeycomb-pattern",
+"triangle-pattern",
+"cube-pattern",
+"scale-pattern",
+"plus-pattern"
+]
 }
 }
