@@ -516,16 +516,16 @@
     "sha256": "a81bb41d62364bbbc642ff396387885759fb08cd2103d8feda403ee2ceb3fdec"
   },
   {
-    "key": "graphics/grid-pattern-dark.cb767beae4e5.svg",
+    "key": "graphics/grid-pattern-dark.cad2e55eaa7a.svg",
     "contentType": "image/svg+xml",
-    "bytes": 23288,
-    "sha256": "cb767beae4e5097a5c03d1116e121d438597079780e8821edb18d32551f62d24"
+    "bytes": 22613,
+    "sha256": "cad2e55eaa7a562eae8916feef716ba95f8966a7cd4ea60aa683b3f2e972520a"
   },
   {
-    "key": "graphics/grid-pattern.ba06d3daa20a.svg",
+    "key": "graphics/grid-pattern.c355079d0b3d.svg",
     "contentType": "image/svg+xml",
-    "bytes": 22667,
-    "sha256": "ba06d3daa20a918643bc06ad53879c5ccf793d682a9dbd390eb7911fca9eda62"
+    "bytes": 21992,
+    "sha256": "c355079d0b3d24536446ac0b2521fbaf882f005389568798fa49313ead76fdd3"
   },
   {
     "key": "graphics/honeycomb-pattern-dark.858efc0c5eb3.svg",

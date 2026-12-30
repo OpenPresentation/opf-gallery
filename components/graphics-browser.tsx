@@ -2,6 +2,7 @@ import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { Download, ImagePlus, Search } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
 import { downloadPng, OpenInEditor, PictureFacts, SECONDARY } from "@/components/picture-actions";
+import { matchesPattern, PowerPointPatternList, type PowerPointPatterns } from "@/components/powerpoint-patterns";
 import { useEarlyInput } from "@/components/use-early-input";
 import { artworkCredit, CREDIT_ASK } from "@/lib/stock-credit.mjs";
 import { artworkOn, colorArtwork, GROUNDS, isDarkGround, themeDrawing } from "@/lib/artwork-colors.mjs";
@@ -65,7 +66,7 @@ function Preview({ graphic, svg, scheme, ground }: { graphic: GraphicTile; svg: 
 
 const byId = (schemes: ArtworkScheme[], id: string) => schemes.find((scheme) => scheme.id === id)!;
 
-export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics: GraphicTile[]; schemes: ArtworkScheme[]; initialScheme: string }) {
+export function GraphicsBrowser({ graphics, schemes, initialScheme, powerPoint }: { graphics: GraphicTile[]; schemes: ArtworkScheme[]; initialScheme: string; powerPoint?: PowerPointPatterns }) {
   const [schemeId, setSchemeId] = useState(initialScheme);
   const ready = useReady();
   const scheme = byId(schemes, schemeId);
@@ -74,13 +75,15 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
   const search = useRef<HTMLInputElement>(null);
   useEarlyInput(search, query, (value) => setQuery(String(value)));
   const backgrounds = graphics.some((graphic) => graphic.kind === "background");
+  const terms = useMemo(() => query.toLowerCase().trim().split(/\s+/).filter(Boolean), [query]);
+  const patterns = useMemo(() => powerPoint?.patterns.filter((pattern) => matchesPattern(pattern, terms)) ?? [], [powerPoint, terms]);
+  const count = (drawings: number) => drawings + patterns.length;
   const shown = useMemo(() => {
-    const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
     return graphics.filter((graphic) => {
       const text = `${graphic.name} ${graphic.description} ${graphic.tags.join(" ")}`.toLowerCase();
       return terms.every((term) => text.includes(term));
     });
-  }, [graphics, query]);
+  }, [graphics, terms]);
   const tall = (graphic: GraphicTile) => graphic.kind === "background" && graphic.height > graphic.width;
   const sections = [...new Set(shown.map((graphic) => graphic.kind))].flatMap((kind) => {
     const items = shown.filter((graphic) => graphic.kind === kind);
@@ -100,7 +103,7 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
         </label>
       </div>
       <p className="mb-6 text-sm text-muted-foreground" aria-live="polite" data-graphic-count>
-        {shown.length} {backgrounds ? "background" : "graphic"}{shown.length === 1 ? "" : "s"}
+        {count(shown.length)} {backgrounds ? "background" : "graphic"}{count(shown.length) === 1 ? "" : "s"}
       </p>
       {sections.map((section) => (
         <section key={section.name} className="mb-12" aria-label={section.name}>
@@ -124,7 +127,10 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
           </ul>
         </section>
       ))}
-      {shown.length === 0 ? <p className="mb-12 text-sm text-muted-foreground">Nothing matches. Try another word.</p> : null}
+      {powerPoint && patterns.length ? (
+        <PowerPointPatternList {...powerPoint} patterns={patterns} schemeId={schemeId} ground={ground} paper={scheme[ground]!} text={isDarkGround(ground) ? scheme.light1! : scheme.dark1!} />
+      ) : null}
+      {count(shown.length) === 0 ? <p className="mb-12 text-sm text-muted-foreground">Nothing matches. Try another word.</p> : null}
     </div>
   );
 }

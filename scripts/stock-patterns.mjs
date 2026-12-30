@@ -10,7 +10,7 @@ const arch = (cx, cy, r) => { const k = r * 0.5523; return `M${cx - r} ${cy}C${[
 
 const PATTERNS = [
   { name: "Grid pattern", text: "A square grid of fine lines.", tags: ["grid", "squares", "blueprint", "technical"],
-    draw: (p) => cells(50, 50, (x, y) => p.line(open([[x + 50, y], [x, y], [x, y + 50]]), strength(x, y))) },
+    draw: (p) => cells(50, 50, (x, y) => p.line(open([[x + 25, y - 25], [x - 25, y - 25], [x - 25, y + 25]]), strength(x, y))) },
   { name: "Dot pattern", text: "Small dots in even rows.", tags: ["dotted", "points", "calm"],
     draw: (p) => cells(40, 40, (x, y) => p.dot([x + 20, y + 20], strength(x, y) * 1.5)) },
   { name: "Diagonal pattern", text: "Slanted fine lines, side by side.", tags: ["stripes", "diagonal", "speed"],

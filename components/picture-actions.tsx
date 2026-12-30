@@ -51,7 +51,7 @@ export function PictureName({ name, gallery }: { name: string; gallery: string }
 }
 
 /** Opens the deck in the browser editor. `deck` is called on the click, since it can hold a whole drawing. */
-export function OpenInEditor({ deck, className = SECONDARY }: { deck: () => string; className?: string }) {
+export function OpenInEditor({ deck, className = SECONDARY, label = "Open in editor" }: { deck: () => string; className?: string; label?: string }) {
   const [failed, setFailed] = useState(false);
   const [ready, setReady] = useState(false);
   useEffect(() => setReady(true), []);
@@ -62,7 +62,7 @@ export function OpenInEditor({ deck, className = SECONDARY }: { deck: () => stri
   };
   return (
     <>
-      <button type="button" onClick={open} className={className} data-open-editor data-editor-ready={ready ? "true" : undefined}><PencilLine className="h-4 w-4" aria-hidden="true" /> Open in editor</button>
+      <button type="button" onClick={open} className={className} data-open-editor data-editor-ready={ready ? "true" : undefined}><PencilLine className="h-4 w-4" aria-hidden="true" /> {label}</button>
       {failed ? <span role="status" className="text-sm text-muted-foreground">This picture is too large to hand over. Download it and add it in the editor.</span> : null}
     </>
   );
