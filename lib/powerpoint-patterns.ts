@@ -29,7 +29,7 @@ function patternInk(scheme: ArtworkScheme, ground: string): PatternInk {
   const ink = (color: PatternInk["color"]) => ({ color, hex: applyColorTransform(scheme[color.color]!, colorTransform(color)!) });
   if (isDarkGround(ground)) return ink({ color: ground, lighten: 0.15 });
   const tint = ink({ color: "accent1", lighten: 0.6 });
-  return colorContrast(tint.hex, scheme[ground]!)! >= 1.2 ? tint : ink({ color: ground, darken: 0.12 });
+  return colorContrast(tint.hex, scheme[ground]!)! >= 1.15 ? tint : ink({ color: ground, darken: 0.12 });
 }
 export const patternInks = (schemes: ArtworkScheme[]) =>
   Object.fromEntries(schemes.map((scheme) => [scheme.id, Object.fromEntries(GROUNDS.map(({ id }) => [id, patternInk(scheme, id)]))]));

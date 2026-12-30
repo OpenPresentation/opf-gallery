@@ -68,6 +68,20 @@ test("graphics and backgrounds can be searched, and a graphic gives its credit l
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("Disc hourglass, from OPF Graphics: https://opf.gallery/graphics/disc-hourglass");
 });
 
+test("PowerPoint's own patterns copy as a slide in the picked colors", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto("/backgrounds");
+  await expect(page.locator("[data-graphics-ready]")).toBeVisible();
+  await page.locator("[data-graphic-search]").fill("brick");
+  await expect(page.locator("[data-graphic-count]")).toHaveText("2 backgrounds");
+  await page.getByText("Dark 1", { exact: true }).click();
+  await page.locator('[data-pattern="horzBrick"]').getByRole("button", { name: "Copy a slide with Horizontal brick" }).click();
+  const deck = JSON.parse(await page.evaluate(() => navigator.clipboard.readText()));
+  expect(validate(deck).valid).toBe(true);
+  expect(deck.design.variant).toBe("dark1");
+  expect(deck.slides[0].design.background.pattern).toMatchObject({ preset: "horzBrick", backgroundColor: "dark1" });
+});
+
 test("a ready-made background opens under /backgrounds", async ({ page }) => {
   await page.goto("/backgrounds");
   await page.locator('[data-graphic="wave-lines"] a').first().click();
