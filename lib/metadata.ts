@@ -40,9 +40,9 @@ export interface PageMetadata {
   };
 }
 
-const SITE_TITLE = `${site.name} — Editable slide layouts and themes`;
+const SITE_TITLE = `${site.name} — Free pictures and designs for slides`;
 const SITE_DESCRIPTION =
-  "Find a slide you can reuse. Edit a layout in your browser, save an OPF deck or fetch the same example as JSON for your AI agent.";
+  "Free maps, icons, logos, photos, backgrounds, layouts and themes for slides. No sign-up. Each one has a name your AI agent can use.";
 
 /** The root layout's metadata of the Next.js site (app/layout.tsx). */
 export const siteMetadata: PageMetadata = {

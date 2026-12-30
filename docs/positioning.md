@@ -1,32 +1,71 @@
 # OPF.gallery positioning
 
-**An open gallery of editable slides.** A screenshot shows you a design. OPF.gallery gives you the working file and the JSON behind it.
+**The free library of pictures and designs for slides.** Maps, icons, logos, photos, backgrounds, layouts and themes. Each one is free to use, follows the deck’s colors where it can, and has a name that software can ask for.
 
-## Ideal customer profiles
+The ideal customers below are a working judgment from the site and the project’s decisions. They have not been checked against visitor data.
 
-Proposed priority, pending customer research.
+## Vision
+
+Every slide, made by a person or an AI agent, can draw on a free, open library of design and pictures.
+
+## Product statement
+
+For AI agents and people making slides, OPF.gallery is the free library of themes, layouts, pictures, maps and icons. Every piece can be named, recolored and reused without a license worry. Unlike stock sites, it is built for slides and readable by machines.
+
+## Ideal customers
 
 | Who | Trigger | Problem | First win |
 | --- | --- | --- | --- |
-| 1. Consultants and product leads | Monthly review | Old slides carry stale details | Edit a timeline and save the deck |
-| 2. Developers building reports or AI agents | Repeatable slide generation | Vague prompts produce inconsistent designs | Fetch the same layout by ID |
-| 3. Brand and enablement leads | Team rollout | Outdated decks circulate | Publish approved examples through Git |
+| 1. AI agents and the developers of slide tools | A deck needs a picture or a design | Agents invent picture links. Licenses are unclear. Designs vary from run to run | Ask for a picture or layout by name and get the same file every time |
+| 2. People building a deck this week: consultants, analysts, founders, sales | A slide is missing a map, a logo, an icon or a start | Stock sites charge or ask for an account. Pictures clash with the deck | Download a sales region map in the deck’s colors |
+
+Teams that want a hosted gallery of their own, with accounts and private decks, are served by [openpresentation.com](https://www.openpresentation.com). This repository stays open source, so a team can still [run its own copy](hosting.md).
 
 ## StoryBrand by Donald Miller
 
-1. **Hero** — You have a project update to give.
-2. **Problem** — Reformatting takes time. You worry about missing an old date. Good work should be easy to reuse.
-3. **Guide** — You’ve done the thinking. The gallery gives you an editable example.
-4. **Plan** — Pick a layout. Add your content. Save a deck you can reuse.
-5. **Action** — [Browse layouts](https://opf.gallery/layouts) or [edit a timeline](https://opf.gallery/editor?config=layouts%3Atimeline).
-6. **Stakes** — One wrong date can derail the review.
-7. **Success** — A clear update today. A head start next month.
+1. **Hero**: an agent or a person who needs a slide to look right, now.
+2. **Problem**: stock sites are paywalled, licenses are unclear, pictures clash with the deck’s colors, and agents make up picture links that do not exist.
+3. **Guide**: OPF.gallery, the open library built for slides.
+4. **Plan**: search, copy the name or the file, put it on the slide.
+5. **Action**: [search the library](https://opf.gallery/).
+6. **Stakes**: a broken picture or a license problem in front of a client.
+7. **Success**: a slide that looks designed, with every piece free to use.
+
+## What people go to stock and template sites for
+
+| Job | Where they go today | OPF.gallery |
+| --- | --- | --- |
+| A picture for one slide: photo, icon, illustration, background | Stock photo and icon sites | Have. Photos are few |
+| A map, a flag or a logo | Search engines, with unclear rights | Have |
+| An infographic: timeline, roadmap, process, funnel, org chart, table | Template sites | Have as layouts, diagrams and charts. Not yet grouped by job |
+| A whole deck for an occasion: pitch, quarterly review, proposal, company profile | Template sites | Have the outlines (narratives). Finished starter decks are planned |
+| A frame for a screenshot: phone, laptop, browser | Mockup sites | Planned |
+| Pieces that match: icons, pictures and colors in one style | Paid packs | Have themes. Matched packs are planned |
+| A file for the app they use: PowerPoint, Google Slides, Keynote, PNG, SVG | Template sites | Have PowerPoint, PDF, PNG and SVG. A download in one step is planned |
+| People for a team or quote slide | Avatar and illustration sites | Have hand-drawn people. Portrait placeholders are planned |
+| A short clip, a 3D object | Video and 3D stock sites | Have 30 clips. More are planned |
+| A picture nobody has drawn yet, or one in the company’s brand | AI tools | Not here. That is [openpresentation.com](https://www.openpresentation.com) |
+
+Music, sound effects, fonts for sale and website templates are outside a slide library and stay out.
+
+## Pains, gains and features
+
+| Pain | Gain | Feature today | Next |
+| --- | --- | --- | --- |
+| Agents make up picture links | A name that always gives the same file | Names, JSON lists, `/llms.txt`, registry | One search for agents across every library |
+| “May I use this at work?” | The answer is on the page | License and credit line on each picture | The same plain badge everywhere |
+| Pictures clash with the deck | The picture follows the deck’s colors | Our drawings and maps recolor | Icons and illustrations too |
+| A business picture is hard to find | Found in one search | Maps, flags, logos; search covers each map | Search covers every picture |
+| Few photos | Enough to finish a deck | 79 photos | A few hundred business photos |
+| A blank slide | A designed start | Layouts, themes, narratives, editor | Starter decks by occasion |
+| It has to be in our brand | A clear next step | A link to openpresentation.com | |
 
 ## Messaging
 
-**Find a slide. Make it yours.** Lead with the presenter’s task. Show the slide before explaining OPF.
+**Free pictures and designs for slides.** Lead with the picture or slide the visitor needs. Show it before explaining OPF.
 
-- **Builders** — Give your agent [the same design](opf-catalog.md).
-- **Teams** — Keep approved slides in [one collection](hosting.md).
+- **Agents and builders**: every piece has a name that stays the same and a [JSON record](opf-catalog.md).
+- **People**: search, copy or download, no sign-up.
+- **Rights**: say “free to use” and point to the license on the page. Logos stay their owners’ trademarks.
 
-**Test** — Can a new visitor edit a roadmap and explain how to reuse it?
+**Test**: can a new visitor find a map of their sales regions and put it on a slide in two minutes? Can an agent do the same from `/llms.txt`?

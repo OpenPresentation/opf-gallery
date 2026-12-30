@@ -8,6 +8,7 @@ for (const width of [320, 1280]) {
     const cover = page.locator(".cover");
     const title = cover.locator("strong");
     const selection = page.getByRole("group", { name: "Slide design" });
+    await cover.scrollIntoViewIfNeeded();
     const initial = await cover.boundingBox();
     await expect(cover).toBeInViewport({ ratio: 1 });
     await expect(cover).toHaveCSS("background-color", "rgb(238, 232, 223)");
@@ -54,6 +55,21 @@ test("All layout samples switch between the generated preview and the matching r
   await expect(page.locator("#layouts .diagram img:visible")).toHaveCount(0);
   await toggle.uncheck();
   await expect(page.locator("#layouts .diagram img:visible")).toHaveCount(12);
+});
+
+test("the homepage leads with search and the stock galleries", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Free pictures and designs for slides.");
+  await expect(page.locator("#stock .stock-tile")).toHaveCount(10);
+  for (const href of await page.locator("#stock .stock-tile, #jobs .cat-cell").evaluateAll(links => links.map(link => link.getAttribute("href")!.split("#")[0]))) {
+    expect((await page.request.get(href)).status(), href).toBe(200);
+  }
+  await expect(page.locator("button.search")).toHaveAttribute("data-shortcut-ready", "true");
+  await page.getByRole("button", { name: "Search the library" }).click();
+  const query = page.getByRole("combobox", { name: "Search query" }).or(page.getByLabel("Search query"));
+  await query.first().fill("sales regions");
+  await page.getByRole("option", { name: /Sales regions/ }).first().getByRole("button").click();
+  await expect(page).toHaveURL(/\/maps#opf-maps\/sales-regions$/);
 });
 
 test("the homepage opens the timeline offered to developers as an editable slide", async ({ page, request }) => {

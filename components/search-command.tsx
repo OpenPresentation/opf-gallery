@@ -1,3 +1,4 @@
+import { OPEN_SEARCH_EVENT } from "@/lib/open-search";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { track } from "@/lib/analytics";
 import { Search, X } from "lucide-react";
@@ -99,8 +100,12 @@ export function SearchCommand({ mobile = false }: { mobile?: boolean }) {
     // Only the desktop instance owns the global shortcut so it fires once.
     if (mobile) return;
     window.addEventListener("keydown", onKeyDown);
+    window.addEventListener(OPEN_SEARCH_EVENT, openPalette);
     setShortcutReady(true);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener(OPEN_SEARCH_EVENT, openPalette);
+    };
   }, [open, mobile, openPalette, closePalette]);
 
   useEffect(() => {
