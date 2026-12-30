@@ -43,6 +43,14 @@ function Arcs({ colors }: { colors: string[] }) {
   );
 }
 
+// The four pains the library removes (docs/positioning.md).
+const relief: [string, string][] = [
+  ["No paywall", "No account, no watermark, no trial."],
+  ["No license worry", "Every page says what you may do."],
+  ["No clashing colors", "Our drawings and maps follow your deck."],
+  ["No made-up links", "Each picture has a name that never changes."],
+];
+
 const tries: [string, string][] = [
   ["sales regions map", "/maps#opf-maps/sales-regions"],
   ["timeline", "/layouts/timeline"],
@@ -66,8 +74,8 @@ export function Hero() {
   return (
     <section className="hero wrap">
       <div className="intro">
-        <h1>Everything a<br />slide needs.<br />Free.</h1>
-        <p>Maps, icons, logos, photos, backgrounds, layouts and themes. No sign-up. Your AI agent can ask for each one by name.</p>
+        <h1>Stop hunting for slide pictures.</h1>
+        <p>Maps, icons, logos, photos, backgrounds and layouts made for slides. Free to use at work, and easy for your AI agent to get right.</p>
         <div className="hero-cta">
           <button type="button" className="primary-link" onClick={() => window.dispatchEvent(new Event(OPEN_SEARCH_EVENT))}>
             <Search size={18} aria-hidden /> Search the library
@@ -95,6 +103,9 @@ export function Hero() {
           </a>
         ))}
       </div>
+      <ul className="relief">
+        {relief.map(([title, text]) => <li key={title}><strong>{title}</strong>{text}</li>)}
+      </ul>
     </section>
   );
 }

@@ -62,7 +62,7 @@ Music, sound effects, fonts for sale and website templates are outside a slide l
 
 ## Messaging
 
-**Everything a slide needs. Free.** Lead with the picture or slide the visitor needs. Show it before explaining OPF.
+**Stop hunting for slide pictures.** Lead with the pain, then the four reliefs: no paywall, no license worry, no clashing colors, no made-up links. Show the pictures before explaining OPF.
 
 - **Agents and builders**: every piece has a name that stays the same and a [JSON record](opf-catalog.md).
 - **People**: search, copy or download, no sign-up.
