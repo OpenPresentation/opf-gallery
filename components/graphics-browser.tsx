@@ -3,8 +3,8 @@ import { Download, Search } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
 import { useEarlyInput } from "@/components/use-early-input";
 import { artworkCredit, CREDIT_ASK } from "@/lib/stock-credit.mjs";
-import { artworkOn, colorArtwork, GROUNDS, isDarkGround } from "@/lib/artwork-colors.mjs";
-import { fileSize, fillGraphicSnippet, graphicKindLabels, graphicPath, type StockGraphic } from "@/lib/stock-items";
+import { artworkOn, colorArtwork, GROUNDS, isDarkGround, themeDrawing } from "@/lib/artwork-colors.mjs";
+import { fileSize, fillGraphicSnippet, graphicKindLabels, graphicPath, storedGraphic, type StockGraphic } from "@/lib/stock-items";
 
 export interface ArtworkScheme { id: string; name: string; [slot: string]: string }
 export type GraphicTile = Pick<StockGraphic, "id" | "name" | "description" | "kind" | "tags" | "width" | "height" | "svg" | "darkSvg">;
@@ -124,13 +124,13 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
 }
 
 /** One graphic with its color scheme, SVG download and OPF. `snippet` is the deck without the drawing and the picked colors. */
-export function GraphicDetail({ graphic, schemes, initialScheme, snippet }: { graphic: GraphicTile; schemes: ArtworkScheme[]; initialScheme: string; snippet: string }) {
+export function GraphicDetail({ graphic, schemes, initialScheme, snippet }: { graphic: GraphicTile & Pick<StockGraphic, "file" | "darkFile">; schemes: ArtworkScheme[]; initialScheme: string; snippet: string }) {
   const [schemeId, setSchemeId] = useState(initialScheme);
   const ready = useReady();
   const scheme = byId(schemes, schemeId);
   const [ground, setGround] = useState("light1");
   const svg = useMemo(() => colorArtwork(artworkOn(graphic, ground), scheme), [graphic, scheme, ground]);
-  const deck = (source: string) => fillGraphicSnippet(snippet, { source, colorScheme: schemeId, variant: ground });
+  const deck = (drawing: { light: string; dark: string }) => fillGraphicSnippet(snippet, { source: storedGraphic(graphic, isDarkGround(ground)), drawing, colorScheme: schemeId, variant: ground });
   return (
     <div data-graphics-ready={ready}>
       <Preview graphic={graphic} svg={svg} scheme={scheme} ground={ground} />
@@ -151,10 +151,10 @@ export function GraphicDetail({ graphic, schemes, initialScheme, snippet }: { gr
       <section className="border-t border-border pt-8" aria-labelledby="graphic-opf-heading">
         <div className="mb-4 flex flex-wrap items-baseline justify-between gap-4">
           <h2 id="graphic-opf-heading" className="font-display text-2xl text-foreground">OPF Config</h2>
-          <CopySnippetButton snippet={deck(svgSource(svg))} dimension={graphic.kind === "background" ? "backgrounds" : "graphics"} slug={graphic.id} />
+          <CopySnippetButton snippet={deck(themeDrawing(graphic))} dimension={graphic.kind === "background" ? "backgrounds" : "graphics"} slug={graphic.id} />
         </div>
-        <pre className="max-h-[28rem] overflow-auto rounded-lg border border-border bg-card p-4 font-mono text-xs text-foreground"><code>{deck("data:image/svg+xml;base64,…")}</code></pre>
-        <p className="mt-3 text-sm text-muted-foreground">The copied deck uses the color scheme and background color you picked, and holds the whole drawing. It needs no other file. To export it to PowerPoint, the opf command asks for one more package, resvg-napi.</p>
+        <pre className="max-h-[28rem] overflow-auto rounded-lg border border-border bg-card p-4 font-mono text-xs text-foreground"><code>{deck({ light: "<svg …>", dark: "<svg …>" })}</code></pre>
+        <p className="mt-3 text-sm text-muted-foreground">The copied deck uses the color scheme and background color you picked. Change either one and the drawing changes with it, here and in PowerPoint, where it is made of real shapes. It needs OPF 0.40 or later.</p>
       </section>
     </div>
   );

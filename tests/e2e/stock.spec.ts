@@ -39,7 +39,13 @@ test("a graphic takes the picked color scheme in its preview, download and OPF",
   const deck = JSON.parse(await page.evaluate(() => navigator.clipboard.readText()));
   expect(validate(deck).valid).toBe(true);
   expect(deck.design).toMatchObject({ colorScheme: "cool-horizon", variant: "dark1" });
-  expect(Buffer.from(deck.assets["disc-peak"].src.split(",")[1], "base64").toString()).toBe(svg);
+  const { src, drawing } = deck.assets["disc-peak"];
+  expect(src).toMatch(/^https:\/\/media\.opf\.gallery\/opf-graphics\/disc-peak-dark\.[0-9a-f]{12}\.svg$/);
+  // The deck names the colors that the download has filled in, so the drawing follows the deck.
+  expect(drawing.dark).toContain("var(--accent1)");
+  const shapes = (text: string) => text.replace(/<metadata>.*?<\/metadata>/, "").replace(/#[0-9a-f]{6}|var\(--\w+\)/gi, "COLOR");
+  expect(shapes(drawing.dark)).toBe(shapes(svg));
+  expect(drawing.light).toContain("var(--accent1)");
 });
 
 test("graphics and backgrounds can be searched, and a graphic gives its credit line", async ({ page, context }) => {

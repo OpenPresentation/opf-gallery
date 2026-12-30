@@ -17,11 +17,11 @@ export function getGraphicSnippet(graphic: StockGraphic): string {
   const background = graphic.kind === "background";
   return JSON.stringify(galleryOpfDocument({
     name: `${site.name} — ${background ? "backgrounds" : "graphics"}/${graphic.id}`,
-    extras: { assets: { [graphic.id]: { src: "data:image/svg+xml;base64,", ...(background ? {} : { alt: graphic.description }) } } },
+    extras: { assets: { [graphic.id]: { src: "", ...(background ? {} : { alt: graphic.description }) } } },
     design: { colorScheme: stockGraphicsScheme, variant: "light1" },
     slideLayout: background ? "text" : "image",
     slide: background
-      ? { title: "Your title here", text: "The picture fills the slide behind the text.", design: { background: { type: "image", src: `asset:${graphic.id}` } } }
+      ? { title: "Your title here", text: "The picture fills the slide behind the text.", design: { background: `asset:${graphic.id}` } }
       : { title: graphic.name, blocks: [{ image: { src: `asset:${graphic.id}`, alt: graphic.description } }] },
   }), null, 2);
 }

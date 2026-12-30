@@ -43,11 +43,16 @@ export function photoLibrary({ license, licenseBasis }: Pick<StockPhoto, "licens
 }
 
 export const photoUseLabels: Record<string, string> = { "full-bleed": "Full slide", half: "Half slide", band: "Wide band", tile: "Small tile" };
-/** The copied deck of a graphic (lib/stock.ts) with the drawing and the picked colors in it. */
-export function fillGraphicSnippet(snippet: string, { source, colorScheme, variant }: { source: string; colorScheme: string; variant: string }): string {
-  const deck = JSON.parse(snippet) as { design?: object; assets: Record<string, { src: string }> };
+/** The address of a graphic's file in the public picture store (docs/picture-store.md), which keeps the names of /media/graphics. */
+export const storedGraphic = ({ kind, file, darkFile }: Pick<StockGraphic, "kind" | "file" | "darkFile">, dark: boolean) =>
+  `https://media.opf.gallery/${kind === "background" ? "opf-backgrounds" : "opf-graphics"}/${(dark ? darkFile : file).key.split("/").at(-1)}`;
+
+/** The copied deck of a graphic (lib/stock.ts) with the drawing and the picked colors in it. The drawing follows the deck's colors; tools that know no drawings show `source`. */
+export function fillGraphicSnippet(snippet: string, { source, drawing, colorScheme, variant }: { source: string; drawing: { light: string; dark: string }; colorScheme: string; variant: string }): string {
+  const deck = JSON.parse(snippet) as { design?: object; assets: Record<string, { src: string; drawing?: { light: string; dark: string } }> };
   const [asset] = Object.values(deck.assets);
   asset!.src = source;
+  asset!.drawing = drawing;
   deck.design = { ...deck.design, colorScheme, variant };
   return JSON.stringify(deck, null, 2);
 }
