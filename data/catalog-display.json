@@ -1335,8 +1335,8 @@
         "Keep category labels readable"
       ],
       "pagePreview": {
-        "src": "https://opf.gallery/media/chart-previews/stacked-bar.a00b287920ee.png",
-        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-bar.f23229268020.svg"
+        "src": "https://opf.gallery/media/chart-previews/stacked-bar.e9c0c7509118.png",
+        "vectorSrc": "https://opf.gallery/media/chart-previews/stacked-bar.e3baceef70ca.svg"
       },
       "pageDescription": "Stacked Bar is an OPF bar chart preset with canonical workbook metadata, sample data, and engine chart type mapping."
     },
