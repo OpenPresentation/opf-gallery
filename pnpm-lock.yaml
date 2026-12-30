@@ -11,12 +11,12 @@ overrides:
   nanoid@>=3.0.0 <3.3.18: 3.3.18
   miniflare>sharp: 0.35.5
   source-map-js@<1.2.2: 1.2.2
-  js-yaml@>=3.0.0 <3.15.2: 3.15.2
+  js-yaml@>=3.0.0 <3.15.3: 3.15.3
   browserslist@>=4.0.0 <4.28.7: 4.28.7
   postcss-selector-parser@<7.1.8: 7.1.8
-  js-yaml@3.15.2>argparse: '-'
+  js-yaml@3.15.3>argparse: '-'
   vite@>=8.0.0 <8.3.8: 8.3.8
-  ws@>=8.0.0 <8.23.0: 8.23.0
+  ws@>=8.0.0 <8.23.2: 8.23.4
   undici@>=7.18.0 <7.30.1: 7.30.1
   svgo>css-select: 7.0.0
   svgo>css-what: 8.1.0
@@ -2987,8 +2987,8 @@ packages:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
     hasBin: true
 
-  js-yaml@3.15.2:
-    resolution: {integrity: sha512-6EuL879VkRA+1Cz578mKMiKvjPNEuk6+r1JaFzoSWejZmtf7xWbIyw1e3KkxlkzTIt9Taw6JBhEppG7utc1P+w==}
+  js-yaml@3.15.3:
+    resolution: {integrity: sha512-QsPdBRWuIiRWy9ig+QjZEKaDTc89F1q8fvfiT2ZKPEm0iZbIxsL3zeivFQY0qyGNIartbFz2UEm8RGgMU5mVBQ==}
     hasBin: true
 
   json-schema-traverse@1.0.0:
@@ -4075,8 +4075,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.23.0:
-    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -4430,7 +4430,7 @@ snapshots:
       unenv: 2.0.0-rc.24
       vite: 8.3.8(@types/node@24.13.4)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       wrangler: 4.157.0(@types/node@24.13.4)
-      ws: 8.23.0
+      ws: 8.23.4
     transitivePeerDependencies:
       - '@types/node'
       - bufferutil
@@ -6123,7 +6123,7 @@ snapshots:
 
   gray-matter@4.0.3:
     dependencies:
-      js-yaml: 3.15.2
+      js-yaml: 3.15.3
       kind-of: 6.0.3
       section-matter: 1.0.0
       strip-bom-string: 1.0.0
@@ -6202,7 +6202,7 @@ snapshots:
 
   jiti@2.7.0: {}
 
-  js-yaml@3.15.2:
+  js-yaml@3.15.3:
     dependencies:
       esprima: 4.0.1
 
@@ -6611,7 +6611,7 @@ snapshots:
       sharp: 0.35.5(@types/node@24.13.4)
       undici: 7.30.1
       workerd: 1.20261101.1
-      ws: 8.23.0
+      ws: 8.23.4
       youch: 4.1.0-beta.10
     transitivePeerDependencies:
       - '@types/node'
@@ -6624,7 +6624,7 @@ snapshots:
       sharp: 0.35.5(@types/node@24.13.4)
       undici: 7.30.1
       workerd: 1.20261103.1
-      ws: 8.23.0
+      ws: 8.23.4
       youch: 4.1.0-beta.10
     transitivePeerDependencies:
       - '@types/node'
@@ -7459,7 +7459,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.23.0: {}
+  ws@8.23.4: {}
 
   xml-naming@0.3.0: {}
 

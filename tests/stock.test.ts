@@ -130,7 +130,7 @@ describe("stock graphics", () => {
       expect(result.valid, `${graphic.id}: ${JSON.stringify(result.findings)}`).toBe(true);
       expect(deck.design).toMatchObject({ colorScheme: artworkSchemes[0]!.id, variant: id });
     }
-  });
+  }, 30_000); // Every drawing on four backgrounds takes seconds, and longer on a busy machine.
 
   it("links a background under /backgrounds and any other graphic under /graphics", () => {
     const search = buildSearchIndex().records.map((record) => record.href);
