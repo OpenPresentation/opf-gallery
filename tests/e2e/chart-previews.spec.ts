@@ -9,10 +9,10 @@ const manifest = JSON.parse(fs.readFileSync('public/chart-previews/manifest.json
 const ids = Object.keys(manifest.charts);
 
 test('every /charts card image is the rendered preview for its slug', async ({page}) => {
-  expect(ids).toHaveLength(33);
+  expect(ids).toHaveLength(35);
   expect((await page.goto('/charts'))?.status()).toBe(200);
   const images = page.locator('img[data-chart-preview]');
-  await expect(images).toHaveCount(33);
+  await expect(images).toHaveCount(35);
   for (const id of ids) {
     const card = page.locator(`a.chart-card[href="/charts/${id}"]`);
     await expect(card, id).toHaveCount(1);

@@ -37,7 +37,7 @@ describe("icon and shape discovery", () => {
     const shapes = await api("shapes");
     expect(shapes.count).toBe(SHAPE_CATALOG.length);
     expect(shapes.items.map((item: { name: string }) => item.name)).toEqual(SHAPE_CATALOG.map((item) => item.name));
-    expect(shapes.items.find((item: { name: string }) => item.name === "wedgeRectCallout").keywords).toContain("speech");
+    expect(shapes.items.find((item: { name: string }) => item.name === "rectangleCallout").keywords).toContain("speech");
     expect(shapes.items.some((item: { adjust: { min: number | null; max: number | null }[] }) => item.adjust.some((adjust) => adjust.min === null || adjust.max === null))).toBe(true);
     expect(JSON.stringify(shapes)).not.toMatch(/Infinity|NaN|<svg/);
   });
@@ -49,7 +49,7 @@ describe("icon and shape discovery", () => {
     const sitemapHrefs = new Set(sitemap().map((entry) => new URL(entry.url).pathname));
     const llms = await getLlms().text();
     for (const href of hrefs) { expect(searchHrefs.has(href), href).toBe(true); expect(sitemapHrefs.has(href), href).toBe(true); expect(llms, href).toContain(href); }
-    expect(index.records.find((record) => record.href === "/shapes/wedgeRectCallout")?.keywords).toContain("speech");
+    expect(index.records.find((record) => record.href === "/shapes/rectangleCallout")?.keywords).toContain("speech");
     expect(getAllArticles().find((article) => article.slug === "use-icons-and-shapes-in-opf")).toBeDefined();
   });
 });

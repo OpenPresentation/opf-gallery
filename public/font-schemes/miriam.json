@@ -7,15 +7,13 @@
   "languages": [
     "he"
   ],
-  "major": "Miriam",
-  "minor": "Miriam",
+  "heading": "Miriam",
+  "body": "Miriam",
   "textSample": "זה נכתב בגופן מרים",
   "type": "sans-serif",
   "description": "Miriam is a sans serif OPF font scheme for complex script presentations, using Miriam for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/miriam",
-    "heading": "Miriam",
-    "body": "Miriam",
     "style": "Miriam",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

@@ -7,15 +7,13 @@
   "languages": [
     "ml"
   ],
-  "major": "Kartika",
-  "minor": "Kartika",
+  "heading": "Kartika",
+  "body": "Kartika",
   "textSample": "ഇത് കാർത്തിക ഫോണ്ടിൽ എഴുതിയിരിക്കുന്നു",
   "type": "sans-serif",
   "description": "Kartika is a sans serif OPF font scheme for complex script presentations, using Kartika for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/kartika",
-    "heading": "Kartika",
-    "body": "Kartika",
     "style": "Kartika",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

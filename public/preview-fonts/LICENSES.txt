@@ -27,6 +27,9 @@ Carlito 1.104 - OFL-1.1 - google/fonts@23e54b51ddffbc7713c583748e3bd86f62b1fa4a 
 Cousine 5.3.0 - OFL-1.1 - @fontsource/cousine
   Copyright 2026 The Cousine Project Authors (https://github.com/googlefonts/cousine) Cousine-Italic.ttf: Copyright 2026 The Cousine Project Authors (https://github.com/googlefonts/cousine) Cousine-Bold.ttf: Copyright 2026 The Cousine Project Authors (https://github.com/googlefonts/cousine) Cousine-BoldItalic.ttf: Copyright 2026 The Cousine Project Authors (https://github.com/googlefonts/cousine)
 
+DM Sans 5.3.0 - OFL-1.1 - @fontsource-variable/dm-sans
+  Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts) DMSans-Italic[opsz,wght].ttf: Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
 EB Garamond 5.3.0 - OFL-1.1 - @fontsource-variable/eb-garamond
   Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12) EBGaramond-Italic[wght].ttf: Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
 
@@ -36,10 +39,13 @@ Figtree 5.3.0 - OFL-1.1 - @fontsource-variable/figtree
 Gelasio 5.3.0 - OFL-1.1 - @fontsource-variable/gelasio
   Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio) Gelasio-Italic[wght].ttf: Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio)
 
-Intos 0.39.1 - OFL-1.1 - @openpresentation/opf-render@0.39.1 fonts/intos (unmodified vendored files: Intos-Regular.ttf)
+Inter 5.3.0 - OFL-1.1 - @fontsource-variable/inter
+  Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) Inter-Italic[opsz,wght].ttf: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+Intos 0.40.0 - OFL-1.1 - @openpresentation/opf-render@0.40.0 fonts/intos (unmodified vendored files: Intos-Regular.ttf)
   Copyright 2013 The Intos Project Authors (https://github.com/muglug/intos)
 
-Intos Display 0.39.1 - OFL-1.1 - @openpresentation/opf-render@0.39.1 fonts/intos (unmodified vendored files: IntosDisplay-Bold.ttf)
+Intos Display 0.40.0 - OFL-1.1 - @openpresentation/opf-render@0.40.0 fonts/intos (unmodified vendored files: IntosDisplay-Bold.ttf)
   Copyright 2013 The Intos Project Authors (https://github.com/muglug/intos)
 
 Libre Caslon Text 5.3.0 - OFL-1.1 - @fontsource/libre-caslon-text
@@ -160,7 +166,7 @@ Work Sans 5.3.0 - OFL-1.1 - @fontsource/work-sans
   Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans) WorkSans-Italic[wght].ttf: Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)
 
 ------------------------------------------------------------------------------
-OFL-1.1 text (45 families, shipped in each family's license file)
+OFL-1.1 text (47 families, shipped in each family's license file)
 ------------------------------------------------------------------------------
 SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

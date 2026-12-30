@@ -22,11 +22,11 @@ export const SITE_URL = site.origin;
 export const OPF_SCHEMA_URL = "https://openpresentation.org/schema/opf/v1";
 export const CATALOG_API_VERSION = "1.0";
 
-/** The layout record's design hints (opf-layout/v2 `design`): the deck's design vocabulary. */
+/** The layout record's design hints (opf-layout/v1 `design`): the deck's design vocabulary. */
 export type LayoutDesign = NonNullable<Layout["design"]>;
 
 export interface LayoutItem {
-  $schema: "https://openpresentation.org/schema/opf-layout/v2";
+  $schema: "https://openpresentation.org/schema/opf-layout/v1";
   id: string;
   slug?: string;
   name: string;
@@ -111,8 +111,6 @@ export interface FontScheme {
   slug?: string;
   name: string;
   app?: string;
-  major: string;
-  minor: string;
   heading: string;
   body: string;
   style: string;
@@ -256,7 +254,7 @@ export interface ChartItem {
   dataColumns: ChartDataColumn[];
   helperColumns?: string[];
   sampleData: ChartSampleData;
-  /** Optional OPF chart fields the snippet sets beside type and data (FA-15: a combo chart's `lineSeries` and `secondaryAxis`). */
+  /** Optional OPF chart fields the snippet sets beside type and data (FA-15: a combo chart's `series`). */
   opfChart?: Record<string, unknown>;
   preview?: {
     src?: string;
@@ -561,7 +559,7 @@ export const chartItems = chartsData.items.map(item => {
 export const chartCategories = chartsData.categories as ChartCategory[];
 export const chartNotes = chartsData.notes as ChartCatalogNote[];
 
-export const themeItems = themesData.items.map(item => ({...item, background: item.background.slot})) as ThemeItem[];
+export const themeItems = themesData.items as ThemeItem[];
 export const themeBestPractices = themesData.bestPractices as BestPractice[];
 
 export const audienceItems = audiencesData.items as AudienceItem[];

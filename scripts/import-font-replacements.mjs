@@ -9,8 +9,8 @@
 //   - a look-alike that is not metric-compatible is "look-alike only";
 //   - licensed fonts are never bundled or embedded; open fonts (OFL, Apache, UFL) are used directly.
 //
-// This importer joins the families named by data/font-schemes.json (items and legacyItems; heading, body, major
-// and minor) with core's policy rows. A family with no policy row is an error (never silently missing). A
+// This importer joins the families named by data/font-schemes.json (items and legacyItems; heading and
+// body) with core's policy rows. A family with no policy row is an error (never silently missing). A
 // proprietary family whose policy has no open replacement is kept, explicitly, as
 // `"replacement": null, "status": "no open replacement"`.
 //
@@ -96,8 +96,7 @@ export function schemeFamilies(fontSchemes) {
   const used = new Map();
   for (const scheme of records) {
     const id = scheme.id ?? scheme.slug;
-    // major/minor are the OOXML names of heading/body; a scheme that lets them differ names both.
-    const names = new Set([scheme.heading, scheme.body, scheme.major, scheme.minor]);
+    const names = new Set([scheme.heading, scheme.body]);
     for (const name of names) {
       if (typeof name !== "string" || !name.trim()) throw new Error(`font scheme ${id}: empty font family name`);
       const key = name.trim().toLowerCase();

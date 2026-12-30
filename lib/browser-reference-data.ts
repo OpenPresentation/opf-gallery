@@ -31,7 +31,7 @@ export const iconSetsDescription = index?.description ?? "";
 export const totalIconCount = iconSets.reduce((sum, set) => sum + set.iconCount, 0);
 
 
-/** DrawingML identifiers stay the route and OPF names; labels are presentation text. */
+/** OPF shape names are the routes; labels are presentation text. */
 export function shapeLabel(name: string): string {
   const words = name.replace(/([a-z])([A-Z0-9])/g, "$1 $2").replace(/([A-Z])([A-Z][a-z])/g, "$1 $2").toLowerCase();
   return words.charAt(0).toUpperCase() + words.slice(1);
@@ -43,5 +43,5 @@ export const shapeReferenceItems = SHAPE_CATALOG.map((entry) => ({
   label: shapeLabel(entry.name),
   category: entry.category,
   description: `The ${entry.name} preset as an OPF shape block.`,
-  tags: [...entry.keywords],
+  tags: [...entry.keywords, ...(entry.preset === entry.name ? [] : [entry.preset])],
 }));

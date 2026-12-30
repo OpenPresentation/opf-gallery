@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-font-scheme/v1",
+  "id": "inter",
+  "name": "Inter",
+  "scriptGroup": "latin",
+  "languages": [],
+  "heading": "Inter",
+  "body": "Inter",
+  "textSample": "Plain, tight and exact",
+  "type": "sans-serif",
+  "summary": "Inter for both headings and body text.",
+  "description": "Inter is a neutral sans drawn for screens; tight bold headings and even body text come from one family.",
+  "keywords": [
+    "latin",
+    "one-family",
+    "sans-heading",
+    "sans-body",
+    "neo-grotesque"
+  ],
+  "x-gallery": {
+    "page": "https://opf.gallery/font-schemes/inter",
+    "style": "Inter",
+    "typeLabel": "Sans Serif",
+    "languageLabel": "Latin",
+    "sampleText": "Plain, tight and exact",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "headingStack": "\"Inter\", sans-serif",
+    "bodyStack": "\"Inter\", sans-serif",
+    "license": "SIL Open Font License 1.1",
+    "webFontFamilies": [
+      "Inter"
+    ],
+    "webFontUrl": null,
+    "webFontPackages": [
+      "@fontsource-variable/inter@5.3.0"
+    ],
+    "scope": "system",
+    "whenToUse": "Inter is drawn for screens. Use it for tight bold headings with even body text from one family.",
+    "avoid": "Check that the typefaces support every script used in your presentation."
+  }
+}

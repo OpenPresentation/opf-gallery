@@ -10,15 +10,13 @@
     "sr-Cyrl",
     "tg"
   ],
-  "major": "Noto Sans",
-  "minor": "Noto Sans",
+  "heading": "Noto Sans",
+  "body": "Noto Sans",
   "textSample": "Universal and clear",
   "type": "sans-serif",
   "description": "Noto Sans is a sans serif OPF font scheme for complex script presentations, using Noto Sans for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/noto-sans",
-    "heading": "Noto Sans",
-    "body": "Noto Sans",
     "style": "Noto Sans",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

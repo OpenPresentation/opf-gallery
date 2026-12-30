@@ -7,15 +7,13 @@
   "languages": [
     "hy"
   ],
-  "major": "Noto Sans Armenian",
-  "minor": "Noto Sans Armenian",
+  "heading": "Noto Sans Armenian",
+  "body": "Noto Sans Armenian",
   "textSample": "Սա հիանալի է",
   "type": "sans-serif",
   "description": "Noto Sans Armenian is a sans serif OPF font scheme for complex script presentations, using Noto Sans Armenian for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/noto-sans-armenian",
-    "heading": "Noto Sans Armenian",
-    "body": "Noto Sans Armenian",
     "style": "Noto Sans Armenian",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

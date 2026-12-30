@@ -7,15 +7,13 @@
   "languages": [
     "zh-Hant"
   ],
-  "major": "Noto Sans TC",
-  "minor": "Noto Sans TC",
+  "heading": "Noto Sans TC",
+  "body": "Noto Sans TC",
   "textSample": "這很美麗",
   "type": "sans-serif",
   "description": "Noto Sans TC is a sans serif OPF font scheme for East Asian presentations, using Noto Sans TC for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/noto-sans-tc",
-    "heading": "Noto Sans TC",
-    "body": "Noto Sans TC",
     "style": "Noto Sans TC",
     "typeLabel": "Sans Serif",
     "languageLabel": "East Asian",

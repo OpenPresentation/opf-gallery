@@ -4,6 +4,7 @@
 import { chartRedirects } from "../lib/chart-redirects";
 import { graphicRedirects } from "../lib/graphic-redirects";
 import { layoutRedirects } from "../lib/layout-redirects";
+import { shapeRedirects } from "../lib/shape-redirects";
 import { opfCatalogHeaders, opfCatalogRedirects } from "../lib/opf-catalog-routes";
 import { indexRedirects, type HeaderRule, type RedirectRule } from "./next-rules";
 
@@ -17,6 +18,8 @@ export const configRedirects: RedirectRule[] = [
   ...chartRedirects(),
   // FA-16: layout pages removed with the deprecated aliases point at their replacement.
   ...layoutRedirects(),
+  // OPF 0.40 gives 28 shapes a readable name; the pages of the earlier names point at them.
+  ...shapeRedirects(),
   // The first drawings point at the ones that replaced them.
   ...graphicRedirects(),
   ...opfCatalogRedirects(),

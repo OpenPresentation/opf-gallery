@@ -1,0 +1,81 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf-chart-type/v1",
+  "id": "radial-bar",
+  "name": "Radial Bar",
+  "summary": "A ring per category, filled up to its value: a few shares of 100% at a glance. Straight bars compare values more exactly.",
+  "mappings": {
+    "openxml": {
+      "element": "doughnutChart",
+      "ringOf": "category",
+      "composition": "single",
+      "notes": "A c:doughnutChart with one ring (c:ser) per category, the last category innermost. Each ring has three points: the value, the rest up to the full value and an empty quarter, a third of the full value, without a fill."
+    }
+  },
+  "group": "Pie",
+  "groupSort": 5,
+  "series": 1,
+  "complexity": "simple",
+  "x-gallery": {
+    "page": "https://opf.gallery/charts/radial-bar",
+    "type": "RADIAL_BAR",
+    "categories": 3,
+    "seriesGroups": 1,
+    "useSecondaryCategories": false,
+    "workbookRange": "Sheet1!$A$1:$D$2",
+    "columns": [
+      "Region",
+      "Share of plan"
+    ],
+    "dataColumns": [
+      {
+        "name": "Region",
+        "role": "categoryLabel",
+        "type": "string",
+        "position": "row0_col0"
+      },
+      {
+        "name": "Share of plan",
+        "role": "series",
+        "type": "number",
+        "position": "row1_col0"
+      }
+    ],
+    "sampleData": {
+      "headers": [
+        "Region",
+        "North",
+        "South",
+        "West"
+      ],
+      "rows": [
+        [
+          "Share of plan",
+          0.82,
+          0.64,
+          0.47
+        ]
+      ],
+      "formats": [
+        "0%"
+      ]
+    },
+    "use_case": "Show a few shares of 100% at a glance.",
+    "data_requirements": "1 series of shares, up to 4 categories",
+    "recommended_color_schemes": [
+      "corporate-trust",
+      "elegant-neutral"
+    ],
+    "when_to_use": "Use for two to four shares when the impression matters more than the exact difference.",
+    "when_to_avoid": "Avoid when small differences matter; straight bars compare values more exactly.",
+    "best_practices": [
+      "Use at most four rings",
+      "Put the largest value outside",
+      "Label every ring"
+    ],
+    "pagePreview": {
+      "src": "https://opf.gallery/media/chart-previews/radial-bar.c3c600cd026c.png",
+      "vectorSrc": "https://opf.gallery/media/chart-previews/radial-bar.dee3379cbdd8.svg"
+    },
+    "pageDescription": "A ring for each category, filled up to its value."
+  }
+}

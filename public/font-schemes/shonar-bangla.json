@@ -8,15 +8,13 @@
     "bn",
     "ctg"
   ],
-  "major": "Shonar Bangla",
-  "minor": "Shonar Bangla",
+  "heading": "Shonar Bangla",
+  "body": "Shonar Bangla",
   "textSample": "এটা খুব সুন্দর",
   "type": "sans-serif",
   "description": "Shonar Bangla is a sans serif OPF font scheme for complex script presentations, using Shonar Bangla for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/shonar-bangla",
-    "heading": "Shonar Bangla",
-    "body": "Shonar Bangla",
     "style": "Shonar Bangla",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

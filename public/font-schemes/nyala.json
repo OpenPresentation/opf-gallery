@@ -7,15 +7,13 @@
   "languages": [
     "am"
   ],
-  "major": "Nyala",
-  "minor": "Nyala",
+  "heading": "Nyala",
+  "body": "Nyala",
   "textSample": "አማርኛ ቋንቋ እጅግ ጥሩ ነው።",
   "type": "sans-serif",
   "description": "Nyala is a sans serif OPF font scheme for complex script presentations, using Nyala for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/nyala",
-    "heading": "Nyala",
-    "body": "Nyala",
     "style": "Nyala",
     "typeLabel": "Sans Serif",
     "languageLabel": "Complex script",

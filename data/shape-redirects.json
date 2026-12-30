@@ -1,0 +1,33 @@
+{
+  "description": "Shape pages under the name PowerPoint gives a preset, mapped to its OPF name (OPF 0.40). Each entry is a permanent redirect for /shapes/<name>.",
+  "redirects": {
+    "can": "cylinder",
+    "corner": "lShape",
+    "diagStripe": "diagonalStripe",
+    "ellipseRibbon": "curvedRibbonDown",
+    "ellipseRibbon2": "curvedRibbonUp",
+    "homePlate": "pentagonArrow",
+    "irregularSeal1": "explosion1",
+    "irregularSeal2": "explosion2",
+    "lineInv": "lineInverse",
+    "noSmoking": "prohibited",
+    "nonIsoscelesTrapezoid": "unevenTrapezoid",
+    "rect": "rectangle",
+    "ribbon": "ribbonDown",
+    "ribbon2": "ribbonUp",
+    "round1Rect": "roundedOneCorner",
+    "round2DiagRect": "roundedDiagonal",
+    "round2SameRect": "roundedSameSide",
+    "roundRect": "roundedRectangle",
+    "rtTriangle": "rightTriangle",
+    "snip1Rect": "snippedOneCorner",
+    "snip2DiagRect": "snippedDiagonal",
+    "snip2SameRect": "snippedSameSide",
+    "snipRoundRect": "snippedAndRounded",
+    "straightConnector1": "straightConnector",
+    "uturnArrow": "uTurnArrow",
+    "wedgeEllipseCallout": "ellipseCallout",
+    "wedgeRectCallout": "rectangleCallout",
+    "wedgeRoundRectCallout": "roundedRectangleCallout"
+  }
+}

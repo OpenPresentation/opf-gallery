@@ -2,7 +2,7 @@
   "contract": "opf-gallery-chart-previews/v1",
   "renderer": {
     "name": "@openpresentation/opf-render",
-    "version": "0.39.1"
+    "version": "0.40.0"
   },
   "padding": 24,
   "charts": {
@@ -52,7 +52,7 @@
       "diagnostics": {}
     },
     "combo": {
-      "opf": "a3a2ae785f2a24c72ab2f4afeaf329cd04cd5980c25b63e411ff378a25173b21",
+      "opf": "e4e650f9293e5ff0feb205b4dafb99f798d701fa38df423a4ee0f5d502b83196",
       "svg": "c08f48af4dcd37e76fdfa412724ae9f4562a1371211af05ead0d1aa51083c2a6",
       "diagnostics": {}
     },
@@ -91,6 +91,11 @@
       "svg": "8c67a1dd734d80dffa8182a01f2ef42590a590d191d16f0a8e344ad413e43624",
       "diagnostics": {}
     },
+    "pictogram": {
+      "opf": "227bf0d10e1e3ce71c805b974e0e649a8a85931919050ed657765017f8041a3b",
+      "svg": "949b5b67990489e0ccba2d07ff896a04604a7fd03e83fef5f70d1b852cdb2306",
+      "diagnostics": {}
+    },
     "pie": {
       "opf": "50c1a28f80de9e36ded5b58c5e35960a037489b928e35d264cc94e48741e14d9",
       "svg": "49fb7d5060db4365ce1cc01cf96007f4c08d42df43229526c3b2d77b64b24b1f",
@@ -104,6 +109,11 @@
     "radar-with-markers": {
       "opf": "0397ba1eb34e038de067e7e23e1bec6e6f9621cd73eb342278fbcffce4db440d",
       "svg": "f15fa40a037fa5f31775f9ac2891c8898b51350e0a2e263a067924dbabcd1abe",
+      "diagnostics": {}
+    },
+    "radial-bar": {
+      "opf": "74215696ebe4807f96ec3ed98dc033f709d0a5e0fbe558dce054c86a707635fa",
+      "svg": "dee3379cbdd8d550157d5731cbfe282bc8f088126a78403e942f2b8231f8492c",
       "diagnostics": {}
     },
     "scatter": {

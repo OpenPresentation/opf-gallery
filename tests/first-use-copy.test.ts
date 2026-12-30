@@ -28,7 +28,7 @@ describe("first-use copy", () => {
     const text = await getLlmsTxt().text();
     expect(text).toContain("`chart.colors`");
     expect(text).not.toMatch(/no per-series color field/i);
-    expect(text).toContain("`titleAlignment`");
+    expect(text).toContain("`design.title.align`");
     expect(text).toContain("`bold`");
     expect(text).not.toMatch(/pins (an earlier )?core/);
   });

@@ -291,7 +291,7 @@ Image content accepts a URL. The presentation host resolves that image when rend
 
 ## Background Image vs. Content Image
 
-- **Background image** (`design.background` with `"type": "image"`) — full-bleed picture behind all content; it never moves the content
+- **Background image** (`design.background` with an `image`) — full-bleed picture behind all content; it never moves the content
 - **Content image** (`image`, or an image block) — bound to an image region on the slide, with its own `fit`, frame treatments and, to bleed it to one slide edge, `placement`
 
 Use background images for atmosphere. Use content images for specific visuals.

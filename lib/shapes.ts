@@ -4,7 +4,7 @@ import { galleryBrand as site } from "./gallery-site.mjs";
 // geometry and adjust values (`shape-geometry`) and its default frame proportions (`presetAspect`). Nothing is authored here.
 import { presetAspect } from "@openpresentation/opf/composition";
 import { SHAPE_CATALOG, SHAPE_CATEGORIES, shapeThumbnailSvg } from "@openpresentation/opf/shape-catalog";
-import { PRESET_SHAPES, presetAdjustments, presetGeometry } from "@openpresentation/opf/shape-geometry";
+import { presetAdjustments, presetGeometry } from "@openpresentation/opf/shape-geometry";
 import { galleryOpfDocument } from "@/lib/opf-snippets";
 import { shapeLabel } from "@/lib/browser-reference-data";
 export { shapeLabel } from "@/lib/browser-reference-data";
@@ -18,7 +18,7 @@ export interface ShapeAdjustInfo {
 }
 
 export interface ShapeItem {
-  /** The DrawingML preset name: the value of a shape block's `shape`. */
+  /** The OPF name: the value of a shape block's `shape`. */
   name: string;
   category: string;
   categoryTitle: string;
@@ -63,7 +63,7 @@ export const shapeCategories = SHAPE_CATEGORIES.map((category) => ({
   shapes: shapeItems.filter((shape) => shape.category === category.id),
 }));
 
-export const presetCount = PRESET_SHAPES.length;
+export const presetCount = SHAPE_CATALOG.length;
 
 export function getShape(name: string): ShapeItem | undefined {
   return shapeItems.find((shape) => shape.name === name);

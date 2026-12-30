@@ -111,9 +111,11 @@ export const upstreamUrl = (family, file) =>
 // Chosen per family by comparing the bytes of the slices and weights the previews use.
 export const VARIABLE_FAMILIES = new Set([
   "Bitter",
+  "DM Sans",
   "EB Garamond",
   "Figtree",
   "Gelasio",
+  "Inter",
   "Montserrat",
   "Noto Naskh Arabic",
   "Noto Nastaliq Urdu",

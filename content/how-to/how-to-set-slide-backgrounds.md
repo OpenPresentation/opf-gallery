@@ -44,7 +44,9 @@ The simplest way to control backgrounds is through themes. Each theme includes a
       "title": "Dark Mode Presentation",
       "subtitle": "Modern and clean",
       "design": {
-        "title": { "align": "center" }
+        "title": {
+          "align": "center"
+        }
       }
     }
   ],
@@ -59,14 +61,19 @@ The simplest way to control backgrounds is through themes. Each theme includes a
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",
@@ -88,10 +95,7 @@ The simplest way to control backgrounds is through themes. Each theme includes a
       "themes": {
         "classic": {
           "name": "Classic",
-          "background": {
-            "type": "theme",
-            "slot": "light1"
-          },
+          "background": "light1",
           "colorScheme": "cool-horizon",
           "description": "A timeless, clean, and versatile theme with balanced color contrasts and classic typography. Ideal for professional, readable presentations.",
           "fontScheme": "tenorite",
@@ -172,11 +176,11 @@ The simplest way to control backgrounds is through themes. Each theme includes a
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
-          "major": "Tenorite Display",
-          "minor": "Tenorite",
           "textSample": "Rounded modern tone",
           "type": "sans-serif",
-          "description": "Tenorite is a sans serif OPF font scheme for Latin presentations, using Tenorite Display for headings with Tenorite for body text."
+          "description": "Tenorite is a sans serif OPF font scheme for Latin presentations, using Tenorite Display for headings with Tenorite for body text.",
+          "heading": "Tenorite Display",
+          "body": "Tenorite"
         }
       }
     }
@@ -213,11 +217,10 @@ Any layout can sit on a full-bleed background image: set the slide's (or the dec
       "title": "Annual Conference",
       "subtitle": "San Francisco 2026",
       "design": {
-        "background": {
-          "type": "image",
-          "src": "https://example.com/conference-venue.jpg"
-        },
-        "title": { "align": "center" }
+        "background": "https://example.com/conference-venue.jpg",
+        "title": {
+          "align": "center"
+        }
       }
     }
   ],
@@ -232,14 +235,19 @@ Any layout can sit on a full-bleed background image: set the slide's (or the dec
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",

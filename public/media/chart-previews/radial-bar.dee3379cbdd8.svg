@@ -1,0 +1,12 @@
+<svg aria-label="Radial Bar" aria-roledescription="slide" height="720" role="group" viewBox="33.6 87.308 1212.8 682.2" width="1280" xmlns="http://www.w3.org/2000/svg">
+<rect aria-hidden="true" fill="#F8F5EF" height="682.2" opacity="1" width="1212.8" x="33.6" y="87.308"/>
+<g><path d="M 485.258 603.928 A 233.992 233.992 0 0 1 406.008 428.408 L 446.567 428.408 A 193.433 193.433 0 0 0 512.08 573.505 Z" fill="#DCDBD8" stroke="#F8F5EF" stroke-linejoin="round" stroke-width="6"/>
+<path d="M 640 194.416 A 233.992 233.992 0 1 1 485.258 603.928 L 512.08 573.505 A 193.433 193.433 0 1 0 640 234.975 Z" fill="#097D65" stroke="#F8F5EF" stroke-linejoin="round" stroke-width="6"/>
+<path d="M 664.244 620.316 A 193.433 193.433 0 0 1 446.567 428.408 L 487.125 428.408 A 152.875 152.875 0 0 0 659.16 580.077 Z" fill="#DCDBD8" stroke="#F8F5EF" stroke-linejoin="round" stroke-width="6"/>
+<path d="M 640 234.975 A 193.433 193.433 0 0 1 664.244 620.316 L 659.16 580.077 A 152.875 152.875 0 0 0 640 275.533 Z" fill="#097D65" stroke="#F8F5EF" stroke-linejoin="round" stroke-width="6"/>
+<path d="M 762.252 520.197 A 152.875 152.875 0 0 1 487.125 428.408 L 527.684 428.408 A 112.316 112.316 0 0 0 729.818 495.845 Z" fill="#DCDBD8" stroke="#F8F5EF" stroke-linejoin="round" stroke-width="6"/>
+<path d="M 640 275.533 A 152.875 152.875 0 0 1 762.252 520.197 L 729.818 495.845 A 112.316 112.316 0 0 0 640 316.092 Z" fill="#097D65" stroke="#F8F5EF" stroke-linejoin="round" stroke-width="6"/>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="630" xml:space="preserve" y="222.495">North  82%</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="630" xml:space="preserve" y="263.054">South  64%</text></g>
+<g><text fill="#29343C" font-family="Figtree, sans-serif" font-size="20" font-weight="400" style="white-space:pre" text-anchor="end" text-rendering="geometricPrecision" x="630" xml:space="preserve" y="303.613">West  47%</text></g></g>
+</svg>

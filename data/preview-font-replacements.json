@@ -3,7 +3,7 @@
   "contract": "opf-gallery-preview-fonts/v1",
   "policy": {
     "repository": "https://github.com/OpenPresentation/opf",
-    "commit": "501f79f10ab8136c75bcd9ddf21920518f9bafc8",
+    "commit": "fb772fb77b1da07abf9240e9d7e8a498458bda29",
     "path": "spec/reference/font-policy.json",
     "sha256": "68d0f35f4897639d96fa42a1011449c855232351400057b3be2edfce86b739b6",
     "version": 1
@@ -93,6 +93,10 @@
       "family": "Noto Sans Thai",
       "compatibility": "visual"
     },
+    "DM Sans": {
+      "family": "DM Sans",
+      "compatibility": "open"
+    },
     "EB Garamond": {
       "family": "EB Garamond",
       "compatibility": "open"
@@ -144,6 +148,10 @@
     "Impact": {
       "family": "Anton",
       "compatibility": "visual"
+    },
+    "Inter": {
+      "family": "Inter",
+      "compatibility": "open"
     },
     "Kalinga": {
       "family": "Noto Sans Oriya",

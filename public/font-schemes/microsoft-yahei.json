@@ -10,15 +10,13 @@
     "ja",
     "ko"
   ],
-  "major": "Microsoft YaHei",
-  "minor": "Microsoft YaHei",
+  "heading": "Microsoft YaHei",
+  "body": "Microsoft YaHei",
   "textSample": "这是用微软雅黑字体写的",
   "type": "sans-serif",
   "description": "Microsoft Yahei is a sans serif OPF font scheme for East Asian presentations, using Microsoft YaHei for both headings and body text.",
   "x-gallery": {
     "page": "https://opf.gallery/font-schemes/microsoft-yahei",
-    "heading": "Microsoft YaHei",
-    "body": "Microsoft YaHei",
     "style": "Microsoft Yahei",
     "typeLabel": "Sans Serif",
     "languageLabel": "East Asian",

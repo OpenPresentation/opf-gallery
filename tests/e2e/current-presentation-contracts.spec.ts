@@ -39,7 +39,7 @@ test("homepage commands, six real font specimens and Minimal surfaces agree with
   }
   const theme = themes.items.find(item => item.id === "minimal")!;
   const colorsForTheme = colors.items.find(item => item.id === theme.colorScheme)!;
-  const palette = { background: colorsForTheme[theme.background.slot as keyof typeof colorsForTheme], text: colorsForTheme.light1 };
+  const palette = { background: colorsForTheme[theme.background as keyof typeof colorsForTheme], text: colorsForTheme.light1 };
   const surfaces = await page.locator(".s-minimal").evaluateAll(nodes => nodes.map(node => ({ background: getComputedStyle(node).backgroundColor, text: getComputedStyle(node).color })));
   expect(surfaces).toHaveLength(3);
   const rgb = (hex: string) => `rgb(${hex.slice(1).match(/../g)!.map(value => parseInt(value, 16)).join(", ")})`;
@@ -79,7 +79,7 @@ test("Soft Backdrop preview and copied/API recipe use the same overlay and panel
   // The builder documents inline images on detail pages and URL images in the API.
   // Replace only this independently byte-verified transport field; all other values must be exact.
   expect(copied).toEqual({ ...item.opfSnippet, assets: { ...item.opfSnippet.assets, hero: { ...item.opfSnippet.assets.hero, src: copied.assets.hero.src } } });
-  expect(item.opfSnippet.slides[0].design).toMatchObject({ surface: "card", background: { type: "image", overlay: { color: "light1", opacity: 0.4 } } });
+  expect(item.opfSnippet.slides[0].design).toMatchObject({ surface: "card", background: { image: { overlay: { color: "light1", opacity: 0.4 } } } });
   await page.setViewportSize({ width: 390, height: 844 });
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await preview.screenshot({ path: info.outputPath("soft-backdrop-mobile.png") });

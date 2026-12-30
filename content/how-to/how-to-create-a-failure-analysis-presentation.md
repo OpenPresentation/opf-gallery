@@ -32,7 +32,9 @@ When something goes wrong, a clear failure analysis presentation turns a setback
       "title": "Service Outage Post-Mortem",
       "subtitle": "March 15, 2026 — 14:30 to 17:45 UTC",
       "design": {
-        "title": { "align": "center" }
+        "title": {
+          "align": "center"
+        }
       }
     },
     {
@@ -59,7 +61,9 @@ When something goes wrong, a clear failure analysis presentation turns a setback
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -89,7 +93,9 @@ When something goes wrong, a clear failure analysis presentation turns a setback
         }
       ],
       "design": {
-        "title": { "align": "center" }
+        "title": {
+          "align": "center"
+        }
       }
     },
     {
@@ -122,7 +128,9 @@ When something goes wrong, a clear failure analysis presentation turns a setback
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     },
@@ -156,7 +164,9 @@ When something goes wrong, a clear failure analysis presentation turns a setback
         }
       ],
       "design": {
-        "title": { "align": "center" },
+        "title": {
+          "align": "center"
+        },
         "align": "center"
       }
     }
@@ -172,14 +182,19 @@ When something goes wrong, a clear failure analysis presentation turns a setback
             "Openers and closers"
           ],
           "design": {
-            "title": { "align": "start", "rule": "above" },
+            "title": {
+              "align": "start",
+              "rule": "above"
+            },
             "align": "start"
           },
           "direction": "row",
           "regions": [
             {
               "name": "title",
-              "anchor": { "y": "bottom" }
+              "anchor": {
+                "y": "bottom"
+              }
             },
             {
               "name": "media",
@@ -218,7 +233,9 @@ When something goes wrong, a clear failure analysis presentation turns a setback
                 "group"
               ],
               "flow": "grid",
-              "anchor": { "y": "middle" }
+              "anchor": {
+                "y": "middle"
+              }
             },
             {
               "name": "aside",
@@ -292,14 +309,14 @@ When something goes wrong, a clear failure analysis presentation turns a setback
       "fontSchemes": {
         "calibri": {
           "name": "Calibri",
-          "major": "Calibri",
-          "minor": "Calibri",
           "type": "sans-serif",
           "app": "powerpoint",
           "scriptGroup": "latin",
           "languages": [],
           "textSample": "Smooth professional look",
-          "description": "Calibri is a sans serif OPF font scheme for Latin presentations, using Calibri for both headings and body text."
+          "description": "Calibri is a sans serif OPF font scheme for Latin presentations, using Calibri for both headings and body text.",
+          "heading": "Calibri",
+          "body": "Calibri"
         }
       },
       "narratives": {
