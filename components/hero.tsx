@@ -66,7 +66,7 @@ export function Hero() {
   return (
     <section className="hero wrap">
       <div className="intro">
-        <h1>Everything a<br />slide needs.<br /><em>Free.</em></h1>
+        <h1>Everything a<br />slide needs.<br />Free.</h1>
         <p>Maps, icons, logos, photos, backgrounds, layouts and themes. No sign-up. Your AI agent can ask for each one by name.</p>
         <div className="hero-cta">
           <button type="button" className="primary-link" onClick={() => window.dispatchEvent(new Event(OPEN_SEARCH_EVENT))}>
