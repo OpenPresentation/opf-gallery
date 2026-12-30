@@ -122,7 +122,7 @@ for(const dimensions of [{width:1280,height:720},{width:540,height:960}]) test(`
   await page.getByRole('button',{name:'Redo',exact:true}).click();
   await enter(target);await input.press('ArrowRight');await input.press('Tab');expect(await input.inputValue()).toMatch(/\t$/);await input.press('Escape');expect(await source(page)).toEqual(edited);
   await openDesign(page);await page.locator('#paginate').click();await closeSheet(page);
-  const paginated=await source(page);expect(paginated.slides).toHaveLength(1);expect(paginated.slides[0].composition.minFontSizePx).toBe(24);expect(paginated.slides[0].code).toEqual(edited.slides[0].code);
+  const paginated=await source(page);expect(paginated.slides).toHaveLength(1);expect(paginated.slides[0].composition.minFontSize).toBe(18);expect(paginated.slides[0].code).toEqual(edited.slides[0].code);
   await page.getByRole('button',{name:'Undo',exact:true}).click();expect(await source(page)).toEqual(edited);
   await page.getByRole('button',{name:'Redo',exact:true}).click();
   const download=await exportPowerPoint(page);expect(await download.failure()).toBeNull();const bytes=await readFile((await download.path())!);
@@ -255,7 +255,7 @@ test('shared quote editing and readable one-page pagination survive export, reim
   await page.getByRole('button',{name:'Undo',exact:true}).click();expect(await source(page)).toEqual(quote);
   await page.getByRole('button',{name:'Redo',exact:true}).click();
   await page.getByRole('tab',{name:'Design',exact:true}).click();await page.locator('#paginate').click();
-  const paginated=await source(page);expect(paginated.slides).toHaveLength(1);expect(paginated.slides[0].composition.minFontSizePx).toBe(24);
+  const paginated=await source(page);expect(paginated.slides).toHaveLength(1);expect(paginated.slides[0].composition.minFontSize).toBe(18);
   await expect(page.locator('#preview g[data-opf-path="slides.0.quote"] > text')).toHaveAttribute('font-size','24');
   await page.locator('#paginate').click();
   await page.getByRole('button',{name:'Undo',exact:true}).click();expect(await source(page)).toEqual(edited);

@@ -124,7 +124,7 @@ test("global keyboard search discovers new shape detail pages", async ({ page })
   const query = dialog.getByRole("combobox", { name: "Search query" });
   await expect(query).toBeFocused();
   await query.fill("rectangleCallout");
-  await expect(dialog.getByRole("option").first()).toContainText("Wedge rect callout");
+  await expect(dialog.getByRole("option").first()).toContainText("Rectangle callout");
   await query.press("Enter");
   await expect(page).toHaveURL(/\/shapes\/rectangleCallout$/);
 });
