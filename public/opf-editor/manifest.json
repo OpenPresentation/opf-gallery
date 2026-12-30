@@ -3,37 +3,37 @@
   "packages": [
     {
       "name": "@openpresentation/opf",
-      "version": "0.40.0",
-      "tarball": "https://registry.npmjs.org/@openpresentation/opf/-/opf-0.40.0.tgz",
-      "integrity": "sha512-/MxryzLczErqALAknael9BErxt/0angOFFzpa01JGgGYDAcHDiXbqHsCrBhSlyRDRbJXcwDH5ALyHvFoVJBezA=="
+      "version": "0.40.1",
+      "tarball": "https://registry.npmjs.org/@openpresentation/opf/-/opf-0.40.1.tgz",
+      "integrity": "sha512-ml0ck7/B9xF/vBv7WneLUCeD/ynHQx1u2zPEDcASB73VHrDxw50R6opmbDFKloqsng1HkgG2eXUpoR1hE+6zJA=="
     },
     {
       "name": "@openpresentation/opf-render",
-      "version": "0.40.0",
-      "tarball": "https://registry.npmjs.org/@openpresentation/opf-render/-/opf-render-0.40.0.tgz",
-      "integrity": "sha512-Oj4c9DdlxeN+c59KHWoS3qLx6H/g0KKsAPQQiYhYzodfrdTwlqgFdxerfnwGnBcl0D/c/NHKPiUUugDOTr3bzQ=="
+      "version": "0.40.1",
+      "tarball": "https://registry.npmjs.org/@openpresentation/opf-render/-/opf-render-0.40.1.tgz",
+      "integrity": "sha512-JqMSjiejMwYDVujwwpUFSM4MdUasM1jGXOApohba80IbSKTEF0dGGU24WHhaoSU2LPp9VzQnVXtwU8u/fZhpkQ=="
     },
     {
       "name": "@openpresentation/opf-editor",
-      "version": "0.40.0",
-      "tarball": "https://registry.npmjs.org/@openpresentation/opf-editor/-/opf-editor-0.40.0.tgz",
-      "integrity": "sha512-nFFPdvHxrydCzV8A9vvbAsvOTGE+T4I6buJ+SslrBpMJoraYtPjVXHzXsgKHvU7UXySfoZmbD46J+E41QYbKDw=="
+      "version": "0.40.1",
+      "tarball": "https://registry.npmjs.org/@openpresentation/opf-editor/-/opf-editor-0.40.1.tgz",
+      "integrity": "sha512-ofzpHinu2opS5su8j7wb+iRN31v1vXaSvkh3wc7VvsZJbZU/98HCSx6CisKdZBmvJc86OMSPVj6DpAFiXLrLLg=="
     },
     {
       "name": "@openpresentation/opf-pptx",
-      "version": "0.40.0",
-      "tarball": "https://registry.npmjs.org/@openpresentation/opf-pptx/-/opf-pptx-0.40.0.tgz",
-      "integrity": "sha512-/boCB6kekl8MuD3zv529jxpFGYyNSjO/aec3UoRZxKagF0uL/ZcJs/5kImb+BT8VCRnwSdCWp12bMIAJHUSf+g=="
+      "version": "0.40.1",
+      "tarball": "https://registry.npmjs.org/@openpresentation/opf-pptx/-/opf-pptx-0.40.1.tgz",
+      "integrity": "sha512-pbnzQwznEJBz007+1YiiIMcShP++1BitvfomvLNVt/gSLJGbmNo0c1Opq6LLjXGLnm4cBsbDGJpfcP9MpbmVIg=="
     },
     {
       "name": "@openpresentation/cli",
-      "version": "0.40.0",
-      "tarball": "https://registry.npmjs.org/@openpresentation/cli/-/cli-0.40.0.tgz",
-      "integrity": "sha512-k0FZmyXcF8n+v2Y1z1F1qEMPDDmerTcL5auufFbuWtTlAO4avzlX8xfCbJaBfxjiAnd2FoDtVx5c8ax22ucnPQ=="
+      "version": "0.40.1",
+      "tarball": "https://registry.npmjs.org/@openpresentation/cli/-/cli-0.40.1.tgz",
+      "integrity": "sha512-cYHidDRv3e5MpXknASkYGZ3eXzVGwytjN9PvKWrb/D1Tbrl1P/zQqpFNeVJMUHA9v0n/eVTZskuCbUVHOYhevQ=="
     }
   ],
   "editorExamples": {
-    "commit": "fb772fb77b1da07abf9240e9d7e8a498458bda29",
+    "commit": "b8b873fad44a90ca65cbe3a13ce2d5adf8a859b3",
     "files": {
       "playground.js": "82f9fb88791bb5e918f5dc639ee11ad81a49a278100cf1773dd5824593cb82d5",
       "playground.html": "32957a4beed87ed844ec639a4d5e46650d217fa082e276bcb071e1f89ead3b02",
@@ -67,18 +67,18 @@
     "faces": 32
   },
   "files": {
-    "index.html": "4124b58334af52ad67738ec46a3728b4bcba69fe0ffa4b83fd26216eabff44ee",
-    "playground.js": "9c3afb996f41808ff19b10bef199f12c92b58d8b4411abfbadde79ac35d18335",
-    "playground.js.LEGAL.txt": "1d2a319a26b292c51268e8f5b13c3527eb17b7a013a90b45eac4656004549c74",
+    "index.html": "0d7b5bf11b9ca8b2ea96768bfb3e70c4cb227b74437368f72924ad32c0064535",
+    "playground.js": "a579b6ee14cbe291d274e42be90b82fc26ca9fe4b9240f72df997a1ffd7a333d",
+    "playground.js.LEGAL.txt": "cd43048bb53575dd5d5590e0edc2d8acfa3a3a5468bf74c4d4dc67382472b266",
     "playground.css": "cd47a9317584cd4ad4b0d7531d387035b5d5f037da2b72baba3c8cc850b8153a",
-    "styles.css": "ce4775ea5492af28c70a7aa7bfdbb411486691e63110ea1d349f63d2924cdbd0",
+    "styles.css": "93b42b145c857229ed1663f2bf9fc72e07481c283dffda83dbfb82c4e98d2faa",
     "fonts.json": "e5f819eee5b7edd3b5b433375cad8862ef3acb3be02ef0614d540f6bd5881a1a",
     "galleries.json": "5d977a89a84af1c6c193b2e70991297112a2cc9ec3afbbcec718cba45b0439b5",
     "gallery.json": "61139c4c26a7fc4dc3e7d459bfefe4c0c7db0a698c4ecb41f9b9601786591d90",
-    "opf-spec.json": "62cf4c80c2f1131bb2a5982c8a2285bffaee078f9eef39a42bb04a991bdcb817",
-    "wasm.json": "a1d5fc7f3e66f9651e95f571245b1e3ee2ec705cd2ac7a1f243a53042897bb9c",
+    "opf-spec.json": "6a45c2e1046960191121910e0e67ca837d98f4784eaad379804b90e5fdb8470f",
+    "wasm.json": "6097d94c265478638e6256312ea13b1978024593cb579095a98cc4f3e9c54cdd",
     "script-fonts.json": "f2f0358b3d28cfddb7dc55989751b6383264fe7440b6d80ed5a847da8ac3cd4d",
-    "lazy-fonts.json": "9e0176dbb056e4d1e2b96ff2ca1445156e9512c2f006974bfec0d066ade7435b",
+    "lazy-fonts.json": "fbcd5c62671c6be7c7757a179c9de08143b31522c2885e5ee793bed7a915b1cf",
     "base-fonts.json": "b281187f4fb375efe5757f1f7ffbc1b4d87a31d566241cb2e77a6c28c6d21ee7",
     "Carlito-400-normal-f6418f708bae.ttf": "f6418f708baede9789daef5d458c0f53d2a888af9820e8062934e504fedc6595",
     "Carlito-400-italic-0b019225e58d.ttf": "0b019225e58d702bfedcbd35c21696769f8ee115cb6343f84c2f240312450d1c",
@@ -116,7 +116,7 @@
   "galleryHost": {
     "origin": "https://opf.gallery",
     "upstreamFiles": {
-      "index.html": "c48d132393d7bdb1a7201b1930dc0c4af45f6a05fd2024504eb63f77cc9520c1",
+      "index.html": "29f94392944680b7d925672ab46bc935648ba191c20f7ddd7d1a26a46465e2d0",
       "galleries.json": "58f9f58c7473843b5e76459b1d83dbece829e6095e6ff364d9ecd36c96dcc743",
       "gallery.json": "c0be8faed1ea39f81346c132163525432469eca6ecd23aedfaa7babdeb30f049"
     }

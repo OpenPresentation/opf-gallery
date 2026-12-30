@@ -416,18 +416,18 @@
     "field": "src"
   },
   {
-    "key": "chart-previews/stacked-bar.f23229268020.svg",
+    "key": "chart-previews/stacked-bar.e3baceef70ca.svg",
     "contentType": "image/svg+xml",
-    "bytes": 9901,
-    "sha256": "f2322926802015c7816e5244908af2e963a39bd990d9a0333f1799751b46810a",
+    "bytes": 9888,
+    "sha256": "e3baceef70ca202e8272d2b385e47cb32f30532fad4f8ef78061f8eef8522e14",
     "chartId": "stacked-bar",
     "field": "vectorSrc"
   },
   {
-    "key": "chart-previews/stacked-bar.a00b287920ee.png",
+    "key": "chart-previews/stacked-bar.e9c0c7509118.png",
     "contentType": "image/png",
-    "bytes": 21181,
-    "sha256": "a00b287920ee97625218ea42590b0f854bbe3b6790d94f75ffcdf15150aa06ce",
+    "bytes": 21294,
+    "sha256": "e9c0c750911859dfc8b60a83141e4ff6cfbed47201480a99c1deea98a0f97f89",
     "chartId": "stacked-bar",
     "field": "src"
   },
