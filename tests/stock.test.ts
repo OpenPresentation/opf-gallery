@@ -60,7 +60,7 @@ describe("stock graphics", () => {
   it("holds the designs and backgrounds in three marks, the devices and the people", () => {
     const grounds = stockGraphics.filter((graphic) => graphic.kind === "background");
     expect(new Set(stockGraphics.map((graphic) => graphic.id)).size).toBe(stockGraphics.length);
-    expect([stockGraphics.length - grounds.length, grounds.length]).toEqual([74, 42]);
+    expect([stockGraphics.length - grounds.length, grounds.length]).toEqual([74, 52]);
     expect(["device", "person"].map((kind) => stockGraphics.filter((graphic) => graphic.kind === kind).length)).toEqual([6, 8]);
     for (const { svg, id } of stockGraphics.filter(({ kind }) => kind === "device")) expect(svg.match(/id="screen"/g), id).toHaveLength(1);
     for (const mark of ["sheets", "lines", "dots"]) expect(stockGraphics.filter((graphic) => graphic.tags.includes(mark))).toHaveLength(34);

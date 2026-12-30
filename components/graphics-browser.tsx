@@ -85,7 +85,7 @@ export function GraphicsBrowser({ graphics, schemes, initialScheme }: { graphics
   const sections = [...new Set(shown.map((graphic) => graphic.kind))].flatMap((kind) => {
     const items = shown.filter((graphic) => graphic.kind === kind);
     if (kind !== "background") return [{ name: graphicKindLabels[kind]!, tall: false, items }];
-    return [{ name: "For wide slides", tall: false, items: items.filter((graphic) => !tall(graphic)) }, { name: "For upright slides", tall: true, items: items.filter(tall) }].filter((section) => section.items.length);
+    return [{ name: "For wide slides", tall: false, items: items.filter((graphic) => !tall(graphic) && !graphic.tags.includes("pattern")) }, { name: "Patterns", tall: false, items: items.filter((graphic) => graphic.tags.includes("pattern")) }, { name: "For upright slides", tall: true, items: items.filter(tall) }].filter((section) => section.items.length);
   });
   return (
     <div data-graphics-ready={ready}>

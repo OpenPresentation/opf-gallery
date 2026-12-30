@@ -61,7 +61,7 @@ test("graphics and backgrounds can be searched, and a graphic gives its credit l
   const picture = page.locator('[data-graphic="wave-lines"] img'), light = await picture.getAttribute("src");
   await page.getByText("Dark 2", { exact: true }).click();
   await expect(picture).not.toHaveAttribute("src", light!);
-  await expect(page.locator("[data-graphic-count]")).toHaveText("42 backgrounds");
+  await expect(page.locator("[data-graphic-count]")).toHaveText("52 backgrounds");
   await page.goto("/graphics/disc-hourglass");
   await expect(page.locator("[data-graphics-ready]")).toBeVisible();
   await page.getByRole("button", { name: "Copy credit" }).click();
