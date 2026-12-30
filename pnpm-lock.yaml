@@ -23,6 +23,11 @@ overrides:
   terser@>=5.0.0 <5.51.3: 5.51.4
   semver@>=7.0.0 <7.8.6: 7.8.6
 
+patchedDependencies:
+  '@openpresentation/opf-pptx':
+    hash: d1fc6420922d2395d2b4999ce7012bc1b1d5ef24c771c06b5e3dcfa21d7086b5
+    path: patches/@openpresentation__opf-pptx.patch
+
 importers:
 
   .:
@@ -393,7 +398,7 @@ importers:
         version: 0.1.0
       '@openpresentation/opf-pptx':
         specifier: 0.40.0
-        version: 0.40.0(@openpresentation/opf-render@0.40.0)(@types/node@24.13.4)
+        version: 0.40.0(patch_hash=d1fc6420922d2395d2b4999ce7012bc1b1d5ef24c771c06b5e3dcfa21d7086b5)(@openpresentation/opf-render@0.40.0)(@types/node@24.13.4)
       '@openpresentation/opf-render':
         specifier: 0.40.0
         version: 0.40.0(f125883b1632899081ec7d910e203688)
@@ -5114,7 +5119,7 @@ snapshots:
 
   '@openpresentation/gallery@0.40.0': {}
 
-  '@openpresentation/opf-pptx@0.40.0(@openpresentation/opf-render@0.40.0)(@types/node@24.13.4)':
+  '@openpresentation/opf-pptx@0.40.0(patch_hash=d1fc6420922d2395d2b4999ce7012bc1b1d5ef24c771c06b5e3dcfa21d7086b5)(@openpresentation/opf-render@0.40.0)(@types/node@24.13.4)':
     dependencies:
       '@openpresentation/gallery': 0.40.0
       '@openpresentation/opf': 0.40.0(@openpresentation/opf-pptx@0.40.0)(@openpresentation/opf-render@0.40.0)
@@ -5194,7 +5199,7 @@ snapshots:
       pele: 1.13.0
       yaml: 2.9.1
     optionalDependencies:
-      '@openpresentation/opf-pptx': 0.40.0(@openpresentation/opf-render@0.40.0)(@types/node@24.13.4)
+      '@openpresentation/opf-pptx': 0.40.0(patch_hash=d1fc6420922d2395d2b4999ce7012bc1b1d5ef24c771c06b5e3dcfa21d7086b5)(@openpresentation/opf-render@0.40.0)(@types/node@24.13.4)
       '@openpresentation/opf-render': 0.40.0(f125883b1632899081ec7d910e203688)
 
   '@oslojs/encoding@1.1.0': {}

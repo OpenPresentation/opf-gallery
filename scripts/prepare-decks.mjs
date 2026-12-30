@@ -3,6 +3,7 @@
 // editable PowerPoint file (<id>.pptx) and a picture of each slide. Beside them public/decks/layouts/<id>/<id>.pptx, one for each layout
 // example, and public/decks/kits/<id>/<id>.potx, a PowerPoint template for each kit (data/kits.json). public/decks is never committed; `predev` and `prebuild` run this.
 // A deck names a photo as the gallery does (`unsplash:coffee-meeting`). The published deck gets the photo's web address, and the PowerPoint file the photo itself.
+// The files carry their open typefaces, so PowerPoint draws them on a computer that does not have them.
 // `--only <folder>` builds one, `--check` only validates the decks.
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
@@ -17,8 +18,10 @@ const root = new URL("../", import.meta.url);
 const read = (path) => JSON.parse(readFileSync(new URL(path, root), "utf8"));
 const catalogs = [gallery, galleryIconSets()];
 const WIDTH = 1280;
+const patches = new URL("patches/", root);
 /** A deck is built again when it, the engines or this script change. */
 const stamp = (input) => createHash("sha256").update(input).update(readFileSync(new URL(import.meta.url)))
+  .update(existsSync(patches) ? readdirSync(patches).sort().map((file) => readFileSync(new URL(file, patches), "utf8")).join() : "")
   .update(["opf", "opf-render", "opf-pptx", "gallery"].map((name) => read(`node_modules/@openpresentation/${name}/package.json`).version).join()).digest("hex");
 
 const photos = new Map(read("data/photos.json").items.map((photo) => [photo.id, photo]));
@@ -67,7 +70,7 @@ async function build({ folder: path, input, write }) {
 async function writeDeck(id, folder, { toPng, toPptx, sharp, fonts }) {
   const { document, drawn } = await prepareDeck(id);
   writeFileSync(new URL("deck.opf.json", folder), JSON.stringify(document));
-  writeFileSync(new URL(`${id}.pptx`, folder), await toPptx(drawn, { catalogs, fonts }));
+  writeFileSync(new URL(`${id}.pptx`, folder), await toPptx(drawn, { catalogs, fonts, embedFonts: "open" }));
   const pages = await toPng(drawn, { catalogs, fonts, width: WIDTH });
   await Promise.all(pages.map((png, at) => sharp(png).webp({ quality: 84 }).toFile(fileURLToPath(new URL(`${at + 1}.webp`, folder)))));
 }
@@ -80,10 +83,10 @@ const jobs = [
   ...ids.map((id) => ({ folder: id, input: readFileSync(new URL(`decks/${id}.opf.json`, root)), write: (folder, tools) => writeDeck(id, folder, tools) })),
   ...layouts.map(({ id, document }) => ({ folder: `layouts/${id}`, input: JSON.stringify(document), write: async (folder, { toPptx, fonts }) => {
     await ensureIcons(document, { catalogs });
-    writeFileSync(new URL(`${id}.pptx`, folder), await toPptx(document, { catalogs, fonts }));
+    writeFileSync(new URL(`${id}.pptx`, folder), await toPptx(document, { catalogs, fonts, embedFonts: "open" }));
   } })),
   ...kits.map((kit) => ({ folder: `kits/${kit.id}`, input: JSON.stringify(kit), write: async (folder, { toPotx, fonts }) => {
-    writeFileSync(new URL(`${kit.id}.potx`, folder), await toPotx({ name: `${kit.name} template`, design: { theme: kit.theme }, slides: [{ layout: "cover-top", title: "Your title" }] }, { catalogs, fonts }));
+    writeFileSync(new URL(`${kit.id}.potx`, folder), await toPotx({ name: `${kit.name} template`, design: { theme: kit.theme }, slides: [{ layout: "cover-top", title: "Your title" }] }, { catalogs, fonts, embedFonts: "open" }));
   } })),
 ];
 const wanted = (job) => !process.argv.includes("--only") || job.folder === process.argv[process.argv.indexOf("--only") + 1];

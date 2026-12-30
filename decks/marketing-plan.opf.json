@@ -22,7 +22,7 @@
     },
     {
       "layout": "hero",
-      "title": "Weekends are full. Tuesdays are not.",
+      "title": "Full weekends. Empty Tuesdays.",
       "blocks": [
         {
           "region": "lead",
@@ -75,7 +75,7 @@
           "list": [
             {
               "text": "Small teams",
-              "description": "Want one room to think in for two days."
+              "description": "Want one room for two days."
             }
           ]
         },
