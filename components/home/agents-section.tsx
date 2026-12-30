@@ -6,7 +6,7 @@ export function AgentsSection() {
       <div className="wrap">
         <div>
           <h2>For developers and agents</h2>
-          <p>Fetch the same timeline as JSON. Add your milestones and export to PowerPoint.</p>
+          <p>Every layout, theme and picture has a name that stays the same and a JSON record. Fetch a timeline, add your milestones and export it.</p>
           <a href="/docs/api">API reference</a>
           <a href="/llms.txt">Agent index</a>
           <a href="https://github.com/OpenPresentation/opf/blob/main/packages/cli/README.md#drawing-and-powerpoint">CLI setup</a>

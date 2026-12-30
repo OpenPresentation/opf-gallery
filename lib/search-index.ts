@@ -5,6 +5,7 @@ import {
   CATALOG_API_VERSION,
 } from "@/lib/reference-data";
 import { getAllArticles } from "@/lib/articles";
+import maps from "@/data/maps/list.json";
 
 export interface SearchRecord {
   /** Display title, e.g. "Hero Split" or an article headline. */
@@ -85,6 +86,19 @@ export function buildSearchIndex(): SearchIndex {
         keywords: keywordsForItem(candidate),
       });
     }
+  }
+
+  // Each map, so that "sales regions" or "Texas" finds the picture and not only its library.
+  // The versions as other countries see them are reached from the map itself.
+  for (const map of maps as { id: string; name: string; group?: string; tags?: string[]; of?: string }[]) {
+    if (map.of) continue;
+    records.push({
+      title: map.name,
+      href: `/maps#opf-maps/${map.id}`,
+      group: "Maps",
+      description: truncate(map.group ? `Map. ${map.group}.` : "Map."),
+      keywords: [map.id, ...(map.tags ?? [])].join(" "),
+    });
   }
 
   for (const article of getAllArticles()) {

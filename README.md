@@ -1,6 +1,6 @@
 # OPF Gallery
 
-Find a slide, edit it in your browser and save it in Open Presentation Format (OPF). Developers can fetch the same examples as JSON. Teams can publish their own collection.
+The source code of great slides: themes, colors, fonts, layouts, charts, story outlines and pictures in Open Presentation Format (OPF). Search, copy or download without an account. Developers and AI agents fetch the same pieces by name as JSON. Teams can publish their own collection.
 
 [Who the gallery serves](docs/positioning.md)
 
@@ -39,6 +39,7 @@ Open http://localhost:4322 to preview the built Worker. The public origin contro
 | `/collection/catalog.json` | The organization’s design records |
 | `/collection/decks/field-notes.json` | A portable example deck with its organization palette embedded |
 | `/themes`, `/colors`, `/font-schemes`, `/layouts` | Default design choices and examples |
+| `/maps`, `/icons`, `/logos`, `/flags`, `/photos`, `/graphics`, `/backgrounds`, `/illustrations`, `/stickers`, `/motion` | Free pictures for slides, each with its license |
 | `/registry.json` and `/api/` | Machine-readable discovery and gallery data |
 | `/editor` | In-browser OPF editing, import and export |
 | `/llms.txt` | An index for agents |

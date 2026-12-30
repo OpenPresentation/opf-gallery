@@ -4,7 +4,11 @@ import Base from "@/src/layouts/Base.astro";
 import type { PageMetadata } from "@/lib/metadata";
 import "@/styles/home-preview-fonts.css";
 import { Header } from "@/components/header";
-import { Hero } from "@/components/hero";
+import { Hero, Studio } from "@/components/hero";
+import { StockSection } from "@/components/home/stock-section";
+import { JobsSection } from "@/components/home/jobs-section";
+import { PlatformSection } from "@/components/home/platform-section";
+import { IS_DEFAULT_SITE } from "@/lib/gallery-site.mjs";
 import Footer from "@/src/components/Footer.astro";
 import { ThemesSection } from "@/components/home/themes-section";
 import { ColorSchemesSection, palettes } from "@/components/home/color-schemes-section";
@@ -22,7 +26,10 @@ const metadata: PageMetadata = {};
 
   <Header client:load />
   <main class="gallery-home">
-    <Hero client:load palettes={palettes} />
+    <Hero client:load palette={palettes[0]} />
+    <StockSection />
+    <JobsSection />
+    <Studio client:load palettes={palettes} />
     <ThemesSection />
     <ColorSchemesSection />
     <TypeSection />
@@ -30,6 +37,7 @@ const metadata: PageMetadata = {};
     <NarrativesSection />
     <CatalogSection />
     <AgentsSection />
+    {IS_DEFAULT_SITE && <PlatformSection />}
   </main>
   <Footer />
 </Base>

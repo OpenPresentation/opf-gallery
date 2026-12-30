@@ -123,12 +123,15 @@ test.describe("touch targets and text fields at 390px", () => {
     });
   }
 
-  test("the cover and controls fit above the fold at 390px", async ({ page }) => {
+  test("the headline and search fit above the fold, and the design studio fits one screen, at 390px", async ({ page }) => {
     await page.goto("/");
+    await expect(page.locator(".intro h1")).toBeInViewport({ ratio: 1 });
+    await expect(page.getByRole("button", { name: "Search the library" })).toBeInViewport({ ratio: 1 });
+    await page.locator(".cover").scrollIntoViewIfNeeded();
     await expect(page.locator(".cover")).toBeInViewport({ ratio: 1 });
     await expect(page.locator(".studio select")).toHaveCount(4);
     await expect(page.locator(".studio select").last()).toBeInViewport({ ratio: 1 });
-    for (const control of await page.locator(".hero-cta a, .studio select").all()) {
+    for (const control of await page.locator(".hero-cta a, .hero-cta button, .tries a, .studio select").all()) {
       expect((await control.boundingBox())!.height).toBeGreaterThanOrEqual(44);
     }
   });

@@ -1,5 +1,7 @@
 # Hosting an organization gallery
 
+OPF.gallery is first a free library for people and AI agents making slides ([positioning](positioning.md)). The code is open source, so an organization can run its own copy. A team that wants accounts, private decks and hosting done for it is better served by [openpresentation.com](https://www.openpresentation.com).
+
 | Choice | Content owner | Infrastructure and updates |
 | --- | --- | --- |
 | Self-hosted | Your organization reviews its catalog and decks in Git | You build, deploy and maintain the Worker in your own account |
