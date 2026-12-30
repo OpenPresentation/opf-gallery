@@ -31,7 +31,7 @@ export function StockSection() {
   return (
     <section className="band" id="stock">
       <div className="wrap">
-        <SectionHead title="Stock" meta="Pictures made for slides. Free to use, also in client work. Each page states its license." />
+        <SectionHead title="The stock library" meta="Pictures made for slides. Free to use, also in client work. Each page states its license." />
         <div className="stock-grid">
           {tiles.map((tile) => (
             <a key={tile.href} className="stock-tile" href={tile.href}>

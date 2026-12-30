@@ -1,6 +1,9 @@
 import { buildEditorUrl } from "@/lib/opf-links";
 import { useState } from "react";
-import { ChevronDown, Search } from "lucide-react";
+import { ChevronDown, Rocket, Search } from "lucide-react";
+import { mediaPath, stockGraphics, stockPhotos } from "@/lib/stock-items";
+import { picturePath } from "@/lib/libraries";
+import maps from "@/data/maps/list.json";
 import { OPEN_SEARCH_EVENT } from "@/lib/open-search";
 
 export type CoverPalette = {
@@ -47,12 +50,24 @@ const tries: [string, string][] = [
   ["dark background", "/backgrounds"],
 ];
 
+// Six real pieces of the library, each under the name a deck or an agent asks for it by.
+const salesRegions = (maps as { id: string; hash: string }[]).find((map) => map.id === "sales-regions")!;
+const graphicFile = (id: string) => mediaPath(stockGraphics.find((item) => item.id === id)!.file);
+const photo = stockPhotos.find((item) => item.id === "reviewing-a-plan") ?? stockPhotos[0];
+const specimens: { name: string; href: string; src?: string; cover?: boolean }[] = [
+  { name: "lucide:rocket", href: "/icons" },
+  { name: "circle-flags:gb", href: "/flags", src: picturePath("circle-flags", "gb") },
+  { name: "opf-graphics:glass-layers", href: "/graphics/glass-layers", src: graphicFile("glass-layers") },
+  { name: "opf-backgrounds:wave-lines", href: "/backgrounds/wave-lines", src: graphicFile("wave-lines"), cover: true },
+  { name: `photo: ${photo.id}`, href: `/photos/${photo.id}`, src: mediaPath(photo.files.thumbnail), cover: true },
+];
+
 export function Hero() {
   return (
     <section className="hero wrap">
       <div className="intro">
-        <h1>Free pictures and designs for slides.</h1>
-        <p>Maps, icons, logos, photos, backgrounds, layouts and themes. No sign-up. Each one has a name your AI agent can use.</p>
+        <h1>Everything a<br />slide needs.<br /><em>Free.</em></h1>
+        <p>Maps, icons, logos, photos, backgrounds, layouts and themes. No sign-up. Your AI agent can ask for each one by name.</p>
         <div className="hero-cta">
           <button type="button" className="primary-link" onClick={() => window.dispatchEvent(new Event(OPEN_SEARCH_EVENT))}>
             <Search size={18} aria-hidden /> Search the library
@@ -61,6 +76,24 @@ export function Hero() {
           <a href={buildEditorUrl("layouts", "timeline")}>Edit a timeline</a>
         </div>
         <p className="tries">Try: {tries.map(([name, href]) => <a key={name} href={href}>{name}</a>)}</p>
+      </div>
+      <div className="specimens" aria-label="Pieces of the library with their names">
+        <a className="specimen lead" href="/maps#opf-maps/sales-regions">
+          <div className="slide">
+            <span>Annual review</span>
+            <strong>Sales by region</strong>
+            <img src={`https://media.opf.gallery/opf-maps/${salesRegions.id}.${salesRegions.hash}.svg`} alt="World map with four sales regions in different colors" />
+          </div>
+          <code>opf-maps:sales-regions</code>
+        </a>
+        {specimens.map((item) => (
+          <a key={item.name} className="specimen" href={item.href}>
+            <div className="shot" data-cover={item.cover ? "" : undefined}>
+              {item.src ? <img src={item.src} alt="" decoding="async" /> : <Rocket aria-hidden size={44} strokeWidth={1.5} />}
+            </div>
+            <code>{item.name}</code>
+          </a>
+        ))}
       </div>
     </section>
   );

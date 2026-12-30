@@ -62,7 +62,7 @@ Music, sound effects, fonts for sale and website templates are outside a slide l
 
 ## Messaging
 
-**Free pictures and designs for slides.** Lead with the picture or slide the visitor needs. Show it before explaining OPF.
+**Everything a slide needs. Free.** Lead with the picture or slide the visitor needs. Show it before explaining OPF.
 
 - **Agents and builders**: every piece has a name that stays the same and a [JSON record](opf-catalog.md).
 - **People**: search, copy or download, no sign-up.
