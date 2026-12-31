@@ -4,6 +4,8 @@ test("downloads, copies and settled searches are counted once", async ({ page })
   await page.addInitScript(() => {
     const sent: unknown[] = [];
     Object.assign(window, { sent });
+    // Our own test browsers are not counted, so this one hides that it is one.
+    Object.defineProperty(navigator, "webdriver", { value: false });
     navigator.sendBeacon = (url, body) => { sent.push([url, JSON.parse(String(body))]); return true; };
   });
   const sent = () => page.evaluate(() => (window as unknown as { sent: unknown[] }).sent);
