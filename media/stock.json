@@ -36,6 +36,18 @@
     "sha256": "c7a0f4e5ce8c620492dcb254bbf4994ed28b8ce9db6c2be75155dbfe6015658b"
   },
   {
+    "key": "graphics/desk-work-dark.69ddbedefd73.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 11298,
+    "sha256": "69ddbedefd731ddd92ab854c1d601dcada1ad85908c81db60bc00a7bf556f41c"
+  },
+  {
+    "key": "graphics/desk-work.a597c22aa578.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 11318,
+    "sha256": "a597c22aa578b5900b7aded54379843752b036e680003920667e9fe61e8005f8"
+  },
+  {
     "key": "graphics/diagonal-pattern-dark.58ed4ead53fc.svg",
     "contentType": "image/svg+xml",
     "bytes": 23488,
@@ -1128,6 +1140,18 @@
     "sha256": "87bc28ba468effcc15666ca7519c35ab6e36b2eb6772d79fc3d48af7f7503063"
   },
   {
+    "key": "graphics/presenting-a-chart-dark.36b2a7745f98.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 20432,
+    "sha256": "36b2a7745f98ae187ca55f681c6660b3a483c1c9ffdbe052e2ffa373709ef4a5"
+  },
+  {
+    "key": "graphics/presenting-a-chart.6eebf6b026a2.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 20452,
+    "sha256": "6eebf6b026a2583f6f811d0f17a68ce251076b0b9621541e9bd067fab9f87c00"
+  },
+  {
     "key": "graphics/rising-lines-dark.4369f3a84867.svg",
     "contentType": "image/svg+xml",
     "bytes": 6571,
@@ -1462,6 +1486,18 @@
     "contentType": "image/svg+xml",
     "bytes": 2293,
     "sha256": "f3446f0b6d1edc9c25c0db0110259f3aa81243868db130324d7484896eaae46e"
+  },
+  {
+    "key": "graphics/team-meeting-dark.0767d93a6528.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 57028,
+    "sha256": "0767d93a65288e056cd0d5b45ee35962a4cd809fee7ddcae792f256d81f51e87"
+  },
+  {
+    "key": "graphics/team-meeting.31a8249b2d74.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 57048,
+    "sha256": "31a8249b2d746eec6cbb3c5c53d5edc587314c0991bb7db2e11bb5e3b2522453"
   },
   {
     "key": "graphics/triangle-pattern-dark.24799482396a.svg",
