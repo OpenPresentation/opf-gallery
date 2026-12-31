@@ -12,7 +12,7 @@ import { artworkSchemes } from "@/src/page-parts/graphics";
 const graphics = stockGraphics.filter((graphic) => graphic.kind !== "background");
 const metadata: PageMetadata = {
   title: "Graphics | Free SVG Designs for Slides",
-  description: `${graphics.length} free SVG designs for slides: globes, layers, steps, funnels and other forms, with corners, dividers, frames, device frames for a screenshot and people for a team slide. Pick a color scheme, then download the SVG or copy it as OPF.`,
+  description: `${graphics.length} free SVG designs for slides: globes, layers, steps, funnels and other forms, with corners, dividers, frames, device frames for a screenshot, people for a team slide and scenes of people at work. Pick a color scheme, then download the SVG or copy it as OPF.`,
   keywords: ["free SVG designs", "slide graphics", "presentation graphics", "PowerPoint SVG", "slide dividers", "device mockup", "phone mockup", "browser mockup", "avatar placeholder"],
   alternates: { canonical: "/graphics" },
   openGraph: { title: "Graphics | Free SVG Designs for Slides", description: "Free SVG designs in the colors of your deck.", url: `${SITE_URL}/graphics`, type: "website" },
@@ -26,7 +26,7 @@ const metadata: PageMetadata = {
       <div class="mb-10">
         <h1 class="catalog-title">Graphics</h1>
         <p class="text-lg leading-relaxed text-muted-foreground">
-          Simple forms, device frames for your screenshots and people for a team slide. Pick your color scheme and background color, and every design follows. {CREDIT_ASK}
+          Simple forms, device frames for your screenshots and people for a team slide or at work. Pick your color scheme and background color, and every design follows. {CREDIT_ASK}
         </p>
       </div>
       <GraphicsBrowser client:load graphics={graphics} schemes={artworkSchemes} initialScheme={stockGraphicsScheme} />

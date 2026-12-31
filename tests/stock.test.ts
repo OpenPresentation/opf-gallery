@@ -57,11 +57,11 @@ describe("stock photos", () => {
 });
 
 describe("stock graphics", () => {
-  it("holds the designs and backgrounds in three marks, the devices and the people", () => {
+  it("holds the designs and backgrounds in three marks, the devices, the people and the scenes", () => {
     const grounds = stockGraphics.filter((graphic) => graphic.kind === "background");
     expect(new Set(stockGraphics.map((graphic) => graphic.id)).size).toBe(stockGraphics.length);
-    expect([stockGraphics.length - grounds.length, grounds.length]).toEqual([74, 52]);
-    expect(["device", "person"].map((kind) => stockGraphics.filter((graphic) => graphic.kind === kind).length)).toEqual([6, 8]);
+    expect([stockGraphics.length - grounds.length, grounds.length]).toEqual([77, 52]);
+    expect(["device", "person", "scene"].map((kind) => stockGraphics.filter((graphic) => graphic.kind === kind).length)).toEqual([6, 8, 3]);
     for (const { svg, id } of stockGraphics.filter(({ kind }) => kind === "device")) expect(svg.match(/id="screen"/g), id).toHaveLength(1);
     for (const mark of ["sheets", "lines", "dots"]) expect(stockGraphics.filter((graphic) => graphic.tags.includes(mark))).toHaveLength(34);
     for (const { kind, name, description, tags } of stockGraphics) {
@@ -86,8 +86,8 @@ describe("stock graphics", () => {
       for (const [, direction] of svg.matchAll(/<linearGradient id="\w+" ([^>]+)>/g)) expect(["0 0 1 1", "1 0 0 1", "1 1 0 0"], id).toContain([...direction!.matchAll(/"(\d+)"/g)].map((match) => match[1]).join(" "));
       for (const [, d] of svg.matchAll(/ d="([^"]+)"/g)) {
         // Arcs hold radii and flags beside points; an arc that would leave the drawing is always cut into curves.
-        const numbers = d!.replace(/[aA][^a-zA-Z]+/g, "").replaceAll("h.1", "").match(/-?[\d.]+/g)!.map(Number);
-        numbers.forEach((value, at) => { if (value < 0 || value > (at % 2 ? height : width)) throw new Error(`${id} reaches ${value}`); });
+        for (const [, command, text] of d!.replaceAll("h.1", "").matchAll(/([B-Zb-z])([^A-Za-z]*)/g)) if (command !== "A")
+          (text!.match(/-?[\d.]+/g) ?? []).map(Number).forEach((value, at) => { if (value < 0 || value > (command === "V" || (command !== "H" && at % 2) ? height : width)) throw new Error(`${id} reaches ${value}`); });
       }
     }
   });
@@ -101,8 +101,8 @@ describe("stock graphics", () => {
     expect(() => colorArtwork("{accent1}", { accent1: '"/><script>' })).toThrow();
   });
 
-  it("draws in the deck's main color only, but for devices and people", () => {
-    for (const { id, svg } of versions.filter(({ kind }) => !["device", "person"].includes(kind))) for (const [, slot] of svg.matchAll(/\{(\w+)\}/g)) expect(["accent1", "light1", "dark2"], id).toContain(slot);
+  it("draws in the deck's main color only, but for devices, people and scenes", () => {
+    for (const { id, svg } of versions.filter(({ kind }) => !["device", "person", "scene"].includes(kind))) for (const [, slot] of svg.matchAll(/\{(\w+)\}/g)) expect(["accent1", "light1", "dark2"], id).toContain(slot);
   });
 
   it("leads the page of every replaced drawing to a page that exists", () => {
@@ -154,7 +154,7 @@ describe("stock graphics", () => {
       const drawn = Object.entries(parts).filter(([name]) => name.endsWith(".xml")).flatMap(([, xml]) => [...strFromU8(xml).matchAll(/<p:sp>.*?<\/p:sp>/gs)].map(([shape]) => shape))
         .filter((shape) => /name="OPF (?:background|image) drawing[^"]*"/.test(shape) && shape.includes("<a:custGeom>")).join("");
       expect(problems, graphic.id).toEqual([]);
-      expect(drawn, graphic.id).toContain(["device", "person"].includes(graphic.kind) ? "<a:schemeClr" : '<a:schemeClr val="accent1"');
+      expect(drawn, graphic.id).toContain(["device", "person", "scene"].includes(graphic.kind) ? "<a:schemeClr" : '<a:schemeClr val="accent1"');
       expect(drawn, graphic.id).not.toContain("<a:srgbClr");
       expect(Object.keys(parts).filter((name) => name.startsWith("ppt/media/")), graphic.id).toEqual([]);
     }));
