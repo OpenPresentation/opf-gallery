@@ -2,7 +2,7 @@
 // Answered by the Worker on request; the rest of /api is prerendered.
 import type { APIRoute } from "astro";
 import { pictureIndex } from "@/lib/picture-index";
-import { searchPictures } from "@/lib/picture-search";
+import { picturesByName, searchPictures } from "@/lib/picture-search";
 import { galleryBrand as site } from "@/lib/gallery-site.mjs";
 import { PICTURE_SEARCH_HEADERS } from "@/cloudflare/route-headers";
 
@@ -12,6 +12,11 @@ export const GET: APIRoute = async ({ url }) => {
   const text = (name: string) => url.searchParams.get(name)?.trim() || undefined;
   const number = (name: string) => (text(name) === undefined ? undefined : Number(text(name)));
   const index = await pictureIndex(url.origin);
+  const names = text("names")?.split(",").map((name) => name.trim()).filter(Boolean).slice(0, 100);
+  if (names) {
+    const pictures = picturesByName(index, names, site.origin);
+    return Response.json({ total: pictures.length, count: pictures.length, pictures }, { headers: PICTURE_SEARCH_HEADERS });
+  }
   const query = text("q") ?? "";
   const library = text("library"), gallery = text("gallery"), shape = text("shape"), colors = text("colors");
   const galleries = [...new Set(Object.values(index.libraries).map((about) => about.gallery))];

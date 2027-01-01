@@ -10,10 +10,10 @@ import { Header } from "@/components/header";
 import { PRIMARY, SECONDARY } from "@/components/picture-actions";
 import { fileSize } from "@/lib/file-size";
 import { SITE_URL, getNarrativeBySlug, themeItems } from "@/lib/reference-data";
-import { starterDecks, type StarterDeck } from "@/lib/starter-decks";
+import { deckLanguages, starterDecks, translatedDecks, type StarterDeck } from "@/lib/starter-decks";
 
 export function getStaticPaths() {
-  return starterDecks.map((deck) => ({ params: { deck: deck.id }, props: { deck } }));
+  return [...starterDecks, ...translatedDecks].map((deck) => ({ params: { deck: deck.id }, props: { deck } }));
 }
 
 const { deck } = Astro.props as { deck: StarterDeck };
@@ -28,6 +28,8 @@ const metadata: PageMetadata = {
 const editor = `/editor#opf=${gzipSync(readFileSync(`public${deck.files.opf}`)).toString("base64url")}`;
 const theme = themeItems.find((item) => item.id === deck.theme);
 const narrative = getNarrativeBySlug(deck.narrative);
+const languages = deckLanguages(deck.base);
+const lang = deck.language.code === "en" ? undefined : deck.language.code;
 const link = "text-accent underline-offset-4 hover:underline";
 ---
 
@@ -40,6 +42,13 @@ const link = "text-accent underline-offset-4 hover:underline";
         <div>
           <h1 class="mb-3 text-balance font-display text-4xl text-foreground md:text-5xl">{deck.name}</h1>
           <p class="text-lg leading-relaxed text-muted-foreground">{deck.summary}</p>
+          {languages.length > 1 && (
+            <nav class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm" aria-label="Languages" data-deck-languages>
+              {languages.map((item) => item.id === deck.id
+                ? <span class="font-medium text-foreground" aria-current="page" lang={item.language.code}>{item.language.own}</span>
+                : <a href={`/decks/${item.id}`} class={link} lang={item.language.code} hreflang={item.language.code}>{item.language.own}</a>)}
+            </nav>
+          )}
         </div>
         <div class="flex flex-wrap items-center gap-3">
           <a href={deck.files.pptx} download={`${deck.id}.pptx`} class={PRIMARY} data-deck-pptx><Download className="h-4 w-4" aria-hidden="true" /> PowerPoint ({fileSize(statSync(`public${deck.files.pptx}`).size)})</a>
@@ -47,7 +56,7 @@ const link = "text-accent underline-offset-4 hover:underline";
           <a href={deck.files.opf} download={`${deck.id}.opf.json`} class={SECONDARY} data-deck-opf>OPF</a>
         </div>
       </div>
-      <ol class="grid gap-5 sm:grid-cols-2" aria-label="Slides">
+      <ol class="grid gap-5 sm:grid-cols-2" aria-label="Slides" lang={lang}>
         {deck.slides.map((slide, at) => (
           <li><img src={slide} alt={`Slide ${at + 1}: ${deck.titles[at]}`} width="1280" height="720" loading={at < 4 ? "eager" : "lazy"} decoding="async" class="w-full rounded-lg border border-border" /></li>
         ))}

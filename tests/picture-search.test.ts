@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { topics } from "@/data/picture-topics.json";
-import { readPictureIndex, searchPictures } from "@/lib/picture-search";
+import { picturesByName, readPictureIndex, searchPictures } from "@/lib/picture-search";
 
 const index = readPictureIndex(readFileSync("public/libraries/search.txt", "utf8"));
 const find = (query: Parameters<typeof searchPictures>[1]) => searchPictures(index, query, "https://opf.gallery").pictures;
@@ -26,6 +26,10 @@ describe("the search over every picture", () => {
     expect(find({ query: "innovation", library: "lucide", limit: 3 }).every(({ name }) => name!.startsWith("lucide:"))).toBe(true);
     // More words ask for something else.
     expect(find({ query: "team meeting" })[0]!.name).toBe("opf-graphics:team-meeting");
+  });
+  it("gives pictures by their names, in the order asked for", () => {
+    const named = picturesByName(index, ["lucide:rocket", "nothing:here", "unsplash:coffee-meeting", "lucide:rocket"], "https://opf.gallery");
+    expect(named.map(({ name }) => name)).toEqual(["lucide:rocket", "unsplash:coffee-meeting"]);
   });
   it("keeps to the filters asked for", () => {
     const found = find({ query: "chart", library: "lucide", limit: 5 });

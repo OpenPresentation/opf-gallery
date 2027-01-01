@@ -115,6 +115,16 @@ export function searchPictures({ libraries, topics, lines }: PictureIndex, { que
   return { total, pictures: found.slice(from, from + clampNumber(limit, 1, 100, 20)).map(({ line, score }) => describe(libraries, line, score, origin)) };
 }
 
+/** The pictures with these names ("lucide:rocket"), in the order asked for. A name the gallery does not have is left out. */
+export function picturesByName({ libraries, lines }: PictureIndex, names: string[], origin: string): FoundPicture[] {
+  const found = new Map<string, FoundPicture>(), wanted = new Set(names);
+  for (const line of lines) {
+    const name = line.text.split("\t", 2).join(":");
+    if (wanted.has(name)) found.set(name, describe(libraries, line, 0, origin));
+  }
+  return [...wanted].flatMap((name) => found.get(name) ?? []);
+}
+
 function describe(libraries: Record<string, SearchLibrary>, { library, text }: Line, score: number, origin: string): FoundPicture {
   const [, id, title, , , shape, colors, file] = text.split("\t");
   const about = libraries[library]!;

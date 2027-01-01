@@ -38,7 +38,7 @@ Teams that want a hosted gallery of their own, with accounts and private decks, 
 | A picture for one slide: photo, icon, illustration, background | Stock photo and icon sites | Have. Photos are few |
 | A map, a flag or a logo | Search engines, with unclear rights | Have |
 | An infographic: timeline, roadmap, process, funnel, org chart, table | Template sites | Have, grouped by job on [Infographics](https://opf.gallery/infographics) |
-| A whole deck for an occasion: pitch, quarterly review, proposal, company profile | Template sites | Have 19 [starter decks](https://opf.gallery/decks), and an outline for more occasions |
+| A whole deck for an occasion: pitch, quarterly review, proposal, company profile | Template sites | Have 19 [starter decks](https://opf.gallery/decks), two of them in six languages, and an outline for more occasions |
 | A frame for a screenshot: phone, laptop, browser | Mockup sites | Planned |
 | Pieces that match: icons, pictures and colors in one style | Paid packs | Have six [kits](https://opf.gallery/kits) and the themes |
 | A file for the app they use: PowerPoint, Google Slides, Keynote, PNG, SVG | Template sites | Have PowerPoint, PDF, PNG and SVG. Decks, layouts and kits download as PowerPoint in one step |

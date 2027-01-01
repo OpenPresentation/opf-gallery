@@ -4,7 +4,8 @@ import {
   getCatalogItemRouteSlug,
   CATALOG_API_VERSION,
 } from "@/lib/reference-data";
-import { starterDecks } from "@/lib/starter-decks";
+import { OTHER_LAYOUT_NAMES } from "@/lib/layout-names";
+import { starterDecks, translatedDecks } from "@/lib/starter-decks";
 import { getAllArticles } from "@/lib/articles";
 
 export interface SearchRecord {
@@ -84,13 +85,13 @@ export function buildSearchIndex(): SearchIndex {
         href: getReferenceItemPath(dimension, candidate),
         group: dimension.name,
         description: truncate(candidate.summary ?? candidate.description),
-        keywords: keywordsForItem(candidate),
+        keywords: [keywordsForItem(candidate), ...(dimension.slug === "layouts" ? [OTHER_LAYOUT_NAMES[candidate.id ?? ""] ?? ""] : [])].join(" ").trim(),
       });
     }
   }
 
-  for (const deck of starterDecks) {
-    records.push({ title: deck.name, href: `/decks/${deck.id}`, group: "Decks", description: deck.summary, keywords: `${deck.id} deck template presentation ${deck.occasion} ${deck.narrative}`.toLowerCase() });
+  for (const deck of [...starterDecks, ...translatedDecks]) {
+    records.push({ title: deck.name, href: `/decks/${deck.id}`, group: "Decks", description: deck.summary, keywords: `${deck.id} deck template presentation ${deck.occasion} ${deck.narrative}${deck.language.code === "en" ? "" : ` ${deck.language.own}`}`.toLowerCase() });
   }
   for (const [title, href, description, keywords] of [
     ["Decks", "/decks", "Finished decks by occasion, as PowerPoint files.", "templates presentation starter"],

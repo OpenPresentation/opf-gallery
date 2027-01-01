@@ -1,0 +1,198 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "درس",
+  "language": "ar",
+  "narrative": "educate",
+  "design": {
+    "theme": "bold",
+    "fontScheme": "figtree"
+  },
+  "slides": [
+    {
+      "layout": "cover-middle",
+      "title": "من أين يأتي المطر؟",
+      "subtitle": "دورة الماء · علوم، حصة واحدة",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "us-government:storm-over-meadow",
+            "alt": "غيوم عاصفة داكنة فوق مرج أخضر واسع وتلال منخفضة."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "list-beside",
+      "title": "في نهاية الدرس ستتمكن من",
+      "subtitle": "ثلاثة أهداف لليوم.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "التسمية",
+              "description": "خطوات دورة الماء الأربع."
+            },
+            {
+              "text": "الشرح",
+              "description": "لماذا تختفي البركة الصغيرة."
+            },
+            {
+              "text": "الرسم",
+              "description": "الدورة من الذاكرة."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "cycle",
+      "title": "دورة الماء",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "يتبخر الماء",
+            "يتكاثف البخار",
+            "يسقط المطر والثلج",
+            "يتجمع الماء"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "three-column",
+      "title": "ثلاث كلمات جديدة",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "التبخر",
+              "description": "يتحول الماء السائل إلى بخار."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "التكاثف",
+              "description": "يبرد البخار ويتحول إلى قطرات."
+            }
+          ]
+        },
+        {
+          "region": "third",
+          "list": [
+            {
+              "text": "الهطول",
+              "description": "مطر أو ثلج أو بَرَد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "جرّب: مطر في مرطبان",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "اسكب",
+              "description": "ضع ماءً ساخنًا في مرطبان زجاجي.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "غطِّ",
+              "description": "ضع طبقًا فوقه.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "برّد",
+              "description": "ضع ثلجًا على الطبق.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "راقب",
+              "description": "تتكون قطرات تحت الطبق ثم تسقط.",
+              "start": 4
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "image-beside",
+      "title": "فكّر",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:glacier-lagoon",
+            "alt": "جبال جليدية تطفو في بحيرة هادئة أسفل نهر جليدي."
+          }
+        },
+        {
+          "region": "body",
+          "text": "يمكن للجليد أن يحفظ الماء آلاف السنين. أي خطوة من الدورة ينتظر؟"
+        }
+      ]
+    },
+    {
+      "layout": "faq",
+      "title": "مراجعة سريعة",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "لماذا تختفي البركة الصغيرة؟",
+              "description": "يتبخر الماء ويتسرب بعضه إلى الأرض."
+            },
+            {
+              "text": "مم تتكون الغيوم؟",
+              "description": "من قطرات ماء صغيرة أو بلورات جليد."
+            },
+            {
+              "text": "أين يذهب المطر؟",
+              "description": "إلى الأنهار والبحيرات والبحر والأرض."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "للدرس القادم",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "ارسم دورة الماء بأربعة أسهم، واكتب اسم كل سهم."
+        }
+      ]
+    }
+  ]
+}

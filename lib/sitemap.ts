@@ -3,7 +3,7 @@ import { galleryBrand as site } from "./gallery-site.mjs";
 // `renderSitemap()` writes the XML exactly as Next.js did. Served at /sitemap.xml by src/pages/sitemap.xml.ts.
 import { getAllArticles } from "@/lib/articles";
 import maps from "@/data/maps/list.json";
-import { starterDecks } from "@/lib/starter-decks";
+import { starterDecks, translatedDecks } from "@/lib/starter-decks";
 import { getReferenceItemPath, referenceDimensions } from "@/lib/reference-dimensions";
 
 const BASE = site.origin;
@@ -46,7 +46,7 @@ export default function sitemap(): SitemapEntry[] {
 
   return [
     { url: `${BASE}/decks`, changeFrequency: "weekly", priority: 0.9 },
-    ...starterDecks.map((deck) => ({ url: `${BASE}/decks/${deck.id}`, changeFrequency: "monthly" as const, priority: 0.8 })),
+    ...[...starterDecks, ...translatedDecks].map((deck) => ({ url: `${BASE}/decks/${deck.id}`, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${BASE}/kits`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE}/infographics`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE}/collection`, changeFrequency: "weekly", priority: 0.9 },

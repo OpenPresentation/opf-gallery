@@ -4,7 +4,7 @@ import type { PageMetadata } from "@/lib/metadata";
 import Footer from "@/src/components/Footer.astro";
 import { Header } from "@/components/header";
 import { SITE_URL } from "@/lib/reference-data";
-import { deckOccasions, starterDecks } from "@/lib/starter-decks";
+import { deckLanguages, deckOccasions, starterDecks } from "@/lib/starter-decks";
 
 const description = `${starterDecks.length} finished decks: startup pitch, quarterly review, proposal, company profile and more. Free PowerPoint files with charts you can edit.`;
 const metadata: PageMetadata = {
@@ -42,6 +42,11 @@ const headings: Record<string, string> = { Pitch: "Win a yes", Introduce: "Intro
                   </span>
                   <span class="mt-1 block text-sm leading-relaxed text-muted-foreground">{deck.summary}</span>
                 </a>
+                {deckLanguages(deck.id).length > 1 && (
+                  <p class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-sm" data-deck-languages>
+                    {deckLanguages(deck.id).slice(1).map((item) => <a href={`/decks/${item.id}`} class="text-accent underline-offset-4 hover:underline" lang={item.language.code} hreflang={item.language.code}>{item.language.own}</a>)}
+                  </p>
+                )}
               </li>
             ))}
           </ul>

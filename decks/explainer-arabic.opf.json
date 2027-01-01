@@ -1,0 +1,220 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "عرض توضيحي",
+  "language": "ar",
+  "narrative": "educate",
+  "design": {
+    "theme": "studio"
+  },
+  "slides": [
+    {
+      "layout": "cover-split",
+      "title": "شرح الطاقة الشمسية",
+      "subtitle": "ما هي، وكيف تعمل، ومتى تكون مجدية",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:cloud-break",
+            "alt": "غيوم بيضاء حول رقعة من سماء زرقاء داكنة."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "يحوّل اللوح الشمسي ضوء النهار إلى كهرباء، من دون أجزاء متحركة"
+    },
+    {
+      "layout": "process",
+      "title": "كيف تعمل",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "يصل الضوء",
+              "description": "يسقط ضوء النهار على طبقة رقيقة من السيليكون.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "تتحرك الإلكترونات",
+              "description": "يحررها الضوء فيسري تيار كهربائي.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "يتغير التيار",
+              "description": "يجعله العاكس مناسبًا لمقبس المنزل.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "pillars",
+      "title": "ثلاثة أجزاء تقوم بالعمل",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "اللوح",
+              "description": "يلتقط الضوء، حتى تحت الغيوم ولكن بقدرة أقل.",
+              "icon": "lucide:sun"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "العاكس",
+              "description": "يحوّل التيار المستمر إلى التيار الذي يستخدمه المنزل.",
+              "icon": "lucide:zap"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "العداد",
+              "description": "يحسب ما تستهلكه وما ترسله إلى الشبكة.",
+              "icon": "lucide:gauge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "الصيف ينتج أكثر",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "column",
+            "data": {
+              "columns": [
+                "الشهر",
+                {
+                  "name": "الكهرباء المنتجة",
+                  "format": "0"
+                }
+              ],
+              "rows": [
+                [
+                  "يناير",
+                  110
+                ],
+                [
+                  "مارس",
+                  290
+                ],
+                [
+                  "مايو",
+                  470
+                ],
+                [
+                  "يوليو",
+                  490
+                ],
+                [
+                  "سبتمبر",
+                  330
+                ],
+                [
+                  "نوفمبر",
+                  130
+                ]
+              ]
+            },
+            "alt": "الكهرباء التي ينتجها سقف كمثال بالكيلوواط ساعة: يناير 110، مارس 290، مايو 470، يوليو 490، سبتمبر 330، نوفمبر 130.",
+            "dataLabels": "all",
+            "highlight": {
+              "categories": [
+                "مايو",
+                "يوليو"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "سقف كمثال في شمال أوروبا، بالكيلوواط ساعة في الشهر. سيعطي سقفك أرقامًا أخرى."
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "متى تكون مجدية ومتى لا",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "مناسب",
+              "description": "سقف مشمس بلا ظل، وأشخاص في المنزل نهارًا."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "غير مناسب",
+              "description": "سقف مظلل، أو سقف يحتاج إلى إصلاح خلال خمس سنوات."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "faq",
+      "title": "أسئلة شائعة",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "هل تعمل في الشتاء؟",
+              "description": "نعم، لكنها تنتج أقل بكثير من الصيف."
+            },
+            {
+              "text": "هل أحتاج إلى بطارية؟",
+              "description": "لا. لكنها تفيد إذا كان معظم استهلاكك في المساء."
+            },
+            {
+              "text": "ماذا عن انقطاع الكهرباء؟",
+              "description": "تتوقف معظم الأنظمة حفاظًا على السلامة، إلا إذا كان فيها وضع احتياطي."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "تذكّر",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "يدخل الضوء وتخرج الكهرباء. افحص سقفك أولًا ثم اطلب ثلاثة عروض أسعار."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Урок",
+  "language": "ru",
+  "narrative": "educate",
+  "design": {
+    "theme": "bold",
+    "fontScheme": "montserrat"
+  },
+  "slides": [
+    {
+      "layout": "cover-middle",
+      "title": "Откуда берётся дождь?",
+      "subtitle": "Круговорот воды · Природоведение, один урок",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "us-government:storm-over-meadow",
+            "alt": "Тёмные грозовые облака над широким зелёным лугом и низкими холмами."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "list-beside",
+      "title": "К концу урока ты сможешь",
+      "subtitle": "Три цели на сегодня.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Назвать",
+              "description": "Четыре шага круговорота воды."
+            },
+            {
+              "text": "Объяснить",
+              "description": "Почему исчезает лужа."
+            },
+            {
+              "text": "Нарисовать",
+              "description": "Круговорот по памяти."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "cycle",
+      "title": "Круговорот воды",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "Вода испаряется",
+            "Пар сгущается",
+            "Идут дождь и снег",
+            "Вода собирается"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "three-column",
+      "title": "Три новых слова",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Испарение",
+              "description": "Жидкая вода становится паром."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Конденсация",
+              "description": "Пар остывает и превращается в капли."
+            }
+          ]
+        },
+        {
+          "region": "third",
+          "list": [
+            {
+              "text": "Осадки",
+              "description": "Дождь, снег, крупа или град."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "Опыт: дождь в банке",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Налей",
+              "description": "Горячую воду в стеклянную банку.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Накрой",
+              "description": "Положи сверху тарелку.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Охлади",
+              "description": "Положи на тарелку лёд.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Смотри",
+              "description": "Под тарелкой появляются капли и падают.",
+              "start": 4
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "image-beside",
+      "title": "Подумай",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:glacier-lagoon",
+            "alt": "Айсберги в тихой лагуне у ледника."
+          }
+        },
+        {
+          "region": "body",
+          "text": "Лёд может хранить воду тысячи лет. Какого шага круговорота он ждёт?"
+        }
+      ]
+    },
+    {
+      "layout": "faq",
+      "title": "Проверь себя",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Почему исчезает лужа?",
+              "description": "Вода испаряется, а часть уходит в землю."
+            },
+            {
+              "text": "Из чего состоят облака?",
+              "description": "Из крошечных капель воды или кристаллов льда."
+            },
+            {
+              "text": "Куда уходит дождь?",
+              "description": "В реки, озёра, море и землю."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "К следующему уроку",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Нарисуй круговорот воды с четырьмя стрелками. Подпиши каждую."
+        }
+      ]
+    }
+  ]
+}

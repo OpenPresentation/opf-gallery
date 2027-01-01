@@ -1,0 +1,220 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Presentación explicativa",
+  "language": "es",
+  "narrative": "educate",
+  "design": {
+    "theme": "studio"
+  },
+  "slides": [
+    {
+      "layout": "cover-split",
+      "title": "La energía solar, explicada",
+      "subtitle": "Qué es, cómo funciona y cuándo compensa",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:cloud-break",
+            "alt": "Nubes blancas alrededor de un trozo de cielo azul oscuro."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "Un panel solar convierte la luz del día en electricidad, sin piezas móviles"
+    },
+    {
+      "layout": "process",
+      "title": "Cómo funciona",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Llega la luz",
+              "description": "La luz incide en una capa fina de silicio.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Se mueven electrones",
+              "description": "La luz los libera y circula una corriente.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Cambia la corriente",
+              "description": "Un inversor la adapta al enchufe de casa.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "pillars",
+      "title": "Tres partes hacen el trabajo",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Panel",
+              "description": "Capta la luz. También funciona con nubes, con menos potencia.",
+              "icon": "lucide:sun"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Inversor",
+              "description": "Convierte la corriente continua en la que usa una casa.",
+              "icon": "lucide:zap"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Contador",
+              "description": "Mide lo que consume y lo que envía a la red.",
+              "icon": "lucide:gauge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "En verano se produce más",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "column",
+            "data": {
+              "columns": [
+                "Mes",
+                {
+                  "name": "Electricidad producida",
+                  "format": "0"
+                }
+              ],
+              "rows": [
+                [
+                  "Ene",
+                  110
+                ],
+                [
+                  "Mar",
+                  290
+                ],
+                [
+                  "May",
+                  470
+                ],
+                [
+                  "Jul",
+                  490
+                ],
+                [
+                  "Sep",
+                  330
+                ],
+                [
+                  "Nov",
+                  130
+                ]
+              ]
+            },
+            "alt": "Electricidad producida por un tejado de ejemplo en kilovatios hora: enero 110, marzo 290, mayo 470, julio 490, septiembre 330 y noviembre 130.",
+            "dataLabels": "all",
+            "highlight": {
+              "categories": [
+                "May",
+                "Jul"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Un tejado de ejemplo en el norte de Europa, en kilovatios hora al mes. El suyo dará otros valores."
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "Cuándo compensa y cuándo no",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Buena opción",
+              "description": "Un tejado soleado, sin sombra, y gente en casa durante el día."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Mala opción",
+              "description": "Un tejado con sombra, o que necesite obras en cinco años."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "faq",
+      "title": "Lo que la gente pregunta",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "¿Funciona en invierno?",
+              "description": "Sí, pero produce mucho menos que en verano."
+            },
+            {
+              "text": "¿Necesito una batería?",
+              "description": "No. Ayuda si consume sobre todo por la noche."
+            },
+            {
+              "text": "¿Y si hay un apagón?",
+              "description": "La mayoría de las instalaciones se apagan por seguridad, salvo que tengan modo de respaldo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Para recordar",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Entra luz, sale electricidad. Revise primero su tejado y luego pida tres presupuestos."
+        }
+      ]
+    }
+  ]
+}

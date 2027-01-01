@@ -1,0 +1,18 @@
+---
+import { SITE_NAME } from "@/lib/gallery-site.mjs";
+import { Header } from "@/components/header";
+import { SavedPictures } from "@/components/saved-pictures";
+import Footer from "@/src/components/Footer.astro";
+import Base from "@/src/layouts/Base.astro";
+---
+<Base noindex metadata={{ title: `Saved pictures | ${SITE_NAME}`, description: "The pictures you saved in this browser.", alternates: { canonical: "/saved" } }}>
+  <Header client:load />
+  <main class="py-8">
+    <div class="wrap">
+      <h1 class="catalog-title">Saved pictures</h1>
+      <p class="mb-10 text-lg leading-relaxed text-muted-foreground">Kept in this browser only. No account needed.</p>
+      <SavedPictures client:load />
+    </div>
+  </main>
+  <Footer />
+</Base>

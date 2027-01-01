@@ -69,6 +69,7 @@ async function build({ folder: path, input, write }) {
 
 async function writeDeck(id, folder, { toPng, toPptx, sharp, fonts }) {
   const { document, drawn } = await prepareDeck(id);
+  await fonts.ensure(drawn); // The typeface of a deck's own script, such as Arabic.
   writeFileSync(new URL("deck.opf.json", folder), JSON.stringify(document));
   writeFileSync(new URL(`${id}.pptx`, folder), await toPptx(drawn, { catalogs, fonts, embedFonts: "open" }));
   const pages = await toPng(drawn, { catalogs, fonts, width: WIDTH });
