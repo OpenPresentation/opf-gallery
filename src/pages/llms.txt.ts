@@ -107,7 +107,7 @@ export function GET() {
     "",
     "## Pictures: search every library at once",
     "",
-    `- Search: \`GET ${SITE_URL}/api/pictures?q=sales+regions\` finds photos, icons, logos, maps, flags, backgrounds, graphics, illustrations, stickers and clips. Optional: \`library\`, \`gallery\`, \`shape\` (wide, tall, square), \`colors\` (one, many), \`license\`, \`limit\` (up to 100), \`offset\`, \`per_gallery\`.`,
+    `- Search: \`GET ${SITE_URL}/api/pictures?q=sales+regions\` finds photos, icons, logos, maps, flags, backgrounds, graphics, illustrations, stickers and clips. Optional: \`library\`, \`gallery\`, \`shape\` (wide, tall, square), \`colors\` (one, many), \`license\`, \`limit\` (up to 100), \`offset\`, \`per_gallery\`. \`?names=lucide:rocket,unsplash:coffee-meeting\` gives the pictures with those names.`,
     "- Each result has `name` (write it in a deck), `file` (the picture itself), `page`, `license`, `use` (Free, also for client work; Keep the notice; Trademark of its owner) and `credit` where the license or the library asks for one.",
     "- A deck names a picture: `{ \"image\": \"opf-maps:sales-regions\" }`, and an icon: `{ \"text\": \"Launch\", \"icon\": \"lucide:rocket\" }`.",
     "- One library as a list: `/libraries/<library>/index.json`. One icon as a file: `/icon-sets/<set>/<icon>.svg`.",

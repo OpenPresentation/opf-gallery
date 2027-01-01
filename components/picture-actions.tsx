@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { Check, Copy, PencilLine } from "lucide-react";
 import { CopySnippetButton } from "@/components/copy-snippet-button";
+import { SavePicture } from "@/components/saved-pictures";
 import { deckEditorUrl } from "@/lib/deck-link";
 import { countDownload } from "@/lib/analytics";
 import { licenseName, pictureRights, rightsLabels, rightsNotes } from "@/lib/picture-rights";
@@ -45,9 +46,12 @@ export function RightsBadge({ license, licenseUrl, trademarks, note = true }: { 
 /** The name a deck or an agent asks for the picture by. */
 export function PictureName({ name, gallery }: { name: string; gallery: string }) {
   return (
-    <div className="flex items-center justify-between gap-3 rounded-md border border-border bg-card py-2 pl-3 pr-2" data-picture-name={name}>
-      <code className="min-w-0 truncate font-mono text-sm text-foreground" title={name}>{name}</code>
-      <CopySnippetButton snippet={name} dimension={gallery} slug={name} label={`Copy the name ${name}`} text="Copy name" />
+    <div className="space-y-2">
+      <div className="flex items-center justify-between gap-3 rounded-md border border-border bg-card py-2 pl-3 pr-2" data-picture-name={name}>
+        <code className="min-w-0 truncate font-mono text-sm text-foreground" title={name}>{name}</code>
+        <CopySnippetButton snippet={name} dimension={gallery} slug={name} label={`Copy the name ${name}`} text="Copy name" />
+      </div>
+      <SavePicture name={name} />
     </div>
   );
 }
