@@ -1,0 +1,85 @@
+{
+  "about": "The pictures a search for a common, abstract word shows first. People search slides for these words most, and few pictures carry them in their names.",
+  "topics": [
+    {
+      "word": "business",
+      "also": ["businesses", "corporate", "company"],
+      "pictures": ["unsplash:bright-meeting-room", "unsplash:long-meeting-table", "unsplash:reviewing-a-plan", "unsplash:open-office-arches", "opf-graphics:team-meeting", "opf-graphics:presenting-a-chart", "opf-graphics:desk-work", "unsplash:dashboard-on-a-laptop", "unsplash:twisted-tower-at-night", "lucide:briefcase-business", "lucide:handshake", "lucide:chart-column"]
+    },
+    {
+      "word": "growth",
+      "also": ["grow", "growing"],
+      "pictures": ["opf-graphics:presenting-a-chart", "opf-graphics:disc-peak", "opf-graphics:line-steps", "open-collections:leaf-veins", "us-government:wheat-hills", "open-collections:worn-stone-stairs", "open-doodles:carrying-a-plant", "lucide:trending-up", "lucide:sprout", "lucide:chart-line", "lucide:rocket", "lucide:chart-column-increasing"]
+    },
+    {
+      "word": "innovation",
+      "also": ["innovative", "innovate", "idea", "ideas"],
+      "pictures": ["us-government:optics-assembly", "unsplash:code-in-close-up", "unsplash:programmer-at-a-large-screen", "unsplash:smartwatch", "opf-graphics:presenting-a-chart", "opf-graphics:disc-dome", "opf-graphics:line-twist", "open-doodles:opening-a-box", "lucide:lightbulb", "lucide:rocket", "lucide:sparkles", "lucide:flask-conical", "lucide:cpu"]
+    },
+    {
+      "word": "strategy",
+      "also": ["strategic"],
+      "pictures": ["unsplash:planning-with-a-map", "unsplash:reviewing-a-plan", "unsplash:long-meeting-table", "opf-graphics:presenting-a-chart", "opf-graphics:team-meeting", "opf-graphics:line-pyramid", "opf-graphics:disc-funnel", "lucide:target", "lucide:compass", "lucide:route", "lucide:milestone", "phosphor:strategy"]
+    },
+    {
+      "word": "future",
+      "also": ["futuristic", "tomorrow"],
+      "pictures": ["open-collections:empty-highway", "us-government:city-lights-from-orbit", "open-collections:forest-road-dusk", "unsplash:twisted-tower-at-night", "open-collections:cloud-sea-sunset", "opf-graphics:disc-hourglass", "opf-backgrounds:disc-horizon", "lucide:rocket", "lucide:telescope", "lucide:calendar-clock", "lucide:bot", "lucide:orbit"]
+    },
+    {
+      "word": "impact",
+      "also": ["impacts"],
+      "pictures": ["opf-graphics:disc-ripple", "opf-graphics:line-ripple", "us-government:wheat-hills", "open-collections:sowing-by-hand", "open-collections:snow-ridge", "opf-graphics:presenting-a-chart", "open-doodles:holding-a-heart", "lucide:target", "lucide:zap", "lucide:trending-up", "lucide:globe", "lucide:hand-heart"]
+    },
+    {
+      "word": "financial",
+      "also": ["finance", "finances", "money", "budget"],
+      "pictures": ["unsplash:dashboard-on-a-laptop", "unsplash:reviewing-a-plan", "unsplash:dark-conference-table", "opf-graphics:presenting-a-chart", "opf-graphics:disc-drum", "opf-graphics:disc-ring", "lucide:wallet", "lucide:landmark", "lucide:coins", "lucide:banknote", "lucide:chart-pie", "lucide:receipt", "lucide:piggy-bank", "lucide:calculator"]
+    },
+    {
+      "word": "digital",
+      "also": ["digitalization", "digitization"],
+      "pictures": ["unsplash:code-on-a-laptop", "unsplash:hands-on-a-keyboard", "unsplash:dashboard-on-a-laptop", "unsplash:server-in-black-and-white", "unsplash:smartwatch", "opf-graphics:laptop", "opf-graphics:phone", "opf-graphics:desk-work", "lucide:monitor-smartphone", "lucide:cloud", "lucide:cpu", "lucide:wifi", "lucide:smartphone"]
+    },
+    {
+      "word": "technology",
+      "also": ["tech", "technologies"],
+      "pictures": ["unsplash:programmer-at-a-large-screen", "unsplash:server-in-black-and-white", "unsplash:code-in-close-up", "us-government:optics-assembly", "unsplash:smartwatch", "opf-graphics:desk-work", "opf-graphics:laptop", "opf-graphics:phone", "lucide:cpu", "lucide:circuit-board", "lucide:server", "lucide:bot", "lucide:cloud"]
+    },
+    {
+      "word": "market",
+      "also": ["markets"],
+      "pictures": ["opf-graphics:disc-globe", "opf-graphics:presenting-a-chart", "opf-graphics:disc-funnel", "opf-graphics:disc-ring", "unsplash:dashboard-on-a-laptop", "unsplash:commuters-in-silhouette", "open-collections:city-bay-haze", "opf-maps:sales-regions", "lucide:store", "lucide:shopping-cart", "lucide:chart-pie", "lucide:trending-up"]
+    },
+    {
+      "word": "marketing",
+      "also": [],
+      "pictures": ["lucide:megaphone", "opf-graphics:presenting-a-chart", "opf-graphics:disc-funnel", "opf-graphics:team-meeting", "opf-graphics:phone", "unsplash:dashboard-on-a-laptop", "unsplash:typing-at-a-white-desk", "unsplash:coffee-meeting", "lucide:target", "lucide:mail", "lucide:badge-percent", "lucide:share-2", "lucide:users"]
+    },
+    {
+      "word": "global",
+      "also": ["world", "worldwide", "international"],
+      "pictures": ["us-government:coast-from-orbit", "us-government:city-lights-from-orbit", "us-government:river-lights-from-orbit", "opf-graphics:disc-globe", "opf-graphics:line-globe", "opf-graphics:disc-globe-corner", "opf-maps:world", "lucide:globe", "lucide:earth", "lucide:plane", "lucide:languages", "lucide:network"]
+    },
+    {
+      "word": "customer",
+      "also": ["customers", "client", "clients"],
+      "pictures": ["unsplash:coffee-meeting", "unsplash:commuters-in-silhouette", "unsplash:writing-at-a-counter", "opf-graphics:person-short-hair", "opf-graphics:person-long-hair", "opf-graphics:person-curly-hair", "opf-graphics:phone", "open-peeps:glasses-and-phone", "lucide:users", "lucide:user-round", "lucide:headset", "lucide:star", "lucide:shopping-bag", "lucide:handshake"]
+    },
+    {
+      "word": "team",
+      "also": ["teams", "teamwork", "collaboration"],
+      "pictures": ["opf-graphics:team-meeting", "opf-graphics:presenting-a-chart", "opf-graphics:desk-work", "unsplash:coffee-meeting", "unsplash:reviewing-a-plan", "unsplash:facade-workers", "unsplash:graduates-at-dusk", "unsplash:bright-meeting-room", "open-peeps:wheelchair-user-explaining", "lucide:users", "lucide:handshake", "lucide:users-round", "lucide:messages-square"]
+    },
+    {
+      "word": "data",
+      "also": ["analytics"],
+      "pictures": ["unsplash:dashboard-on-a-laptop", "unsplash:server-in-black-and-white", "unsplash:programmer-at-a-large-screen", "opf-graphics:presenting-a-chart", "opf-graphics:disc-drum", "opf-graphics:disc-funnel", "lucide:database", "lucide:chart-column", "lucide:chart-line", "lucide:chart-pie", "lucide:chart-scatter", "lucide:table", "lucide:server"]
+    },
+    {
+      "word": "education",
+      "also": ["school", "learning", "teaching"],
+      "pictures": ["open-collections:library-stacks", "open-collections:reading-room", "unsplash:graduates-at-dusk", "unsplash:reading-by-the-window", "unsplash:writing-at-a-counter", "opf-graphics:presenting-a-chart", "open-doodles:reading-a-book", "open-doodles:writing-on-the-floor", "lucide:graduation-cap", "lucide:school", "lucide:book-open", "lucide:pencil", "lucide:presentation"]
+    }
+  ]
+}

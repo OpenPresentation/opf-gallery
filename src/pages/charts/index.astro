@@ -32,6 +32,11 @@ const metadata: PageMetadata = {
   },
 };
 
+// What people add to slides most comes first; the others keep the catalog's order.
+const MOST_USED = ["column", "area", "bar", "line", "pie", "scatter", "funnel", "doughnut"];
+const place = (id: string) => (MOST_USED.includes(id) ? MOST_USED.indexOf(id) : MOST_USED.length);
+const popularFirst = [...chartItems].sort((a, b) => place(a.id) - place(b.id));
+
 ---
 
 <Base metadata={metadata}>
@@ -82,7 +87,7 @@ const metadata: PageMetadata = {
           </section>
 
           <ChartsGrid client:load
-            charts={chartItems}
+            charts={popularFirst}
             categories={chartCategories}
           />
 

@@ -13,7 +13,7 @@ export interface FoundPicture {
   file: string; page: string; score: number;
 }
 interface Line { library: string; text: string; words: string; title: string }
-export interface PictureIndex { libraries: Record<string, SearchLibrary>; lines: Line[] }
+export interface PictureIndex { libraries: Record<string, SearchLibrary>; /** The pictures a common word such as "growth" shows first, best first. */ topics: Record<string, string[]>; lines: Line[] }
 
 const plain = (text: string) => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 
@@ -23,7 +23,7 @@ export function readPictureIndex(text: string): PictureIndex {
     const [library, , , title, words] = line.split("\t", 5);
     return { library: library!, text: line, title: title!, words: ` ${title} ${words}` };
   });
-  return { libraries: JSON.parse(text.slice(0, end)) as Record<string, SearchLibrary>, lines };
+  return { ...(JSON.parse(text.slice(0, end)) as Pick<PictureIndex, "libraries" | "topics">), lines };
 }
 
 const LINKING = new Set(["a", "an", "and", "at", "for", "free", "in", "my", "of", "on", "picture", "pictures", "slide", "the", "to", "with"]);
@@ -61,7 +61,7 @@ const clampNumber = (value: number | undefined, low: number, high: number, usual
 /** With fewer pictures than this for all the words, pictures with some of them follow. */
 const FEW = 6;
 
-export function searchPictures({ libraries, lines }: PictureIndex, { query = "", library, gallery, shape, colors, license, limit, offset, perGallery }: PictureQuery, origin: string): { total: number; pictures: FoundPicture[] } {
+export function searchPictures({ libraries, topics, lines }: PictureIndex, { query = "", library, gallery, shape, colors, license, limit, offset, perGallery }: PictureQuery, origin: string): { total: number; pictures: FoundPicture[] } {
   const wanted = new Set(Object.entries(libraries).filter(([id, about]) => (!library || id === library) && (!gallery || about.gallery === gallery) && (!license || about.license.toLowerCase() === license.toLowerCase())).map(([id]) => id));
   const all = plain(query.slice(0, 200)).split(" ").filter(Boolean).slice(0, 12);
   const fits = (line: Line) => {
@@ -95,6 +95,16 @@ export function searchPictures({ libraries, lines }: PictureIndex, { query = "",
   if (found.length < FEW && subject.length > 1) {
     const have = new Set(found.map(({ line }) => line));
     found = [...found, ...find(subject, Math.ceil(subject.length / 2)).filter(({ line }) => !have.has(line))];
+  }
+  // "growth" or "growth photo": the pictures picked for that word, then the ones that carry it.
+  const picks = subject.length === 1 ? (Object.hasOwn(topics, subject[0]!) ? topics[subject[0]!] : undefined) ?? all.map((term) => (Object.hasOwn(topics, term) ? topics[term] : undefined)).find(Boolean) : undefined;
+  if (picks) {
+    const place = new Map(picks.map((name, at) => [name, at]));
+    const nameOf = ({ text }: Line) => text.split("\t", 2).join(":");
+    const first = lines.flatMap((line, at) => (place.has(nameOf(line)) && fits(line) ? [{ line, at, score: asked.has(libraries[line.library]!.gallery) ? 135 : 100 }] : []))
+      .sort((a, b) => b.score - a.score || place.get(nameOf(a.line))! - place.get(nameOf(b.line))!);
+    const have = new Set(first.map(({ line }) => line));
+    found = [...first, ...found.filter(({ line }) => !have.has(line))];
   }
   const total = found.length;
   if (perGallery) {
