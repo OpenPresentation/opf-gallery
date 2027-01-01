@@ -50,7 +50,6 @@ export default function sitemap(): SitemapEntry[] {
     { url: `${BASE}/kits`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE}/infographics`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE}/collection`, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE}/spec`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/editor`, changeFrequency: "monthly", priority: 0.8 },
     { url: BASE, changeFrequency: "weekly", priority: 1 },
     { url: `${BASE}/docs`, changeFrequency: "monthly", priority: 0.9 },

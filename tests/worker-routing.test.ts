@@ -148,6 +148,11 @@ describe("next.config.ts redirects", () => {
     expect(applyRedirects(configRedirectIndex, url("/opf-editor"), headers())!.headers.get("location")).toBe("/opf-editor/index.html");
   });
 
+  it("sends the field reference to openpresentation.org, with the searched words", () => {
+    const reference = applyRedirects(configRedirectIndex, url("/spec?q=footer"), headers())!;
+    expect([reference.status, reference.headers.get("location")]).toEqual([308, "https://www.openpresentation.org/spec/objects?q=footer"]);
+  });
+
   it("keeps the redirects the pages and route handlers performed", () => {
     const scheme = applyRedirects(pageRedirectIndex, url("/color-schemes/boost"), headers())!;
     expect([scheme.status, scheme.headers.get("location")]).toEqual([307, "/colors/boost"]);

@@ -33,7 +33,7 @@ const snippet = parsed ? buildCatalogItemOpfSnippet(parsed.dimension, parsed.slu
     <nav class="border-b border-border text-sm">
       <div class="wrap flex items-center justify-between gap-4">
         {IS_DEFAULT_SITE ? <Wordmark /> : <a href="/" class="inline-flex min-h-11 items-center font-serif">{site.name}</a>}
-        <a href="/spec" class="inline-flex min-h-11 items-center text-accent">OPF specification</a>
+        <a href="https://www.openpresentation.org/spec/objects" class="inline-flex min-h-11 items-center text-accent">OPF specification</a>
       </div>
     </nav>
     <EditorFrame client:load snippet={snippet} />

@@ -18,7 +18,7 @@ const groups = {
     ["Narratives", "/narratives"], ["Audiences", "/audiences"], ["Tones", "/tones"], ["Purposes", "/purposes"],
   ],
   Tools: [
-    ["Editor", "/editor"], ["OPF Spec", "/spec"], ["Docs", "/docs"],
+    ["Editor", "/editor"], ["OPF Spec", "https://www.openpresentation.org/spec/objects"], ["Docs", "/docs"],
   ],
 };
 

@@ -10,8 +10,6 @@ const compositionBox = (label: string) => (page: Page) => page.locator("label", 
 const cases: Record<string, EarlyInputCase> = {
   "layouts search": { path: "/layouts", field: (p) => p.getByRole("searchbox", { name: "Find a layout" }), act: type("chart") },
   "languages search": { path: "/languages", field: (p) => p.locator("#language-search"), act: type("arab") },
-  "spec field search": { path: "/spec", field: (p) => p.getByRole("searchbox", { name: "Find a field" }), act: type("font") },
-  "spec schema select": { path: "/spec", field: (p) => p.getByRole("combobox", { name: "Schema" }), act: (f) => f.selectOption({ index: 2 }).then(() => {}) },
   "social handle": { path: "/socials/linkedin", field: (p) => p.locator("#linkedin-handle-input"), act: async (f) => { await f.fill(""); await f.pressSequentially("acme", { delay: 20 }); } },
   "icons search": { path: "/icons", field: (p) => p.locator("[data-icon-search]"), act: type("rocket") },
   "shapes search": { path: "/shapes", field: (p) => p.locator("[data-shape-search]"), act: type("arrow") },

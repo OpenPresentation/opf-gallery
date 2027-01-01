@@ -23,6 +23,8 @@ export const configRedirects: RedirectRule[] = [
   // The first drawings point at the ones that replaced them.
   ...graphicRedirects(),
   ...opfCatalogRedirects(),
+  // The field reference has one home, with the format itself. /api/opf-spec.json stays.
+  { source: "/spec", destination: "https://www.openpresentation.org/spec/objects", permanent: true },
 ];
 
 /**

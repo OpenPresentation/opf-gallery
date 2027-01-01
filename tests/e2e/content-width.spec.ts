@@ -7,7 +7,7 @@ const pages = [
   "/font-schemes", "/font-schemes/consolas", "/graphics", "/graphics/disc-peak", "/motion", "/motion/growth", "/headers-footers", "/headers-footers/slide-number-only",
   "/how-to", "/how-to/use-icons-and-shapes-in-opf", "/icons", "/icons/lucide", "/image-treatments", "/image-treatments/full-bleed",
   "/languages", "/languages/afrikaans", "/layouts", "/layouts/cover", "/narratives", "/narratives/problem-solution", "/photos",
-  "/purposes", "/purposes/inform", "/shapes", "/shapes/line", "/socials", "/socials/linkedin", "/spec", "/themes", "/themes/studio",
+  "/purposes", "/purposes/inform", "/shapes", "/shapes/line", "/socials", "/socials/linkedin", "/themes", "/themes/studio",
   "/tones", "/tones/formal", "/maps", "/maps/opf-maps", "/flags", "/flags/circle-flags", "/logos", "/illustrations", "/stickers",
 ];
 
