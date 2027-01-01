@@ -5,7 +5,6 @@ import { expect, test, type Page } from "@playwright/test";
 // labels in one piece.
 const routes = [
   "/",
-  "/spec",
   "/editor",
   "/docs",
   "/docs/api",
@@ -93,7 +92,7 @@ for (const width of widths) {
 test.describe("touch targets and text fields at 390px", () => {
   test.use({ viewport: { width: 390, height: 800 }, hasTouch: true });
 
-  for (const route of ["/", "/layouts/dashboard", "/socials/mastodon", "/spec", "/languages", "/how-to/font-pairing-strategies"]) {
+  for (const route of ["/", "/layouts/dashboard", "/socials/mastodon", "/languages", "/how-to/font-pairing-strategies"]) {
     test(`${route}: header, footer, crumbs and fields`, async ({ page }) => {
       await page.goto(route);
       await page.waitForLoadState("networkidle").catch(() => {});

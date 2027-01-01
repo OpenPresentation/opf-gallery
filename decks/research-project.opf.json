@@ -1,0 +1,227 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Research project",
+  "narrative": "data-story",
+  "design": {
+    "theme": "minimal",
+    "variant": "light1"
+  },
+  "slides": [
+    {
+      "layout": "cover-middle",
+      "title": "Do students focus better after a walk?",
+      "subtitle": "A class research project",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:reading-room",
+            "alt": "A round library reading room with curved desks under tall windows."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "Question: does a ten-minute walk before class change how well we concentrate?"
+    },
+    {
+      "layout": "list-beside",
+      "title": "What we expected",
+      "subtitle": "Written down before we started.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Our idea",
+              "description": "Students who walk first will find more of the hidden letters."
+            },
+            {
+              "text": "Why",
+              "description": "Earlier studies link short exercise with attention."
+            },
+            {
+              "text": "What would prove us wrong",
+              "description": "No difference between the two groups."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "What we did",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Split",
+              "description": "60 students, two groups, drawn by lot.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Walk or sit",
+              "description": "One group walked for ten minutes. The other sat.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Test",
+              "description": "Find hidden letters for five minutes.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Repeat",
+              "description": "Swap the groups a week later.",
+              "start": 4
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "Walkers found more letters",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "column",
+            "data": {
+              "columns": [
+                "Group",
+                {
+                  "name": "Letters found",
+                  "format": "0"
+                }
+              ],
+              "rows": [
+                [
+                  "Sat",
+                  41
+                ],
+                [
+                  "Walked",
+                  47
+                ]
+              ]
+            },
+            "alt": "Average letters found in five minutes: 41 after sitting and 47 after walking.",
+            "dataLabels": "all",
+            "highlight": {
+              "categories": [
+                "Walked"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Average of both weeks, out of 60 letters."
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "What we can say, and what we can't",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "We can say",
+              "description": "In our school, students found six more letters after a walk."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "We can't say",
+              "description": "That it lasts all day, or that it works for every age."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "three-column",
+      "title": "What we would do next",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "More people",
+              "description": "Two more schools, other ages."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Later",
+              "description": "Measure again after an hour."
+            }
+          ]
+        },
+        {
+          "region": "third",
+          "list": [
+            {
+              "text": "Indoors",
+              "description": "Walk inside, to rule out fresh air."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "list",
+      "title": "References",
+      "subtitle": "Replace these with your own sources.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "Author, A. (Year). Title of the article. Name of the journal.",
+            "Author, B. (Year). Title of the book. Publisher.",
+            "Organization. (Year). Title of the page. Web address."
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Thank you",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Questions? The test sheets and all results are on the table by the door."
+        }
+      ]
+    }
+  ]
+}

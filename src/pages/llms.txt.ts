@@ -87,7 +87,7 @@ function linesForFontReplacements() {
 function pictureLibraryRows() {
   const text = readFileSync("public/libraries/search.txt", "utf8");
   const end = text.indexOf("\n");
-  const libraries = JSON.parse(text.slice(0, end)) as Record<string, SearchLibrary>;
+  const { libraries } = JSON.parse(text.slice(0, end)) as { libraries: Record<string, SearchLibrary> };
   const counts = new Map<string, number>(), examples = new Map<string, string>(Object.entries({ "opf-maps": "sales-regions", lucide: "rocket", "opf-backgrounds": "wave-lines" }));
   for (const line of text.slice(end + 1).split("\n")) {
     const [library, id] = line.split("\t", 2);

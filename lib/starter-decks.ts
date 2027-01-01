@@ -12,11 +12,17 @@ const ABOUT: Record<string, { occasion: string; summary: string }> = {
   "quarterly-review": { occasion: "Report", summary: "Results against targets, reasons and next steps." },
   "board-meeting": { occasion: "Report", summary: "Numbers, one hard choice and the vote." },
   "project-update": { occasion: "Report", summary: "Where the work stands, the budget and two risks." },
+  "case-study": { occasion: "Report", summary: "The result first, then what changed and what others can copy." },
   "survey-results": { occasion: "Report", summary: "What people answered and what you will do about it." },
   "strategy-roadmap": { occasion: "Plan", summary: "A goal, three things to build and the road there." },
   "marketing-plan": { occasion: "Plan", summary: "Who to reach, where the budget goes and how to measure it." },
   training: { occasion: "Teach", summary: "One skill in one hour, with practice." },
   "conference-talk": { occasion: "Teach", summary: "One idea for a big room, with few words on each slide." },
+  explainer: { occasion: "Explain", summary: "What something is, how it works and what people ask about it." },
+  history: { occasion: "Explain", summary: "How something came to be, in dates and turning points." },
+  comparison: { occasion: "Explain", summary: "Two options side by side, and the one you advise." },
+  lesson: { occasion: "School", summary: "Goals, new words, an experiment and a quick check." },
+  "research-project": { occasion: "School", summary: "A question, a test, the result and its limits." },
 };
 
 export interface StarterDeck {

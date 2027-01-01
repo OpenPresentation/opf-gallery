@@ -2,7 +2,7 @@
 // The index of every picture on the site, for the site search and /api/pictures: public/libraries/search.txt, and the photo
 // libraries' lists under /libraries/. Runs after prepare-icon-sets.mjs and prepare-libraries.mjs (predev and prebuild).
 //
-// The first line is JSON: what holds for a whole library (license, author, gallery). Every other line is one picture, its fields
+// The first line is JSON: what holds for a whole library (license, author, gallery), and the pictures common words show first. Every other line is one picture, its fields
 // parted by tabs: library, id, title, title as searched, other search words, shape, colors, file, page. The last two are left out where the library's
 // pattern gives them. Plain lines let the Worker search 35,000 pictures without building an object for each one.
 import fs from "node:fs";
@@ -81,6 +81,15 @@ for (const { id, name, license } of read("public/icon-sets/index.json").records)
   }
 }
 
-const text = `${JSON.stringify(libraries)}\n${lines.join("\n")}\n`;
+// Common words such as "growth" name no picture, so the pictures that fit them are picked by hand (data/picture-topics.json).
+const names = new Set(lines.map((line) => line.split("\t", 2).join(":")));
+const topics = {};
+for (const { word, also, pictures } of read("data/picture-topics.json").topics) {
+  const missing = pictures.filter((name) => !names.has(name));
+  if (missing.length) throw new Error(`data/picture-topics.json, "${word}": there is no ${missing.join(", ")}.`);
+  for (const term of [word, ...also]) topics[term] = pictures;
+}
+
+const text = `${JSON.stringify({ libraries, topics })}\n${lines.join("\n")}\n`;
 fs.writeFileSync(path.join(out, "search.txt"), text);
 console.log(`Wrote ${lines.length} pictures of ${Object.keys(libraries).length} libraries to public/libraries/search.txt (${(text.length / 1e6).toFixed(1)} MB).`);

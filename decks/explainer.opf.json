@@ -1,0 +1,219 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Explainer",
+  "narrative": "educate",
+  "design": {
+    "theme": "studio"
+  },
+  "slides": [
+    {
+      "layout": "cover-split",
+      "title": "Solar power, explained",
+      "subtitle": "What it is, how it works and when it pays",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:cloud-break",
+            "alt": "White clouds parting around a patch of dark blue sky."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "A solar panel turns daylight into electricity, with no moving parts"
+    },
+    {
+      "layout": "process",
+      "title": "How it works",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Light lands",
+              "description": "Daylight hits a thin layer of silicon.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Electrons move",
+              "description": "The light frees them, and a current flows.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Current changes",
+              "description": "An inverter makes it fit for the wall socket.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "pillars",
+      "title": "Three parts do the work",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Panel",
+              "description": "Catches the light. It works under clouds too, with less power.",
+              "icon": "lucide:sun"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Inverter",
+              "description": "Turns direct current into the kind a home uses.",
+              "icon": "lucide:zap"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Meter",
+              "description": "Counts what you use and what you send to the grid.",
+              "icon": "lucide:gauge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "Summer makes most of it",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "column",
+            "data": {
+              "columns": [
+                "Month",
+                {
+                  "name": "Power made",
+                  "format": "0"
+                }
+              ],
+              "rows": [
+                [
+                  "Jan",
+                  110
+                ],
+                [
+                  "Mar",
+                  290
+                ],
+                [
+                  "May",
+                  470
+                ],
+                [
+                  "Jul",
+                  490
+                ],
+                [
+                  "Sep",
+                  330
+                ],
+                [
+                  "Nov",
+                  130
+                ]
+              ]
+            },
+            "alt": "Power made by an example roof in kilowatt-hours: January 110, March 290, May 470, July 490, September 330 and November 130.",
+            "dataLabels": "all",
+            "highlight": {
+              "categories": [
+                "May",
+                "Jul"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "An example roof in northern Europe, in kilowatt-hours a month. Your roof will differ."
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "When it pays, and when it does not",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Good fit",
+              "description": "A sunny roof without shade, and people at home by day."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Poor fit",
+              "description": "A shaded roof, or one that needs repair within five years."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "faq",
+      "title": "What people ask",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Does it work in winter?",
+              "description": "Yes, but it makes much less than in summer."
+            },
+            {
+              "text": "Do I need a battery?",
+              "description": "No. It helps if you use most power in the evening."
+            },
+            {
+              "text": "What about a power cut?",
+              "description": "Most systems switch off for safety, unless they have a backup mode."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Remember this",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Light in, electricity out. Check your roof first, then ask for three quotes."
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import { topics } from "@/data/picture-topics.json";
 import { readPictureIndex, searchPictures } from "@/lib/picture-search";
 
 const index = readPictureIndex(readFileSync("public/libraries/search.txt", "utf8"));
@@ -17,6 +18,14 @@ describe("the search over every picture", () => {
     expect(found.some(({ gallery }) => gallery === "photos")).toBe(true);
     // "logo" names a kind of picture, so it brings no other logos.
     expect(find({ query: "toyota logo", limit: 50 }).every(({ title }) => /toyota/i.test(title))).toBe(true);
+  });
+  it("shows pictures that fit a common word, which few pictures carry in their names", () => {
+    for (const { word, also, pictures } of topics) for (const term of [word, ...also]) expect(find({ query: term, limit: pictures.length }).map(({ name }) => name), term).toEqual(pictures);
+    const photos = find({ query: "growth photo", limit: 3 });
+    expect(photos.every(({ gallery }) => gallery === "photos")).toBe(true);
+    expect(find({ query: "innovation", library: "lucide", limit: 3 }).every(({ name }) => name!.startsWith("lucide:"))).toBe(true);
+    // More words ask for something else.
+    expect(find({ query: "team meeting" })[0]!.name).toBe("opf-graphics:team-meeting");
   });
   it("keeps to the filters asked for", () => {
     const found = find({ query: "chart", library: "lucide", limit: 5 });

@@ -150,7 +150,7 @@ test("the search of the header finds single pictures", async ({ page }) => {
 
 test("a starter deck downloads as PowerPoint and opens in the editor", async ({ page, request }) => {
   await page.goto("/decks");
-  await expect(page.locator("[data-deck]")).toHaveCount(13);
+  await expect(page.locator("[data-deck]")).toHaveCount(19);
   await page.locator('[data-deck="startup-pitch"] a').click();
   await expect(page).toHaveURL(/\/decks\/startup-pitch$/);
   const pptx = await request.get((await page.locator("[data-deck-pptx]").getAttribute("href"))!);

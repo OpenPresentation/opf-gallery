@@ -1,0 +1,155 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "History",
+  "narrative": "classic-story",
+  "design": {
+    "theme": "gazette"
+  },
+  "slides": [
+    {
+      "layout": "cover-split",
+      "title": "A short history of the bicycle",
+      "subtitle": "From running machine to city street",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:hillside-lane",
+            "alt": "A narrow lane between tiled-roof houses with a city in the distance."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "The bicycle took about seventy years to find its shape"
+    },
+    {
+      "layout": "timeline",
+      "title": "Seventy years in five steps",
+      "blocks": [
+        {
+          "region": "body",
+          "timeline": {
+            "events": [
+              {
+                "when": "1817",
+                "what": "A wooden machine you push with your feet"
+              },
+              {
+                "when": "1860s",
+                "what": "Pedals on the front wheel"
+              },
+              {
+                "when": "1870s",
+                "what": "The high wheel"
+              },
+              {
+                "when": "1885",
+                "what": "Two equal wheels and a chain"
+              },
+              {
+                "when": "1888",
+                "what": "Tires filled with air"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "two-column",
+      "title": "1817: running on wheels",
+      "blocks": [
+        {
+          "region": "first",
+          "text": "Karl von Drais, in Mannheim, built a wooden frame with two wheels and a handlebar."
+        },
+        {
+          "region": "second",
+          "text": "It had no pedals. The rider sat on it and ran."
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "High wheel or safety bicycle",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "High wheel",
+              "description": "Fast, because one turn went far. A fall came from above head height."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Safety bicycle",
+              "description": "Low seat, chain to the back wheel. Almost anyone could ride it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "three-column",
+      "title": "What it changed",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Distance",
+              "description": "Work and friends could be a town away."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Freedom",
+              "description": "Many women traveled alone for the first time."
+            }
+          ]
+        },
+        {
+          "region": "third",
+          "list": [
+            {
+              "text": "Roads",
+              "description": "Riders asked for smooth roads before drivers did."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "quote",
+      "title": "The idea that lasted",
+      "blocks": [
+        {
+          "region": "body",
+          "quote": {
+            "text": "Two equal wheels, a chain and a low seat: the bicycle of 1885 still looks like yours.",
+            "attribution": "This talk"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "What comes next?",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "The shape stayed. The motor, the lock and the street around it are still changing."
+        }
+      ]
+    }
+  ]
+}
