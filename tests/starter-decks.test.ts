@@ -9,7 +9,7 @@ import { starterDecks } from "@/lib/starter-decks";
 
 describe("starter decks and kits", () => {
   it("every deck is valid OPF, follows a known narrative and theme, and has a page of slides", () => {
-    expect(starterDecks).toHaveLength(13);
+    expect(starterDecks).toHaveLength(19);
     for (const deck of starterDecks) {
       expect(validate(JSON.parse(readFileSync(`decks/${deck.id}.opf.json`, "utf8"))).valid, deck.id).toBe(true);
       expect(getNarrativeBySlug(deck.narrative), deck.id).toBeTruthy();

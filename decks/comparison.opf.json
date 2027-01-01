@@ -1,0 +1,222 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Comparison",
+  "narrative": "scqa",
+  "design": {
+    "theme": "swiss"
+  },
+  "slides": [
+    {
+      "layout": "cover",
+      "title": "Electric or diesel vans?",
+      "subtitle": "A comparison for our next twelve vans"
+    },
+    {
+      "layout": "statement",
+      "title": "Our vans drive 90 km a day and sleep in our own yard"
+    },
+    {
+      "layout": "comparison",
+      "title": "The two options",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Electric",
+              "description": "Costs more to buy. Charges overnight in our yard."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Diesel",
+              "description": "Costs less to buy. Fills up in five minutes, anywhere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "table",
+      "title": "Side by side",
+      "blocks": [
+        {
+          "region": "body",
+          "table": {
+            "columns": [
+              "",
+              "Electric",
+              "Diesel"
+            ],
+            "rows": [
+              [
+                "Price of one van",
+                "$49,000",
+                "$41,000"
+              ],
+              [
+                "Energy for 100 km",
+                "$6",
+                "$13"
+              ],
+              [
+                "Service each year",
+                "$600",
+                "$1,100"
+              ],
+              [
+                "Range",
+                "280 km",
+                "800 km"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "Electric costs less after four years",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "line",
+            "data": {
+              "columns": [
+                "Year",
+                {
+                  "name": "Electric",
+                  "format": "$0"
+                },
+                {
+                  "name": "Diesel",
+                  "format": "$0"
+                }
+              ],
+              "rows": [
+                [
+                  "Buy",
+                  49,
+                  41
+                ],
+                [
+                  "1",
+                  51,
+                  45
+                ],
+                [
+                  "2",
+                  53,
+                  49
+                ],
+                [
+                  "3",
+                  55,
+                  53
+                ],
+                [
+                  "4",
+                  57,
+                  57
+                ],
+                [
+                  "5",
+                  59,
+                  61
+                ],
+                [
+                  "6",
+                  61,
+                  65
+                ]
+              ]
+            },
+            "alt": "Total cost of one van in thousands of dollars: electric starts at 49 and ends at 61 after six years, diesel starts at 41 and ends at 65. They meet in year four.",
+            "legend": "bottom",
+            "dataLabels": "none",
+            "highlight": {
+              "series": [
+                "Electric"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Total for one van, in thousands of dollars."
+        }
+      ]
+    },
+    {
+      "layout": "three-column",
+      "title": "What matters most to us",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Cost",
+              "description": "Electric wins from year five."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Noise",
+              "description": "Electric wins. We load at five in the morning."
+            }
+          ]
+        },
+        {
+          "region": "third",
+          "list": [
+            {
+              "text": "Reach",
+              "description": "Diesel wins on trips over 250 km."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "list-beside",
+      "title": "Our advice",
+      "subtitle": "Ten and two, not all or nothing.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Buy ten electric vans",
+              "description": "They cover every city route."
+            },
+            {
+              "text": "Keep two diesel vans",
+              "description": "For the long trips each Friday."
+            },
+            {
+              "text": "Look again in two years",
+              "description": "Range and prices change fast."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "What we need from you",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "A yes to ten electric vans and six chargers by 1 March."
+        }
+      ]
+    }
+  ]
+}

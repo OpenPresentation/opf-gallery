@@ -1,0 +1,237 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Case study",
+  "narrative": "challenge-resolution",
+  "design": {
+    "theme": "atelier"
+  },
+  "slides": [
+    {
+      "layout": "cover-split",
+      "title": "How Harbor Clinic cut its waiting time in half",
+      "subtitle": "Case study",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "unsplash:bright-meeting-room",
+            "alt": "A bright meeting room with a white table, gray chairs and black window frames."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "numbers",
+      "title": "The result",
+      "blocks": [
+        {
+          "region": "body",
+          "metric": {
+            "value": "19 min",
+            "label": "Average wait",
+            "description": "Down from 41"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "94%",
+            "label": "Seen on time",
+            "description": "Up from 62%"
+          }
+        },
+        {
+          "region": "body",
+          "metric": {
+            "value": "0",
+            "label": "Extra staff",
+            "description": "Same team, new plan"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "list-beside",
+      "title": "The clinic",
+      "subtitle": "Before we started.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Who",
+              "description": "A family clinic with six doctors."
+            },
+            {
+              "text": "Where",
+              "description": "A harbor town of 30,000 people."
+            },
+            {
+              "text": "Patients",
+              "description": "About 180 each day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "Every morning was full by nine, and every afternoon had gaps"
+    },
+    {
+      "layout": "process",
+      "title": "What changed",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Measure",
+              "description": "Two weeks of arrival times.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Sort",
+              "description": "Short visits before ten, long ones after.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Hold",
+              "description": "Two free slots an hour for urgent cases.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Remind",
+              "description": "A text message the day before.",
+              "start": 4
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "The wait fell every month",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "line",
+            "data": {
+              "columns": [
+                "Month",
+                {
+                  "name": "Average wait",
+                  "format": "0"
+                }
+              ],
+              "rows": [
+                [
+                  "Jan",
+                  41
+                ],
+                [
+                  "Feb",
+                  36
+                ],
+                [
+                  "Mar",
+                  27
+                ],
+                [
+                  "Apr",
+                  22
+                ],
+                [
+                  "May",
+                  19
+                ]
+              ]
+            },
+            "alt": "Average wait in minutes: January 41, February 36, March 27, April 22 and May 19.",
+            "dataLabels": "all"
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Average wait in minutes, from check-in to the doctor."
+        }
+      ]
+    },
+    {
+      "layout": "quote",
+      "title": "In their words",
+      "blocks": [
+        {
+          "region": "body",
+          "quote": {
+            "text": "We didn't work faster. We stopped asking everyone to come at the same time.",
+            "attribution": "Practice manager, Harbor Clinic"
+          }
+        }
+      ]
+    },
+    {
+      "layout": "three-column",
+      "title": "What others can copy",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Count first",
+              "description": "Two weeks of real times beat any guess."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Keep some room",
+              "description": "Free slots stop one delay from spreading."
+            }
+          ]
+        },
+        {
+          "region": "third",
+          "list": [
+            {
+              "text": "Change one thing",
+              "description": "Then wait a month before the next."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Start with two weeks of counting",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Write down when people arrive and when they are seen. The plan follows from that."
+        }
+      ]
+    }
+  ]
+}

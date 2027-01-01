@@ -1,0 +1,196 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Lesson",
+  "narrative": "educate",
+  "design": {
+    "theme": "bold"
+  },
+  "slides": [
+    {
+      "layout": "cover-middle",
+      "title": "Where does rain come from?",
+      "subtitle": "The water cycle · Science, one lesson",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "us-government:storm-over-meadow",
+            "alt": "Dark storm clouds over a wide green meadow and low hills."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "list-beside",
+      "title": "By the end you can",
+      "subtitle": "Three goals for today.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Name",
+              "description": "The four steps of the water cycle."
+            },
+            {
+              "text": "Explain",
+              "description": "Why a puddle disappears."
+            },
+            {
+              "text": "Draw",
+              "description": "The cycle from memory."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "cycle",
+      "title": "The water cycle",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "Water evaporates",
+            "Vapor condenses",
+            "Rain and snow fall",
+            "Water collects"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "three-column",
+      "title": "Three words to know",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Evaporation",
+              "description": "Liquid water turns into vapor."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Condensation",
+              "description": "Vapor cools and turns into drops."
+            }
+          ]
+        },
+        {
+          "region": "third",
+          "list": [
+            {
+              "text": "Precipitation",
+              "description": "Rain, snow, sleet or hail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "Try it: rain in a jar",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Pour",
+              "description": "Put hot water in a glass jar.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Cover",
+              "description": "Lay a plate on top.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Cool",
+              "description": "Put ice on the plate.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Watch",
+              "description": "Drops form under the plate and fall.",
+              "start": 4
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "image-beside",
+      "title": "Think about it",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:glacier-lagoon",
+            "alt": "Icebergs floating on a still lagoon below a glacier."
+          }
+        },
+        {
+          "region": "body",
+          "text": "Ice can hold water for thousands of years. Which step of the cycle is it waiting for?"
+        }
+      ]
+    },
+    {
+      "layout": "faq",
+      "title": "Quick check",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Why does a puddle disappear?",
+              "description": "The water evaporates, and some soaks into the ground."
+            },
+            {
+              "text": "What are clouds made of?",
+              "description": "Tiny drops of water or crystals of ice."
+            },
+            {
+              "text": "Where does the rain go?",
+              "description": "Into rivers, lakes, the sea and the ground."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "For next time",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Draw the water cycle with four arrows. Name each one."
+        }
+      ]
+    }
+  ]
+}
