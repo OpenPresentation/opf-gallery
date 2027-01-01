@@ -57,6 +57,7 @@ const previews = Object.fromEntries(getLayoutExamples().map(({id, preview}) => [
               </p>
             </div>
 
+            <h2 class="sr-only font-display">All layouts</h2>
             <LayoutsGrid client:load
               layouts={popularFirst}
               previews={previews}
