@@ -1,0 +1,220 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Erklärpräsentation",
+  "language": "de",
+  "narrative": "educate",
+  "design": {
+    "theme": "studio"
+  },
+  "slides": [
+    {
+      "layout": "cover-split",
+      "title": "Solarstrom, einfach erklärt",
+      "subtitle": "Was er ist, wie er entsteht und wann er sich lohnt",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:cloud-break",
+            "alt": "Weiße Wolken um ein Stück dunkelblauen Himmel."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "Ein Solarmodul macht aus Tageslicht Strom, ganz ohne bewegliche Teile"
+    },
+    {
+      "layout": "process",
+      "title": "So funktioniert es",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Licht trifft auf",
+              "description": "Tageslicht fällt auf eine dünne Schicht Silizium.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Elektronen wandern",
+              "description": "Das Licht löst sie, und es fließt Strom.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Strom wird passend",
+              "description": "Ein Wechselrichter macht ihn für die Steckdose nutzbar.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "pillars",
+      "title": "Drei Teile erledigen die Arbeit",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Modul",
+              "description": "Fängt das Licht ein. Auch unter Wolken, dann mit weniger Leistung.",
+              "icon": "lucide:sun"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Wandler",
+              "description": "Der Wechselrichter macht aus Gleichstrom Wechselstrom.",
+              "icon": "lucide:zap"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Zähler",
+              "description": "Misst, was Sie verbrauchen und was ins Netz geht.",
+              "icon": "lucide:gauge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "Der Sommer bringt am meisten",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "column",
+            "data": {
+              "columns": [
+                "Monat",
+                {
+                  "name": "Erzeugter Strom",
+                  "format": "0"
+                }
+              ],
+              "rows": [
+                [
+                  "Jan",
+                  110
+                ],
+                [
+                  "Mär",
+                  290
+                ],
+                [
+                  "Mai",
+                  470
+                ],
+                [
+                  "Jul",
+                  490
+                ],
+                [
+                  "Sep",
+                  330
+                ],
+                [
+                  "Nov",
+                  130
+                ]
+              ]
+            },
+            "alt": "Strom von einem Beispieldach in Kilowattstunden: Januar 110, März 290, Mai 470, Juli 490, September 330 und November 130.",
+            "dataLabels": "all",
+            "highlight": {
+              "categories": [
+                "Mai",
+                "Jul"
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Ein Beispieldach in Nordeuropa, in Kilowattstunden pro Monat. Ihr Dach liefert andere Werte."
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "Wann es sich lohnt und wann nicht",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Passt gut",
+              "description": "Ein sonniges Dach ohne Schatten, und tagsüber ist jemand zu Hause."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Passt nicht",
+              "description": "Ein Dach im Schatten oder eines, das in fünf Jahren saniert werden muss."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "faq",
+      "title": "Was viele fragen",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Funktioniert es im Winter?",
+              "description": "Ja, aber es kommt viel weniger Strom als im Sommer."
+            },
+            {
+              "text": "Brauche ich einen Speicher?",
+              "description": "Nein. Er hilft, wenn Sie vor allem abends Strom verbrauchen."
+            },
+            {
+              "text": "Und bei Stromausfall?",
+              "description": "Die meisten Anlagen schalten sich dann zur Sicherheit ab, außer wenn sie eine Notstromfunktion haben."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Das Wichtigste",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Licht hinein, Strom heraus. Prüfen Sie zuerst Ihr Dach und holen Sie dann drei Angebote ein."
+        }
+      ]
+    }
+  ]
+}

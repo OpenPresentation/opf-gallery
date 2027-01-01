@@ -160,6 +160,25 @@ test("a starter deck downloads as PowerPoint and opens in the editor", async ({ 
   await expect(page.frameLocator('iframe[title="OPF visual presentation editor"]').locator("#preview")).toContainText("Fresh food", { timeout: 20_000 });
 });
 
+test("a deck in another language is one click away and opens in the editor", async ({ page }) => {
+  await page.goto("/decks");
+  await page.locator('[data-deck="lesson"] a[hreflang="ar"]').click();
+  await expect(page).toHaveURL(/\/decks\/lesson-arabic$/);
+  await expect(page.locator("[data-deck-languages] a")).toHaveCount(5);
+  await page.locator("[data-deck-editor]").click();
+  await expect(page.frameLocator('iframe[title="OPF visual presentation editor"]').locator("#preview")).toContainText("المطر", { timeout: 20_000 });
+});
+
+test("the layouts start with the most used and are found by what people call them", async ({ page }) => {
+  await page.goto("/layouts");
+  const cards = page.locator('main a[href^="/layouts/"]');
+  await expect(cards.first()).toHaveAttribute("href", "/layouts/timeline");
+  for (const [words, layout] of [["thank you", "closing"], ["roadmap", "timeline"], ["Q&A", "faq"], ["references", "list"]]) {
+    await page.getByLabel("Find a layout").fill(words);
+    await expect(page.locator(`[data-layouts] a[href="/layouts/${layout}"]`).first(), words).toBeVisible();
+  }
+});
+
 test("a kit hands over a PowerPoint template and a layout its slide", async ({ page, request }) => {
   await page.goto("/kits");
   await expect(page.locator("[data-kit]")).toHaveCount(6);

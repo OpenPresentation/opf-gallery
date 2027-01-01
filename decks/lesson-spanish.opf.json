@@ -1,0 +1,197 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Lección",
+  "language": "es",
+  "narrative": "educate",
+  "design": {
+    "theme": "bold"
+  },
+  "slides": [
+    {
+      "layout": "cover-middle",
+      "title": "¿De dónde viene la lluvia?",
+      "subtitle": "El ciclo del agua · Ciencias, una lección",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "us-government:storm-over-meadow",
+            "alt": "Nubes oscuras de tormenta sobre un prado verde y colinas bajas."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "list-beside",
+      "title": "Al final podrás",
+      "subtitle": "Tres objetivos para hoy.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Nombrar",
+              "description": "Los cuatro pasos del ciclo del agua."
+            },
+            {
+              "text": "Explicar",
+              "description": "Por qué desaparece un charco."
+            },
+            {
+              "text": "Dibujar",
+              "description": "El ciclo de memoria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "cycle",
+      "title": "El ciclo del agua",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "El agua se evapora",
+            "El vapor se condensa",
+            "Caen lluvia y nieve",
+            "El agua se acumula"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "three-column",
+      "title": "Tres palabras clave",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Evaporación",
+              "description": "El agua líquida se convierte en vapor."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Condensación",
+              "description": "El vapor se enfría y forma gotas."
+            }
+          ]
+        },
+        {
+          "region": "third",
+          "list": [
+            {
+              "text": "Precipitación",
+              "description": "Lluvia, nieve, aguanieve o granizo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "Pruébalo: lluvia en un tarro",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Verter",
+              "description": "Agua caliente en un tarro de vidrio.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Tapar",
+              "description": "Pon un plato encima.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Enfriar",
+              "description": "Pon hielo sobre el plato.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Observar",
+              "description": "Se forman gotas bajo el plato y caen.",
+              "start": 4
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "image-beside",
+      "title": "Piénsalo",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:glacier-lagoon",
+            "alt": "Icebergs en una laguna tranquila al pie de un glaciar."
+          }
+        },
+        {
+          "region": "body",
+          "text": "El hielo puede guardar agua durante miles de años. ¿Qué paso del ciclo está esperando?"
+        }
+      ]
+    },
+    {
+      "layout": "faq",
+      "title": "Repaso rápido",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "¿Por qué desaparece un charco?",
+              "description": "El agua se evapora y una parte entra en el suelo."
+            },
+            {
+              "text": "¿De qué están hechas las nubes?",
+              "description": "De gotas diminutas de agua o cristales de hielo."
+            },
+            {
+              "text": "¿Adónde va la lluvia?",
+              "description": "A los ríos, los lagos, el mar y el suelo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Para la próxima clase",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Dibuja el ciclo del agua con cuatro flechas. Pon nombre a cada una."
+        }
+      ]
+    }
+  ]
+}

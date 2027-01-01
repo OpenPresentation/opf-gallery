@@ -15,7 +15,7 @@ import {
 import { readFileSync } from "node:fs";
 import { pictureRights, rightsLabels } from "@/lib/picture-rights";
 import type { SearchLibrary } from "@/lib/picture-search";
-import { starterDecks } from "@/lib/starter-decks";
+import { starterDecks, translatedDecks } from "@/lib/starter-decks";
 import { iconSets } from "@/lib/icon-sets";
 import { OPF_CORE_VERSION } from "@/lib/opf-core-version";
 import { shapeItems } from "@/lib/shapes";
@@ -119,7 +119,7 @@ export function GET() {
     "## Starter decks and infographics",
     "",
     `- [Decks](${SITE_URL}/decks): finished decks by occasion, each as OPF JSON and an editable PowerPoint file.`,
-    ...starterDecks.map((deck) => `  - [${deck.name}](${SITE_URL}/decks/${deck.id}): ${deck.summary} [OPF](${SITE_URL}${deck.files.opf}) [PPTX](${SITE_URL}${deck.files.pptx})`),
+    ...[...starterDecks, ...translatedDecks].map((deck) => `  - [${deck.name}](${SITE_URL}/decks/${deck.id}): ${deck.summary} [OPF](${SITE_URL}${deck.files.opf}) [PPTX](${SITE_URL}${deck.files.pptx})`),
     `- [Kits](${SITE_URL}/kits): a theme, a background, graphics and icons that match, each with a PowerPoint template (.potx).`,
     `- Every layout as an editable PowerPoint file: \`/decks/layouts/<layout>/<layout>.pptx\`.`,
     `- [Infographics](${SITE_URL}/infographics): timelines, processes, funnels, org charts and comparisons, grouped by job.`,

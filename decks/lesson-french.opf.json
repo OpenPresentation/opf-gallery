@@ -1,0 +1,197 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Leçon",
+  "language": "fr",
+  "narrative": "educate",
+  "design": {
+    "theme": "bold"
+  },
+  "slides": [
+    {
+      "layout": "cover-middle",
+      "title": "D’où vient la pluie ?",
+      "subtitle": "Le cycle de l’eau · Sciences, une leçon",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "us-government:storm-over-meadow",
+            "alt": "Des nuages d’orage sombres au-dessus d’une grande prairie verte et de collines basses."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "list-beside",
+      "title": "À la fin, tu sauras",
+      "subtitle": "Trois objectifs pour aujourd’hui.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Nommer",
+              "description": "Les quatre étapes du cycle de l’eau."
+            },
+            {
+              "text": "Expliquer",
+              "description": "Pourquoi une flaque disparaît."
+            },
+            {
+              "text": "Dessiner",
+              "description": "Le cycle, de mémoire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "cycle",
+      "title": "Le cycle de l’eau",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "L’eau s’évapore",
+            "La vapeur se condense",
+            "La pluie et la neige tombent",
+            "L’eau se rassemble"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "three-column",
+      "title": "Trois mots à connaître",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Évaporation",
+              "description": "L’eau liquide devient de la vapeur."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Condensation",
+              "description": "La vapeur refroidit et forme des gouttes."
+            }
+          ]
+        },
+        {
+          "region": "third",
+          "list": [
+            {
+              "text": "Précipitation",
+              "description": "Pluie, neige, grésil ou grêle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "À toi : la pluie dans un bocal",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Verser",
+              "description": "De l’eau chaude dans un bocal en verre.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Couvrir",
+              "description": "Poser une assiette dessus.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Refroidir",
+              "description": "Mettre des glaçons sur l’assiette.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Observer",
+              "description": "Des gouttes se forment sous l’assiette et tombent.",
+              "start": 4
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "image-beside",
+      "title": "Réfléchis",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:glacier-lagoon",
+            "alt": "Des icebergs sur une lagune calme au pied d’un glacier."
+          }
+        },
+        {
+          "region": "body",
+          "text": "La glace peut garder l’eau pendant des milliers d’années. Quelle étape du cycle attend-elle ?"
+        }
+      ]
+    },
+    {
+      "layout": "faq",
+      "title": "Vérifions",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Pourquoi une flaque disparaît-elle ?",
+              "description": "L’eau s’évapore, et une partie pénètre dans le sol."
+            },
+            {
+              "text": "De quoi sont faits les nuages ?",
+              "description": "De minuscules gouttes d’eau ou de cristaux de glace."
+            },
+            {
+              "text": "Où va la pluie ?",
+              "description": "Dans les rivières, les lacs, la mer et le sol."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Pour la prochaine fois",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Dessine le cycle de l’eau avec quatre flèches. Nomme chacune."
+        }
+      ]
+    }
+  ]
+}

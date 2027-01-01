@@ -1,0 +1,197 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Unterrichtsstunde",
+  "language": "de",
+  "narrative": "educate",
+  "design": {
+    "theme": "bold"
+  },
+  "slides": [
+    {
+      "layout": "cover-middle",
+      "title": "Woher kommt der Regen?",
+      "subtitle": "Der Wasserkreislauf · Sachkunde, eine Stunde",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "us-government:storm-over-meadow",
+            "alt": "Dunkle Gewitterwolken über einer weiten grünen Wiese und flachen Hügeln."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "list-beside",
+      "title": "Am Ende kannst du",
+      "subtitle": "Drei Ziele für heute.",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Nennen",
+              "description": "Die vier Schritte des Wasserkreislaufs."
+            },
+            {
+              "text": "Erklären",
+              "description": "Warum eine Pfütze verschwindet."
+            },
+            {
+              "text": "Zeichnen",
+              "description": "Den Kreislauf aus dem Kopf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "cycle",
+      "title": "Der Kreislauf des Wassers",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            "Wasser verdunstet",
+            "Dampf kondensiert",
+            "Regen und Schnee fallen",
+            "Wasser sammelt sich"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "three-column",
+      "title": "Drei Wörter",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Verdunstung",
+              "description": "Flüssiges Wasser wird zu Dampf."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Kondensation",
+              "description": "Dampf kühlt ab und wird zu Tropfen."
+            }
+          ]
+        },
+        {
+          "region": "third",
+          "list": [
+            {
+              "text": "Niederschlag",
+              "description": "Regen, Schnee, Graupel oder Hagel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "Versuch: Regen im Glas",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Gießen",
+              "description": "Heißes Wasser in ein Glas füllen.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Abdecken",
+              "description": "Einen Teller darauflegen.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Kühlen",
+              "description": "Eis auf den Teller legen.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Beobachten",
+              "description": "Unter dem Teller bilden sich Tropfen und fallen.",
+              "start": 4
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "image-beside",
+      "title": "Denk nach",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:glacier-lagoon",
+            "alt": "Eisberge auf einer stillen Lagune unter einem Gletscher."
+          }
+        },
+        {
+          "region": "body",
+          "text": "Eis kann Wasser jahrtausendelang festhalten. Auf welchen Schritt des Kreislaufs wartet es?"
+        }
+      ]
+    },
+    {
+      "layout": "faq",
+      "title": "Kurz geprüft",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Warum verschwindet eine Pfütze?",
+              "description": "Das Wasser verdunstet, und ein Teil versickert."
+            },
+            {
+              "text": "Woraus bestehen Wolken?",
+              "description": "Aus winzigen Wassertropfen oder Eiskristallen."
+            },
+            {
+              "text": "Wohin fließt der Regen?",
+              "description": "In Flüsse, Seen, das Meer und den Boden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Bis zum nächsten Mal",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "Zeichne den Wasserkreislauf mit vier Pfeilen. Beschrifte jeden."
+        }
+      ]
+    }
+  ]
+}

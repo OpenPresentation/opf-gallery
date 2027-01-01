@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import { useEarlyInput } from "@/components/use-early-input";
 import { CatalogItemActions } from "@/components/catalog-item-actions";
 import { SlideCard } from "@/components/slide-card";
+import { OTHER_LAYOUT_NAMES } from "@/lib/layout-names";
 import { LayoutPreview } from "@/lib/layout-previews";
 import {
   getLayoutDescription,
@@ -73,12 +74,12 @@ export function LayoutsGrid({ layouts, previews = {} }: Props) {
     const contentTypeMatches =
       activeContentType === "all" || getLayoutContentTypes(layout).has(activeContentType);
 
-    const searchText = [getLayoutTitle(layout), getLayoutDescription(layout), getLayoutDetails(layout), getLayoutRouteSlug(layout), ...getLayoutTags(layout)].join(" ").toLowerCase();
+    const searchText = [getLayoutTitle(layout), getLayoutDescription(layout), getLayoutDetails(layout), getLayoutRouteSlug(layout), OTHER_LAYOUT_NAMES[layout.id] ?? "", ...getLayoutTags(layout)].join(" ").toLowerCase();
     return categoryMatches && contentTypeMatches && searchText.includes(query.trim().toLowerCase());
   });
 
   return (
-    <div>
+    <div data-layouts>
       <div className="mb-8 space-y-4">
         <label className="block text-sm font-medium">
           Find a layout

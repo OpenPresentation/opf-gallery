@@ -5,17 +5,9 @@ import Base from "@/src/layouts/Base.astro";
 import type { PageMetadata } from "@/lib/metadata";
 import { Header } from "@/components/header";
 import Footer from "@/src/components/Footer.astro";
-import {
-  getLayoutBySlug,
-  getLayoutDescription,
-  getLayoutRouteSlug,
-  getLayoutTitle,
-  layouts,
-  type LayoutItem,
-} from "@/lib/reference-data";
+import { layouts } from "@/lib/reference-data";
 import { LayoutsGrid } from "@/components/layouts-grid";
 import { getLayoutExamples } from "@/lib/layout-examples";
-import { FEATURED_LAYOUT_SLUGS, featuredLayouts, FeaturedLayoutLink } from "@/src/page-parts/layouts";
 
 const metadata: PageMetadata = {
   title: `Editable slide layouts | ${site.name}`,
@@ -45,6 +37,10 @@ const metadata: PageMetadata = {
   },
 };
 
+// What people add to a deck most comes first; the others keep the catalog's order.
+const MOST_USED = ["timeline", "table", "comparison", "dashboard", "faq", "closing"];
+const place = (id: string) => (MOST_USED.includes(id) ? MOST_USED.indexOf(id) : MOST_USED.length);
+const popularFirst = [...layouts].sort((a, b) => place(a.id) - place(b.id));
 const previews = Object.fromEntries(getLayoutExamples().map(({id, preview}) => [id, preview]));
 ---
 
@@ -61,24 +57,8 @@ const previews = Object.fromEntries(getLayoutExamples().map(({id, preview}) => [
               </p>
             </div>
 
-            <section class="mb-10 border-y border-border py-6" aria-labelledby="layout-paths">
-              <div class="mb-5">
-                <h2 id="layout-paths" class="font-display text-2xl text-foreground">
-                  Common layouts
-                </h2>
-                <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Compare two ideas, show a trend or highlight a quote.
-                </p>
-              </div>
-              <div class="grid gap-4 md:grid-cols-3">
-                {featuredLayouts.map((layout) => (
-                  <FeaturedLayoutLink  layout={layout} />
-                ))}
-              </div>
-            </section>
-
             <LayoutsGrid client:load
-              layouts={layouts}
+              layouts={popularFirst}
               previews={previews}
             />
           </div>

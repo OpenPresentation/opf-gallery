@@ -1,0 +1,220 @@
+{
+  "$schema": "https://openpresentation.org/schema/opf/v1",
+  "name": "Présentation explicative",
+  "language": "fr",
+  "narrative": "educate",
+  "design": {
+    "theme": "studio"
+  },
+  "slides": [
+    {
+      "layout": "cover-split",
+      "title": "L’énergie solaire, expliquée",
+      "subtitle": "Ce que c’est, comment ça marche et quand c’est rentable",
+      "blocks": [
+        {
+          "region": "media",
+          "image": {
+            "src": "open-collections:cloud-break",
+            "alt": "Des nuages blancs autour d’un coin de ciel bleu foncé."
+          }
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "title": "Un panneau solaire transforme la lumière du jour en électricité, sans aucune pièce mobile"
+    },
+    {
+      "layout": "process",
+      "title": "Comment ça marche",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "La lumière arrive",
+              "description": "Elle touche une fine couche de silicium.",
+              "start": 1
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Les électrons bougent",
+              "description": "La lumière les libère, et un courant circule.",
+              "start": 2
+            }
+          ],
+          "numbering": "numbers"
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Le courant change",
+              "description": "Un onduleur l’adapte à la prise de courant.",
+              "start": 3
+            }
+          ],
+          "numbering": "numbers"
+        }
+      ]
+    },
+    {
+      "layout": "pillars",
+      "title": "Trois éléments font le travail",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Panneau",
+              "description": "Il capte la lumière, même sous les nuages, avec moins de puissance.",
+              "icon": "lucide:sun"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Onduleur",
+              "description": "Il transforme le courant continu en courant utilisable à la maison.",
+              "icon": "lucide:zap"
+            }
+          ]
+        },
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Compteur",
+              "description": "Il mesure ce que vous consommez et ce que vous envoyez au réseau.",
+              "icon": "lucide:gauge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "chart-beside",
+      "title": "L’été produit le plus",
+      "blocks": [
+        {
+          "region": "body",
+          "chart": {
+            "type": "column",
+            "data": {
+              "columns": [
+                "Mois",
+                {
+                  "name": "Électricité produite",
+                  "format": "0"
+                }
+              ],
+              "rows": [
+                [
+                  "Janv.",
+                  110
+                ],
+                [
+                  "Mars",
+                  290
+                ],
+                [
+                  "Mai",
+                  470
+                ],
+                [
+                  "Juil.",
+                  490
+                ],
+                [
+                  "Sept.",
+                  330
+                ],
+                [
+                  "Nov.",
+                  130
+                ]
+              ]
+            },
+            "alt": "Électricité produite par un toit d’exemple, en kilowattheures : janvier 110, mars 290, mai 470, juillet 490, septembre 330 et novembre 130.",
+            "dataLabels": "all",
+            "highlight": {
+              "categories": [
+                "Mai",
+                "Juil."
+              ]
+            }
+          }
+        },
+        {
+          "region": "aside",
+          "text": "Un toit d’exemple en Europe du Nord, en kilowattheures par mois. Le vôtre donnera d’autres valeurs."
+        }
+      ]
+    },
+    {
+      "layout": "comparison",
+      "title": "Quand c’est rentable, et quand ça ne l’est pas",
+      "blocks": [
+        {
+          "region": "first",
+          "list": [
+            {
+              "text": "Bon choix",
+              "description": "Un toit ensoleillé, sans ombre, et du monde à la maison en journée."
+            }
+          ]
+        },
+        {
+          "region": "second",
+          "list": [
+            {
+              "text": "Mauvais choix",
+              "description": "Un toit à l’ombre, ou à refaire dans les cinq ans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "faq",
+      "title": "Les questions fréquentes",
+      "blocks": [
+        {
+          "region": "body",
+          "list": [
+            {
+              "text": "Est-ce que ça marche en hiver ?",
+              "description": "Oui, mais la production est bien plus faible qu’en été."
+            },
+            {
+              "text": "Faut-il une batterie ?",
+              "description": "Non. Elle aide si vous consommez surtout le soir."
+            },
+            {
+              "text": "Et en cas de coupure ?",
+              "description": "La plupart des installations s’arrêtent alors par mesure de sécurité, sauf si elles disposent d’un mode secours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "À retenir",
+      "blocks": [
+        {
+          "region": "body",
+          "text": "De la lumière entre, de l’électricité sort. Vérifiez d’abord votre toit, puis demandez trois devis."
+        }
+      ]
+    }
+  ]
+}
