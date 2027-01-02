@@ -61,7 +61,7 @@ export function card(title: string, eyebrow: string, description: string): Node 
       fontFamily: "sans-serif",
     },
     IS_DEFAULT_SITE
-      ? { type: "img", props: { src: "data:image/svg+xml;base64," + btoa(logo), style: { width: 219, height: 48 } } }
+      ? { type: "img", props: { src: "data:image/svg+xml;base64," + btoa(logo), style: { width: 209, height: 48 } } }
       : el("div", { fontSize: 32, letterSpacing: -0.5 }, site.name),
     el(
       "div",

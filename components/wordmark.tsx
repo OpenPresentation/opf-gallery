@@ -4,7 +4,7 @@ export function Wordmark() {
   return (
     <a className="wordmark" href="/">
       {IS_DEFAULT_SITE ? (
-        <img src="/brand/logo.svg" alt={SITE_NAME} width={146} height={32} />
+        <img src="/brand/logo.svg" alt={SITE_NAME} width={139} height={32} />
       ) : (
         <>
           <span className="dot" aria-hidden="true" />
